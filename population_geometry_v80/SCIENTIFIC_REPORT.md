@@ -1,0 +1,776 @@
+# v80 static transfer audit
+
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_SAMPLED_STATIC_TRANSFER_KERNEL_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v79": "population_geometry_v79",
+    "out_dir": "population_geometry_v80",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": false
+  },
+  "parent_v79": "6922f113ae58e3440df3e84889f09b126a7d74a6ce620d79763628e90c7fc519",
+  "rows": {
+    "folds": 8,
+    "source_catalog": 104,
+    "branch_checks": 520,
+    "attenuation": 2400,
+    "signed_kernel": 37440,
+    "attenuation_fits": 720,
+    "shape_comparison": 2400,
+    "superposition": 60,
+    "parent_replay": 204,
+    "mesh_comparison": 480,
+    "kernel_mesh_comparison": 1248
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Static inverse, not retarded Green function; no time, flux or energy.",
+    "Finite sampled bump kernel (not delta impulse or complete operator); two input and up to six signed output channels.",
+    "Global pole removal and fold-mode projection are nonlocal; only full branch responses obey homogeneous physical equation beyond source.",
+    "Reference and coarser axial grid only; same radial grid, same trace/multiplier; no radial convergence.",
+    "Slice interpolation linear in signed modal coefficients, divided by sqrt(h) and force norm. Normalization at source edge may be ill-conditioned; raw gain retained.",
+    "Effective exponential fit is descriptive, not a spectral proof. No numerical resolution certificate for very small odd differences."
+  ]
+}
+
+## Effective attenuation (descriptive)
+   Q   group   experiment  geometry  target_delta   source             observable  xi_low  xi_high  points  effective_decay  vacuum_kappa0
+ 216 close90 frozen_trace reference         0.036 original               full_odd     0.5        2       3         0.425947       0.359157
+ 216 close90 frozen_trace reference         0.036 original               full_odd     2.0        4       3         0.461343       0.359157
+ 216 close90 frozen_trace reference         0.036 original               full_odd     4.0        8       3         0.489524       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow               full_odd     0.5        2       3         0.149987       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow               full_odd     2.0        4       3         0.245874       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow               full_odd     4.0        8       3         0.324116       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted               full_odd     0.5        2       3         0.329520       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted               full_odd     2.0        4       3         0.342965       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted               full_odd     4.0        8       3         0.353361       0.359157
+ 216 close90 frozen_trace reference         0.036    broad               full_odd     0.5        2       3         0.306562       0.359157
+ 216 close90 frozen_trace reference         0.036    broad               full_odd     2.0        4       3         0.328369       0.359157
+ 216 close90 frozen_trace reference         0.036    broad               full_odd     4.0        8       3         0.347317       0.359157
+ 216 close90 frozen_trace reference         0.036 original            regular_odd     0.5        2       3         0.425953       0.359157
+ 216 close90 frozen_trace reference         0.036 original            regular_odd     2.0        4       3         0.461350       0.359157
+ 216 close90 frozen_trace reference         0.036 original            regular_odd     4.0        8       3         0.489538       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow            regular_odd     0.5        2       3         0.475647       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow            regular_odd     2.0        4       3         0.412897       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow            regular_odd     4.0        8       3         0.424229       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted            regular_odd     0.5        2       3         0.423835       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted            regular_odd     2.0        4       3         0.343791       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted            regular_odd     4.0        8       3         0.339443       0.359157
+ 216 close90 frozen_trace reference         0.036    broad            regular_odd     0.5        2       3         0.481003       0.359157
+ 216 close90 frozen_trace reference         0.036    broad            regular_odd     2.0        4       3         0.503997       0.359157
+ 216 close90 frozen_trace reference         0.036    broad            regular_odd     4.0        8       3         0.521888       0.359157
+ 216 close90 frozen_trace reference         0.036 original regular_orthogonal_odd     0.5        2       3         0.430298       0.359157
+ 216 close90 frozen_trace reference         0.036 original regular_orthogonal_odd     2.0        4       3         0.453235       0.359157
+ 216 close90 frozen_trace reference         0.036 original regular_orthogonal_odd     4.0        8       3         0.467978       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.467278       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.410748       0.359157
+ 216 close90 frozen_trace reference         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.438856       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.318113       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.321487       0.359157
+ 216 close90 frozen_trace reference         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.342498       0.359157
+ 216 close90 frozen_trace reference         0.036    broad regular_orthogonal_odd     0.5        2       3         0.346013       0.359157
+ 216 close90 frozen_trace reference         0.036    broad regular_orthogonal_odd     2.0        4       3         0.347372       0.359157
+ 216 close90 frozen_trace reference         0.036    broad regular_orthogonal_odd     4.0        8       3         0.352952       0.359157
+ 216 close90 frozen_trace reference         0.018 original               full_odd     0.5        2       3         0.428477       0.359157
+ 216 close90 frozen_trace reference         0.018 original               full_odd     2.0        4       3         0.461766       0.359157
+ 216 close90 frozen_trace reference         0.018 original               full_odd     4.0        8       3         0.487307       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow               full_odd     0.5        2       3         0.142177       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow               full_odd     2.0        4       3         0.241530       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow               full_odd     4.0        8       3         0.319609       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted               full_odd     0.5        2       3         0.331738       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted               full_odd     2.0        4       3         0.344312       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted               full_odd     4.0        8       3         0.353885       0.359157
+ 216 close90 frozen_trace reference         0.018    broad               full_odd     0.5        2       3         0.320393       0.359157
+ 216 close90 frozen_trace reference         0.018    broad               full_odd     2.0        4       3         0.336862       0.359157
+ 216 close90 frozen_trace reference         0.018    broad               full_odd     4.0        8       3         0.350718       0.359157
+ 216 close90 frozen_trace reference         0.018 original            regular_odd     0.5        2       3         0.428479       0.359157
+ 216 close90 frozen_trace reference         0.018 original            regular_odd     2.0        4       3         0.461768       0.359157
+ 216 close90 frozen_trace reference         0.018 original            regular_odd     4.0        8       3         0.487311       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow            regular_odd     0.5        2       3         0.480416       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow            regular_odd     2.0        4       3         0.417886       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow            regular_odd     4.0        8       3         0.426784       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted            regular_odd     0.5        2       3         0.437677       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted            regular_odd     2.0        4       3         0.351183       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted            regular_odd     4.0        8       3         0.340957       0.359157
+ 216 close90 frozen_trace reference         0.018    broad            regular_odd     0.5        2       3         0.482490       0.359157
+ 216 close90 frozen_trace reference         0.018    broad            regular_odd     2.0        4       3         0.504437       0.359157
+ 216 close90 frozen_trace reference         0.018    broad            regular_odd     4.0        8       3         0.521444       0.359157
+ 216 close90 frozen_trace reference         0.018 original regular_orthogonal_odd     0.5        2       3         0.434308       0.359157
+ 216 close90 frozen_trace reference         0.018 original regular_orthogonal_odd     2.0        4       3         0.453495       0.359157
+ 216 close90 frozen_trace reference         0.018 original regular_orthogonal_odd     4.0        8       3         0.464993       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow regular_orthogonal_odd     0.5        2       3         0.472534       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow regular_orthogonal_odd     2.0        4       3         0.415667       0.359157
+ 216 close90 frozen_trace reference         0.018   narrow regular_orthogonal_odd     4.0        8       3         0.440361       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted regular_orthogonal_odd     0.5        2       3         0.321194       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted regular_orthogonal_odd     2.0        4       3         0.322833       0.359157
+ 216 close90 frozen_trace reference         0.018  shifted regular_orthogonal_odd     4.0        8       3         0.342885       0.359157
+ 216 close90 frozen_trace reference         0.018    broad regular_orthogonal_odd     0.5        2       3         0.340887       0.359157
+ 216 close90 frozen_trace reference         0.018    broad regular_orthogonal_odd     2.0        4       3         0.342982       0.359157
+ 216 close90 frozen_trace reference         0.018    broad regular_orthogonal_odd     4.0        8       3         0.351043       0.359157
+ 216 close90 frozen_trace reference         0.009 original               full_odd     0.5        2       3         0.429753       0.359157
+ 216 close90 frozen_trace reference         0.009 original               full_odd     2.0        4       3         0.461997       0.359157
+ 216 close90 frozen_trace reference         0.009 original               full_odd     4.0        8       3         0.486257       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow               full_odd     0.5        2       3         0.140910       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow               full_odd     2.0        4       3         0.239801       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow               full_odd     4.0        8       3         0.317508       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted               full_odd     0.5        2       3         0.332829       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted               full_odd     2.0        4       3         0.344972       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted               full_odd     4.0        8       3         0.354141       0.359157
+ 216 close90 frozen_trace reference         0.009    broad               full_odd     0.5        2       3         0.327233       0.359157
+ 216 close90 frozen_trace reference         0.009    broad               full_odd     2.0        4       3         0.341236       0.359157
+ 216 close90 frozen_trace reference         0.009    broad               full_odd     4.0        8       3         0.352530       0.359157
+ 216 close90 frozen_trace reference         0.009 original            regular_odd     0.5        2       3         0.429753       0.359157
+ 216 close90 frozen_trace reference         0.009 original            regular_odd     2.0        4       3         0.461997       0.359157
+ 216 close90 frozen_trace reference         0.009 original            regular_odd     4.0        8       3         0.486258       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow            regular_odd     0.5        2       3         0.482738       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow            regular_odd     2.0        4       3         0.420337       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow            regular_odd     4.0        8       3         0.428011       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted            regular_odd     0.5        2       3         0.444491       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted            regular_odd     2.0        4       3         0.355035       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted            regular_odd     4.0        8       3         0.341779       0.359157
+ 216 close90 frozen_trace reference         0.009    broad            regular_odd     0.5        2       3         0.483225       0.359157
+ 216 close90 frozen_trace reference         0.009    broad            regular_odd     2.0        4       3         0.504632       0.359157
+ 216 close90 frozen_trace reference         0.009    broad            regular_odd     4.0        8       3         0.521118       0.359157
+ 216 close90 frozen_trace reference         0.009 original regular_orthogonal_odd     0.5        2       3         0.436316       0.359157
+ 216 close90 frozen_trace reference         0.009 original regular_orthogonal_odd     2.0        4       3         0.453519       0.359157
+ 216 close90 frozen_trace reference         0.009 original regular_orthogonal_odd     4.0        8       3         0.463264       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow regular_orthogonal_odd     0.5        2       3         0.475111       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow regular_orthogonal_odd     2.0        4       3         0.418104       0.359157
+ 216 close90 frozen_trace reference         0.009   narrow regular_orthogonal_odd     4.0        8       3         0.441080       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted regular_orthogonal_odd     0.5        2       3         0.322684       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted regular_orthogonal_odd     2.0        4       3         0.323488       0.359157
+ 216 close90 frozen_trace reference         0.009  shifted regular_orthogonal_odd     4.0        8       3         0.343074       0.359157
+ 216 close90 frozen_trace reference         0.009    broad regular_orthogonal_odd     0.5        2       3         0.338175       0.359157
+ 216 close90 frozen_trace reference         0.009    broad regular_orthogonal_odd     2.0        4       3         0.340751       0.359157
+ 216 close90 frozen_trace reference         0.009    broad regular_orthogonal_odd     4.0        8       3         0.350101       0.359157
+ 216 close90 frozen_trace reference         0.006 original               full_odd     0.5        2       3         0.430179       0.359157
+ 216 close90 frozen_trace reference         0.006 original               full_odd     2.0        4       3         0.462077       0.359157
+ 216 close90 frozen_trace reference         0.006 original               full_odd     4.0        8       3         0.485916       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow               full_odd     0.5        2       3         0.140956       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow               full_odd     2.0        4       3         0.239304       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow               full_odd     4.0        8       3         0.316833       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted               full_odd     0.5        2       3         0.333190       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted               full_odd     2.0        4       3         0.345189       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted               full_odd     4.0        8       3         0.354225       0.359157
+ 216 close90 frozen_trace reference         0.006    broad               full_odd     0.5        2       3         0.329480       0.359157
+ 216 close90 frozen_trace reference         0.006    broad               full_odd     2.0        4       3         0.342699       0.359157
+ 216 close90 frozen_trace reference         0.006    broad               full_odd     4.0        8       3         0.353146       0.359157
+ 216 close90 frozen_trace reference         0.006 original            regular_odd     0.5        2       3         0.430180       0.359157
+ 216 close90 frozen_trace reference         0.006 original            regular_odd     2.0        4       3         0.462077       0.359157
+ 216 close90 frozen_trace reference         0.006 original            regular_odd     4.0        8       3         0.485917       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow            regular_odd     0.5        2       3         0.483503       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow            regular_odd     2.0        4       3         0.421148       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow            regular_odd     4.0        8       3         0.428413       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted            regular_odd     0.5        2       3         0.446743       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted            regular_odd     2.0        4       3         0.356342       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted            regular_odd     4.0        8       3         0.342063       0.359157
+ 216 close90 frozen_trace reference         0.006    broad            regular_odd     0.5        2       3         0.483469       0.359157
+ 216 close90 frozen_trace reference         0.006    broad            regular_odd     2.0        4       3         0.504694       0.359157
+ 216 close90 frozen_trace reference         0.006    broad            regular_odd     4.0        8       3         0.520997       0.359157
+ 216 close90 frozen_trace reference         0.006 original regular_orthogonal_odd     0.5        2       3         0.436985       0.359157
+ 216 close90 frozen_trace reference         0.006 original regular_orthogonal_odd     2.0        4       3         0.453510       0.359157
+ 216 close90 frozen_trace reference         0.006 original regular_orthogonal_odd     4.0        8       3         0.462652       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow regular_orthogonal_odd     0.5        2       3         0.475962       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow regular_orthogonal_odd     2.0        4       3         0.418913       0.359157
+ 216 close90 frozen_trace reference         0.006   narrow regular_orthogonal_odd     4.0        8       3         0.441315       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted regular_orthogonal_odd     0.5        2       3         0.323173       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted regular_orthogonal_odd     2.0        4       3         0.323704       0.359157
+ 216 close90 frozen_trace reference         0.006  shifted regular_orthogonal_odd     4.0        8       3         0.343136       0.359157
+ 216 close90 frozen_trace reference         0.006    broad regular_orthogonal_odd     0.5        2       3         0.337250       0.359157
+ 216 close90 frozen_trace reference         0.006    broad regular_orthogonal_odd     2.0        4       3         0.340004       0.359157
+ 216 close90 frozen_trace reference         0.006    broad regular_orthogonal_odd     4.0        8       3         0.349789       0.359157
+ 216 close90 frozen_trace    coarse         0.036 original               full_odd     0.5        2       3         0.425336       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original               full_odd     2.0        4       3         0.460623       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original               full_odd     4.0        8       3         0.487859       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow               full_odd     0.5        2       3         0.149689       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow               full_odd     2.0        4       3         0.245672       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow               full_odd     4.0        8       3         0.323985       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted               full_odd     0.5        2       3         0.329482       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted               full_odd     2.0        4       3         0.342948       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted               full_odd     4.0        8       3         0.353356       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad               full_odd     0.5        2       3         0.306540       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad               full_odd     2.0        4       3         0.328355       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad               full_odd     4.0        8       3         0.347312       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original            regular_odd     0.5        2       3         0.425822       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original            regular_odd     2.0        4       3         0.461222       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original            regular_odd     4.0        8       3         0.489310       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow            regular_odd     0.5        2       3         0.475608       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow            regular_odd     2.0        4       3         0.412781       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow            regular_odd     4.0        8       3         0.424853       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted            regular_odd     0.5        2       3         0.404726       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted            regular_odd     2.0        4       3         0.335839       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted            regular_odd     4.0        8       3         0.338465       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad            regular_odd     0.5        2       3         0.480963       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad            regular_odd     2.0        4       3         0.503962       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad            regular_odd     4.0        8       3         0.521846       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original regular_orthogonal_odd     0.5        2       3         0.430303       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original regular_orthogonal_odd     2.0        4       3         0.453377       0.359154
+ 216 close90 frozen_trace    coarse         0.036 original regular_orthogonal_odd     4.0        8       3         0.468380       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.467115       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.410442       0.359154
+ 216 close90 frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.439239       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.314728       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.320655       0.359154
+ 216 close90 frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.342441       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad regular_orthogonal_odd     0.5        2       3         0.346214       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad regular_orthogonal_odd     2.0        4       3         0.347520       0.359154
+ 216 close90 frozen_trace    coarse         0.036    broad regular_orthogonal_odd     4.0        8       3         0.353019       0.359154
+ 216    base frozen_trace reference         0.036 original               full_odd     0.5        2       3         0.464874       0.359157
+ 216    base frozen_trace reference         0.036 original               full_odd     2.0        4       3         0.463510       0.359157
+ 216    base frozen_trace reference         0.036 original               full_odd     4.0        8       3         0.454661       0.359157
+ 216    base frozen_trace reference         0.036   narrow               full_odd     0.5        2       3         0.155524       0.359157
+ 216    base frozen_trace reference         0.036   narrow               full_odd     2.0        4       3         0.193098       0.359157
+ 216    base frozen_trace reference         0.036   narrow               full_odd     4.0        8       3         0.283130       0.359157
+ 216    base frozen_trace reference         0.036  shifted               full_odd     0.5        2       3         0.324970       0.359157
+ 216    base frozen_trace reference         0.036  shifted               full_odd     2.0        4       3         0.339710       0.359157
+ 216    base frozen_trace reference         0.036  shifted               full_odd     4.0        8       3         0.351881       0.359157
+ 216    base frozen_trace reference         0.036    broad               full_odd     0.5        2       3         0.434705       0.359157
+ 216    base frozen_trace reference         0.036    broad               full_odd     2.0        4       3         0.440898       0.359157
+ 216    base frozen_trace reference         0.036    broad               full_odd     4.0        8       3         0.422383       0.359157
+ 216    base frozen_trace reference         0.036 original            regular_odd     0.5        2       3         0.464872       0.359157
+ 216    base frozen_trace reference         0.036 original            regular_odd     2.0        4       3         0.463504       0.359157
+ 216    base frozen_trace reference         0.036 original            regular_odd     4.0        8       3         0.454648       0.359157
+ 216    base frozen_trace reference         0.036   narrow            regular_odd     0.5        2       3         0.493124       0.359157
+ 216    base frozen_trace reference         0.036   narrow            regular_odd     2.0        4       3         0.384866       0.359157
+ 216    base frozen_trace reference         0.036   narrow            regular_odd     4.0        8       3         0.261361       0.359157
+ 216    base frozen_trace reference         0.036  shifted            regular_odd     0.5        2       3         0.435611       0.359157
+ 216    base frozen_trace reference         0.036  shifted            regular_odd     2.0        4       3         0.324116       0.359157
+ 216    base frozen_trace reference         0.036  shifted            regular_odd     4.0        8       3         0.327680       0.359157
+ 216    base frozen_trace reference         0.036    broad            regular_odd     0.5        2       3         0.472534       0.359157
+ 216    base frozen_trace reference         0.036    broad            regular_odd     2.0        4       3         0.493333       0.359157
+ 216    base frozen_trace reference         0.036    broad            regular_odd     4.0        8       3         0.512891       0.359157
+ 216    base frozen_trace reference         0.036 original regular_orthogonal_odd     0.5        2       3         0.436552       0.359157
+ 216    base frozen_trace reference         0.036 original regular_orthogonal_odd     2.0        4       3         0.410348       0.359157
+ 216    base frozen_trace reference         0.036 original regular_orthogonal_odd     4.0        8       3         0.388303       0.359157
+ 216    base frozen_trace reference         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.476811       0.359157
+ 216    base frozen_trace reference         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.335984       0.359157
+ 216    base frozen_trace reference         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.254384       0.359157
+ 216    base frozen_trace reference         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.306476       0.359157
+ 216    base frozen_trace reference         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.302262       0.359157
+ 216    base frozen_trace reference         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.333404       0.359157
+ 216    base frozen_trace reference         0.036    broad regular_orthogonal_odd     0.5        2       3         0.452416       0.359157
+ 216    base frozen_trace reference         0.036    broad regular_orthogonal_odd     2.0        4       3         0.455703       0.359157
+ 216    base frozen_trace reference         0.036    broad regular_orthogonal_odd     4.0        8       3         0.437969       0.359157
+ 216    base frozen_trace reference         0.018 original               full_odd     0.5        2       3         0.466466       0.359157
+ 216    base frozen_trace reference         0.018 original               full_odd     2.0        4       3         0.464213       0.359157
+ 216    base frozen_trace reference         0.018 original               full_odd     4.0        8       3         0.454551       0.359157
+ 216    base frozen_trace reference         0.018   narrow               full_odd     0.5        2       3         0.128156       0.359157
+ 216    base frozen_trace reference         0.018   narrow               full_odd     2.0        4       3         0.209268       0.359157
+ 216    base frozen_trace reference         0.018   narrow               full_odd     4.0        8       3         0.296986       0.359157
+ 216    base frozen_trace reference         0.018  shifted               full_odd     0.5        2       3         0.329168       0.359157
+ 216    base frozen_trace reference         0.018  shifted               full_odd     2.0        4       3         0.342520       0.359157
+ 216    base frozen_trace reference         0.018  shifted               full_odd     4.0        8       3         0.353079       0.359157
+ 216    base frozen_trace reference         0.018    broad               full_odd     0.5        2       3         0.403735       0.359157
+ 216    base frozen_trace reference         0.018    broad               full_odd     2.0        4       3         0.404831       0.359157
+ 216    base frozen_trace reference         0.018    broad               full_odd     4.0        8       3         0.388906       0.359157
+ 216    base frozen_trace reference         0.018 original            regular_odd     0.5        2       3         0.466465       0.359157
+ 216    base frozen_trace reference         0.018 original            regular_odd     2.0        4       3         0.464212       0.359157
+ 216    base frozen_trace reference         0.018 original            regular_odd     4.0        8       3         0.454548       0.359157
+ 216    base frozen_trace reference         0.018   narrow            regular_odd     0.5        2       3         0.495543       0.359157
+ 216    base frozen_trace reference         0.018   narrow            regular_odd     2.0        4       3         0.388831       0.359157
+ 216    base frozen_trace reference         0.018   narrow            regular_odd     4.0        8       3         0.265069       0.359157
+ 216    base frozen_trace reference         0.018  shifted            regular_odd     0.5        2       3         0.436851       0.359157
+ 216    base frozen_trace reference         0.018  shifted            regular_odd     2.0        4       3         0.326395       0.359157
+ 216    base frozen_trace reference         0.018  shifted            regular_odd     4.0        8       3         0.328681       0.359157
+ 216    base frozen_trace reference         0.018    broad            regular_odd     0.5        2       3         0.474208       0.359157
+ 216    base frozen_trace reference         0.018    broad            regular_odd     2.0        4       3         0.494403       0.359157
+ 216    base frozen_trace reference         0.018    broad            regular_odd     4.0        8       3         0.513879       0.359157
+ 216    base frozen_trace reference         0.018 original regular_orthogonal_odd     0.5        2       3         0.436561       0.359157
+ 216    base frozen_trace reference         0.018 original regular_orthogonal_odd     2.0        4       3         0.409008       0.359157
+ 216    base frozen_trace reference         0.018 original regular_orthogonal_odd     4.0        8       3         0.386801       0.359157
+ 216    base frozen_trace reference         0.018   narrow regular_orthogonal_odd     0.5        2       3         0.479350       0.359157
+ 216    base frozen_trace reference         0.018   narrow regular_orthogonal_odd     2.0        4       3         0.340050       0.359157
+ 216    base frozen_trace reference         0.018   narrow regular_orthogonal_odd     4.0        8       3         0.257461       0.359157
+ 216    base frozen_trace reference         0.018  shifted regular_orthogonal_odd     0.5        2       3         0.307274       0.359157
+ 216    base frozen_trace reference         0.018  shifted regular_orthogonal_odd     2.0        4       3         0.303217       0.359157
+ 216    base frozen_trace reference         0.018  shifted regular_orthogonal_odd     4.0        8       3         0.333839       0.359157
+ 216    base frozen_trace reference         0.018    broad regular_orthogonal_odd     0.5        2       3         0.450465       0.359157
+ 216    base frozen_trace reference         0.018    broad regular_orthogonal_odd     2.0        4       3         0.451347       0.359157
+ 216    base frozen_trace reference         0.018    broad regular_orthogonal_odd     4.0        8       3         0.431456       0.359157
+ 216    base frozen_trace reference         0.009 original               full_odd     0.5        2       3         0.467212       0.359157
+ 216    base frozen_trace reference         0.009 original               full_odd     2.0        4       3         0.464507       0.359157
+ 216    base frozen_trace reference         0.009 original               full_odd     4.0        8       3         0.454413       0.359157
+ 216    base frozen_trace reference         0.009   narrow               full_odd     0.5        2       3         0.128658       0.359157
+ 216    base frozen_trace reference         0.009   narrow               full_odd     2.0        4       3         0.221716       0.359157
+ 216    base frozen_trace reference         0.009   narrow               full_odd     4.0        8       3         0.305357       0.359157
+ 216    base frozen_trace reference         0.009  shifted               full_odd     0.5        2       3         0.331312       0.359157
+ 216    base frozen_trace reference         0.009  shifted               full_odd     2.0        4       3         0.343943       0.359157
+ 216    base frozen_trace reference         0.009  shifted               full_odd     4.0        8       3         0.353686       0.359157
+ 216    base frozen_trace reference         0.009    broad               full_odd     0.5        2       3         0.373181       0.359157
+ 216    base frozen_trace reference         0.009    broad               full_odd     2.0        4       3         0.376072       0.359157
+ 216    base frozen_trace reference         0.009    broad               full_odd     4.0        8       3         0.369971       0.359157
+ 216    base frozen_trace reference         0.009 original            regular_odd     0.5        2       3         0.467212       0.359157
+ 216    base frozen_trace reference         0.009 original            regular_odd     2.0        4       3         0.464507       0.359157
+ 216    base frozen_trace reference         0.009 original            regular_odd     4.0        8       3         0.454413       0.359157
+ 216    base frozen_trace reference         0.009   narrow            regular_odd     0.5        2       3         0.496707       0.359157
+ 216    base frozen_trace reference         0.009   narrow            regular_odd     2.0        4       3         0.390702       0.359157
+ 216    base frozen_trace reference         0.009   narrow            regular_odd     4.0        8       3         0.266877       0.359157
+ 216    base frozen_trace reference         0.009  shifted            regular_odd     0.5        2       3         0.437325       0.359157
+ 216    base frozen_trace reference         0.009  shifted            regular_odd     2.0        4       3         0.327473       0.359157
+ 216    base frozen_trace reference         0.009  shifted            regular_odd     4.0        8       3         0.329177       0.359157
+ 216    base frozen_trace reference         0.009    broad            regular_odd     0.5        2       3         0.475002       0.359157
+ 216    base frozen_trace reference         0.009    broad            regular_odd     2.0        4       3         0.494891       0.359157
+ 216    base frozen_trace reference         0.009    broad            regular_odd     4.0        8       3         0.514271       0.359157
+ 216    base frozen_trace reference         0.009 original regular_orthogonal_odd     0.5        2       3         0.436489       0.359157
+ 216    base frozen_trace reference         0.009 original regular_orthogonal_odd     2.0        4       3         0.408291       0.359157
+ 216    base frozen_trace reference         0.009 original regular_orthogonal_odd     4.0        8       3         0.386039       0.359157
+ 216    base frozen_trace reference         0.009   narrow regular_orthogonal_odd     0.5        2       3         0.480570       0.359157
+ 216    base frozen_trace reference         0.009   narrow regular_orthogonal_odd     2.0        4       3         0.341988       0.359157
+ 216    base frozen_trace reference         0.009   narrow regular_orthogonal_odd     4.0        8       3         0.258961       0.359157
+ 216    base frozen_trace reference         0.009  shifted regular_orthogonal_odd     0.5        2       3         0.307641       0.359157
+ 216    base frozen_trace reference         0.009  shifted regular_orthogonal_odd     2.0        4       3         0.303680       0.359157
+ 216    base frozen_trace reference         0.009  shifted regular_orthogonal_odd     4.0        8       3         0.334052       0.359157
+ 216    base frozen_trace reference         0.009    broad regular_orthogonal_odd     0.5        2       3         0.449382       0.359157
+ 216    base frozen_trace reference         0.009    broad regular_orthogonal_odd     2.0        4       3         0.449109       0.359157
+ 216    base frozen_trace reference         0.009    broad regular_orthogonal_odd     4.0        8       3         0.428327       0.359157
+ 216    base frozen_trace reference         0.006 original               full_odd     0.5        2       3         0.467453       0.359157
+ 216    base frozen_trace reference         0.006 original               full_odd     2.0        4       3         0.464597       0.359157
+ 216    base frozen_trace reference         0.006 original               full_odd     4.0        8       3         0.454356       0.359157
+ 216    base frozen_trace reference         0.006   narrow               full_odd     0.5        2       3         0.131268       0.359157
+ 216    base frozen_trace reference         0.006   narrow               full_odd     2.0        4       3         0.226525       0.359157
+ 216    base frozen_trace reference         0.006   narrow               full_odd     4.0        8       3         0.308395       0.359157
+ 216    base frozen_trace reference         0.006  shifted               full_odd     0.5        2       3         0.332034       0.359157
+ 216    base frozen_trace reference         0.006  shifted               full_odd     2.0        4       3         0.344420       0.359157
+ 216    base frozen_trace reference         0.006  shifted               full_odd     4.0        8       3         0.353889       0.359157
+ 216    base frozen_trace reference         0.006    broad               full_odd     0.5        2       3         0.360325       0.359157
+ 216    base frozen_trace reference         0.006    broad               full_odd     2.0        4       3         0.365445       0.359157
+ 216    base frozen_trace reference         0.006    broad               full_odd     4.0        8       3         0.364109       0.359157
+ 216    base frozen_trace reference         0.006 original            regular_odd     0.5        2       3         0.467453       0.359157
+ 216    base frozen_trace reference         0.006 original            regular_odd     2.0        4       3         0.464597       0.359157
+ 216    base frozen_trace reference         0.006 original            regular_odd     4.0        8       3         0.454356       0.359157
+ 216    base frozen_trace reference         0.006   narrow            regular_odd     0.5        2       3         0.497088       0.359157
+ 216    base frozen_trace reference         0.006   narrow            regular_odd     2.0        4       3         0.391310       0.359157
+ 216    base frozen_trace reference         0.006   narrow            regular_odd     4.0        8       3         0.267474       0.359157
+ 216    base frozen_trace reference         0.006  shifted            regular_odd     0.5        2       3         0.437463       0.359157
+ 216    base frozen_trace reference         0.006  shifted            regular_odd     2.0        4       3         0.327824       0.359157
+ 216    base frozen_trace reference         0.006  shifted            regular_odd     4.0        8       3         0.329342       0.359157
+ 216    base frozen_trace reference         0.006    broad            regular_odd     0.5        2       3         0.475260       0.359157
+ 216    base frozen_trace reference         0.006    broad            regular_odd     2.0        4       3         0.495046       0.359157
+ 216    base frozen_trace reference         0.006    broad            regular_odd     4.0        8       3         0.514385       0.359157
+ 216    base frozen_trace reference         0.006 original regular_orthogonal_odd     0.5        2       3         0.436454       0.359157
+ 216    base frozen_trace reference         0.006 original regular_orthogonal_odd     2.0        4       3         0.408045       0.359157
+ 216    base frozen_trace reference         0.006 original regular_orthogonal_odd     4.0        8       3         0.385784       0.359157
+ 216    base frozen_trace reference         0.006   narrow regular_orthogonal_odd     0.5        2       3         0.480970       0.359157
+ 216    base frozen_trace reference         0.006   narrow regular_orthogonal_odd     2.0        4       3         0.342620       0.359157
+ 216    base frozen_trace reference         0.006   narrow regular_orthogonal_odd     4.0        8       3         0.259456       0.359157
+ 216    base frozen_trace reference         0.006  shifted regular_orthogonal_odd     0.5        2       3         0.307759       0.359157
+ 216    base frozen_trace reference         0.006  shifted regular_orthogonal_odd     2.0        4       3         0.303833       0.359157
+ 216    base frozen_trace reference         0.006  shifted regular_orthogonal_odd     4.0        8       3         0.334123       0.359157
+ 216    base frozen_trace reference         0.006    broad regular_orthogonal_odd     0.5        2       3         0.449005       0.359157
+ 216    base frozen_trace reference         0.006    broad regular_orthogonal_odd     2.0        4       3         0.448355       0.359157
+ 216    base frozen_trace reference         0.006    broad regular_orthogonal_odd     4.0        8       3         0.427304       0.359157
+ 216    base frozen_trace    coarse         0.036 original               full_odd     0.5        2       3         0.465111       0.359154
+ 216    base frozen_trace    coarse         0.036 original               full_odd     2.0        4       3         0.464295       0.359154
+ 216    base frozen_trace    coarse         0.036 original               full_odd     4.0        8       3         0.456226       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow               full_odd     0.5        2       3         0.156044       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow               full_odd     2.0        4       3         0.193106       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow               full_odd     4.0        8       3         0.283057       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted               full_odd     0.5        2       3         0.325014       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted               full_odd     2.0        4       3         0.339764       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted               full_odd     4.0        8       3         0.351912       0.359154
+ 216    base frozen_trace    coarse         0.036    broad               full_odd     0.5        2       3         0.434452       0.359154
+ 216    base frozen_trace    coarse         0.036    broad               full_odd     2.0        4       3         0.440582       0.359154
+ 216    base frozen_trace    coarse         0.036    broad               full_odd     4.0        8       3         0.422031       0.359154
+ 216    base frozen_trace    coarse         0.036 original            regular_odd     0.5        2       3         0.464878       0.359154
+ 216    base frozen_trace    coarse         0.036 original            regular_odd     2.0        4       3         0.463589       0.359154
+ 216    base frozen_trace    coarse         0.036 original            regular_odd     4.0        8       3         0.454845       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow            regular_odd     0.5        2       3         0.493143       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow            regular_odd     2.0        4       3         0.385213       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow            regular_odd     4.0        8       3         0.261550       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted            regular_odd     0.5        2       3         0.413281       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted            regular_odd     2.0        4       3         0.315269       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted            regular_odd     4.0        8       3         0.326917       0.359154
+ 216    base frozen_trace    coarse         0.036    broad            regular_odd     0.5        2       3         0.472514       0.359154
+ 216    base frozen_trace    coarse         0.036    broad            regular_odd     2.0        4       3         0.493312       0.359154
+ 216    base frozen_trace    coarse         0.036    broad            regular_odd     4.0        8       3         0.512853       0.359154
+ 216    base frozen_trace    coarse         0.036 original regular_orthogonal_odd     0.5        2       3         0.436636       0.359154
+ 216    base frozen_trace    coarse         0.036 original regular_orthogonal_odd     2.0        4       3         0.410496       0.359154
+ 216    base frozen_trace    coarse         0.036 original regular_orthogonal_odd     4.0        8       3         0.388440       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.476894       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.336375       0.359154
+ 216    base frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.254519       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.302113       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.301822       0.359154
+ 216    base frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.333604       0.359154
+ 216    base frozen_trace    coarse         0.036    broad regular_orthogonal_odd     0.5        2       3         0.452473       0.359154
+ 216    base frozen_trace    coarse         0.036    broad regular_orthogonal_odd     2.0        4       3         0.455797       0.359154
+ 216    base frozen_trace    coarse         0.036    broad regular_orthogonal_odd     4.0        8       3         0.438106       0.359154
+1269 close90 frozen_trace reference         0.036 original               full_odd     0.5        2       3         0.524479       0.561506
+1269 close90 frozen_trace reference         0.036 original               full_odd     2.0        4       3         0.546361       0.561506
+1269 close90 frozen_trace reference         0.036 original               full_odd     4.0        8       3         0.558707       0.561506
+1269 close90 frozen_trace reference         0.036   narrow               full_odd     0.5        2       3         0.267018       0.561506
+1269 close90 frozen_trace reference         0.036   narrow               full_odd     2.0        4       3         0.425323       0.561506
+1269 close90 frozen_trace reference         0.036   narrow               full_odd     4.0        8       3         0.529929       0.561506
+1269 close90 frozen_trace reference         0.036  shifted               full_odd     0.5        2       3         0.556250       0.561506
+1269 close90 frozen_trace reference         0.036  shifted               full_odd     2.0        4       3         0.560803       0.561506
+1269 close90 frozen_trace reference         0.036  shifted               full_odd     4.0        8       3         0.562274       0.561506
+1269 close90 frozen_trace reference         0.036    broad               full_odd     0.5        2       3         0.550330       0.561506
+1269 close90 frozen_trace reference         0.036    broad               full_odd     2.0        4       3         0.557085       0.561506
+1269 close90 frozen_trace reference         0.036    broad               full_odd     4.0        8       3         0.560559       0.561506
+1269 close90 frozen_trace reference         0.036 original            regular_odd     0.5        2       3         0.524471       0.561506
+1269 close90 frozen_trace reference         0.036 original            regular_odd     2.0        4       3         0.546357       0.561506
+1269 close90 frozen_trace reference         0.036 original            regular_odd     4.0        8       3         0.558705       0.561506
+1269 close90 frozen_trace reference         0.036   narrow            regular_odd     0.5        2       3         0.292360       0.561506
+1269 close90 frozen_trace reference         0.036   narrow            regular_odd     2.0        4       3         0.405788       0.561506
+1269 close90 frozen_trace reference         0.036   narrow            regular_odd     4.0        8       3         0.521517       0.561506
+1269 close90 frozen_trace reference         0.036  shifted            regular_odd     0.5        2       3         0.550470       0.561506
+1269 close90 frozen_trace reference         0.036  shifted            regular_odd     2.0        4       3         0.558827       0.561506
+1269 close90 frozen_trace reference         0.036  shifted            regular_odd     4.0        8       3         0.562046       0.561506
+1269 close90 frozen_trace reference         0.036    broad            regular_odd     0.5        2       3         0.550704       0.561506
+1269 close90 frozen_trace reference         0.036    broad            regular_odd     2.0        4       3         0.557515       0.561506
+1269 close90 frozen_trace reference         0.036    broad            regular_odd     4.0        8       3         0.560925       0.561506
+1269 close90 frozen_trace reference         0.036 original regular_orthogonal_odd     0.5        2       3         0.525858       0.561506
+1269 close90 frozen_trace reference         0.036 original regular_orthogonal_odd     2.0        4       3         0.547099       0.561506
+1269 close90 frozen_trace reference         0.036 original regular_orthogonal_odd     4.0        8       3         0.559162       0.561506
+1269 close90 frozen_trace reference         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.329944       0.561506
+1269 close90 frozen_trace reference         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.404245       0.561506
+1269 close90 frozen_trace reference         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.519327       0.561506
+1269 close90 frozen_trace reference         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.550119       0.561506
+1269 close90 frozen_trace reference         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.558712       0.561506
+1269 close90 frozen_trace reference         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.562039       0.561506
+1269 close90 frozen_trace reference         0.036    broad regular_orthogonal_odd     0.5        2       3         0.550848       0.561506
+1269 close90 frozen_trace reference         0.036    broad regular_orthogonal_odd     2.0        4       3         0.557614       0.561506
+1269 close90 frozen_trace reference         0.036    broad regular_orthogonal_odd     4.0        8       3         0.560984       0.561506
+1269 close90 frozen_trace reference         0.018 original               full_odd     0.5        2       3         0.527224       0.561506
+1269 close90 frozen_trace reference         0.018 original               full_odd     2.0        4       3         0.547642       0.561506
+1269 close90 frozen_trace reference         0.018 original               full_odd     4.0        8       3         0.559093       0.561506
+1269 close90 frozen_trace reference         0.018   narrow               full_odd     0.5        2       3         0.302325       0.561506
+1269 close90 frozen_trace reference         0.018   narrow               full_odd     2.0        4       3         0.447587       0.561506
+1269 close90 frozen_trace reference         0.018   narrow               full_odd     4.0        8       3         0.536384       0.561506
+1269 close90 frozen_trace reference         0.018  shifted               full_odd     0.5        2       3         0.557329       0.561506
+1269 close90 frozen_trace reference         0.018  shifted               full_odd     2.0        4       3         0.561164       0.561506
+1269 close90 frozen_trace reference         0.018  shifted               full_odd     4.0        8       3         0.562313       0.561506
+1269 close90 frozen_trace reference         0.018    broad               full_odd     0.5        2       3         0.551637       0.561506
+1269 close90 frozen_trace reference         0.018    broad               full_odd     2.0        4       3         0.557668       0.561506
+1269 close90 frozen_trace reference         0.018    broad               full_odd     4.0        8       3         0.560705       0.561506
+1269 close90 frozen_trace reference         0.018 original            regular_odd     0.5        2       3         0.527222       0.561506
+1269 close90 frozen_trace reference         0.018 original            regular_odd     2.0        4       3         0.547641       0.561506
+1269 close90 frozen_trace reference         0.018 original            regular_odd     4.0        8       3         0.559092       0.561506
+1269 close90 frozen_trace reference         0.018   narrow            regular_odd     0.5        2       3         0.301107       0.561506
+1269 close90 frozen_trace reference         0.018   narrow            regular_odd     2.0        4       3         0.413410       0.561506
+1269 close90 frozen_trace reference         0.018   narrow            regular_odd     4.0        8       3         0.523661       0.561506
+1269 close90 frozen_trace reference         0.018  shifted            regular_odd     0.5        2       3         0.551293       0.561506
+1269 close90 frozen_trace reference         0.018  shifted            regular_odd     2.0        4       3         0.559074       0.561506
+1269 close90 frozen_trace reference         0.018  shifted            regular_odd     4.0        8       3         0.562056       0.561506
+1269 close90 frozen_trace reference         0.018    broad            regular_odd     0.5        2       3         0.551676       0.561506
+1269 close90 frozen_trace reference         0.018    broad            regular_odd     2.0        4       3         0.557961       0.561506
+1269 close90 frozen_trace reference         0.018    broad            regular_odd     4.0        8       3         0.561067       0.561506
+1269 close90 frozen_trace reference         0.018 original regular_orthogonal_odd     0.5        2       3         0.529077       0.561506
+1269 close90 frozen_trace reference         0.018 original regular_orthogonal_odd     2.0        4       3         0.548654       0.561506
+1269 close90 frozen_trace reference         0.018 original regular_orthogonal_odd     4.0        8       3         0.559675       0.561506
+1269 close90 frozen_trace reference         0.018   narrow regular_orthogonal_odd     0.5        2       3         0.340119       0.561506
+1269 close90 frozen_trace reference         0.018   narrow regular_orthogonal_odd     2.0        4       3         0.413390       0.561506
+1269 close90 frozen_trace reference         0.018   narrow regular_orthogonal_odd     4.0        8       3         0.521920       0.561506
+1269 close90 frozen_trace reference         0.018  shifted regular_orthogonal_odd     0.5        2       3         0.550947       0.561506
+1269 close90 frozen_trace reference         0.018  shifted regular_orthogonal_odd     2.0        4       3         0.558959       0.561506
+1269 close90 frozen_trace reference         0.018  shifted regular_orthogonal_odd     4.0        8       3         0.562047       0.561506
+1269 close90 frozen_trace reference         0.018    broad regular_orthogonal_odd     0.5        2       3         0.551898       0.561506
+1269 close90 frozen_trace reference         0.018    broad regular_orthogonal_odd     2.0        4       3         0.558107       0.561506
+1269 close90 frozen_trace reference         0.018    broad regular_orthogonal_odd     4.0        8       3         0.561149       0.561506
+1269 close90 frozen_trace reference         0.009 original               full_odd     0.5        2       3         0.528564       0.561506
+1269 close90 frozen_trace reference         0.009 original               full_odd     2.0        4       3         0.548273       0.561506
+1269 close90 frozen_trace reference         0.009 original               full_odd     4.0        8       3         0.559286       0.561506
+1269 close90 frozen_trace reference         0.009   narrow               full_odd     0.5        2       3         0.331071       0.561506
+1269 close90 frozen_trace reference         0.009   narrow               full_odd     2.0        4       3         0.464242       0.561506
+1269 close90 frozen_trace reference         0.009   narrow               full_odd     4.0        8       3         0.541418       0.561506
+1269 close90 frozen_trace reference         0.009  shifted               full_odd     0.5        2       3         0.557881       0.561506
+1269 close90 frozen_trace reference         0.009  shifted               full_odd     2.0        4       3         0.561350       0.561506
+1269 close90 frozen_trace reference         0.009  shifted               full_odd     4.0        8       3         0.562334       0.561506
+1269 close90 frozen_trace reference         0.009    broad               full_odd     0.5        2       3         0.553372       0.561506
+1269 close90 frozen_trace reference         0.009    broad               full_odd     2.0        4       3         0.558589       0.561506
+1269 close90 frozen_trace reference         0.009    broad               full_odd     4.0        8       3         0.561055       0.561506
+1269 close90 frozen_trace reference         0.009 original            regular_odd     0.5        2       3         0.528564       0.561506
+1269 close90 frozen_trace reference         0.009 original            regular_odd     2.0        4       3         0.548272       0.561506
+1269 close90 frozen_trace reference         0.009 original            regular_odd     4.0        8       3         0.559286       0.561506
+1269 close90 frozen_trace reference         0.009   narrow            regular_odd     0.5        2       3         0.305456       0.561506
+1269 close90 frozen_trace reference         0.009   narrow            regular_odd     2.0        4       3         0.417136       0.561506
+1269 close90 frozen_trace reference         0.009   narrow            regular_odd     4.0        8       3         0.524711       0.561506
+1269 close90 frozen_trace reference         0.009  shifted            regular_odd     0.5        2       3         0.551695       0.561506
+1269 close90 frozen_trace reference         0.009  shifted            regular_odd     2.0        4       3         0.559194       0.561506
+1269 close90 frozen_trace reference         0.009  shifted            regular_odd     4.0        8       3         0.562060       0.561506
+1269 close90 frozen_trace reference         0.009    broad            regular_odd     0.5        2       3         0.552154       0.561506
+1269 close90 frozen_trace reference         0.009    broad            regular_odd     2.0        4       3         0.558182       0.561506
+1269 close90 frozen_trace reference         0.009    broad            regular_odd     4.0        8       3         0.561138       0.561506
+1269 close90 frozen_trace reference         0.009 original regular_orthogonal_odd     0.5        2       3         0.530670       0.561506
+1269 close90 frozen_trace reference         0.009 original regular_orthogonal_odd     2.0        4       3         0.549434       0.561506
+1269 close90 frozen_trace reference         0.009 original regular_orthogonal_odd     4.0        8       3         0.559938       0.561506
+1269 close90 frozen_trace reference         0.009   narrow regular_orthogonal_odd     0.5        2       3         0.345182       0.561506
+1269 close90 frozen_trace reference         0.009   narrow regular_orthogonal_odd     2.0        4       3         0.417912       0.561506
+1269 close90 frozen_trace reference         0.009   narrow regular_orthogonal_odd     4.0        8       3         0.523218       0.561506
+1269 close90 frozen_trace reference         0.009  shifted regular_orthogonal_odd     0.5        2       3         0.551355       0.561506
+1269 close90 frozen_trace reference         0.009  shifted regular_orthogonal_odd     2.0        4       3         0.559079       0.561506
+1269 close90 frozen_trace reference         0.009  shifted regular_orthogonal_odd     4.0        8       3         0.562050       0.561506
+1269 close90 frozen_trace reference         0.009    broad regular_orthogonal_odd     0.5        2       3         0.552421       0.561506
+1269 close90 frozen_trace reference         0.009    broad regular_orthogonal_odd     2.0        4       3         0.558356       0.561506
+1269 close90 frozen_trace reference         0.009    broad regular_orthogonal_odd     4.0        8       3         0.561234       0.561506
+1269 close90 frozen_trace reference         0.006 original               full_odd     0.5        2       3         0.529007       0.561506
+1269 close90 frozen_trace reference         0.006 original               full_odd     2.0        4       3         0.548482       0.561506
+1269 close90 frozen_trace reference         0.006 original               full_odd     4.0        8       3         0.559351       0.561506
+1269 close90 frozen_trace reference         0.006   narrow               full_odd     0.5        2       3         0.343248       0.561506
+1269 close90 frozen_trace reference         0.006   narrow               full_odd     2.0        4       3         0.471219       0.561506
+1269 close90 frozen_trace reference         0.006   narrow               full_odd     4.0        8       3         0.543605       0.561506
+1269 close90 frozen_trace reference         0.006  shifted               full_odd     0.5        2       3         0.558067       0.561506
+1269 close90 frozen_trace reference         0.006  shifted               full_odd     2.0        4       3         0.561413       0.561506
+1269 close90 frozen_trace reference         0.006  shifted               full_odd     4.0        8       3         0.562341       0.561506
+1269 close90 frozen_trace reference         0.006    broad               full_odd     0.5        2       3         0.554452       0.561506
+1269 close90 frozen_trace reference         0.006    broad               full_odd     2.0        4       3         0.559197       0.561506
+1269 close90 frozen_trace reference         0.006    broad               full_odd     4.0        8       3         0.561310       0.561506
+1269 close90 frozen_trace reference         0.006 original            regular_odd     0.5        2       3         0.529006       0.561506
+1269 close90 frozen_trace reference         0.006 original            regular_odd     2.0        4       3         0.548481       0.561506
+1269 close90 frozen_trace reference         0.006 original            regular_odd     4.0        8       3         0.559350       0.561506
+1269 close90 frozen_trace reference         0.006   narrow            regular_odd     0.5        2       3         0.306902       0.561506
+1269 close90 frozen_trace reference         0.006   narrow            regular_odd     2.0        4       3         0.418365       0.561506
+1269 close90 frozen_trace reference         0.006   narrow            regular_odd     4.0        8       3         0.525058       0.561506
+1269 close90 frozen_trace reference         0.006  shifted            regular_odd     0.5        2       3         0.551827       0.561506
+1269 close90 frozen_trace reference         0.006  shifted            regular_odd     2.0        4       3         0.559234       0.561506
+1269 close90 frozen_trace reference         0.006  shifted            regular_odd     4.0        8       3         0.562061       0.561506
+1269 close90 frozen_trace reference         0.006    broad            regular_odd     0.5        2       3         0.552312       0.561506
+1269 close90 frozen_trace reference         0.006    broad            regular_odd     2.0        4       3         0.558255       0.561506
+1269 close90 frozen_trace reference         0.006    broad            regular_odd     4.0        8       3         0.561162       0.561506
+1269 close90 frozen_trace reference         0.006 original regular_orthogonal_odd     0.5        2       3         0.531198       0.561506
+1269 close90 frozen_trace reference         0.006 original regular_orthogonal_odd     2.0        4       3         0.549694       0.561506
+1269 close90 frozen_trace reference         0.006 original regular_orthogonal_odd     4.0        8       3         0.560026       0.561506
+1269 close90 frozen_trace reference         0.006   narrow regular_orthogonal_odd     0.5        2       3         0.346865       0.561506
+1269 close90 frozen_trace reference         0.006   narrow regular_orthogonal_odd     2.0        4       3         0.419413       0.561506
+1269 close90 frozen_trace reference         0.006   narrow regular_orthogonal_odd     4.0        8       3         0.523652       0.561506
+1269 close90 frozen_trace reference         0.006  shifted regular_orthogonal_odd     0.5        2       3         0.551490       0.561506
+1269 close90 frozen_trace reference         0.006  shifted regular_orthogonal_odd     2.0        4       3         0.559119       0.561506
+1269 close90 frozen_trace reference         0.006  shifted regular_orthogonal_odd     4.0        8       3         0.562051       0.561506
+1269 close90 frozen_trace reference         0.006    broad regular_orthogonal_odd     0.5        2       3         0.552595       0.561506
+1269 close90 frozen_trace reference         0.006    broad regular_orthogonal_odd     2.0        4       3         0.558440       0.561506
+1269 close90 frozen_trace reference         0.006    broad regular_orthogonal_odd     4.0        8       3         0.561263       0.561506
+1269 close90 frozen_trace    coarse         0.036 original               full_odd     0.5        2       3         0.524697       0.561493
+1269 close90 frozen_trace    coarse         0.036 original               full_odd     2.0        4       3         0.546477       0.561493
+1269 close90 frozen_trace    coarse         0.036 original               full_odd     4.0        8       3         0.558766       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow               full_odd     0.5        2       3         0.266506       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow               full_odd     2.0        4       3         0.424774       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow               full_odd     4.0        8       3         0.529721       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted               full_odd     0.5        2       3         0.556288       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted               full_odd     2.0        4       3         0.560825       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted               full_odd     4.0        8       3         0.562282       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad               full_odd     0.5        2       3         0.550329       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad               full_odd     2.0        4       3         0.557083       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad               full_odd     4.0        8       3         0.560556       0.561493
+1269 close90 frozen_trace    coarse         0.036 original            regular_odd     0.5        2       3         0.524523       0.561493
+1269 close90 frozen_trace    coarse         0.036 original            regular_odd     2.0        4       3         0.546387       0.561493
+1269 close90 frozen_trace    coarse         0.036 original            regular_odd     4.0        8       3         0.558715       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow            regular_odd     0.5        2       3         0.293555       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow            regular_odd     2.0        4       3         0.406265       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow            regular_odd     4.0        8       3         0.521584       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted            regular_odd     0.5        2       3         0.550770       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted            regular_odd     2.0        4       3         0.559031       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted            regular_odd     4.0        8       3         0.562146       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad            regular_odd     0.5        2       3         0.550715       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad            regular_odd     2.0        4       3         0.557519       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad            regular_odd     4.0        8       3         0.560925       0.561493
+1269 close90 frozen_trace    coarse         0.036 original regular_orthogonal_odd     0.5        2       3         0.525928       0.561493
+1269 close90 frozen_trace    coarse         0.036 original regular_orthogonal_odd     2.0        4       3         0.547139       0.561493
+1269 close90 frozen_trace    coarse         0.036 original regular_orthogonal_odd     4.0        8       3         0.559177       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.331420       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.404940       0.561493
+1269 close90 frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.519438       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.550445       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.558932       0.561493
+1269 close90 frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.562145       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad regular_orthogonal_odd     0.5        2       3         0.550861       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad regular_orthogonal_odd     2.0        4       3         0.557619       0.561493
+1269 close90 frozen_trace    coarse         0.036    broad regular_orthogonal_odd     4.0        8       3         0.560984       0.561493
+1269    base frozen_trace reference         0.036 original               full_odd     0.5        2       3         0.536407       0.561506
+1269    base frozen_trace reference         0.036 original               full_odd     2.0        4       3         0.551866       0.561506
+1269    base frozen_trace reference         0.036 original               full_odd     4.0        8       3         0.562401       0.561506
+1269    base frozen_trace reference         0.036   narrow               full_odd     0.5        2       3         0.513276       0.561506
+1269    base frozen_trace reference         0.036   narrow               full_odd     2.0        4       3         0.608926       0.561506
+1269    base frozen_trace reference         0.036   narrow               full_odd     4.0        8       3         0.648500       0.561506
+1269    base frozen_trace reference         0.036  shifted               full_odd     0.5        2       3         0.556858       0.561506
+1269    base frozen_trace reference         0.036  shifted               full_odd     2.0        4       3         0.561163       0.561506
+1269    base frozen_trace reference         0.036  shifted               full_odd     4.0        8       3         0.562453       0.561506
+1269    base frozen_trace reference         0.036    broad               full_odd     0.5        2       3         0.547783       0.561506
+1269    base frozen_trace reference         0.036    broad               full_odd     2.0        4       3         0.555783       0.561506
+1269    base frozen_trace reference         0.036    broad               full_odd     4.0        8       3         0.560224       0.561506
+1269    base frozen_trace reference         0.036 original            regular_odd     0.5        2       3         0.536395       0.561506
+1269    base frozen_trace reference         0.036 original            regular_odd     2.0        4       3         0.551859       0.561506
+1269    base frozen_trace reference         0.036 original            regular_odd     4.0        8       3         0.562397       0.561506
+1269    base frozen_trace reference         0.036   narrow            regular_odd     0.5        2       3         0.427845       0.561506
+1269    base frozen_trace reference         0.036   narrow            regular_odd     2.0        4       3         0.482679       0.561506
+1269    base frozen_trace reference         0.036   narrow            regular_odd     4.0        8       3         0.542656       0.561506
+1269    base frozen_trace reference         0.036  shifted            regular_odd     0.5        2       3         0.567363       0.561506
+1269    base frozen_trace reference         0.036  shifted            regular_odd     2.0        4       3         0.568863       0.561506
+1269    base frozen_trace reference         0.036  shifted            regular_odd     4.0        8       3         0.566888       0.561506
+1269    base frozen_trace reference         0.036    broad            regular_odd     0.5        2       3         0.545019       0.561506
+1269    base frozen_trace reference         0.036    broad            regular_odd     2.0        4       3         0.555132       0.561506
+1269    base frozen_trace reference         0.036    broad            regular_odd     4.0        8       3         0.560877       0.561506
+1269    base frozen_trace reference         0.036 original regular_orthogonal_odd     0.5        2       3         0.540191       0.561506
+1269    base frozen_trace reference         0.036 original regular_orthogonal_odd     2.0        4       3         0.554069       0.561506
+1269    base frozen_trace reference         0.036 original regular_orthogonal_odd     4.0        8       3         0.563627       0.561506
+1269    base frozen_trace reference         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.471234       0.561506
+1269    base frozen_trace reference         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.514022       0.561506
+1269    base frozen_trace reference         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.556687       0.561506
+1269    base frozen_trace reference         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.567592       0.561506
+1269    base frozen_trace reference         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.569011       0.561506
+1269    base frozen_trace reference         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.566967       0.561506
+1269    base frozen_trace reference         0.036    broad regular_orthogonal_odd     0.5        2       3         0.544804       0.561506
+1269    base frozen_trace reference         0.036    broad regular_orthogonal_odd     2.0        4       3         0.554965       0.561506
+1269    base frozen_trace reference         0.036    broad regular_orthogonal_odd     4.0        8       3         0.560758       0.561506
+1269    base frozen_trace reference         0.018 original               full_odd     0.5        2       3         0.538889       0.561506
+1269    base frozen_trace reference         0.018 original               full_odd     2.0        4       3         0.553299       0.561506
+1269    base frozen_trace reference         0.018 original               full_odd     4.0        8       3         0.562946       0.561506
+1269    base frozen_trace reference         0.018   narrow               full_odd     0.5        2       3         0.436290       0.561506
+1269    base frozen_trace reference         0.018   narrow               full_odd     2.0        4       3         0.536924       0.561506
+1269    base frozen_trace reference         0.018   narrow               full_odd     4.0        8       3         0.576862       0.561506
+1269    base frozen_trace reference         0.018  shifted               full_odd     0.5        2       3         0.557439       0.561506
+1269    base frozen_trace reference         0.018  shifted               full_odd     2.0        4       3         0.561220       0.561506
+1269    base frozen_trace reference         0.018  shifted               full_odd     4.0        8       3         0.562344       0.561506
+1269    base frozen_trace reference         0.018    broad               full_odd     0.5        2       3         0.551421       0.561506
+1269    base frozen_trace reference         0.018    broad               full_odd     2.0        4       3         0.557630       0.561506
+1269    base frozen_trace reference         0.018    broad               full_odd     4.0        8       3         0.560828       0.561506
+1269    base frozen_trace reference         0.018 original            regular_odd     0.5        2       3         0.538886       0.561506
+1269    base frozen_trace reference         0.018 original            regular_odd     2.0        4       3         0.553298       0.561506
+1269    base frozen_trace reference         0.018 original            regular_odd     4.0        8       3         0.562945       0.561506
+1269    base frozen_trace reference         0.018   narrow            regular_odd     0.5        2       3         0.433704       0.561506
+1269    base frozen_trace reference         0.018   narrow            regular_odd     2.0        4       3         0.489046       0.561506
+1269    base frozen_trace reference         0.018   narrow            regular_odd     4.0        8       3         0.545558       0.561506
+1269    base frozen_trace reference         0.018  shifted            regular_odd     0.5        2       3         0.569265       0.561506
+1269    base frozen_trace reference         0.018  shifted            regular_odd     2.0        4       3         0.569750       0.561506
+1269    base frozen_trace reference         0.018  shifted            regular_odd     4.0        8       3         0.567198       0.561506
+1269    base frozen_trace reference         0.018    broad            regular_odd     0.5        2       3         0.546003       0.561506
+1269    base frozen_trace reference         0.018    broad            regular_odd     2.0        4       3         0.555623       0.561506
+1269    base frozen_trace reference         0.018    broad            regular_odd     4.0        8       3         0.561044       0.561506
+1269    base frozen_trace reference         0.018 original regular_orthogonal_odd     0.5        2       3         0.543083       0.561506
+1269    base frozen_trace reference         0.018 original regular_orthogonal_odd     2.0        4       3         0.555798       0.561506
+1269    base frozen_trace reference         0.018 original regular_orthogonal_odd     4.0        8       3         0.564338       0.561506
+1269    base frozen_trace reference         0.018   narrow regular_orthogonal_odd     0.5        2       3         0.476442       0.561506
+1269    base frozen_trace reference         0.018   narrow regular_orthogonal_odd     2.0        4       3         0.521583       0.561506
+1269    base frozen_trace reference         0.018   narrow regular_orthogonal_odd     4.0        8       3         0.561394       0.561506
+1269    base frozen_trace reference         0.018  shifted regular_orthogonal_odd     0.5        2       3         0.569695       0.561506
+1269    base frozen_trace reference         0.018  shifted regular_orthogonal_odd     2.0        4       3         0.570024       0.561506
+1269    base frozen_trace reference         0.018  shifted regular_orthogonal_odd     4.0        8       3         0.567339       0.561506
+1269    base frozen_trace reference         0.018    broad regular_orthogonal_odd     0.5        2       3         0.545789       0.561506
+1269    base frozen_trace reference         0.018    broad regular_orthogonal_odd     2.0        4       3         0.555462       0.561506
+1269    base frozen_trace reference         0.018    broad regular_orthogonal_odd     4.0        8       3         0.560934       0.561506
+1269    base frozen_trace reference         0.009 original               full_odd     0.5        2       3         0.540111       0.561506
+1269    base frozen_trace reference         0.009 original               full_odd     2.0        4       3         0.554011       0.561506
+1269    base frozen_trace reference         0.009 original               full_odd     4.0        8       3         0.563221       0.561506
+1269    base frozen_trace reference         0.009   narrow               full_odd     0.5        2       3         0.398963       0.561506
+1269    base frozen_trace reference         0.009   narrow               full_odd     2.0        4       3         0.507181       0.561506
+1269    base frozen_trace reference         0.009   narrow               full_odd     4.0        8       3         0.558717       0.561506
+1269    base frozen_trace reference         0.009  shifted               full_odd     0.5        2       3         0.557728       0.561506
+1269    base frozen_trace reference         0.009  shifted               full_odd     2.0        4       3         0.561245       0.561506
+1269    base frozen_trace reference         0.009  shifted               full_odd     4.0        8       3         0.562286       0.561506
+1269    base frozen_trace reference         0.009    broad               full_odd     0.5        2       3         0.554181       0.561506
+1269    base frozen_trace reference         0.009    broad               full_odd     2.0        4       3         0.559114       0.561506
+1269    base frozen_trace reference         0.009    broad               full_odd     4.0        8       3         0.561373       0.561506
+1269    base frozen_trace reference         0.009 original            regular_odd     0.5        2       3         0.540110       0.561506
+1269    base frozen_trace reference         0.009 original            regular_odd     2.0        4       3         0.554010       0.561506
+1269    base frozen_trace reference         0.009 original            regular_odd     4.0        8       3         0.563220       0.561506
+1269    base frozen_trace reference         0.009   narrow            regular_odd     0.5        2       3         0.436591       0.561506
+1269    base frozen_trace reference         0.009   narrow            regular_odd     2.0        4       3         0.492135       0.561506
+1269    base frozen_trace reference         0.009   narrow            regular_odd     4.0        8       3         0.546985       0.561506
+1269    base frozen_trace reference         0.009  shifted            regular_odd     0.5        2       3         0.570239       0.561506
+1269    base frozen_trace reference         0.009  shifted            regular_odd     2.0        4       3         0.570211       0.561506
+1269    base frozen_trace reference         0.009  shifted            regular_odd     4.0        8       3         0.567361       0.561506
+1269    base frozen_trace reference         0.009    broad            regular_odd     0.5        2       3         0.546489       0.561506
+1269    base frozen_trace reference         0.009    broad            regular_odd     2.0        4       3         0.555868       0.561506
+1269    base frozen_trace reference         0.009    broad            regular_odd     4.0        8       3         0.561129       0.561506
+1269    base frozen_trace reference         0.009 original regular_orthogonal_odd     0.5        2       3         0.544516       0.561506
+1269    base frozen_trace reference         0.009 original regular_orthogonal_odd     2.0        4       3         0.556665       0.561506
+1269    base frozen_trace reference         0.009 original regular_orthogonal_odd     4.0        8       3         0.564701       0.561506
+1269    base frozen_trace reference         0.009   narrow regular_orthogonal_odd     0.5        2       3         0.478980       0.561506
+1269    base frozen_trace reference         0.009   narrow regular_orthogonal_odd     2.0        4       3         0.525228       0.561506
+1269    base frozen_trace reference         0.009   narrow regular_orthogonal_odd     4.0        8       3         0.563739       0.561506
+1269    base frozen_trace reference         0.009  shifted regular_orthogonal_odd     0.5        2       3         0.570791       0.561506
+1269    base frozen_trace reference         0.009  shifted regular_orthogonal_odd     2.0        4       3         0.570559       0.561506
+1269    base frozen_trace reference         0.009  shifted regular_orthogonal_odd     4.0        8       3         0.567539       0.561506
+1269    base frozen_trace reference         0.009    broad regular_orthogonal_odd     0.5        2       3         0.546281       0.561506
+1269    base frozen_trace reference         0.009    broad regular_orthogonal_odd     2.0        4       3         0.555713       0.561506
+1269    base frozen_trace reference         0.009    broad regular_orthogonal_odd     4.0        8       3         0.561025       0.561506
+1269    base frozen_trace reference         0.006 original               full_odd     0.5        2       3         0.540515       0.561506
+1269    base frozen_trace reference         0.006 original               full_odd     2.0        4       3         0.554247       0.561506
+1269    base frozen_trace reference         0.006 original               full_odd     4.0        8       3         0.563312       0.561506
+1269    base frozen_trace reference         0.006   narrow               full_odd     0.5        2       3         0.388815       0.561506
+1269    base frozen_trace reference         0.006   narrow               full_odd     2.0        4       3         0.499547       0.561506
+1269    base frozen_trace reference         0.006   narrow               full_odd     4.0        8       3         0.554660       0.561506
+1269    base frozen_trace reference         0.006  shifted               full_odd     0.5        2       3         0.557825       0.561506
+1269    base frozen_trace reference         0.006  shifted               full_odd     2.0        4       3         0.561253       0.561506
+1269    base frozen_trace reference         0.006  shifted               full_odd     4.0        8       3         0.562266       0.561506
+1269    base frozen_trace reference         0.006    broad               full_odd     0.5        2       3         0.555317       0.561506
+1269    base frozen_trace reference         0.006    broad               full_odd     2.0        4       3         0.559741       0.561506
+1269    base frozen_trace reference         0.006    broad               full_odd     4.0        8       3         0.561615       0.561506
+1269    base frozen_trace reference         0.006 original            regular_odd     0.5        2       3         0.540515       0.561506
+1269    base frozen_trace reference         0.006 original            regular_odd     2.0        4       3         0.554247       0.561506
+1269    base frozen_trace reference         0.006 original            regular_odd     4.0        8       3         0.563312       0.561506
+1269    base frozen_trace reference         0.006   narrow            regular_odd     0.5        2       3         0.437547       0.561506
+1269    base frozen_trace reference         0.006   narrow            regular_odd     2.0        4       3         0.493151       0.561506
+1269    base frozen_trace reference         0.006   narrow            regular_odd     4.0        8       3         0.547457       0.561506
+1269    base frozen_trace reference         0.006  shifted            regular_odd     0.5        2       3         0.570568       0.561506
+1269    base frozen_trace reference         0.006  shifted            regular_odd     2.0        4       3         0.570367       0.561506
+1269    base frozen_trace reference         0.006  shifted            regular_odd     4.0        8       3         0.567417       0.561506
+1269    base frozen_trace reference         0.006    broad            regular_odd     0.5        2       3         0.546650       0.561506
+1269    base frozen_trace reference         0.006    broad            regular_odd     2.0        4       3         0.555950       0.561506
+1269    base frozen_trace reference         0.006    broad            regular_odd     4.0        8       3         0.561157       0.561506
+1269    base frozen_trace reference         0.006 original regular_orthogonal_odd     0.5        2       3         0.544992       0.561506
+1269    base frozen_trace reference         0.006 original regular_orthogonal_odd     2.0        4       3         0.556954       0.561506
+1269    base frozen_trace reference         0.006 original regular_orthogonal_odd     4.0        8       3         0.564823       0.561506
+1269    base frozen_trace reference         0.006   narrow regular_orthogonal_odd     0.5        2       3         0.479817       0.561506
+1269    base frozen_trace reference         0.006   narrow regular_orthogonal_odd     2.0        4       3         0.526423       0.561506
+1269    base frozen_trace reference         0.006   narrow regular_orthogonal_odd     4.0        8       3         0.564519       0.561506
+1269    base frozen_trace reference         0.006  shifted regular_orthogonal_odd     0.5        2       3         0.571164       0.561506
+1269    base frozen_trace reference         0.006  shifted regular_orthogonal_odd     2.0        4       3         0.570742       0.561506
+1269    base frozen_trace reference         0.006  shifted regular_orthogonal_odd     4.0        8       3         0.567608       0.561506
+1269    base frozen_trace reference         0.006    broad regular_orthogonal_odd     0.5        2       3         0.546445       0.561506
+1269    base frozen_trace reference         0.006    broad regular_orthogonal_odd     2.0        4       3         0.555797       0.561506
+1269    base frozen_trace reference         0.006    broad regular_orthogonal_odd     4.0        8       3         0.561055       0.561506
+1269    base frozen_trace    coarse         0.036 original               full_odd     0.5        2       3         0.537301       0.561493
+1269    base frozen_trace    coarse         0.036 original               full_odd     2.0        4       3         0.552397       0.561493
+1269    base frozen_trace    coarse         0.036 original               full_odd     4.0        8       3         0.562686       0.561493
+1269    base frozen_trace    coarse         0.036   narrow               full_odd     0.5        2       3         0.508486       0.561493
+1269    base frozen_trace    coarse         0.036   narrow               full_odd     2.0        4       3         0.604636       0.561493
+1269    base frozen_trace    coarse         0.036   narrow               full_odd     4.0        8       3         0.643235       0.561493
+1269    base frozen_trace    coarse         0.036  shifted               full_odd     0.5        2       3         0.556875       0.561493
+1269    base frozen_trace    coarse         0.036  shifted               full_odd     2.0        4       3         0.561172       0.561493
+1269    base frozen_trace    coarse         0.036  shifted               full_odd     4.0        8       3         0.562455       0.561493
+1269    base frozen_trace    coarse         0.036    broad               full_odd     0.5        2       3         0.547764       0.561493
+1269    base frozen_trace    coarse         0.036    broad               full_odd     2.0        4       3         0.555770       0.561493
+1269    base frozen_trace    coarse         0.036    broad               full_odd     4.0        8       3         0.560217       0.561493
+1269    base frozen_trace    coarse         0.036 original            regular_odd     0.5        2       3         0.536524       0.561493
+1269    base frozen_trace    coarse         0.036 original            regular_odd     2.0        4       3         0.551948       0.561493
+1269    base frozen_trace    coarse         0.036 original            regular_odd     4.0        8       3         0.562440       0.561493
+1269    base frozen_trace    coarse         0.036   narrow            regular_odd     0.5        2       3         0.428618       0.561493
+1269    base frozen_trace    coarse         0.036   narrow            regular_odd     2.0        4       3         0.483603       0.561493
+1269    base frozen_trace    coarse         0.036   narrow            regular_odd     4.0        8       3         0.543079       0.561493
+1269    base frozen_trace    coarse         0.036  shifted            regular_odd     0.5        2       3         0.567618       0.561493
+1269    base frozen_trace    coarse         0.036  shifted            regular_odd     2.0        4       3         0.569075       0.561493
+1269    base frozen_trace    coarse         0.036  shifted            regular_odd     4.0        8       3         0.567002       0.561493
+1269    base frozen_trace    coarse         0.036    broad            regular_odd     0.5        2       3         0.545037       0.561493
+1269    base frozen_trace    coarse         0.036    broad            regular_odd     2.0        4       3         0.555142       0.561493
+1269    base frozen_trace    coarse         0.036    broad            regular_odd     4.0        8       3         0.560881       0.561493
+1269    base frozen_trace    coarse         0.036 original regular_orthogonal_odd     0.5        2       3         0.540343       0.561493
+1269    base frozen_trace    coarse         0.036 original regular_orthogonal_odd     2.0        4       3         0.554176       0.561493
+1269    base frozen_trace    coarse         0.036 original regular_orthogonal_odd     4.0        8       3         0.563679       0.561493
+1269    base frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     0.5        2       3         0.471694       0.561493
+1269    base frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     2.0        4       3         0.515159       0.561493
+1269    base frozen_trace    coarse         0.036   narrow regular_orthogonal_odd     4.0        8       3         0.557432       0.561493
+1269    base frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     0.5        2       3         0.567851       0.561493
+1269    base frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     2.0        4       3         0.569228       0.561493
+1269    base frozen_trace    coarse         0.036  shifted regular_orthogonal_odd     4.0        8       3         0.567083       0.561493
+1269    base frozen_trace    coarse         0.036    broad regular_orthogonal_odd     0.5        2       3         0.544820       0.561493
+1269    base frozen_trace    coarse         0.036    broad regular_orthogonal_odd     2.0        4       3         0.554974       0.561493
+1269    base frozen_trace    coarse         0.036    broad regular_orthogonal_odd     4.0        8       3         0.560761       0.561493

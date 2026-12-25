@@ -1,0 +1,5 @@
+V80 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V80 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.024}
+V80 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.012}
+V80 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V80 SELF TEST PASS
