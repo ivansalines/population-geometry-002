@@ -1,0 +1,7 @@
+Q,group,experiment,observable,max_delta,correction_resolved_levels,analytic_slope,fitted_slope_fixed_intercept,free_slope,free_intercept_offset,holdout_normalized_rmse,relative_slope_error
+0,synthetic,frozen_trace,center,0.036,0,-1.9498202195315422,,,,,
+0,synthetic,frozen_trace,center,0.024,0,-1.9498202195315422,,,,,
+0,synthetic,frozen_trace,center,0.012,0,-1.9498202195315422,,,,,
+0,synthetic,frozen_trace,halfwidth,0.036,0,-1.2966094980818876,,,,,
+0,synthetic,frozen_trace,halfwidth,0.024,0,-1.2966094980818876,,,,,
+0,synthetic,frozen_trace,halfwidth,0.012,0,-1.2966094980818876,,,,,

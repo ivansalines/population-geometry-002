@@ -1,0 +1,259 @@
+./PARENT_V71_FROZEN_FOLDS.csv: OK
+./PARENT_V71_OUTPUT_SHA256.txt: OK
+./PARENT_V72_OUTPUT_SHA256.txt: OK
+./PARENT_V73_OUTPUT_SHA256.txt: OK
+./PARENT_V74_OUTPUT_SHA256.txt: OK
+./PARENT_V75_OUTPUT_SHA256.txt: OK
+./PARENT_V76_OUTPUT_SHA256.txt: OK
+./PARENT_V77_OUTPUT_SHA256.txt: OK
+./PARENT_V78_OUTPUT_SHA256.txt: OK
+./PARENT_V79_OUTPUT_SHA256.txt: OK
+./PARENT_V80_OUTPUT_SHA256.txt: OK
+./PARENT_V81_OUTPUT_SHA256.txt: OK
+./PARENT_V82_OUTPUT_SHA256.txt: OK
+./PARENT_V83_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/self_test.log: OK
+./preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./preflight/synthetic/bank_matrices.csv: OK
+./preflight/synthetic/branch_checks.csv: OK
+./preflight/synthetic/cancellation.csv: OK
+./preflight/synthetic/csv_dictionary.json: OK
+./preflight/synthetic/folds.csv: OK
+./preflight/synthetic/frontier.csv: OK
+./preflight/synthetic/gram_matrices.csv: OK
+./preflight/synthetic/independent_checks.csv: OK
+./preflight/synthetic/mesh_comparison.csv: OK
+./preflight/synthetic/nullspace_overlap.csv: OK
+./preflight/synthetic/nullspaces.csv: OK
+./preflight/synthetic/output_sha256.txt: OK
+./preflight/synthetic/parent_replay.csv: OK
+./preflight/synthetic/run_report.json: OK
+./preflight/synthetic/single_frontier.csv: OK
+./preflight/synthetic/source_metric.csv: OK
+./preflight/synthetic/spectra.csv: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/export_v72_plotly_boards.py: OK
+./scripts/export_v75_transverse_dominance.py: OK
+./scripts/export_v78_spatial_transport.py: OK
+./scripts/export_v79_attribution_board.py: OK
+./scripts/export_v80_kernel_board.py: OK
+./scripts/export_v81_modal_board.py: OK
+./scripts/export_v82_illumination_board.py: OK
+./scripts/export_v83_frontier_board.py: OK
+./scripts/export_v84_cooperation_board.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/inspect_population_geometry_v71.py: OK
+./scripts/inspect_population_geometry_v72.py: OK
+./scripts/inspect_population_geometry_v73.py: OK
+./scripts/inspect_population_geometry_v74.py: OK
+./scripts/inspect_population_geometry_v75.py: OK
+./scripts/inspect_population_geometry_v76.py: OK
+./scripts/inspect_population_geometry_v77.py: OK
+./scripts/inspect_population_geometry_v78.py: OK
+./scripts/inspect_population_geometry_v79.py: OK
+./scripts/inspect_population_geometry_v80.py: OK
+./scripts/inspect_population_geometry_v81.py: OK
+./scripts/inspect_population_geometry_v82.py: OK
+./scripts/inspect_population_geometry_v83.py: OK
+./scripts/inspect_population_geometry_v84.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/replay_v76_width_correction.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/test_v77_formal_series.py: OK
+./scripts/test_v81_recurrence.py: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+./scripts/v79_root_attribution.py: OK
+./scripts/verify_population_geometry_v83.py: OK
+./tests/v72_synthetic/crossover_design.csv: OK
+./tests/v72_synthetic/crossover_response.csv: OK
+./tests/v72_synthetic/folds.csv: OK
+./tests/v72_synthetic/source_coefficients.csv: OK
+./tests/v74_synthetic/coordinate_jets.csv: OK
+./tests/v74_synthetic/design.csv: OK
+./tests/v74_synthetic/folds.csv: OK
+./tests/v74_synthetic/roots.csv: OK
+./tests/v74_synthetic/scaling_fits.csv: OK
+./tests/v74_synthetic/sensitivity.csv: OK
+./tests/v74_synthetic/separation.csv: OK
+./tests/v74_synthetic/source_coefficients.csv: OK
+./tests/v75_synthetic/breathing.csv: OK
+./tests/v75_synthetic/coincidence.csv: OK
+./tests/v75_synthetic/folds.csv: OK
+./tests/v75_synthetic/parent_breathing.csv: OK
+./tests/v75_synthetic/roots.csv: OK
+./tests/v75_synthetic/scaling_fits.csv: OK
+./tests/v75_synthetic/source_coefficients.csv: OK
+./tests/v76_synthetic/coincidence.csv: OK
+./tests/v76_synthetic/folds.csv: OK
+./tests/v76_synthetic/sensitivity.csv: OK
+./tests/v77_synthetic/coefficients.csv: OK
+./tests/v77_synthetic/coincidence.csv: OK
+./tests/v77_synthetic/correction_coefficients.csv: OK
+./tests/v77_synthetic/correction_fits.csv: OK
+./tests/v77_synthetic/derivative_stencil.csv: OK
+./tests/v77_synthetic/folds.csv: OK
+./tests/v77_synthetic/parent_comparison.csv: OK
+./tests/v77_synthetic/root_checks.csv: OK
+./tests/v77_synthetic/scaling_fits.csv: OK
+./tests/v77_synthetic/sensitivity.csv: OK
+./tests/v77_synthetic/shape_corrections.csv: OK
+./tests/v77_synthetic/tangent_checks.csv: OK
+./tests/v78_synthetic/axial_profiles.csv: OK
+./tests/v78_synthetic/branch_checks.csv: OK
+./tests/v78_synthetic/folds.csv: OK
+./tests/v78_synthetic/parity_profiles.csv: OK
+./tests/v78_synthetic/radial_channels.csv: OK
+./tests/v78_synthetic/root_field_checks.csv: OK
+./tests/v78_synthetic/scaling_fits.csv: OK
+./tests/v78_synthetic/spatial_bands.csv: OK
+./tests/v79_README.md: OK
+./tests/v79_csv_dictionary.json: OK
+./tests/v79_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v79_synthetic/axial_profiles.csv: OK
+./tests/v79_synthetic/body_checks.csv: OK
+./tests/v79_synthetic/body_radial.csv: OK
+./tests/v79_synthetic/body_robustness.csv: OK
+./tests/v79_synthetic/body_spatial.csv: OK
+./tests/v79_synthetic/branch_checks.csv: OK
+./tests/v79_synthetic/csv_dictionary.json: OK
+./tests/v79_synthetic/folds.csv: OK
+./tests/v79_synthetic/geometry_attribution.csv: OK
+./tests/v79_synthetic/output_sha256.txt: OK
+./tests/v79_synthetic/parent_replay.csv: OK
+./tests/v79_synthetic/parity_profiles.csv: OK
+./tests/v79_synthetic/radial_channels.csv: OK
+./tests/v79_synthetic/robustness_folds.csv: OK
+./tests/v79_synthetic/robustness_ratios.csv: OK
+./tests/v79_synthetic/root_field_checks.csv: OK
+./tests/v79_synthetic/root_radial.csv: OK
+./tests/v79_synthetic/root_spatial.csv: OK
+./tests/v79_synthetic/run_report.json: OK
+./tests/v79_synthetic/scaling_fits.csv: OK
+./tests/v79_synthetic/spatial_bands.csv: OK
+./tests/v80_README.md: OK
+./tests/v80_csv_dictionary.json: OK
+./tests/v80_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v80_synthetic/attenuation.csv: OK
+./tests/v80_synthetic/attenuation_fits.csv: OK
+./tests/v80_synthetic/branch_checks.csv: OK
+./tests/v80_synthetic/csv_dictionary.json: OK
+./tests/v80_synthetic/folds.csv: OK
+./tests/v80_synthetic/kernel_mesh_comparison.csv: OK
+./tests/v80_synthetic/mesh_comparison.csv: OK
+./tests/v80_synthetic/output_sha256.txt: OK
+./tests/v80_synthetic/parent_replay.csv: OK
+./tests/v80_synthetic/run_report.json: OK
+./tests/v80_synthetic/shape_comparison.csv: OK
+./tests/v80_synthetic/signed_kernel.csv: OK
+./tests/v80_synthetic/source_catalog.csv: OK
+./tests/v80_synthetic/superposition.csv: OK
+./tests/v81_README.md: OK
+./tests/v81_csv_dictionary.json: OK
+./tests/v81_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v81_synthetic/attribution.csv: OK
+./tests/v81_synthetic/branch_checks.csv: OK
+./tests/v81_synthetic/csv_dictionary.json: OK
+./tests/v81_synthetic/folds.csv: OK
+./tests/v81_synthetic/mesh_comparison.csv: OK
+./tests/v81_synthetic/orientation.csv: OK
+./tests/v81_synthetic/output_sha256.txt: OK
+./tests/v81_synthetic/parent_replay.csv: OK
+./tests/v81_synthetic/restart_windows.csv: OK
+./tests/v81_synthetic/run_report.json: OK
+./tests/v81_synthetic/signed_channels.csv: OK
+./tests/v81_synthetic/transfer.csv: OK
+./tests/v81_synthetic/vacuum_modes.csv: OK
+./tests/v82_README.md: OK
+./tests/v82_csv_dictionary.json: OK
+./tests/v82_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v82_synthetic/bank_matrices.csv: OK
+./tests/v82_synthetic/branch_checks.csv: OK
+./tests/v82_synthetic/coefficients.csv: OK
+./tests/v82_synthetic/csv_dictionary.json: OK
+./tests/v82_synthetic/folds.csv: OK
+./tests/v82_synthetic/gram_matrices.csv: OK
+./tests/v82_synthetic/independent_checks.csv: OK
+./tests/v82_synthetic/mesh_comparison.csv: OK
+./tests/v82_synthetic/output_sha256.txt: OK
+./tests/v82_synthetic/parent_replay.csv: OK
+./tests/v82_synthetic/run_report.json: OK
+./tests/v82_synthetic/selection.csv: OK
+./tests/v83_README.md: OK
+./tests/v83_csv_dictionary.json: OK
+./tests/v83_preflight/STATUS.md: OK
+./tests/v83_preflight/independent_test.log: OK
+./tests/v83_preflight/real_subset.log: OK
+./tests/v83_preflight/real_subset/SCIENTIFIC_REPORT.md: OK
+./tests/v83_preflight/real_subset/csv_dictionary.json: OK
+./tests/v83_preflight/real_subset/frontier.csv: OK
+./tests/v83_preflight/real_subset/matched_parent.csv: OK
+./tests/v83_preflight/real_subset/mesh_comparison.csv: OK
+./tests/v83_preflight/real_subset/nullspace_overlap.csv: OK
+./tests/v83_preflight/real_subset/nullspaces.csv: OK
+./tests/v83_preflight/real_subset/output_sha256.txt: OK
+./tests/v83_preflight/real_subset/parent_replay.csv: OK
+./tests/v83_preflight/real_subset/run_report.json: OK
+./tests/v83_preflight/real_subset/spectra.csv: OK
+./tests/v83_preflight/real_subset/unconstrained.csv: OK
+./tests/v83_preflight/self_test.log: OK
+./tests/v83_preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v83_preflight/synthetic/csv_dictionary.json: OK
+./tests/v83_preflight/synthetic/frontier.csv: OK
+./tests/v83_preflight/synthetic/independent_checks.csv: OK
+./tests/v83_preflight/synthetic/matched_parent.csv: OK
+./tests/v83_preflight/synthetic/mesh_comparison.csv: OK
+./tests/v83_preflight/synthetic/nullspace_overlap.csv: OK
+./tests/v83_preflight/synthetic/nullspaces.csv: OK
+./tests/v83_preflight/synthetic/output_sha256.txt: OK
+./tests/v83_preflight/synthetic/parent_replay.csv: OK
+./tests/v83_preflight/synthetic/run_report.json: OK
+./tests/v83_preflight/synthetic/spectra.csv: OK
+./tests/v83_preflight/synthetic/unconstrained.csv: OK
+V84 QR AND COOPERATIVE CANCELLATION TEST PASS
+V83 AUTHENTICATED 12 e38b01b0abfc41a894f3c7a1db221cf16f5211d7cfdcb949db5480494cc9e691
+V82 AUTHENTICATED 12 afeeeae220c26793afa516a591d151693391376ceeae7be95f75617ec501235f
+V59 PARENT AUTHENTICATED: 213 output files
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd'}
+V84 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036, 'observable': 'regular_orthogonal_odd'}
+V84 COMPLETE {'classification': 'FINITE_RADIAL_STATIC_JOINT_SOURCE_COOPERATION_DIAGNOSTIC_ONLY', 'arguments': {'parent': 'population_geometry_v58', 'parent_v82': 'population_geometry_v82', 'parent_v83': 'population_geometry_v83', 'out_dir': 'population_geometry_v84', 'q': [216, 1269], 'cases': ['close90', 'base'], 'deltas': [0.036, 0.018, 0.009, 0.006], 'levels': (0.01, 0.025, 0.05, 0.1, 0.125, 0.2, 0.3, 0.5, 0.75, 0.9, 1.0), 'verify': True, 'self_test': False}, 'rows': {'folds': 8, 'branch_checks': 960, 'source_metric': 8, 'parent_replay': 80, 'bank_matrices': 5760, 'gram_matrices': 216000, 'frontier': 7920, 'single_frontier': 31680, 'cancellation': 47520, 'spectra': 17280, 'nullspaces': 4800, 'nullspace_overlap': 3840, 'independent_checks': 150, 'mesh_comparison': 1584}, 'optimizer_status_counts': {'numerically_resolved': 5038, 'bound_loose': 2832, 'higher_threshold_fallback': 50}, 'monotonicity_violations_gt_1e_8': 0, 'max_physical_error': 2.0081766755143987e-10, 'max_parent_replay': 1.2805496338035934e-13, 'max_cancellation_closure': 2.6528712752655016e-15, 'max_independent_bank_scaled_error': 5.097324740601406e-11, 'limitations': ['Static fixed states, trace, multiplier; regular orthogonal odd only.', 'Four disjoint compact bumps with six radial modes each. Euclidean weighted forcing norm, checked orthonormal.', 'Common tail z>8.5 and common planes z=10,14; not the source-relative v83 tail except center 8.', 'QR factors evaluated from full radial fields, not reconstructed from separate Grams.', 'Joint and single compared at same absolute slice gain using joint maximum; no single is feasible above its capacity.', 'Optimizer lower estimates are floating-point diagnostics; sampled direct solves only. Feasible higher-threshold/single-source candidates retained when better; fallback status and raw objective archived.', 'Fixed radial resolution; reference/coarse axial checks.']}

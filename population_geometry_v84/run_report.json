@@ -1,0 +1,73 @@
+{
+  "classification": "FINITE_RADIAL_STATIC_JOINT_SOURCE_COOPERATION_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v82": "population_geometry_v82",
+    "parent_v83": "population_geometry_v83",
+    "out_dir": "population_geometry_v84",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "levels": [
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.125,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "verify": true,
+    "self_test": false
+  },
+  "rows": {
+    "folds": 8,
+    "branch_checks": 960,
+    "source_metric": 8,
+    "parent_replay": 80,
+    "bank_matrices": 5760,
+    "gram_matrices": 216000,
+    "frontier": 7920,
+    "single_frontier": 31680,
+    "cancellation": 47520,
+    "spectra": 17280,
+    "nullspaces": 4800,
+    "nullspace_overlap": 3840,
+    "independent_checks": 150,
+    "mesh_comparison": 1584
+  },
+  "optimizer_status_counts": {
+    "numerically_resolved": 5038,
+    "bound_loose": 2832,
+    "higher_threshold_fallback": 50
+  },
+  "monotonicity_violations_gt_1e_8": 0,
+  "max_physical_error": 2.0081766755143987e-10,
+  "max_parent_replay": 1.2805496338035934e-13,
+  "max_cancellation_closure": 2.6528712752655016e-15,
+  "max_independent_bank_scaled_error": 5.097324740601406e-11,
+  "limitations": [
+    "Static fixed states, trace, multiplier; regular orthogonal odd only.",
+    "Four disjoint compact bumps with six radial modes each. Euclidean weighted forcing norm, checked orthonormal.",
+    "Common tail z>8.5 and common planes z=10,14; not the source-relative v83 tail except center 8.",
+    "QR factors evaluated from full radial fields, not reconstructed from separate Grams.",
+    "Joint and single compared at same absolute slice gain using joint maximum; no single is feasible above its capacity.",
+    "Optimizer lower estimates are floating-point diagnostics; sampled direct solves only. Feasible higher-threshold/single-source candidates retained when better; fallback status and raw objective archived.",
+    "Fixed radial resolution; reference/coarse axial checks."
+  ]
+}

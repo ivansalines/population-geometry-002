@@ -1,0 +1,9 @@
+Q,group,experiment,geometry,source_gram_error,source_count,tail_start
+216,close90,frozen_trace,reference,1.5188255859168283e-14,24,8.5
+216,close90,frozen_trace,coarse,1.205407761227582e-14,24,8.5
+216,base,frozen_trace,reference,1.5188255859168283e-14,24,8.5
+216,base,frozen_trace,coarse,1.205407761227582e-14,24,8.5
+1269,close90,frozen_trace,reference,1.5188255859168283e-14,24,8.5
+1269,close90,frozen_trace,coarse,1.205407761227582e-14,24,8.5
+1269,base,frozen_trace,reference,1.5188255859168283e-14,24,8.5
+1269,base,frozen_trace,coarse,1.205407761227582e-14,24,8.5
