@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Standalone Plotly board for v84 joint source cooperation (no network)."""
+import argparse,json
+from pathlib import Path
+import pandas as pd
+from plotly.offline import get_plotlyjs
+KEY=['Q','group','geometry','target_delta','z','target_channel']
+def main():
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--input',required=True);p.add_argument('--output',required=True);a=p.parse_args();d=Path(a.input)
+ f=pd.read_csv(d/'frontier.csv');c=pd.read_csv(d/'cancellation.csv');s=pd.read_csv(d/'spectra.csv');n=pd.read_csv(d/'nullspaces.csv'); data=[]
+ cg={k:g for k,g in c.groupby(KEY)};sg={k:g for k,g in s.groupby(KEY)};ng={k:g for k,g in n.groupby(KEY)}
+ def records(x):return json.loads(x.to_json(orient='records',double_precision=15))
+ for k,g in f.groupby(KEY):
+  data.append(dict(label=' | '.join(str(v) for v in k),front=records(g),cross=records(cg[k]),spectrum=records(sg[k]),nulls=records(ng[k])))
+ html='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>v84 Joint Source Cooperation</title><style>body{font-family:system-ui;background:#f7f8fa;color:#172238;margin:0;padding:20px}main{max-width:1450px;margin:auto}h1{font-size:24px;margin:0 0 8px}p{font-size:14px}#controls{display:flex;flex-wrap:wrap;gap:14px;align-items:end;background:white;padding:12px;border-radius:10px}label{display:flex;flex-direction:column;font-size:12px;gap:4px}select{padding:7px;max-width:95vw}#grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.chart{background:white;border-radius:10px;min-width:0;height:365px}#readout{white-space:pre-wrap;background:white;padding:12px;border-radius:10px;font-size:13px}@media(max-width:850px){#grid{grid-template-columns:1fr}}</style><script>'''+get_plotlyjs()+'''</script></head><body><main><h1>Population Geometry v84 — Joint Source Cooperation</h1><p>Static regular orthogonal odd response. All regions and source positions share the same absolute slice-gain constraint and unit weighted source norm. Synthetic Q=0 is not a measured real population.</p><div id="controls"><label>State / target<select id="state"></select></label><label>Optimization region<select id="region"><option>slice</option><option>tail</option><option>whole</option></select></label><label>Minimum efficiency<select id="eff"></select></label></div><p id="readout"></p><div id="grid"><div id="p1" class="chart"></div><div id="p2" class="chart"></div><div id="p3" class="chart"></div><div id="p4" class="chart"></div><div id="p5" class="chart"></div><div id="p6" class="chart"></div></div></main><script>const DATA='''+json.dumps(data,separators=(',',':'),allow_nan=False)+''';
+const $=id=>document.getElementById(id); const regions=['slice','tail','whole']; const colors=['#008c83','#7656b5','#cc7c20'];
+function options(el,arr){el.replaceChildren(...arr.map((x,i)=>{const a=document.createElement('option');a.value=i;a.textContent=x;return a}));}
+options($('state'),DATA.map(x=>x.label)); $('state').selectedIndex=0; $('region').value='whole';
+function seteff(){const d=DATA[+$('state').value];const es=[...new Set(d.front.map(x=>x.min_efficiency))].sort((a,b)=>a-b);options($('eff'),es.map(x=>(100*x).toFixed(1)+'%'));$('eff').selectedIndex=Math.max(0,es.indexOf(.1));$('eff').dataset.values=JSON.stringify(es);}
+function plot(id,traces,title,x,y,extra={}){Plotly.react(id,traces,{title:{text:title,font:{size:15}},margin:{l:65,r:18,t:55,b:55},xaxis:{title:x},yaxis:{title:y},font:{size:11},legend:{orientation:'h',y:1.04},...extra},{responsive:true,displaylogo:false});}
+const pct=x=>x==null?null:100*x; const fmt=x=>x==null?'n/a':x.toPrecision(6);
+function render(){const d=DATA[+$('state').value],r=$('region').value,e=JSON.parse($('eff').dataset.values)[+$('eff').value],f=d.front.filter(x=>x.region===r).sort((a,b)=>a.min_efficiency-b.min_efficiency),b=f.find(x=>x.min_efficiency===e);if(!b)return;
+$('readout').textContent='Status: '+b.optimizer_status+' | actual efficiency: '+fmt(pct(b.target_efficiency))+'% | objective leakage: '+fmt(pct(b.objective_leakage))+'% | best feasible single-source leakage: '+fmt(pct(b.best_single_leakage))+'% | improvement: '+fmt(b.cooperation_improvement)+'× | feasible single centers: '+b.feasible_single_count;
+plot('p1',[{x:f.map(x=>pct(x.min_efficiency)),y:f.map(x=>pct(x.objective_leakage)),name:'Joint 24D',mode:'lines+markers'},{x:f.map(x=>pct(x.min_efficiency)),y:f.map(x=>pct(x.best_single_leakage)),name:'Best single 6D',mode:'lines+markers'}],'Matched illumination frontier','Minimum efficiency (%)','Complement / target (%)',{yaxis:{title:'Complement / target (%)',type:'log'}});
+plot('p2',regions.map((z,i)=>({x:f.map(x=>pct(x.min_efficiency)),y:f.map(x=>pct(x[z+'_leakage'])),name:z,mode:'lines+markers',line:{color:colors[i]}})),'Leakage in all regions','Minimum efficiency (%)','Complement / target (%)',{yaxis:{title:'Complement / target (%)',type:'log'}});
+plot('p3',[{x:[2,4,6,8].map(String),y:[2,4,6,8].map(i=>pct(b['input_fraction_'+i])),type:'bar',marker:{color:'#008c83'}}],'Source norm distribution','Source center','Squared norm (%)');
+plot('p4',[0,1,2,3].map(i=>({x:[0,1,2,3,4,5],y:Array.from({length:6},(_,j)=>b['c'+(6*i+j)]),name:'z′='+[2,4,6,8][i],type:'bar'})),'Signed source coefficients','Input radial channel','Coefficient',{barmode:'group'});
+const cc=d.cross.filter(x=>x.region===r&&x.min_efficiency===e&&x.measurement_region===r);const pairs=['2_4','2_6','2_8','4_6','4_8','6_8'];plot('p5',cc.map(x=>({x:pairs,y:pairs.map(k=>x.diagonal_squared?100*x['cross_'+k]/x.diagonal_squared:null),name:x.component,type:'bar'})),'Cross-position interference','Source pair','% of diagonal squared norm',{barmode:'group'});
+plot('p6',regions.map((z,i)=>{const a=d.spectrum.filter(x=>x.region===z);return {x:a.map(x=>x.eigen_index),y:a.map(x=>x.relative_eigenvalue>0?x.relative_eigenvalue:null),name:z,mode:'lines+markers',line:{color:colors[i]}}}),'Complement spectrum (positive values)','Eigenvalue index','Relative eigenvalue',{yaxis:{title:'Relative eigenvalue',type:'log'}});}
+$('state').onchange=()=>{seteff();render()};$('region').onchange=render;$('eff').onchange=render;seteff();render();</script></body></html>'''
+ Path(a.output).write_text(html,encoding='utf-8');print('BOARD',len(data),'configurations',Path(a.output).stat().st_size)
+if __name__=='__main__':main()

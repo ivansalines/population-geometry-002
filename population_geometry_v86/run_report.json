@@ -1,0 +1,52 @@
+{
+  "classification": "FINITE_RADIAL_STATIC_PERTURBATION_AWARE_FEASIBLE_DESIGN_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent_v84": "population_geometry_v84",
+    "parent_v85": "population_geometry_v85",
+    "out_dir": "population_geometry_v86",
+    "subset": false,
+    "self_test": false,
+    "channels": [
+      0,
+      1
+    ],
+    "errors": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ]
+  },
+  "parent_v84_manifest": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "parent_v85_manifest": "b779989ccd0e1b84f4e1873462d504a6590df32fd9175f6642b681aa9b5195df",
+  "rows": {
+    "robust_frontier": 4800,
+    "parent_replay": 160,
+    "independent_checks": 24
+  },
+  "robust_status_counts": {
+    "slsqp_candidate": 1582,
+    "retained_feasible_candidate": 18
+  },
+  "max_nominal_replay_error": 6.906860500199841e-11,
+  "max_gram_error": 2.3802876485906586e-14,
+  "max_ball_bracket_gap": 1.7976360089377863e-07,
+  "unbounded_upper_rows": 0,
+  "limitations": [
+    "Static projected odd regular response, fixed radial resolution and states.",
+    "Unit nominal source norm; disturbed sources not renormalized.",
+    "Whole-domain complement objective and robust signed slice gain constraint.",
+    "Feasible design minimizing conservative bound via local SLSQP, no global design certificate.",
+    "Block bound uses 16 vertices for numerator and a target projection for denominator; vertex ratio is lower witness only.",
+    "Ball trust-region primal/dual ratio bracket is a floating-point diagnostic, not interval certification; design minimizes triangle bound, not exact adversarial ratio.",
+    "Parent v85 authenticated for provenance; Gram and nominal coefficients from v84."
+  ],
+  "independent_checks": {
+    "rows": 24,
+    "max_physical_error": 6.929588083516797e-11,
+    "max_absolute_leakage_error": 9.66989474604496e-11,
+    "max_slice_gain_scaled_error": 6.858105952160047e-11,
+    "scope": "sampled target 0, 1 percent disturbance, nominal and adversarial witnesses only"
+  }
+}
