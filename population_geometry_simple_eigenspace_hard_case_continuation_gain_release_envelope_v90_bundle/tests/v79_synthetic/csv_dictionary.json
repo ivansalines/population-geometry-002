@@ -1,0 +1,1307 @@
+{
+  "version": "v79",
+  "conventions": "Model units; signed unless called norm, fraction, absolute or relative error. Norms use normalized weighted field unless explicitly physical. Blank/NaN means not applicable, undefined denominator, unavailable or too few regression samples. inf only for open-ended band. All response measures per unit dimensionless lambda. No energy or temporal propagation inferred. Root-motion fit requires both inherited resolution flags; other fits exploratory. v79 geometry=reference (h/4), coarse (h/2), longer (h/4,+10); source envelope is original, narrow, shifted, broad. Root attribution only reference. Fractions are dimensionless, not percentages. Physical norm uses P.scale times weighted coordinate norm; squared norm uses P.scale^2. All coordinates model units. Signed interference may be negative; NaN means unavailable/undefined, not zero.",
+  "files": {
+    "axial_profiles.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "observable",
+        "parity",
+        "axial_index"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "center_resolved": {
+          "meaning": "Inherited v76 center sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Inherited v76 half-width sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "axial_index": {
+          "meaning": "One-based exterior axial cell index.",
+          "dtype_observed": "int64"
+        },
+        "z": {
+          "meaning": "Axial distance from trace plane, model length units.",
+          "dtype_observed": "float64"
+        },
+        "squared_norm": {
+          "meaning": "Integrated squared norm of normalized weighted vector in specified cell/channel/band.",
+          "dtype_observed": "float64"
+        },
+        "squared_norm_fraction": {
+          "meaning": "Local squared norm divided by corresponding global squared norm.",
+          "dtype_observed": "float64"
+        },
+        "physical_rho_max": {
+          "meaning": "Maximum absolute physical field derivative across radial cells at z.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "branch_checks.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "branch"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "branch": {
+          "meaning": "Signed physical chart sheet, -1 or +1.",
+          "dtype_observed": "int64"
+        },
+        "gap": {
+          "meaning": "Signed generalized eigenvalue gap 1-eta.",
+          "dtype_observed": "float64"
+        },
+        "root_sensitivity": {
+          "meaning": "Implicit signed d delta/d lambda at fixed k.",
+          "dtype_observed": "float64"
+        },
+        "parent_root_sensitivity": {
+          "meaning": "v76 tangent sensitivity on matching sheet.",
+          "dtype_observed": "float64"
+        },
+        "root_sensitivity_difference": {
+          "meaning": "New minus archived sensitivity.",
+          "dtype_observed": "float64"
+        },
+        "center_resolved": {
+          "meaning": "Inherited v76 center sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Inherited v76 half-width sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "coincidence_residual": {
+          "meaning": "Absolute dual coupling of coincidence source divided by preconditioned source norm.",
+          "dtype_observed": "float64"
+        },
+        "target_error": {
+          "meaning": "Absolute error in matched delta.",
+          "dtype_observed": "float64"
+        },
+        "field_residual": {
+          "meaning": "Norm of bordered equilibrium residual.",
+          "dtype_observed": "float64"
+        },
+        "full_equation_relative_residual": {
+          "meaning": "Norm(J u-b)/norm(b).",
+          "dtype_observed": "float64"
+        },
+        "regular_equation_relative_residual": {
+          "meaning": "Norm(J reg-(b-Pi b))/norm(b).",
+          "dtype_observed": "float64"
+        },
+        "pole_reconstruction_relative_error": {
+          "meaning": "Norm(u-reg-pole)/norm(u).",
+          "dtype_observed": "float64"
+        },
+        "physical_equation_relative_residual": {
+          "meaning": "Norm((H-D)u-F_bank bl)/norm(F_bank bl).",
+          "dtype_observed": "float64"
+        },
+        "physical_far_residual_relative_force": {
+          "meaning": "Same residual restricted to z>8 divided by global force norm.",
+          "dtype_observed": "float64"
+        },
+        "root_equation_relative_residual": {
+          "meaning": "Norm((H-D)U+H l*S)/norm(H l*S).",
+          "dtype_observed": "float64"
+        },
+        "tangent_residual": {
+          "meaning": "Absolute bordered field derivative residual.",
+          "dtype_observed": "float64"
+        },
+        "eigen_tangent_relative_residual": {
+          "meaning": "Relative differentiated eigenvector equation residual.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "folds.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "fold_p": {
+          "meaning": "Fold amplitude parameter p.",
+          "dtype_observed": "float64"
+        },
+        "radial_cells": {
+          "meaning": "Number of radial grid cells.",
+          "dtype_observed": "int64"
+        },
+        "axial_cells": {
+          "meaning": "Number of exterior axial cells.",
+          "dtype_observed": "int64"
+        },
+        "h": {
+          "meaning": "Axial mesh spacing, model length units.",
+          "dtype_observed": "float64"
+        },
+        "shell_length": {
+          "meaning": "Exterior shell length, model length units.",
+          "dtype_observed": "float64"
+        },
+        "source_norm": {
+          "meaning": "Euclidean norm of weighted physical forcing F_bank bl.",
+          "dtype_observed": "float64"
+        },
+        "preconditioned_source_norm": {
+          "meaning": "Euclidean norm of b=K F_bank bl.",
+          "dtype_observed": "float64"
+        },
+        "source_support_end": {
+          "meaning": "End of compact axial body-force support, model length units.",
+          "dtype_observed": "float64"
+        },
+        "field_scale": {
+          "meaning": "Scale converting normalized weighted field into weighted physical field.",
+          "dtype_observed": "float64"
+        },
+        "affine_replay_error": {
+          "meaning": "Maximum relative archived affine source reconstruction error.",
+          "dtype_observed": "float64"
+        },
+        "parent_jet_error": {
+          "meaning": "Maximum absolute replay error in archived normalized numerator jets.",
+          "dtype_observed": "float64"
+        },
+        "chart_inverse_error": {
+          "meaning": "Norm of truncated physical-chart inverse composition defect.",
+          "dtype_observed": "float64"
+        },
+        "center_prefactor": {
+          "meaning": "C0=-a6/2, signed coefficient of M prime.",
+          "dtype_observed": "float64"
+        },
+        "halfwidth_prefactor": {
+          "meaning": "T0=-a5/2, signed coefficient of W prime.",
+          "dtype_observed": "float64"
+        },
+        "root_even_prefactor_norm": {
+          "meaning": "Norm of leading even root-motion vector Y1*T0/2.",
+          "dtype_observed": "float64"
+        },
+        "root_odd_prefactor_norm": {
+          "meaning": "Norm of leading odd root-motion vector Y1*C0/2+Y2*T0.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "parity_profiles.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "observable",
+        "parity"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "center_resolved": {
+          "meaning": "Inherited v76 center sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Inherited v76 half-width sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "weighted_norm": {
+          "meaning": "Norm of normalized weighted vector, per unit lambda.",
+          "dtype_observed": "float64"
+        },
+        "physical_weighted_norm": {
+          "meaning": "weighted_norm times field_scale, per unit lambda.",
+          "dtype_observed": "float64"
+        },
+        "far_norm": {
+          "meaning": "Weighted vector norm restricted to z>8.",
+          "dtype_observed": "float64"
+        },
+        "far_squared_norm_fraction": {
+          "meaning": "Squared far norm divided by global squared norm.",
+          "dtype_observed": "float64"
+        },
+        "centroid_z": {
+          "meaning": "Squared-norm-weighted mean axial distance, model length units.",
+          "dtype_observed": "float64"
+        },
+        "rms_z": {
+          "meaning": "Squared-norm-weighted RMS axial distance, model length units.",
+          "dtype_observed": "float64"
+        },
+        "fold_mode_projection": {
+          "meaning": "Signed Euclidean projection on gauge-aligned unit fold vector.",
+          "dtype_observed": "float64"
+        },
+        "fold_orthogonal_norm": {
+          "meaning": "Norm after subtracting fold-mode projection.",
+          "dtype_observed": "float64"
+        },
+        "fold_orthogonal_squared_fraction": {
+          "meaning": "Squared orthogonal norm divided by total squared norm.",
+          "dtype_observed": "float64"
+        },
+        "sheet_parity_energy_closure": {
+          "meaning": "Absolute parallelogram identity residual for squared norms (not physical energy).",
+          "dtype_observed": "float64"
+        },
+        "modal_parseval_relative_error": {
+          "meaning": "Relative difference between sums of squared physical-grid and modal norms.",
+          "dtype_observed": "float64"
+        },
+        "leading_norm": {
+          "meaning": "Norm of leading analytic root-motion vector; not applicable to body-force probe.",
+          "dtype_observed": "float64"
+        },
+        "leading_vector_relative_error": {
+          "meaning": "Norm(measured-leading)/norm(leading); root motion only.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "radial_channels.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "observable",
+        "parity",
+        "channel"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "center_resolved": {
+          "meaning": "Inherited v76 center sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Inherited v76 half-width sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "channel": {
+          "meaning": "Zero-based vacuum radial mode index, ordered by eigenvalue.",
+          "dtype_observed": "int64"
+        },
+        "decay_kappa": {
+          "meaning": "Discrete vacuum axial decay rate -log(t)/h, inverse model length.",
+          "dtype_observed": "float64"
+        },
+        "squared_norm": {
+          "meaning": "Integrated squared norm of normalized weighted vector in specified cell/channel/band.",
+          "dtype_observed": "float64"
+        },
+        "squared_norm_fraction": {
+          "meaning": "Local squared norm divided by corresponding global squared norm.",
+          "dtype_observed": "float64"
+        },
+        "far_squared_norm": {
+          "meaning": "Squared modal norm summed over z>8.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "root_field_checks.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "branch",
+        "lambda_step"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "branch": {
+          "meaning": "Signed physical chart sheet, -1 or +1.",
+          "dtype_observed": "int64"
+        },
+        "lambda_step": {
+          "meaning": "Positive magnitude of symmetric root finite-difference perturbation.",
+          "dtype_observed": "float64"
+        },
+        "available": {
+          "meaning": "Both root brackets succeeded; does not imply resolution.",
+          "dtype_observed": "bool"
+        },
+        "fd_norm": {
+          "meaning": "Norm of central finite-difference field vector.",
+          "dtype_observed": "float64"
+        },
+        "tangent_norm": {
+          "meaning": "Norm of independently differentiated root-motion vector.",
+          "dtype_observed": "float64"
+        },
+        "relative_error": {
+          "meaning": "Norm(FD-tangent)/norm(tangent).",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "scaling_fits.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "observable",
+        "parity",
+        "measure",
+        "max_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "measure": {
+          "meaning": "weighted_norm or far_norm for regression.",
+          "dtype_observed": "object"
+        },
+        "max_delta": {
+          "meaning": "Upper included distance cutoff.",
+          "dtype_observed": "float64"
+        },
+        "levels": {
+          "meaning": "Number of included positive finite norm samples.",
+          "dtype_observed": "int64"
+        },
+        "exponent": {
+          "meaning": "Unconstrained slope of log(norm) versus log(delta); missing if levels<3.",
+          "dtype_observed": "float64"
+        },
+        "expected_exponent": {
+          "meaning": "Leading theory for global root motion only (1 even, 1.5 odd); otherwise missing.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "spatial_bands.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "observable",
+        "parity",
+        "z_low"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "center_resolved": {
+          "meaning": "Inherited v76 center sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Inherited v76 half-width sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "z_low": {
+          "meaning": "Open lower band edge in model length units.",
+          "dtype_observed": "int64"
+        },
+        "z_high": {
+          "meaning": "Closed upper band edge; inf means no upper limit.",
+          "dtype_observed": "float64"
+        },
+        "cell_count": {
+          "meaning": "Number of axial cells in band.",
+          "dtype_observed": "int64"
+        },
+        "squared_norm": {
+          "meaning": "Integrated squared norm of normalized weighted vector in specified cell/channel/band.",
+          "dtype_observed": "float64"
+        },
+        "squared_norm_fraction": {
+          "meaning": "Local squared norm divided by corresponding global squared norm.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v78.py"
+    },
+    "robustness_ratios.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "parity",
+        "component"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "component": {
+          "meaning": "For body tables total or fold-orthogonal; for root tables resultant root_orthogonal, center_term, width_term or signed_cross.",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "meaning": "Independent body shell variant: reference h/4, coarse h/2, longer h/4 with increased length.",
+          "dtype_observed": "object"
+        },
+        "source": {
+          "meaning": "Axial envelope variant: original [0,8], narrow [0,4], shifted [2,10], broad [0,10]. Same radial coefficients.",
+          "dtype_observed": "object"
+        },
+        "gain_ratio": {
+          "meaning": "Gain divided by original reference gain at matched Q/group/delta/observable/parity/component.",
+          "dtype_observed": "float64"
+        },
+        "common_far_gain_ratio": {
+          "meaning": "Common-plane far gain divided by original reference common-plane far gain.",
+          "dtype_observed": "float64"
+        },
+        "far_fraction_difference": {
+          "meaning": "Signed difference in own-support far fraction from original reference (different support planes possible).",
+          "dtype_observed": "float64"
+        },
+        "common_far_fraction_difference": {
+          "meaning": "Signed difference in common z>10 far fraction from original reference.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    },
+    "body_radial.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "parity",
+        "component",
+        "channel"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "meaning": "Independent body shell variant: reference h/4, coarse h/2, longer h/4 with increased length.",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "meaning": "Axial envelope variant: original [0,8], narrow [0,4], shifted [2,10], broad [0,10]. Same radial coefficients.",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "component": {
+          "meaning": "For body tables total or fold-orthogonal; for root tables resultant root_orthogonal, center_term, width_term or signed_cross.",
+          "dtype_observed": "object"
+        },
+        "channel": {
+          "meaning": "Zero-based vacuum radial mode index, ordered by eigenvalue.",
+          "dtype_observed": "int64"
+        },
+        "decay_kappa": {
+          "meaning": "Discrete vacuum axial decay rate -log(t)/h, inverse model length.",
+          "dtype_observed": "float64"
+        },
+        "physical_squared_norm": {
+          "meaning": "P.scale^2 times squared weighted field norm in band/channel; signed_cross is twice signed dot product instead.",
+          "dtype_observed": "float64"
+        },
+        "squared_fraction": {
+          "meaning": "Band/channel squared norm divided by own component total; signed_cross instead divided by resultant orthogonal squared norm.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    },
+    "geometry_attribution.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "parity"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "center_resolved": {
+          "meaning": "Inherited v76 center sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Inherited v76 half-width sensitivity resolution flag.",
+          "dtype_observed": "bool"
+        },
+        "orthogonal_norm": {
+          "meaning": "Norm of resultant projected root-motion vector, in weighted normalized field coordinates.",
+          "dtype_observed": "float64"
+        },
+        "center_fraction": {
+          "meaning": "Squared norm of projected center term divided by squared norm of resultant projected vector.",
+          "dtype_observed": "float64"
+        },
+        "width_fraction": {
+          "meaning": "Squared norm of projected width term divided by squared norm of resultant projected vector.",
+          "dtype_observed": "float64"
+        },
+        "signed_cross_fraction": {
+          "meaning": "Twice dot product of projected center and width terms divided by resultant squared norm, signed.",
+          "dtype_observed": "float64"
+        },
+        "quadratic_closure": {
+          "meaning": "Absolute quadratic identity residual divided by resultant squared norm.",
+          "dtype_observed": "float64"
+        },
+        "leading_orthogonal_vector_relative_error": {
+          "meaning": "Norm of projected odd resultant minus analytical leading vector divided by norm of analytical leading vector; NaN for even.",
+          "dtype_observed": "float64"
+        },
+        "leading_error": {
+          "meaning": "Absolute vector norm error for fixed-tangent leading v76 reconstruction of orthogonal root deformation.",
+          "dtype_observed": "float64"
+        },
+        "corrected_error": {
+          "meaning": "Absolute vector norm error after adding v77 C1 and T1 corrections at fixed tangents.",
+          "dtype_observed": "float64"
+        },
+        "without_mixed_error": {
+          "meaning": "Absolute vector norm error after removing v77 center mixed correction from corrected fixed-tangent reconstruction.",
+          "dtype_observed": "float64"
+        },
+        "mixed_norm": {
+          "meaning": "Norm of projected center mixed correction at fixed tangents.",
+          "dtype_observed": "float64"
+        },
+        "mixed_relative_to_actual": {
+          "meaning": "Norm of projected mixed correction divided by actual orthogonal vector norm.",
+          "dtype_observed": "float64"
+        },
+        "center_correction_norm": {
+          "meaning": "Norm of projected C1 delta^3 center correction at fixed tangents.",
+          "dtype_observed": "float64"
+        },
+        "width_correction_norm": {
+          "meaning": "Norm of projected T1 delta^(5/2) width correction at fixed tangents.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/v79_root_attribution.py"
+    },
+    "root_radial.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "parity",
+        "component",
+        "channel"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "component": {
+          "meaning": "For body tables total or fold-orthogonal; for root tables resultant root_orthogonal, center_term, width_term or signed_cross.",
+          "dtype_observed": "object"
+        },
+        "channel": {
+          "meaning": "Zero-based vacuum radial mode index, ordered by eigenvalue.",
+          "dtype_observed": "int64"
+        },
+        "squared_fraction": {
+          "meaning": "Band/channel squared norm divided by own component total; signed_cross instead divided by resultant orthogonal squared norm.",
+          "dtype_observed": "float64"
+        },
+        "physical_squared_norm": {
+          "meaning": "P.scale^2 times squared weighted field norm in band/channel; signed_cross is twice signed dot product instead.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/v79_root_attribution.py"
+    },
+    "robustness_folds.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "meaning": "Independent body shell variant: reference h/4, coarse h/2, longer h/4 with increased length.",
+          "dtype_observed": "object"
+        },
+        "h": {
+          "meaning": "Axial mesh spacing, model length units.",
+          "dtype_observed": "float64"
+        },
+        "shell_length": {
+          "meaning": "Exterior shell length, model length units.",
+          "dtype_observed": "float64"
+        },
+        "fold_p": {
+          "meaning": "Fold amplitude parameter p.",
+          "dtype_observed": "float64"
+        },
+        "fold_gap": {
+          "meaning": "Signed generalized gap at located fold.",
+          "dtype_observed": "float64"
+        },
+        "field_scale": {
+          "meaning": "Scale converting normalized weighted field into weighted physical field.",
+          "dtype_observed": "float64"
+        },
+        "radial_cells": {
+          "meaning": "Number of radial grid cells.",
+          "dtype_observed": "int64"
+        },
+        "axial_cells": {
+          "meaning": "Number of exterior axial cells.",
+          "dtype_observed": "int64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    },
+    "body_spatial.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "parity",
+        "component",
+        "z_low"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "meaning": "Independent body shell variant: reference h/4, coarse h/2, longer h/4 with increased length.",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "meaning": "Axial envelope variant: original [0,8], narrow [0,4], shifted [2,10], broad [0,10]. Same radial coefficients.",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "component": {
+          "meaning": "For body tables total or fold-orthogonal; for root tables resultant root_orthogonal, center_term, width_term or signed_cross.",
+          "dtype_observed": "object"
+        },
+        "z_low": {
+          "meaning": "Open lower band edge in model length units.",
+          "dtype_observed": "int64"
+        },
+        "z_high": {
+          "meaning": "Closed upper band edge; inf means no upper limit.",
+          "dtype_observed": "float64"
+        },
+        "physical_squared_norm": {
+          "meaning": "P.scale^2 times squared weighted field norm in band/channel; signed_cross is twice signed dot product instead.",
+          "dtype_observed": "float64"
+        },
+        "squared_fraction": {
+          "meaning": "Band/channel squared norm divided by own component total; signed_cross instead divided by resultant orthogonal squared norm.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    },
+    "body_robustness.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "parity",
+        "component"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "meaning": "Independent body shell variant: reference h/4, coarse h/2, longer h/4 with increased length.",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "meaning": "Axial envelope variant: original [0,8], narrow [0,4], shifted [2,10], broad [0,10]. Same radial coefficients.",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "component": {
+          "meaning": "For body tables total or fold-orthogonal; for root tables resultant root_orthogonal, center_term, width_term or signed_cross.",
+          "dtype_observed": "object"
+        },
+        "force_norm": {
+          "meaning": "Weighted applied body-force norm in normalized field coordinates.",
+          "dtype_observed": "float64"
+        },
+        "weighted_norm": {
+          "meaning": "Norm of normalized weighted vector, per unit lambda.",
+          "dtype_observed": "float64"
+        },
+        "physical_weighted_norm": {
+          "meaning": "weighted_norm times field_scale, per unit lambda.",
+          "dtype_observed": "float64"
+        },
+        "gain": {
+          "meaning": "Weighted response norm divided by weighted applied force norm.",
+          "dtype_observed": "float64"
+        },
+        "far_fraction": {
+          "meaning": "Fraction of own squared norm beyond its source support end.",
+          "dtype_observed": "float64"
+        },
+        "common_far_fraction": {
+          "meaning": "Fraction of own squared norm beyond common observation plane z>10.",
+          "dtype_observed": "float64"
+        },
+        "common_far_gain": {
+          "meaning": "Norm of response beyond common z>10 plane divided by force norm.",
+          "dtype_observed": "float64"
+        },
+        "physical_common_far_norm": {
+          "meaning": "P.scale times weighted response norm beyond z>10.",
+          "dtype_observed": "float64"
+        },
+        "parseval_error": {
+          "meaning": "Relative mismatch between axial and radial squared norm sums.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    },
+    "root_spatial.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "parity",
+        "component",
+        "z_low"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "level": {
+          "meaning": "Zero-based distance index inherited from v76.",
+          "dtype_observed": "int64"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "component": {
+          "meaning": "For body tables total or fold-orthogonal; for root tables resultant root_orthogonal, center_term, width_term or signed_cross.",
+          "dtype_observed": "object"
+        },
+        "z_low": {
+          "meaning": "Open lower band edge in model length units.",
+          "dtype_observed": "int64"
+        },
+        "z_high": {
+          "meaning": "Closed upper band edge; inf means no upper limit.",
+          "dtype_observed": "float64"
+        },
+        "physical_squared_norm": {
+          "meaning": "P.scale^2 times squared weighted field norm in band/channel; signed_cross is twice signed dot product instead.",
+          "dtype_observed": "float64"
+        },
+        "squared_fraction": {
+          "meaning": "Band/channel squared norm divided by own component total; signed_cross instead divided by resultant orthogonal squared norm.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/v79_root_attribution.py"
+    },
+    "body_checks.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "branch"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "meaning": "Independent body shell variant: reference h/4, coarse h/2, longer h/4 with increased length.",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "meaning": "Axial envelope variant: original [0,8], narrow [0,4], shifted [2,10], broad [0,10]. Same radial coefficients.",
+          "dtype_observed": "object"
+        },
+        "branch": {
+          "meaning": "Signed physical chart sheet, -1 or +1.",
+          "dtype_observed": "int64"
+        },
+        "support_start": {
+          "meaning": "Start of applied axial body-force support in model length units.",
+          "dtype_observed": "float64"
+        },
+        "support_end": {
+          "meaning": "End of applied axial body-force support in model length units.",
+          "dtype_observed": "float64"
+        },
+        "gap": {
+          "meaning": "Signed generalized gap of local critical mode.",
+          "dtype_observed": "float64"
+        },
+        "force_norm": {
+          "meaning": "Weighted applied body-force norm in normalized field coordinates.",
+          "dtype_observed": "float64"
+        },
+        "critical_coupling": {
+          "meaning": "Signed local dual-vector dot preconditioned applied body force (gauge-dependent).",
+          "dtype_observed": "float64"
+        },
+        "equation_error": {
+          "meaning": "Relative residual of J u=b for independently solved full body response.",
+          "dtype_observed": "float64"
+        },
+        "pole_reconstruction_error": {
+          "meaning": "Relative residual of full minus pole minus regular vector, normalized by full norm.",
+          "dtype_observed": "float64"
+        },
+        "far_equation_error": {
+          "meaning": "Norm of physical Hessian residual outside actual applied support divided by force norm.",
+          "dtype_observed": "float64"
+        },
+        "target_error": {
+          "meaning": "Absolute difference between matched p_fold-p and target delta.",
+          "dtype_observed": "float64"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    },
+    "parent_replay.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "target_delta",
+        "observable",
+        "parity",
+        "replay_path"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "meaning": "Shell configuration: close90, base or synthetic.",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "meaning": "Frozen trace shape and multiplier.",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "meaning": "Matched positive distance p_fold-p, dimensionless.",
+          "dtype_observed": "float64"
+        },
+        "observable": {
+          "meaning": "full, regular, pole (fixed-p body-force response), or root_motion (equilibrium pullback).",
+          "dtype_observed": "object"
+        },
+        "parity": {
+          "meaning": "even=(plus+minus)/2; odd=(plus-minus)/2.",
+          "dtype_observed": "object"
+        },
+        "old_norm": {
+          "meaning": "Archived v78 weighted norm.",
+          "dtype_observed": "float64"
+        },
+        "new_norm": {
+          "meaning": "Recomputed v79 weighted norm.",
+          "dtype_observed": "float64"
+        },
+        "relative_error": {
+          "meaning": "Absolute difference between recomputed and archived v78 norm divided by archived norm.",
+          "dtype_observed": "float64"
+        },
+        "replay_path": {
+          "meaning": "root_attribution (v78 continuation replay) or independent_robustness (independent j4 body solver).",
+          "dtype_observed": "object"
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v79.py"
+    }
+  }
+}

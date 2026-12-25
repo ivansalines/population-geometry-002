@@ -1,0 +1,2 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,min_efficiency,error,archived_upper,recomputed_upper,absolute_error,gram_error
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,0.01,0.0406243601286529,0.04062436012870241,4.9509008004378074e-14,1.986105042440841e-15
