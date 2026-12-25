@@ -1,0 +1,75 @@
+./PARENT_V66_OUTPUT_SHA256.txt: OK
+./PARENT_V67_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/real_trace.log: OK
+./preflight/real_trace_results/SCIENTIFIC_REPORT.md: OK
+./preflight/real_trace_results/csv_dictionary.json: OK
+./preflight/real_trace_results/fold_replay.csv: OK
+./preflight/real_trace_results/mode_geometry.csv: OK
+./preflight/real_trace_results/output_sha256.txt: OK
+./preflight/real_trace_results/probe_rank.csv: OK
+./preflight/real_trace_results/residue_geometry.png: OK
+./preflight/real_trace_results/run_report.json: OK
+./preflight/real_trace_results/source_response.csv: OK
+./preflight/self_test.log: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V68 SELF TEST PASS {'dense_error': np.float64(1.4048135297185682e-11), 'synthetic_fold': 0.5155308720853735, 'max_reconstruction': 7.587579891636962e-12, 'dark_max_gain': 1.0121228514558374}
+V68 V67 AUTHENTICATED 14
+V67 V66 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+V68 216 close90 40.000000000000526 fold 1.0037968484420516 max reconstruction 2.458217869936449e-10 min rank ratio 0.0010886141224267384
+V68 216 close90 50.02506265664226 fold 1.003796848442052 max reconstruction 2.460539696534352e-10 min rank ratio 0.0010886091836920136
+V68 216 close75 40.000000000000526 fold 1.0037999537347666 max reconstruction 2.477925005750813e-10 min rank ratio 0.001104686912862093
+V68 216 close75 50.02506265664226 fold 1.003799953734767 max reconstruction 2.4865913778825645e-10 min rank ratio 0.0011046825019816525
+V68 216 close60 40.000000000000526 fold 1.0038029793659549 max reconstruction 2.510949618683569e-10 min rank ratio 0.001118650330442485
+V68 216 close60 50.02506265664226 fold 1.0038029793659544 max reconstruction 2.5039016229383656e-10 min rank ratio 0.001118646328289602
+V68 216 close50 40.000000000000526 fold 1.0038048942281212 max reconstruction 2.512722426934312e-10 min rank ratio 0.0011268725399575217
+V68 216 close50 50.02506265664226 fold 1.0038048942281217 max reconstruction 2.5162139579224254e-10 min rank ratio 0.001126868759175253
+V68 216 close40 40.000000000000526 fold 1.0038067102536248 max reconstruction 2.529637248208536e-10 min rank ratio 0.001134319078936676
+V68 216 close40 50.02506265664226 fold 1.0038067102536252 max reconstruction 2.5263161623714667e-10 min rank ratio 0.0011343154885021564
+V68 216 close25 40.000000000000526 fold 1.0038091912085265 max reconstruction 2.5381742065476427e-10 min rank ratio 0.0011440194893280837
+V68 216 close25 50.02506265664226 fold 1.0038091912085265 max reconstruction 2.5373808962507255e-10 min rank ratio 0.0011440161323597292
+V68 216 base 40.000000000000526 fold 1.003811481044512 max reconstruction 2.5409553020343605e-10 min rank ratio 0.0011525340010894829
+V68 216 base 50.02506265664226 fold 1.003811481044512 max reconstruction 2.538090374391351e-10 min rank ratio 0.0011525308375328748
+V68 216 axial2 40.000000000000526 fold 1.0038127778318038 max reconstruction 9.221291635052352e-10 min rank ratio 0.0011584120950449087
+V68 216 axial2 50.02506265664226 fold 1.0038127778318042 max reconstruction 9.213508688760263e-10 min rank ratio 0.0011584080758276659
+V68 1269 close90 40.000000000000526 fold 1.0024167951381315 max reconstruction 1.0709679200783448e-10 min rank ratio 0.0009466697615845566
+V68 1269 close90 50.02506265664226 fold 1.0024167951381315 max reconstruction 1.0735056065539378e-10 min rank ratio 0.0009466618774968581
+V68 1269 close75 40.000000000000526 fold 1.0024733986416212 max reconstruction 1.1823867776077088e-10 min rank ratio 0.000976819084665328
+V68 1269 close75 50.02506265664226 fold 1.0024733986416212 max reconstruction 1.2876759608636639e-10 min rank ratio 0.0009768121459338029
+V68 1269 close60 40.000000000000526 fold 1.0025174818463487 max reconstruction 1.327192980921121e-10 min rank ratio 0.0010036990974116333
+V68 1269 close60 50.02506265664226 fold 1.0025174818463487 max reconstruction 1.3301018239810435e-10 min rank ratio 0.0010036928191603234
+V68 1269 close50 40.000000000000526 fold 1.0025416930642774 max reconstruction 9.688772535662372e-11 min rank ratio 0.001019878757930368
+V68 1269 close50 50.02506265664226 fold 1.0025416930642774 max reconstruction 1.2200733459079685e-10 min rank ratio 0.0010198728158503426
+V68 1269 close40 40.000000000000526 fold 1.0025628280044188 max reconstruction 9.64300954019986e-11 min rank ratio 0.0010348865839361649
+V68 1269 close40 50.02506265664226 fold 1.0025628280044188 max reconstruction 1.1511558204990425e-10 min rank ratio 0.0010348809208671954
+V68 1269 close25 40.000000000000526 fold 1.0025906272859362 max reconstruction 9.949374618294587e-11 min rank ratio 0.0010559347410437796
+V68 1269 close25 50.02506265664226 fold 1.0025906272859362 max reconstruction 9.842601174176405e-11 min rank ratio 0.0010559294241947333
+V68 1269 base 40.000000000000526 fold 1.0026206612112334 max reconstruction 9.981444389200654e-11 min rank ratio 0.001080289030640361
+V68 1269 base 50.02506265664226 fold 1.0026206612112334 max reconstruction 1.0023186365651438e-10 min rank ratio 0.001080284058916648
+V68 1269 axial2 40.000000000000526 fold 1.0026194627644978 max reconstruction 4.156700544975095e-10 min rank ratio 0.0010884519124276467
+V68 1269 axial2 50.02506265664226 fold 1.0026194627644982 max reconstruction 4.162720929874587e-10 min rank ratio 0.0010884481901838965
+V68 COMPLETE FINITE_SHELL_CRITICAL_MODE_RESIDUE_DIAGNOSTIC_ONLY

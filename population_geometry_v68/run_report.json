@@ -1,0 +1,58 @@
+{
+  "classification": "FINITE_SHELL_CRITICAL_MODE_RESIDUE_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v66": "population_geometry_v66",
+    "parent_v67": "population_geometry_v67",
+    "out_dir": "population_geometry_v68",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "close75",
+      "close60",
+      "close50",
+      "close40",
+      "close25",
+      "base",
+      "axial2"
+    ],
+    "shell_lengths": [
+      40.0,
+      50.0
+    ],
+    "deltas": [
+      0.01,
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "self_test": false
+  },
+  "parent_v67": "1d174f41da83b66f992c47e22fe3030b454eaa98441bce2930c9fdfd618a75ac",
+  "parent_v66": "0341b7baf0492428aa75ecb068f635113ec4245a93cd9ba3b96b0fb42dc5f746",
+  "parent_v58": "cdd18e37820875d2cfb7751773f071bdc7fb53b6e0afe4b05dd26f941f4fb445",
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "rows": {
+    "fold_replay": 32,
+    "mode_geometry": 320,
+    "source_response": 2240,
+    "probe_rank": 320
+  },
+  "valid_source_rows": 2240,
+  "max_reconstruction_relative_error": 9.221291635052352e-10,
+  "limitations": [
+    "Finite weighted radial discretization and matched-linear finite exterior at fixed multiplier; not global constrained dynamics.",
+    "Generalized symmetric eigenpair, not full Euclidean singular spectrum; rank tests apply to the stated probe bank.",
+    "Deflation identity follows from self-adjointness in H; numerical residuals and bounded regular gain test its implementation, not independent proof of a continuum pole.",
+    "Dark sources are deliberately projected; fold-dark is fixed at the fold, moving-dark changes with the state. Paired-dark omitted when cancellation source is too small.",
+    "No claim that all complex singularities or all perturbations have been sampled; no interval certification."
+  ]
+}

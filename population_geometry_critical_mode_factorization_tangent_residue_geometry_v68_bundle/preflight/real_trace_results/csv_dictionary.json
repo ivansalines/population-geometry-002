@@ -1,0 +1,144 @@
+{
+    "conventions": "All quantities in normalized weighted model coordinates (v67); L,dz,shell_length are model lengths. NaN/empty=undefined. Both GMRES flags must be zero and relative residuals <1e-8 for valid source rows.",
+    "common": {
+        "Q": "W4 charge label",
+        "case": "crop or refinement label",
+        "L": "interior boundary coordinate",
+        "dz": "axial spacing",
+        "shell_length": "actual exterior length",
+        "radius_v66": "v66 amplitude radius estimate",
+        "multiplier": "fixed parent multiplier",
+        "delta_p": "positive distance below fold",
+        "branch": "signed displacement along fold mode",
+        "p": "s/R_v66",
+        "field_residual": "norm of nonlinear preconditioned residual",
+        "mode_displacement": "signed projection on fold unit mode"
+    },
+    "mode_fields": {
+        "mode_status": "generalized eigensolve status",
+        "eta_max": "largest generalized eigenvalue",
+        "eta_second": "second largest generalized eigenvalue",
+        "generalized_gap": "1-eta_max",
+        "mode_residual": "norm of generalized eigenpair residual",
+        "physical_sigma_upper": "trial vector upper bound for physical minimum singular value",
+        "physical_rayleigh": "Rayleigh quotient of H-D on unit critical mode",
+        "physical_spd_lower": "numerical positive lower estimate; zero otherwise",
+        "fold_transversality": "negative projection of physical amplitude force on mode",
+        "fold_curvature": "projected second physical residual derivative",
+        "square_root_factor": "sqrt(abs(2 transversality/curvature))"
+    },
+    "tables": {
+        "fold_replay.csv": {
+            "key": [
+                "Q",
+                "case",
+                "shell_length"
+            ],
+            "includes": "common geometry and mode_fields",
+            "columns": {
+                "fold_p": "reconstructed fold parameter",
+                "parent_fold_p": "v67 fold parameter",
+                "fold_replay_error": "absolute parameter difference",
+                "fold_residual": "nonlinear residual norm at fold",
+                "bracket_width": "field-parameter bracket norm",
+                "dp_darc": "signed parameter tangent",
+                "fold_h_energy": "phi_fold^T H phi_fold",
+                "fold_dual_norm": "norm of fold dual"
+            }
+        },
+        "mode_geometry.csv": {
+            "key": [
+                "Q",
+                "case",
+                "shell_length",
+                "delta_p",
+                "branch"
+            ],
+            "includes": "common and mode_fields",
+            "columns": {
+                "gap": "alias of generalized_gap",
+                "h_energy": "phi^T H phi",
+                "dual_norm": "norm ell",
+                "projector_norm": "Euclidean projector operator norm",
+                "dual_pairing": "ell^T phi",
+                "right_eigen_residual": "norm(J phi-gap phi)",
+                "left_eigen_residual": "norm(J^T ell-gap ell)",
+                "mode_overlap": "unit mode dot fold mode",
+                "dual_overlap": "cosine of dual and fold dual",
+                "gap_scaled": "gap/sqrt(delta_p)",
+                "gap_normal_form_prediction": "branch times fold curvature times square-root factor / fold H energy",
+                "translation_cancellation_coefficient": "signed ell^T translation / ell^T amplitude",
+                "translation_cancellation_relative_source": "norm of cancelled translation source divided by original norm",
+                "regular_H_bound": "estimated complementary H-norm inverse bound"
+            }
+        },
+        "source_response.csv": {
+            "key": [
+                "Q",
+                "case",
+                "shell_length",
+                "delta_p",
+                "branch",
+                "source"
+            ],
+            "includes": "common",
+            "columns": {
+                "source": "source label, definitions in README",
+                "source_norm": "norm b",
+                "critical_coupling": "ell^T b",
+                "fold_coupling": "ell_fold^T b",
+                "normalized_coupling": "cosine of b and ell",
+                "full_norm": "norm direct response v",
+                "pole_norm": "norm of phi ell^T b /gap",
+                "regular_norm": "norm of deflated response r",
+                "regular_gain": "norm(r)/norm(b)",
+                "regular_H_gain": "sqrt(r^T H r/(b^T H b))",
+                "full_gain": "norm(v)/norm(b)",
+                "signed_gap_response": "gap ell^T v/norm(b)",
+                "gap_response_norm": "norm(gap v)/norm(b)",
+                "residue_error": "norm(gap v-P b)/norm(b)",
+                "fold_residue_error": "norm(gap v-P_fold b)/norm(b)",
+                "reconstruction_relative_error": "norm(v-pole-r)/norm(v)",
+                "full_linear_residual": "norm(J v-b)/norm(b)",
+                "regular_linear_residual": "norm(J r-(I-P)b)/norm(b)",
+                "regular_dual_leakage": "abs(ell^T r)/norm(b)",
+                "full_status": "GMRES info (0 success)",
+                "regular_status": "deflated GMRES info (0 success)",
+                "full_iterations": "full inner iterations",
+                "regular_iterations": "deflated inner iterations",
+                "face_norm": "direct response norm at first exterior cell",
+                "face_pole_norm": "pole norm at first exterior cell",
+                "face_regular_norm": "regular norm at first exterior cell",
+                "face_reconstruction_relative_error": "face reconstruction error / face response norm"
+            }
+        },
+        "probe_rank.csv": {
+            "key": [
+                "Q",
+                "case",
+                "shell_length",
+                "delta_p",
+                "branch"
+            ],
+            "includes": "common",
+            "columns": {
+                "probe_count": "number of normalized sources",
+                "source_matrix_sigma_min": "minimum singular value of source matrix",
+                "response_sigma1": "largest singular value of response matrix",
+                "response_sigma2": "second largest singular value of response matrix",
+                "response_rank_ratio": "response_sigma2/response_sigma1",
+                "face_sigma1": "largest singular value of face response matrix",
+                "face_sigma2": "second largest singular value of face response matrix",
+                "face_rank_ratio": "face_sigma2/face_sigma1",
+                "scaled_residue_error": "Frobenius norm(gap U-P B)/norm(P B)",
+                "face_scaled_residue_error": "same scaled error restricted to face",
+                "regular_matrix_norm": "largest singular value of regular response matrix",
+                "physical_response_ratio": "norm translation response / norm amplitude response",
+                "signed_coupling_ratio": "ell^T translation / ell^T amplitude",
+                "fold_coupling_ratio": "ell_fold^T translation / ell_fold^T amplitude",
+                "signed_response_ratio": "ell^T translation response / ell^T amplitude response"
+            }
+        }
+    },
+    "generator": "scripts/inspect_population_geometry_v68.py"
+}

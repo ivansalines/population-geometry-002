@@ -1,0 +1,1 @@
+V68 SELF TEST PASS {'dense_error': np.float64(1.4048135297185682e-11), 'synthetic_fold': 0.5155308720853733, 'max_reconstruction': 7.5849096600527e-12, 'dark_max_gain': 1.0121228514558374}
