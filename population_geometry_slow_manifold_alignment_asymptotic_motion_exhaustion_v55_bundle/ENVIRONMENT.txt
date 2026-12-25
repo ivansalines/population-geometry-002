@@ -1,0 +1,1 @@
+Target: Python 3.13, NumPy 2.4.1 preferred (parent environment), SciPy compatible with Python 3.13, pandas, matplotlib. See requirements.txt. Local preflight: Python runtime with NumPy 2.3.5 and SciPy 1.17.0; full-grid spectral/continuation runs not executed. Default BLAS/OMP threads=1. Sparse LU memory depends on SuperLU and fill-in.

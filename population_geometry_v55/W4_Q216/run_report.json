@@ -1,0 +1,138 @@
+{
+  "Q": 216,
+  "classification": "FINITE_HORIZON_CONSTRAINED_NUMERICAL_FLOW_AND_LOCAL_RITZ_DIAGNOSTIC_ONLY",
+  "parent_manifest_sha256": "142f30acf91d4e0471d6f2fcc5d9a8367eaef1ea4e37241003ee242d83b135f2",
+  "parent_manifest_entries": 14,
+  "parent_terminal_sha256": "9a6e3ec303cdfcd7bf3903bd4cd1982e7a6a19f93ae8a3afad7f0c00bda2f5c4",
+  "refined_origin": "state_176028_subdivide_8",
+  "operator_JVP_relative_error": 2.19208123655812e-16,
+  "operator_diagonal_drift_bound_initial": 1.956421136206643e-13,
+  "sampled_eigenvalues": [
+    -0.24863899281059793,
+    -0.19369367065060017,
+    -0.16480128123740692,
+    -0.1473633892642856,
+    -0.12847976521779922,
+    -0.08862552494166039,
+    1.7955852439549558e-05
+  ],
+  "checkpoint_spectral_coverage": {
+    "state_176028": 0.5639047484790278,
+    "state_176032": 0.9998841577901275,
+    "terminal_dt8": 0.9999933150471867
+  },
+  "continuation": [
+    {
+      "Q": 216,
+      "state": "historical_terminal",
+      "dt": 0.2,
+      "elapsed": 32.0,
+      "initial_force": 4.9912049896824525e-08,
+      "final_force": 3.0012417754064617e-09,
+      "path": 5.292818516693247e-07,
+      "net_displacement": 5.292818486415618e-07,
+      "last_half_path": 1.0423183938015609e-07,
+      "half_sample_elapsed": 16.0,
+      "floor_path": 0.0,
+      "renorm_path": 2.4026772076160106e-15,
+      "final_gamma": -0.08862614876649966,
+      "final_transverse_rate": 0.028451343615386385,
+      "final_mode_fraction": 0.9999999945366664,
+      "conditional_remaining_path": null
+    },
+    {
+      "Q": 216,
+      "state": "historical_terminal",
+      "dt": 0.1,
+      "elapsed": 32.0,
+      "initial_force": 4.9912049896824525e-08,
+      "final_force": 2.964410796405337e-09,
+      "path": 5.296974309504906e-07,
+      "net_displacement": 5.29697427872086e-07,
+      "last_half_path": 1.037974511945464e-07,
+      "half_sample_elapsed": 16.0,
+      "floor_path": 0.0,
+      "renorm_path": 2.1373237157098986e-15,
+      "final_gamma": -0.08862616472880123,
+      "final_transverse_rate": 0.02892943560340884,
+      "final_mode_fraction": 0.9999999947418151,
+      "conditional_remaining_path": null
+    },
+    {
+      "Q": 216,
+      "state": "historical_terminal",
+      "dt": 0.05,
+      "elapsed": 32.0,
+      "initial_force": 4.9912049896824525e-08,
+      "final_force": 2.9460048389937393e-09,
+      "path": 5.299051130759143e-07,
+      "net_displacement": 5.299051099666578e-07,
+      "last_half_path": 1.0357839078004409e-07,
+      "half_sample_elapsed": 16.0,
+      "floor_path": 0.0,
+      "renorm_path": 3.5203965742756466e-15,
+      "final_gamma": -0.08862618654487063,
+      "final_transverse_rate": 0.029458479423102656,
+      "final_mode_fraction": 0.9999999948322666,
+      "conditional_remaining_path": null
+    },
+    {
+      "Q": 216,
+      "state": "refined_terminal",
+      "dt": 0.05,
+      "elapsed": 32.0,
+      "initial_force": 4.9909325968881345e-08,
+      "final_force": 2.9460048561955607e-09,
+      "path": 5.299051162334868e-07,
+      "net_displacement": 5.299051131373699e-07,
+      "last_half_path": 1.0357839140212229e-07,
+      "half_sample_elapsed": 16.0,
+      "floor_path": 0.0,
+      "renorm_path": 1.6484263504718596e-15,
+      "final_gamma": -0.08862616802987258,
+      "final_transverse_rate": 0.028965766215066795,
+      "final_mode_fraction": 0.9999999948409399,
+      "conditional_remaining_path": null
+    }
+  ],
+  "endpoint_comparison": [
+    {
+      "Q": 216,
+      "state": "historical_terminal",
+      "coarse": 0.2,
+      "fine": 0.1,
+      "endpoint_distance": 4.1557923668503203e-10,
+      "force_difference": 3.6830979001124804e-11
+    },
+    {
+      "Q": 216,
+      "state": "historical_terminal",
+      "coarse": 0.1,
+      "fine": 0.05,
+      "endpoint_distance": 2.076820976904113e-10,
+      "force_difference": 1.8405957411597528e-11
+    },
+    {
+      "Q": 216,
+      "state": "historical_vs_refined",
+      "coarse": 0.05,
+      "fine": 0.05,
+      "endpoint_distance": 2.197899887876599e-16,
+      "force_difference": 1.7201821371164924e-17
+    }
+  ],
+  "noise_floor": 1e-12,
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Local Ritz windows do not certify global spectral stability or a slow manifold.",
+    "Finite horizon and step refinement do not certify infinite-time path exhaustion.",
+    "Numerical relaxation is not physical soliton time.",
+    "Frozen-operator linearly implicit integrator is first order; no adaptive solver feedback.",
+    "Conditional tail estimate assumes persistence of local exponential decay and direction; below noise floor it is withheld.",
+    "Projection coefficients use one frozen refined-terminal basis; drift at later times is not bounded."
+  ]
+}

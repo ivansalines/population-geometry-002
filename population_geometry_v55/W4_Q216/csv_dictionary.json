@@ -1,0 +1,398 @@
+{
+  "version": "v55",
+  "scope": "one W4_Q directory; no physical time; no row interpolation",
+  "missing_values": "blank CSV or null JSON means unavailable/not admissible; no substitution by zero",
+  "source": "scripts/inspect_population_geometry_v55.py, authenticated v54 checkpoint arrays",
+  "filters": "valid Ritz: residual <1e-6 and normal overlap <1e-5; duplicate vectors removed; conditional tail only negative gamma, transverse rate <0.05 abs(gamma), above configured force guard",
+  "tables": {
+    "checkpoint_alignment.csv": {
+      "primary_key": [
+        "Q",
+        "state"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "state": {
+          "description": "checkpoint or continuation initial-state label",
+          "unit": "dimensionless or identifier"
+        },
+        "force": {
+          "description": "norm of original constrained force divided by sqrt(Q)",
+          "unit": "1/numerical_time"
+        },
+        "lambda_multiplier": {
+          "description": "charge Lagrange multiplier",
+          "unit": "1/numerical_time"
+        },
+        "gamma": {
+          "description": "instantaneous Rayleigh log-force rate; negative decay",
+          "unit": "1/numerical_time"
+        },
+        "transverse_rate": {
+          "description": "norm of projected JF minus gamma times tangent force divided by tangent force norm",
+          "unit": "1/numerical_time"
+        },
+        "odd_force_fraction": {
+          "description": "axial-reflection odd force norm / tangent force norm",
+          "unit": "dimensionless or identifier"
+        },
+        "min_rho": {
+          "description": "minimum grid field amplitude",
+          "unit": "model field amplitude"
+        },
+        "charge_relative_error": {
+          "description": "absolute relative error of integrated charge",
+          "unit": "dimensionless or identifier"
+        }
+      }
+    },
+    "tangent_spectrum.csv": {
+      "primary_key": [
+        "Q",
+        "mode_id"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "mode_id": {
+          "description": "raw Ritz ID window_index and local pair index; deduplicated ID retained in basis",
+          "unit": "dimensionless or identifier"
+        },
+        "shift": {
+          "description": "shift-invert target generator eigenvalue",
+          "unit": "1/numerical_time"
+        },
+        "eigenvalue": {
+          "description": "generator Ritz eigenvalue; negative decay, positive growth",
+          "unit": "1/numerical_time"
+        },
+        "residual": {
+          "description": "absolute weighted norm of PAP v - eigenvalue*v",
+          "unit": "1/numerical_time"
+        },
+        "normal_overlap": {
+          "description": "absolute overlap with normalized charge normal",
+          "unit": "dimensionless or identifier"
+        },
+        "odd_fraction": {
+          "description": "norm of axial-odd part of unit weighted eigenvector",
+          "unit": "dimensionless or identifier"
+        },
+        "valid": {
+          "description": "passes raw residual and tangency thresholds",
+          "unit": "dimensionless or identifier"
+        }
+      }
+    },
+    "mode_basis.csv": {
+      "primary_key": [
+        "Q",
+        "mode_index"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "mode_index": {
+          "description": "zero-based index in deduplicated basis arrays",
+          "unit": "dimensionless or identifier"
+        },
+        "mode_id": {
+          "description": "raw Ritz ID window_index and local pair index; deduplicated ID retained in basis",
+          "unit": "dimensionless or identifier"
+        },
+        "eigenvalue": {
+          "description": "generator Ritz eigenvalue; negative decay, positive growth",
+          "unit": "1/numerical_time"
+        }
+      }
+    },
+    "checkpoint_mode_overlap.csv": {
+      "primary_key": [
+        "Q",
+        "state",
+        "mode_id"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "state": {
+          "description": "checkpoint or continuation initial-state label",
+          "unit": "dimensionless or identifier"
+        },
+        "mode_id": {
+          "description": "raw Ritz ID window_index and local pair index; deduplicated ID retained in basis",
+          "unit": "dimensionless or identifier"
+        },
+        "eigenvalue": {
+          "description": "generator Ritz eigenvalue; negative decay, positive growth",
+          "unit": "1/numerical_time"
+        },
+        "signed_overlap": {
+          "description": "signed force projection divided by full force norm; sign depends on eigenvector convention",
+          "unit": "dimensionless or identifier"
+        },
+        "force_fraction": {
+          "description": "squared signed_overlap",
+          "unit": "dimensionless or identifier"
+        }
+      }
+    },
+    "continuation_history.csv": {
+      "primary_key": [
+        "Q",
+        "state",
+        "dt",
+        "step"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "state": {
+          "description": "checkpoint or continuation initial-state label",
+          "unit": "dimensionless or identifier"
+        },
+        "force": {
+          "description": "norm of original constrained force divided by sqrt(Q)",
+          "unit": "1/numerical_time"
+        },
+        "lambda_multiplier": {
+          "description": "charge Lagrange multiplier",
+          "unit": "1/numerical_time"
+        },
+        "gamma": {
+          "description": "instantaneous Rayleigh log-force rate; negative decay",
+          "unit": "1/numerical_time"
+        },
+        "transverse_rate": {
+          "description": "norm of projected JF minus gamma times tangent force divided by tangent force norm",
+          "unit": "1/numerical_time"
+        },
+        "odd_force_fraction": {
+          "description": "axial-reflection odd force norm / tangent force norm",
+          "unit": "dimensionless or identifier"
+        },
+        "min_rho": {
+          "description": "minimum grid field amplitude",
+          "unit": "model field amplitude"
+        },
+        "charge_relative_error": {
+          "description": "absolute relative error of integrated charge",
+          "unit": "dimensionless or identifier"
+        },
+        "dt": {
+          "description": "fixed numerical integration step",
+          "unit": "numerical_time"
+        },
+        "step": {
+          "description": "continuation substep index from zero",
+          "unit": "dimensionless or identifier"
+        },
+        "elapsed": {
+          "description": "numerical relaxation time from checkpoint",
+          "unit": "numerical_time"
+        },
+        "path": {
+          "description": "sum of actual post-normalization field increment norms in Q metric",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "net_displacement": {
+          "description": "Q-normalized norm of field difference from branch start",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "floor_path": {
+          "description": "sum of floor correction norms",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "renorm_path": {
+          "description": "sum of charge-normalization correction norms",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "force_ratio": {
+          "description": "force divided by initial branch force",
+          "unit": "dimensionless or identifier"
+        },
+        "energy": {
+          "description": "original centered-gradient diagnostic energy",
+          "unit": "model energy units"
+        },
+        "spectral_fraction": {
+          "description": "sum of squared projections of normalized force on retained orthonormal basis",
+          "unit": "dimensionless or identifier"
+        },
+        "dominant_mode_index": {
+          "description": "index of largest absolute force projection in retained basis",
+          "unit": "dimensionless or identifier"
+        },
+        "dominant_fraction": {
+          "description": "squared normalized force overlap of dominant retained mode",
+          "unit": "dimensionless or identifier"
+        },
+        "conditional_remaining_path": {
+          "description": "force/(-gamma) conditional on local exponential alignment and force above reporting floor; blank otherwise",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "above_noise_floor": {
+          "description": "force exceeds configurable diagnostic guard; not calibrated precision",
+          "unit": "dimensionless or identifier"
+        }
+      }
+    },
+    "continuation_mode_amplitudes.csv": {
+      "primary_key": [
+        "Q",
+        "state",
+        "dt",
+        "elapsed",
+        "mode_index"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "state": {
+          "description": "checkpoint or continuation initial-state label",
+          "unit": "dimensionless or identifier"
+        },
+        "dt": {
+          "description": "fixed numerical integration step",
+          "unit": "numerical_time"
+        },
+        "elapsed": {
+          "description": "numerical relaxation time from checkpoint",
+          "unit": "numerical_time"
+        },
+        "mode_index": {
+          "description": "zero-based index in deduplicated basis arrays",
+          "unit": "dimensionless or identifier"
+        },
+        "eigenvalue": {
+          "description": "generator Ritz eigenvalue; negative decay, positive growth",
+          "unit": "1/numerical_time"
+        },
+        "signed_force_amplitude": {
+          "description": "signed projection of force in weighted coordinates, not normalized by its norm",
+          "unit": "1/numerical_time"
+        }
+      }
+    },
+    "continuation_summary.csv": {
+      "primary_key": [
+        "Q",
+        "state",
+        "dt"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "state": {
+          "description": "checkpoint or continuation initial-state label",
+          "unit": "dimensionless or identifier"
+        },
+        "dt": {
+          "description": "fixed numerical integration step",
+          "unit": "numerical_time"
+        },
+        "elapsed": {
+          "description": "numerical relaxation time from checkpoint",
+          "unit": "numerical_time"
+        },
+        "initial_force": {
+          "description": "force at continuation start",
+          "unit": "1/numerical_time"
+        },
+        "final_force": {
+          "description": "force at horizon",
+          "unit": "1/numerical_time"
+        },
+        "path": {
+          "description": "sum of actual post-normalization field increment norms in Q metric",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "net_displacement": {
+          "description": "Q-normalized norm of field difference from branch start",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "last_half_path": {
+          "description": "path accumulated since nearest recorded half-horizon sample",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "half_sample_elapsed": {
+          "description": "actual nearest half-horizon reporting time",
+          "unit": "numerical_time"
+        },
+        "floor_path": {
+          "description": "sum of floor correction norms",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "renorm_path": {
+          "description": "sum of charge-normalization correction norms",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "final_gamma": {
+          "description": "gamma at horizon",
+          "unit": "1/numerical_time"
+        },
+        "final_transverse_rate": {
+          "description": "transverse_rate at horizon",
+          "unit": "1/numerical_time"
+        },
+        "final_mode_fraction": {
+          "description": "dominant_fraction at horizon",
+          "unit": "dimensionless or identifier"
+        },
+        "conditional_remaining_path": {
+          "description": "force/(-gamma) conditional on local exponential alignment and force above reporting floor; blank otherwise",
+          "unit": "Q-normalized field norm (dimensionless)"
+        }
+      }
+    },
+    "continuation_convergence.csv": {
+      "primary_key": [
+        "Q",
+        "state",
+        "coarse",
+        "fine"
+      ],
+      "columns": {
+        "Q": {
+          "description": "fixed integrated charge; case identifier",
+          "unit": "model charge units"
+        },
+        "state": {
+          "description": "checkpoint or continuation initial-state label",
+          "unit": "dimensionless or identifier"
+        },
+        "coarse": {
+          "description": "coarser h; for historical_vs_refined equal h",
+          "unit": "numerical_time"
+        },
+        "fine": {
+          "description": "finer h; for historical_vs_refined equal h",
+          "unit": "numerical_time"
+        },
+        "endpoint_distance": {
+          "description": "Q-normalized norm between final fields",
+          "unit": "Q-normalized field norm (dimensionless)"
+        },
+        "force_difference": {
+          "description": "absolute difference between terminal force norms",
+          "unit": "1/numerical_time"
+        }
+      }
+    }
+  }
+}

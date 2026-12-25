@@ -1,0 +1,15 @@
+Q216 tangent JVP parity 1.48e-16
+Q216 spectrum shift 0.02
+Q216 spectrum shift -0.227
+V55 SELF TEST PASS: weighted stencil/JVP, Schur inverse, local Ritz, equal-time continuation, charge, small-step consistency
+   Q        state        force  lambda_multiplier       gamma  transverse_rate  odd_force_fraction      min_rho  charge_relative_error
+1269 state_115054 6.132588e-08           0.755221 -561.069568       903.536939        3.500884e-01 3.640471e-12           2.220446e-16
+1269 state_115065 5.202074e-08           0.755221   -0.239242         0.004560        7.508598e-07 3.640472e-12           2.220446e-16
+1269 state_115200 5.076554e-08           0.755221   -0.239238         0.004710        8.578306e-07 3.640470e-12           2.220446e-16
+1269 state_115250 5.012807e-08           0.755221   -0.239285         0.313110        1.039925e-04 3.640468e-12           2.220446e-16
+1269 state_115260 4.998008e-08           0.755221   -0.545861        24.829908        8.148873e-03 3.640468e-12           2.220446e-16
+1269 terminal_dt8 4.997646e-08           0.755221   -0.239236         0.004973        6.528381e-07 3.640468e-12           2.220446e-16
+  Q        state        force  lambda_multiplier       gamma  transverse_rate  odd_force_fraction      min_rho  charge_relative_error
+216 state_176028 6.647818e-08           0.941521 -879.090685       999.552980            0.465895 8.185811e-11           1.110223e-16
+216 state_176032 4.991205e-08           0.941521   -0.322185        21.699064            0.007659 8.185811e-11           1.110223e-16
+216 terminal_dt8 4.990933e-08           0.941521   -0.102098         5.210774            0.001818 8.185811e-11           1.110223e-16

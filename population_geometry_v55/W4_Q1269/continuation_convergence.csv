@@ -1,0 +1,4 @@
+Q,state,coarse,fine,endpoint_distance,force_difference
+1269,historical_terminal,0.2,0.1,1.0112805426081803e-11,2.390356290277054e-12
+1269,historical_terminal,0.1,0.05,4.848362997291251e-12,1.145521037725462e-12
+1269,historical_vs_refined,0.05,0.05,4.474869815526923e-16,1.0098889075448974e-16
