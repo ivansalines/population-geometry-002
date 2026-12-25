@@ -1,0 +1,81 @@
+V91 CLOSED-FORM SPECTRAL ROOT / PROJECTED CURVATURE / SECULAR CONTINUATION PASS
+V84 AUTHENTICATED 17 db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116
+V90 AUTHENTICATED 11ad58e193368813dead6bf0331802c2815ec77532c809bae7b3b69bfbbdd59d
+V91 PLAN 4 banks 248 sectors
+V91 BANK 1 / 4 {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 10.0, 'target_channel': 1}
+V91 RADIUS 6 / 62 0.002 spectral_resolved K 13.913285797951817
+V91 RADIUS 11 / 62 0.0045 spectral_resolved K 6.82454650572021
+V91 RADIUS 16 / 62 0.007 spectral_resolved K 4.649054646178552
+V91 RADIUS 21 / 62 0.0095 spectral_resolved K 3.3301821226061343
+V91 RADIUS 26 / 62 0.012 spectral_resolved K 2.7664077754390184
+V91 RADIUS 31 / 62 0.0145 spectral_resolved K 2.474192023233697
+V91 RADIUS 36 / 62 0.025 spectral_resolved K 1.9290565616714623
+V91 RADIUS 41 / 62 0.0375 spectral_resolved K 1.69684024752004
+V91 RADIUS 46 / 62 0.05 spectral_resolved K 1.6036934746371752
+V91 RADIUS 51 / 62 0.062 spectral_resolved K 1.5343351782704255
+V91 RADIUS 56 / 62 0.07 spectral_resolved K 1.487874705288964
+V91 RADIUS 61 / 62 0.095 spectral_resolved K 1.3588500018323586
+V91 RADIUS 62 / 62 0.1 spectral_resolved K 1.340058894956885
+V91 BANK 2 / 4 {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1}
+V91 RADIUS 6 / 62 0.002 spectral_resolved K 12.871879802983894
+V91 RADIUS 11 / 62 0.0045 spectral_resolved K 7.099385307341428
+V91 RADIUS 16 / 62 0.007 spectral_resolved K 4.742554958425635
+V91 RADIUS 21 / 62 0.0095 spectral_resolved K 3.4107266013409183
+V91 RADIUS 26 / 62 0.012 spectral_resolved K 2.867200292007783
+V91 RADIUS 31 / 62 0.0145 spectral_resolved K 2.596329527010113
+V91 RADIUS 36 / 62 0.025 spectral_resolved K 2.1128462143802755
+V91 RADIUS 41 / 62 0.0375 spectral_resolved K 1.9081721979568635
+V91 RADIUS 46 / 62 0.05 spectral_resolved K 1.831054083325707
+V91 RADIUS 51 / 62 0.062 spectral_resolved K 1.7734285729436898
+V91 RADIUS 56 / 62 0.07 spectral_resolved K 1.732694289633829
+V91 RADIUS 61 / 62 0.095 spectral_resolved K 1.6126784278914224
+V91 RADIUS 62 / 62 0.1 spectral_resolved K 1.5946959838382673
+V91 BANK 3 / 4 {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1}
+V91 RADIUS 6 / 62 0.002 spectral_resolved K 16.977695450640176
+V91 RADIUS 11 / 62 0.0045 spectral_resolved K 9.580478702951346
+V91 RADIUS 16 / 62 0.007 spectral_resolved K 6.732226618902203
+V91 RADIUS 21 / 62 0.0095 spectral_resolved K 4.966447046020878
+V91 RADIUS 26 / 62 0.012 spectral_resolved K 3.8120171960056886
+V91 RADIUS 31 / 62 0.0145 spectral_resolved K 3.105173785210683
+V91 RADIUS 36 / 62 0.025 spectral_resolved K 2.060112706981519
+V91 RADIUS 41 / 62 0.0375 spectral_resolved K 1.661152994293358
+V91 RADIUS 46 / 62 0.05 spectral_resolved K 1.4305965245363523
+V91 RADIUS 51 / 62 0.062 spectral_resolved K 1.3018463988431064
+V91 RADIUS 56 / 62 0.07 spectral_resolved K 1.2483267288877669
+V91 RADIUS 61 / 62 0.095 spectral_resolved K 1.1575875840413365
+V91 RADIUS 62 / 62 0.1 spectral_resolved K 1.145418190885572
+V91 BANK 4 / 4 {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1}
+V91 RADIUS 6 / 62 0.002 spectral_resolved K 17.14054316004285
+V91 RADIUS 11 / 62 0.0045 spectral_resolved K 9.660785800112707
+V91 RADIUS 16 / 62 0.007 spectral_resolved K 6.786974509804562
+V91 RADIUS 21 / 62 0.0095 spectral_resolved K 5.005798448953956
+V91 RADIUS 26 / 62 0.012 spectral_resolved K 3.8435347013032373
+V91 RADIUS 31 / 62 0.0145 spectral_resolved K 3.13257642220531
+V91 RADIUS 36 / 62 0.025 spectral_resolved K 2.0798815478079797
+V91 RADIUS 41 / 62 0.0375 spectral_resolved K 1.675756499634792
+V91 RADIUS 46 / 62 0.05 spectral_resolved K 1.4424354151660839
+V91 RADIUS 51 / 62 0.062 spectral_resolved K 1.3123927665353918
+V91 RADIUS 56 / 62 0.07 spectral_resolved K 1.2583470418433713
+V91 RADIUS 61 / 62 0.095 spectral_resolved K 1.1663991227260608
+V91 RADIUS 62 / 62 0.1 spectral_resolved K 1.1540010321698173
+V91 COMPLETE {"classification": "FINITE_STATIC_SPECTRAL_HARD_SHEET_PROJECTED_CURVATURE_DIAGNOSTIC_ONLY", "arguments": {"parent_v84": "population_geometry_v84", "parent_v90": "population_geometry_v90", "out_dir": "population_geometry_v91", "profile": "focused", "radii": null, "offsets": [0.000125, 0.00025, 0.0005, 0.001, 0.002, 0.005, 0.01, 0.02], "self_test": false}, "parent_v84_manifest": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116", "parent_v90_manifest": "11ad58e193368813dead6bf0331802c2815ec77532c809bae7b3b69bfbbdd59d", "versions": {"python": "3.13.18", "scipy": "1.17.1", "numpy": "2.4.1", "pandas": "3.0.3"}, "rows": {"curvature_sectors": 248, "sheet_continuation": 2684, "projected_modes": 5368, "parent_replay": 248, "unresolved_continuation": 0, "ambient_cusp_probes": 1464, "parent_path_geometry": 4629}, "status_counts": {"spectral_resolved": 244, "zero_radius_empirical_only": 4}, "max_parent_replay_error": 1.708858299309668e-08, "spectral_resolved": 244, "median_abs_parent_capacity_error": 4.1749934524826227e-07, "max_abs_parent_capacity_error": 2.6190428337458105e-06, "median_parent_source_angle": 0.00029523719374459, "median_abs_empirical_K_relative_error": 0.038408500824452275, "median_abs_empirical_angle_slope_relative_error": 0.019639754467588894, "median_abs_continuation_K_relative_error": 0.0032633867910615236, "smallest_offset_median_abs_K_relative_error": 0.0002588947625712306, "median_abs_cusp_slope_relative_error": 0.0006513520596966694, "oracle_bracket_consistent_count": 2684, "valid_pair_count": 2684, "positive_delta_oracle_resolved_count": 1952, "max_pair_ratio_split": 1.0327849686575519e-13, "max_abs_root_vs_oracle_lower": 7.84007192500269e-10, "max_abs_root_vs_oracle_upper": 1.999954679643423e-08, "min_gain_margin": -3.497202527569243e-15, "limitations": ["Static frozen radial transfer only; no physical time evolution or dynamical stability claim.", "The free spectral construction assumes positive radius, finite nonzero ratio and simple separated extreme eigenspaces; unresolved cases are reported, not forced.", "The curvature is the local hard-sheet prediction (top coupling zero), not an ambient Hessian of a potentially nonsmooth maximum.", "The constrained spectral continuation imposes the same top-orthogonality sheet and positive branch room; failure to construct it does not rule out other optima or branches.", "Independent ball oracle reproduction is float64, not interval certification; compare feasible source estimates and brackets, not proven global constrained optima.", "At e=0 the adversarial hard sheet is undefined; report empirical fits only.", "The empirical v90 coefficient is a finite-offset through-origin quadratic fit, not a derivative. Parent capacity discrepancies are separately recorded.", "Four selected measured reference banks; no population-wide assertion."]}
+V59 PARENT AUTHENTICATED: 213 output files
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_plus
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_minus
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_plus
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_minus
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_plus
+V91 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_minus
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_plus
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_minus
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_plus
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_minus
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_plus
+V91 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 analytic_minus
+V91 INDEPENDENT PASS {'rows': 18, 'max_physical_error': 6.346570589072381e-11, 'max_absolute_leakage_error': 3.9804715079583275e-11, 'max_signed_slice_scaled_error': 3.723860680456444e-10, 'scope': 'spectral sheet source, nominal and feasible analytic branches at selected 4% cells, offsets 0/.001/.02; all six signed slices; nominal alone if no analytic pair'}

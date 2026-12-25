@@ -1,0 +1,299 @@
+{
+  "version": 82,
+  "units": "Model units inherited from v81; normalized weighted coordinates, not physical SI units. Ratios dimensionless.",
+  "sign": "Vacuum eigenvectors fixed by positive largest absolute radial component; odd = (plus-minus)/2; input phase chosen for nonnegative target amplitude.",
+  "files": {
+    "bank_matrices.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "z",
+        "observable",
+        "input_channel",
+        "output_channel"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "z": "Observation coordinate; length units",
+        "separation": "z minus source_center, not distance from support edge",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "output_channel": "Zero-based vacuum radial observation mode",
+        "input_channel": "Zero-based vacuum radial mode used for unit source",
+        "coefficient": "Signed modal slice response divided by sqrt(h) for unit weighted source"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "branch_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "input_channel",
+        "branch"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "input_channel": "Zero-based vacuum radial mode used for unit source",
+        "branch": "Signed sheet index -1 or +1",
+        "gap": "Signed generalized Jacobian critical gap",
+        "field_residual": "Nonlinear state residual as returned by parent solver",
+        "physical_error": "Norm of (H-D)u-f divided by norm(f)"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "coefficients.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "z",
+        "observable",
+        "target_channel",
+        "method"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "z": "Observation coordinate; length units",
+        "separation": "z minus source_center, not distance from support edge",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "target_channel": "Zero-based desired output mode",
+        "method": "direct, adjoint, null_visible, slice_ridge, tail_ridge",
+        "c0": "Signed input coefficient in orthonormal source mode 0; dimensionless",
+        "c1": "Signed input coefficient in orthonormal source mode 1; dimensionless",
+        "c2": "Signed input coefficient in orthonormal source mode 2; dimensionless",
+        "c3": "Signed input coefficient in orthonormal source mode 3; dimensionless",
+        "c4": "Signed input coefficient in orthonormal source mode 4; dimensionless",
+        "c5": "Signed input coefficient in orthonormal source mode 5; dimensionless",
+        "y0": "Signed response slice coefficient in vacuum mode 0; weighted density per unit source",
+        "y1": "Signed response slice coefficient in vacuum mode 1; weighted density per unit source",
+        "y2": "Signed response slice coefficient in vacuum mode 2; weighted density per unit source",
+        "y3": "Signed response slice coefficient in vacuum mode 3; weighted density per unit source",
+        "y4": "Signed response slice coefficient in vacuum mode 4; weighted density per unit source",
+        "y5": "Signed response slice coefficient in vacuum mode 5; weighted density per unit source"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "folds.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "h": "Axial spacing",
+        "shell_length": "Finite axial domain length",
+        "fold_p": "Fold parameter",
+        "radial_cells": "Radial discretization count",
+        "axial_cells": "Axial discretization count"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "gram_matrices.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "z",
+        "observable",
+        "target_channel",
+        "row",
+        "col"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "z": "Observation coordinate; length units",
+        "separation": "z minus source_center, not distance from support edge",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "target_channel": "Zero-based desired output mode",
+        "row": "Gram source row index 0..5",
+        "col": "Gram source column index >= row; symmetric completion",
+        "slice_complement": "Gram entry of all non-target slice rows",
+        "tail_complement": "h times Gram entry across all non-target modes outside support",
+        "whole_complement": "h times Gram entry across all non-target modes over entire shell",
+        "tail_target": "h times target-mode Gram over outside-support nodes",
+        "whole_target": "h times target-mode Gram over entire shell"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "independent_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "z",
+        "observable",
+        "target_channel",
+        "method"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "z": "Observation coordinate; length units",
+        "separation": "z minus source_center, not distance from support edge",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "target_channel": "Zero-based desired output mode",
+        "method": "direct, adjoint, null_visible, slice_ridge, tail_ridge",
+        "field_relative_error": "Independent combination full-domain vector relative error versus bank prediction",
+        "slice_relative_error": "Independent combination slice vector relative error versus bank prediction",
+        "target_relative_error": "Independent combination absolute target coefficient relative error",
+        "bank_scaled_error": "Independent full field error divided by Frobenius norm of full bank across domain",
+        "actual_slice_leakage": "Independently solved all-mode slice complement norm / target amplitude",
+        "actual_tail_leakage": "Independently solved tail complement / target norm",
+        "actual_whole_leakage": "Independently solved whole complement / target norm",
+        "max_physical_error": "Maximum physical residual across the two branch solves"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "mesh_comparison.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "target_delta",
+        "source_center",
+        "z",
+        "observable",
+        "target_channel",
+        "method"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "z": "Observation coordinate; length units",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "target_channel": "Zero-based desired output mode",
+        "method": "direct, adjoint, null_visible, slice_ridge, tail_ridge",
+        "target_gain_relative_error": "Absolute coarse-reference target gain difference divided by reference gain",
+        "reference_slice_leakage": "Reference grid all-mode slice leakage",
+        "coarse_slice_leakage": "Coarse grid all-mode slice leakage",
+        "reference_tail_leakage": "Reference grid tail leakage",
+        "coarse_tail_leakage": "Coarse grid tail leakage"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "parent_replay.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "observable",
+        "input_channel",
+        "xi"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "input_channel": "Zero-based vacuum radial mode used for unit source",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "xi": "Node distance beyond snapped support edge in parent replay",
+        "relative_error": "L2 difference divided by reference L2 norm"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    },
+    "selection.csv": {
+      "generator": "scripts/inspect_population_geometry_v82.py",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source_center",
+        "z",
+        "observable",
+        "target_channel",
+        "method"
+      ],
+      "columns": {
+        "Q": "Charge identifier; 0 synthetic",
+        "group": "Seed family, base or close90, synthetic in self-test",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference or coarse axial discretization",
+        "target_delta": "Positive fold distance p_fold - p",
+        "source_center": "Center of compact axial bump; length units",
+        "z": "Observation coordinate; length units",
+        "separation": "z minus source_center, not distance from support edge",
+        "observable": "full_odd, regular_odd, or regular_orthogonal_odd; plus-minus sheet difference divided by two",
+        "target_channel": "Zero-based desired output mode",
+        "method": "direct, adjoint, null_visible, slice_ridge, tail_ridge",
+        "target_gain": "Absolute selected signed slice coefficient for unit-norm source",
+        "all_gain": "L2 norm of all modal slice coefficients",
+        "visible_leakage": "L2 norm of other first-six modes divided by absolute target slice amplitude",
+        "hidden_leakage": "L2 norm of modes >=6 divided by absolute target slice amplitude",
+        "slice_leakage": "L2 norm of all non-target slice modes divided by absolute target slice amplitude",
+        "tail_leakage": "Weighted L2 norm of non-target tail divided by weighted L2 norm of target tail",
+        "whole_leakage": "Weighted L2 norm of non-target whole shell divided by weighted L2 norm of target whole shell",
+        "target_efficiency": "Absolute target amplitude divided by maximum possible for unit input (row L2 norm)",
+        "null_rank": "SVD numerical rank of five visible complement rows, relative threshold 1e-10",
+        "null_capacity": "Norm of target row projected into visible complement nullspace, divided by target row norm",
+        "adjoint_return_leakage": "Norm of non-j components of K^T e_j e_j^T K c divided by absolute j component, in source coordinates",
+        "target_resolved": "Target amplitude exceeds 1e-10 times Frobenius norm of full slice bank; diagnostic only",
+        "input_norm": "Euclidean norm of six source coefficients"
+      },
+      "missing": "Blank/NaN means ratio undefined (zero denominator) or not available; omitted null_visible rows mean negligible null target capacity."
+    }
+  }
+}

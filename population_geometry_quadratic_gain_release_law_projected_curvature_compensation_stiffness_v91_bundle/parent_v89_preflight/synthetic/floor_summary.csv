@@ -1,0 +1,4 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,min_efficiency,active_count,released_count,gain_margin_max,first_slack_error,sign_events,reinversions,same_source_opposite_near_1e3,same_source_opposite_near_1e6,max_source_rotation
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,2,4,0.02329869940809637,0.012,7,1,5,0,49.958647280958836
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.3,6,0,6.6058269965196814e-15,,0,0,0,0,7.264777671453246
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.5,6,0,-5.551115123125783e-17,,0,0,0,0,7.508233614110469

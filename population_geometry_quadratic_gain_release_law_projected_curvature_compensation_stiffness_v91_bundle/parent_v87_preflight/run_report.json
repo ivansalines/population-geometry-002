@@ -1,0 +1,41 @@
+{
+  "classification": "FINITE_RADIAL_STATIC_LOCAL_ADVERSARIAL_EXCHANGE_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent_v84": "population_geometry_v84",
+    "parent_v86": "population_geometry_v86",
+    "out_dir": "population_geometry_v87",
+    "subset": false,
+    "self_test": false,
+    "steps": 12
+  },
+  "parent_v84_manifest": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "parent_v86_manifest": "912f77d7fc39e453780a014c9d8896d6b013cf96d3906237fb48e7b376982a4c",
+  "rows": {
+    "robust_frontier": 2400,
+    "exchange_history": 4149,
+    "adversarial_scenarios": 7349,
+    "parent_replay": 1600,
+    "independent_checks": 14
+  },
+  "status_counts": {
+    "exchange_improved": 800
+  },
+  "max_replay_error": 9.936496070395151e-15,
+  "max_oracle_gap": 4.720562740700984e-08,
+  "min_gain_margin": -2.4474866577861576e-13,
+  "limitations": [
+    "Additive Euclidean ball only; block model deferred.",
+    "Fixed states, radial resolution, projected regular orthogonal odd field.",
+    "Nominal unit forcing, perturbed forcing not renormalized.",
+    "Nonconvex local epigraph exchange; no global minimax certificate.",
+    "Full-ball trust-region primal/dual estimates in float64, not interval certificates.",
+    "Near-active cuts are sampled historical witnesses, not proof of multiple exact maximizers."
+  ],
+  "independent_checks": {
+    "rows": 14,
+    "max_physical_error": 7.493323075655188e-11,
+    "max_absolute_leakage_error": 4.3897482870924875e-11,
+    "max_slice_gain_scaled_error": 6.943339405757001e-11,
+    "scope": "sampled target 0 at 1 percent and exceptional target 1 at 3 percent; nominal and adversarial witnesses only"
+  }
+}

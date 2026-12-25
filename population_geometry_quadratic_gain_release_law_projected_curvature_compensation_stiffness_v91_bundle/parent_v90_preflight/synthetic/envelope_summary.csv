@@ -1,0 +1,7 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,error,capacity,baseline_censored,baseline_upper,baseline_lower,floor_count,baseline_disjoint_improvement,active_count,near_pair_count,near_non_antipodal_count,local_positive_offset_exponent,fit_r2,fit_points
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.0,0.010000000000000018,True,0.0013647053932992676,0.0013647053932992676,12,0.0,12,0,0,,,6
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.004,0.06923761084525369,False,0.02380514255098845,0.023805132531213507,19,0.0,11,16,0,1.9297173979464683,0.9996579470426384,6
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.012,0.12187788493019767,False,0.044628556206579226,0.04462854834697778,19,0.0,11,15,0,2.1203122109259764,0.9983301298501955,6
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.04,0.12332936944112519,False,0.09692201661029501,0.09692199969533165,19,0.0,10,14,1,2.1033680863733157,0.9998365811650044,6
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.062,0.11599381946103288,False,0.1327255764903479,0.13272556896694673,19,0.0,11,14,1,2.0337767369311095,0.9999534560794104,6
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,0.10786613481662302,False,0.17908102463909714,0.17908100856077533,19,0.0,11,15,15,1.963754070240553,0.9998932335625762,6
