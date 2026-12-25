@@ -1,0 +1,338 @@
+{
+  "metric": "||x||_Q^2 = (2*pi/Q)*sum(R_i*dR*dZ*x_ij^2) on full grid; half grid uses double weight. All units are original model numerical units.",
+  "scope": "All files except case_comparison.csv are per W4_Q*/case. Signed eigenvalues are per numerical relaxation time, not physical frequency.",
+  "missing": "Blank CSV / null JSON means not evaluated, not applicable or no observed qualifying crossing; never interpret as zero.",
+  "files": {
+    "relaxation.csv": {
+      "keys": [
+        "iteration"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "iteration": {
+          "meaning": "Newton iteration, zero is the transferred state"
+        },
+        "force": {
+          "meaning": "Normalized charge-metric norm of constrained gradient flow"
+        },
+        "multiplier": {
+          "meaning": "Charge Lagrange multiplier"
+        },
+        "charge_error": {
+          "meaning": "Absolute relative error of target Q"
+        },
+        "energy_per_Q": {
+          "meaning": "Conservative discrete energy divided by Q (not historical centered-gradient diagnostic)"
+        },
+        "accepted_alpha": {
+          "meaning": "Accepted backtracking damping; zero for terminal/non-accepted iteration"
+        },
+        "min_rho": {
+          "meaning": "Minimum field amplitude"
+        },
+        "floor_fraction": {
+          "meaning": "Fraction of half-grid entries within 1.00001e-18 of zero"
+        }
+      }
+    },
+    "translation_defect.csv": {
+      "keys": [
+        "method",
+        "edge_cells"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "method": {
+          "meaning": "Derivative stencil: one_sided or ghost_centered"
+        },
+        "edge_cells": {
+          "meaning": "Number of cells per axial edge"
+        },
+        "edge_width": {
+          "meaning": "Physical coordinate width per edge"
+        },
+        "translation_norm": {
+          "meaning": "Norm of unnormalized axial derivative"
+        },
+        "rayleigh": {
+          "meaning": "Signed Rayleigh quotient on unit derivative"
+        },
+        "J_norm": {
+          "meaning": "Norm of odd tangent action"
+        },
+        "J_minus_ray_norm": {
+          "meaning": "Norm of action perpendicular to derivative"
+        },
+        "DF_norm": {
+          "meaning": "Norm of derivative of residual force divided by derivative norm"
+        },
+        "commutator_norm": {
+          "meaning": "Norm of axial stencil commutator [Lz,D]rho divided by derivative norm"
+        },
+        "chain_norm": {
+          "meaning": "Norm of discrete nonlinear chain-rule defect divided by derivative norm"
+        },
+        "identity_residual": {
+          "meaning": "Norm of Jd minus DF, commutator and chain terms"
+        },
+        "edge_charge_fraction": {
+          "meaning": "Fraction of charge in both edges"
+        },
+        "edge_J_fraction": {
+          "meaning": "Fraction of squared J norm in both edges"
+        },
+        "interior_J_norm": {
+          "meaning": "Absolute J norm excluding both edges"
+        }
+      }
+    },
+    "axial_profile.csv": {
+      "keys": [
+        "method",
+        "z"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "method": {
+          "meaning": "Derivative stencil"
+        },
+        "z": {
+          "meaning": "Axial coordinate"
+        },
+        "J_squared": {
+          "meaning": "Contribution of axial slice to squared norm of Jd"
+        },
+        "commutator_squared": {
+          "meaning": "Slice contribution to squared commutator norm"
+        },
+        "chain_squared": {
+          "meaning": "Slice contribution to squared chain-rule norm"
+        },
+        "DF_squared": {
+          "meaning": "Slice contribution to squared derivative-of-force norm"
+        }
+      }
+    },
+    "ritz_spectrum.csv": {
+      "keys": [
+        "parity",
+        "shift",
+        "eigenvalue"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "parity": {
+          "meaning": "Even/odd reflection sector"
+        },
+        "shift": {
+          "meaning": "Shift-invert target"
+        },
+        "eigenvalue": {
+          "meaning": "Signed local Ritz value, inverse numerical time"
+        },
+        "residual": {
+          "meaning": "Euclidean weighted Ritz residual"
+        },
+        "normal_overlap": {
+          "meaning": "Absolute radial normal overlap (zero in odd sector by parity)"
+        }
+      }
+    },
+    "controlled_probe_history.csv": {
+      "keys": [
+        "dt",
+        "amplitude",
+        "time"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "dt": {
+          "meaning": "Numerical time step"
+        },
+        "amplitude": {
+          "meaning": "Target first-mode force amplitude at perturbation construction"
+        },
+        "time": {
+          "meaning": "Numerical time since new perturbation"
+        },
+        "a1": {
+          "meaning": "Signed force projection on matched mode 1"
+        },
+        "a2": {
+          "meaning": "Signed force projection on matched mode 2"
+        },
+        "pred_a1": {
+          "meaning": "Frozen discrete linear prediction from measured initial amplitude"
+        },
+        "pred_a2": {
+          "meaning": "Frozen discrete linear prediction from measured initial amplitude"
+        },
+        "ratio": {
+          "meaning": "Absolute a2/a1"
+        },
+        "pair_coverage": {
+          "meaning": "Fraction of squared force in matched pair"
+        },
+        "force": {
+          "meaning": "Normalized force norm"
+        },
+        "path": {
+          "meaning": "Accumulated normalized field displacement"
+        },
+        "charge_error": {
+          "meaning": "Relative charge error"
+        }
+      }
+    },
+    "controlled_probe_summary.csv": {
+      "keys": [
+        "dt",
+        "amplitude"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "dt": {
+          "meaning": "Numerical time step"
+        },
+        "amplitude": {
+          "meaning": "Target force amplitude of first mode"
+        },
+        "crossing_observed": {
+          "meaning": "First interpolated upward ratio crossing with coverage above .98 at adjacent samples; blank if absent"
+        },
+        "crossing_predicted": {
+          "meaning": "Frozen discrete prediction from actual initial ratio; blank if rates not ordered"
+        },
+        "initial_ratio": {
+          "meaning": "Measured initial |a2/a1|"
+        },
+        "final_ratio": {
+          "meaning": "Final |a2/a1|"
+        },
+        "min_pair_coverage": {
+          "meaning": "Minimum sampled squared force coverage"
+        },
+        "final_force": {
+          "meaning": "Final force norm"
+        },
+        "path": {
+          "meaning": "Total normalized field path"
+        }
+      }
+    },
+    "case_comparison.csv": {
+      "keys": [
+        "Q",
+        "case"
+      ],
+      "source": "scripts/inspect_population_geometry_v57.py",
+      "columns": {
+        "Q": {
+          "meaning": "Target charge"
+        },
+        "case": {
+          "meaning": "Grid/boundary case key"
+        },
+        "NR": {
+          "meaning": "Radial grid count"
+        },
+        "NZ": {
+          "meaning": "Full axial grid count"
+        },
+        "dR": {
+          "meaning": "Radial spacing"
+        },
+        "dZ": {
+          "meaning": "Axial spacing"
+        },
+        "axial_face": {
+          "meaning": "Positive axial boundary face coordinate"
+        },
+        "boundary": {
+          "meaning": "N=zero flux; D=zero-value ghost face"
+        },
+        "transfer_force": {
+          "meaning": "Force norm immediately after transfer and normalization"
+        },
+        "final_force": {
+          "meaning": "Force norm after stationary solve"
+        },
+        "relaxation_status": {
+          "meaning": "TARGET_REACHED or explicit failure status"
+        },
+        "multiplier": {
+          "meaning": "Final charge multiplier"
+        },
+        "energy_per_Q": {
+          "meaning": "Conservative discrete energy per Q"
+        },
+        "translation_J_norm": {
+          "meaning": "One-sided derivative J action norm"
+        },
+        "translation_rayleigh": {
+          "meaning": "Signed quotient on derivative"
+        },
+        "edge_J_fraction": {
+          "meaning": "Squared J fraction in first/last cell"
+        },
+        "translation_commutator": {
+          "meaning": "Absolute normalized boundary commutator norm"
+        },
+        "translation_chain": {
+          "meaning": "Absolute normalized chain-rule norm"
+        },
+        "translation_identity_residual": {
+          "meaning": "Norm of decomposition identity defect"
+        },
+        "min_rho": {
+          "meaning": "Minimum amplitude"
+        },
+        "floor_fraction": {
+          "meaning": "Fraction at numerical floor"
+        },
+        "transfer_to_equilibrium_distance": {
+          "meaning": "Normalized field distance from transferred initial guess"
+        },
+        "neutral_eigenvalue": {
+          "meaning": "Odd Ritz value matched by maximum overlap with derivative"
+        },
+        "neutral_overlap": {
+          "meaning": "Squared overlap with derivative"
+        },
+        "neutral_ritz_residual": {
+          "meaning": "Residual norm of selected odd mode"
+        },
+        "neutral_window_gap": {
+          "meaning": "Nearest separation among other sampled odd Ritz values"
+        },
+        "shape_eigenvalue_1": {
+          "meaning": "Matched even Ritz value for v55 mode 1"
+        },
+        "shape_eigenvalue_2": {
+          "meaning": "Matched even Ritz value for v55 mode 2"
+        },
+        "shape_overlap_1": {
+          "meaning": "Squared overlap with transferred v55 mode 1"
+        },
+        "shape_overlap_2": {
+          "meaning": "Squared overlap with transferred v55 mode 2"
+        },
+        "shape_gap": {
+          "meaning": "Signed eigenvalue 2 minus eigenvalue 1"
+        },
+        "conditional_crossing_from_probe_start": {
+          "meaning": "Continuous frozen pair prediction with prescribed initial ratio; blank if absent"
+        },
+        "neutral_rayleigh_extended": {
+          "meaning": "Rayleigh quotient of selected odd Ritz vector independently evaluated by longdouble flux stencil"
+        },
+        "neutral_ritz_residual_extended": {
+          "meaning": "Absolute residual norm of independently evaluated odd Ritz vector relative to its extended Rayleigh quotient"
+        },
+        "neutral_sign_resolved_by_residual": {
+          "meaning": "True only if absolute extended Rayleigh value exceeds its extended residual; spectral inclusion test for discrete symmetric operator, not a continuum certificate"
+        }
+      }
+    }
+  }
+}

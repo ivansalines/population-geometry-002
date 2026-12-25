@@ -1,0 +1,19 @@
+V57 SELF TEST PASS: weighted parity stencil, boundary commutator identity, Newton, local Ritz, charge
+Q1269 base: TARGET_REACHED; F=5.431e-14; Jz=4.040e-04; neutral=None
+Q216 base: TARGET_REACHED; F=2.768e-17; Jz=7.967e-03; neutral=None
+/mnt/data/population_geometry_boundary_induced_symmetry_breaking_translational_neutrality_recovery_v57_bundle/scripts/inspect_population_geometry_v57.py:228: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  for x,t in zip(ax.ravel(),['Translation action norm','Boundary commutator','Nonlinear discrete chain-rule defect','Signed near-neutral Ritz eigenvalue']):x.set_title(t);x.tick_params(axis='x',rotation=25);x.grid(alpha=.3);x.legend()
+Traceback (most recent call last):
+  File "/mnt/data/population_geometry_boundary_induced_symmetry_breaking_translational_neutrality_recovery_v57_bundle/scripts/inspect_population_geometry_v57.py", line 234, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/population_geometry_boundary_induced_symmetry_breaking_translational_neutrality_recovery_v57_bundle/scripts/inspect_population_geometry_v57.py", line 231, in main
+    dump(out/'run_report.json',report);dump(out/'scientific_summary.json',report);(out/'csv_dictionary.json').write_bytes((ROOT/'csv_dictionary.json').read_bytes());(out/'SCIENTIFIC_REPORT.md').write_text('# V57 findings\n\n'+df.to_string(index=False)+'\n\n'+ '\n'.join('- '+x for x in report['limitations'])+'\n')
+                                                                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/population_geometry_boundary_induced_symmetry_breaking_translational_neutrality_recovery_v57_bundle/csv_dictionary.json'

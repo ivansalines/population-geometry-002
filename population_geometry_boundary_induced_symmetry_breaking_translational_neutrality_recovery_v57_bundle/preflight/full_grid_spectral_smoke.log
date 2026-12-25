@@ -1,0 +1,4 @@
+V57 SELF TEST PASS: weighted parity stencil, boundary commutator identity, Newton, local Ritz, charge
+Q1269 base controlled probe dt=0.1 amp=1e-05
+Q1269 base: TARGET_REACHED; F=7.677e-16; Jz=4.040e-04; neutral=2.6421715093594145e-08
+V57 COMPLETE FINITE_DOMAIN_DISCRETE_SYMMETRY_AND_CONTROLLED_MODAL_PROBE_DIAGNOSTIC_ONLY

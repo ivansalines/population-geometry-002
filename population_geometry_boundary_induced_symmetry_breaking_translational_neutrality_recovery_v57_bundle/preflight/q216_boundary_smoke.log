@@ -1,0 +1,4 @@
+V57 SELF TEST PASS: weighted parity stencil, boundary commutator identity, Newton, local Ritz, charge
+Q216 base: TARGET_REACHED; F=2.717e-17; Jz=7.967e-03; neutral=None
+Q216 dirichlet: TARGET_REACHED; F=2.689e-17; Jz=4.412e-01; neutral=None
+V57 COMPLETE FINITE_DOMAIN_DISCRETE_SYMMETRY_AND_CONTROLLED_MODAL_PROBE_DIAGNOSTIC_ONLY

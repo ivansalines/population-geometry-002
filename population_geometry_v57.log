@@ -1,0 +1,92 @@
+./ENVIRONMENT.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./inputs/parent_v56_sendback.zip: OK
+./inputs/reference_v55_sendback.zip: OK
+./preflight/base.log: OK
+./preflight/domain_smoke.log: OK
+./preflight/domain_smoke/SCIENTIFIC_REPORT.md: OK
+./preflight/domain_smoke/W4_Q1269/axial2/axial_profile.csv: OK
+./preflight/domain_smoke/W4_Q1269/axial2/equilibrated_field.npz: OK
+./preflight/domain_smoke/W4_Q1269/axial2/matched_modes.npz: OK
+./preflight/domain_smoke/W4_Q1269/axial2/relaxation.csv: OK
+./preflight/domain_smoke/W4_Q1269/axial2/ritz_spectrum.csv: OK
+./preflight/domain_smoke/W4_Q1269/axial2/run_report.json: OK
+./preflight/domain_smoke/W4_Q1269/axial2/translation_defect.csv: OK
+./preflight/domain_smoke/W4_Q1269/base/axial_profile.csv: OK
+./preflight/domain_smoke/W4_Q1269/base/controlled_probe_history.csv: OK
+./preflight/domain_smoke/W4_Q1269/base/controlled_probe_summary.csv: OK
+./preflight/domain_smoke/W4_Q1269/base/equilibrated_field.npz: OK
+./preflight/domain_smoke/W4_Q1269/base/matched_modes.npz: OK
+./preflight/domain_smoke/W4_Q1269/base/relaxation.csv: OK
+./preflight/domain_smoke/W4_Q1269/base/ritz_spectrum.csv: OK
+./preflight/domain_smoke/W4_Q1269/base/run_report.json: OK
+./preflight/domain_smoke/W4_Q1269/base/translation_defect.csv: OK
+./preflight/domain_smoke/W4_Q1269/extend10/axial_profile.csv: OK
+./preflight/domain_smoke/W4_Q1269/extend10/equilibrated_field.npz: OK
+./preflight/domain_smoke/W4_Q1269/extend10/matched_modes.npz: OK
+./preflight/domain_smoke/W4_Q1269/extend10/relaxation.csv: OK
+./preflight/domain_smoke/W4_Q1269/extend10/ritz_spectrum.csv: OK
+./preflight/domain_smoke/W4_Q1269/extend10/run_report.json: OK
+./preflight/domain_smoke/W4_Q1269/extend10/translation_defect.csv: OK
+./preflight/domain_smoke/boundary_discrimination.png: OK
+./preflight/domain_smoke/case_comparison.csv: OK
+./preflight/domain_smoke/csv_dictionary.json: OK
+./preflight/domain_smoke/output_sha256.txt: OK
+./preflight/domain_smoke/run_report.json: OK
+./preflight/domain_smoke/scientific_summary.json: OK
+./preflight/full_grid_spectral_smoke.log: OK
+./preflight/q216_boundary_smoke.log: OK
+./preflight/q216_boundary_smoke/SCIENTIFIC_REPORT.md: OK
+./preflight/q216_boundary_smoke/W4_Q216/base/axial_profile.csv: OK
+./preflight/q216_boundary_smoke/W4_Q216/base/equilibrated_field.npz: OK
+./preflight/q216_boundary_smoke/W4_Q216/base/relaxation.csv: OK
+./preflight/q216_boundary_smoke/W4_Q216/base/run_report.json: OK
+./preflight/q216_boundary_smoke/W4_Q216/base/translation_defect.csv: OK
+./preflight/q216_boundary_smoke/W4_Q216/dirichlet/axial_profile.csv: OK
+./preflight/q216_boundary_smoke/W4_Q216/dirichlet/equilibrated_field.npz: OK
+./preflight/q216_boundary_smoke/W4_Q216/dirichlet/relaxation.csv: OK
+./preflight/q216_boundary_smoke/W4_Q216/dirichlet/run_report.json: OK
+./preflight/q216_boundary_smoke/W4_Q216/dirichlet/translation_defect.csv: OK
+./preflight/q216_boundary_smoke/boundary_discrimination.png: OK
+./preflight/q216_boundary_smoke/case_comparison.csv: OK
+./preflight/q216_boundary_smoke/csv_dictionary.json: OK
+./preflight/q216_boundary_smoke/output_sha256.txt: OK
+./preflight/q216_boundary_smoke/run_report.json: OK
+./preflight/q216_boundary_smoke/scientific_summary.json: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V57 SELF TEST PASS: weighted parity stencil, boundary commutator identity, Newton, local Ritz, charge
+Q1269 base controlled probe dt=0.2 amp=1e-05
+Q1269 base controlled probe dt=0.2 amp=1e-06
+Q1269 base controlled probe dt=0.1 amp=1e-05
+Q1269 base controlled probe dt=0.1 amp=1e-06
+Q1269 base: TARGET_REACHED; F=7.677e-16; Jz=4.040e-04; neutral=2.642171439276586e-08
+Q1269 extend10: TARGET_REACHED; F=3.805e-17; Jz=1.202e-04; neutral=3.5281499943806693e-13
+Q1269 extend20: TARGET_REACHED; F=3.936e-17; Jz=1.202e-04; neutral=1.3902073936478132e-14
+Q1269 axial2: TARGET_REACHED; F=5.838e-17; Jz=5.452e-04; neutral=2.6403390127049953e-08
+Q1269 extend10_axial2 controlled probe dt=0.2 amp=1e-05
+Q1269 extend10_axial2 controlled probe dt=0.2 amp=1e-06
+Q1269 extend10_axial2 controlled probe dt=0.1 amp=1e-05
+Q1269 extend10_axial2 controlled probe dt=0.1 amp=1e-06
+Q1269 extend10_axial2: TARGET_REACHED; F=5.878e-17; Jz=3.011e-05; neutral=4.1058476063504656e-13
+Q1269 dirichlet: TARGET_REACHED; F=3.737e-17; Jz=1.364e-02; neutral=-2.640803633061073e-08
+Q1269 extend10_dirichlet: TARGET_REACHED; F=3.797e-17; Jz=1.298e-04; neutral=-3.258678049622432e-13
+Q216 base controlled probe dt=0.2 amp=1e-05
+Q216 base controlled probe dt=0.2 amp=1e-06
+Q216 base controlled probe dt=0.1 amp=1e-05
+Q216 base controlled probe dt=0.1 amp=1e-06
+Q216 base: TARGET_REACHED; F=2.717e-17; Jz=7.967e-03; neutral=1.7884624683852518e-05
+Q216 extend10: TARGET_REACHED; F=2.687e-17; Jz=2.219e-04; neutral=1.3311849112601637e-08
+Q216 extend20: TARGET_REACHED; F=2.689e-17; Jz=3.913e-05; neutral=9.94414967037116e-12
+Q216 axial2: TARGET_REACHED; F=5.327e-17; Jz=1.126e-02; neutral=1.7887742376675175e-05
+Q216 extend10_axial2: TARGET_REACHED; F=4.037e-17; Jz=3.090e-04; neutral=1.3311505019791836e-08
+Q216 dirichlet: TARGET_REACHED; F=2.681e-17; Jz=4.412e-01; neutral=-1.7539399583307858e-05
+Q216 extend10_dirichlet: TARGET_REACHED; F=2.612e-17; Jz=1.212e-02; neutral=-1.3305130150409461e-08
+V57 COMPLETE FINITE_DOMAIN_DISCRETE_SYMMETRY_AND_CONTROLLED_MODAL_PROBE_DIAGNOSTIC_ONLY

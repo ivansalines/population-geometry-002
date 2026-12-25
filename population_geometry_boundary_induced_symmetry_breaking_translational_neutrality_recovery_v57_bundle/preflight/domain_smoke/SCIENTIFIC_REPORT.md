@@ -1,0 +1,16 @@
+# V57 findings
+
+   Q     case  NR  NZ       dR       dZ  axial_face boundary  transfer_force  final_force relaxation_status  multiplier  energy_per_Q  translation_J_norm  translation_rayleigh  edge_J_fraction  translation_commutator  translation_chain  translation_identity_residual      min_rho  floor_fraction  transfer_to_equilibrium_distance  neutral_eigenvalue  neutral_overlap  neutral_ritz_residual  neutral_window_gap  shape_eigenvalue_1  shape_eigenvalue_2  shape_overlap_1  shape_overlap_2  shape_gap  neutral_rayleigh_extended  neutral_ritz_residual_extended  neutral_sign_resolved_by_residual  conditional_crossing_from_probe_start
+1269     base 400 400 0.049624 0.100251   20.050125        N    7.677110e-16 7.677110e-16    TARGET_REACHED    0.755221      0.426861            0.000404         -2.344827e-08         0.911497                0.000386            0.00012                   3.735680e-17 3.640354e-12             0.0                          0.000000        2.642172e-08              1.0           4.313972e-13            0.308085           -0.239836           -0.208811         1.000000         1.000000   0.031024               2.642170e-08                    4.432721e-13                               True                              31.641793
+1269 extend10 400 600 0.049624 0.100251   30.075188        N    1.071012e-04 3.805035e-17    TARGET_REACHED    0.755221      0.426861            0.000120         -2.418879e-08         0.000132                0.000001            0.00012                   3.729660e-17 1.999624e-14             0.0                          0.000068        3.526728e-13              1.0           4.352873e-13            0.309869           -0.239837           -0.208832         0.999992         0.999921   0.031005               3.393792e-13                    4.468457e-13                              False                              31.661516
+1269   axial2 400 800 0.049624 0.050125   20.050125        N    1.079801e-04 5.914943e-17    TARGET_REACHED    0.755226      0.426864            0.000545         -1.139733e-09         0.996962                0.000544            0.00003                   4.943332e-17 3.639098e-12             0.0                          0.000068        2.640339e-08              1.0           7.200730e-13            0.308090           -0.239833           -0.208826         1.000000         1.000000   0.031008               2.640332e-08                    7.297400e-13                               True                              31.658729
+
+- Discrete stationary branch, no continuum or global stability certificate.
+- Even half-grid equilibrium excludes odd drift; odd spectrum is independently evaluated.
+- Controlled modal probes are new perturbations, not the original v56 trajectory.
+- Axial refinement holds radial grid fixed; optional radial2 is a separate control.
+- Mixed precision: longdouble field/flux, float64 sparse solve and Ritz.
+- Artificial Dirichlet face condition is a counterfactual, not a physical assertion.
+- Only cases reaching the residual target enter the spectral and nonlinear probe stages.
+- The 1e-18 positivity floor differs from the original 1e-15 floor to permit small extended tails; floor occupancy is recorded.
+- Residual-based sign discrimination refers to the discrete symmetric odd operator, not the continuum; Ritz windows are local.
