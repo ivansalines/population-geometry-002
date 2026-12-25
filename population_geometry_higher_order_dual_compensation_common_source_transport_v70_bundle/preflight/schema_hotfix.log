@@ -1,0 +1,1 @@
+Checked actual v66, v67 and v69 sendback CSVs: 16 unique field_face/window=8 radius rows; 32 one-to-one fold matches; maximum |v67 p_real - v69 fold_p| = 0; maximum |v67 p_imag| = 0. No new real-grid sweep performed.

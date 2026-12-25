@@ -1,0 +1,2 @@
+# Local preflight
+PASS: two-shell synthetic higher-order Taylor jet, source transport and direct response checks; parent v58, v66–v69 manifest authentication. The actual 400-channel v70 sweep has not been run locally. No new real-grid scientific results are asserted. The second synthetic fold reference was obtained from an initial independent locator run (0.5152404728786619). The first is inherited from v69.

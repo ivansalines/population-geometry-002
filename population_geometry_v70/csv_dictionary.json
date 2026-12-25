@@ -1,0 +1,243 @@
+{
+  "version": "v70",
+  "units": "Parent model units; normalized field and amplitude, dimensionless gains and gap. Norms Euclidean unless explicitly physical weighted. No SI conversion.",
+  "missing": "Empty CSV cell is not measured or undefined; NaN is not zero.",
+  "sign": "Right mode aligned to parent amplitude; branch sign follows z; signed couplings/poles depend on gauge, gains do not.",
+  "generator": "scripts/inspect_population_geometry_v70.py",
+  "tables": {
+    "fold_jets.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "shell_length"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "fold_p": "Replayed normalized fold amplitude",
+        "parent_fold_p": "Authenticated v67 fold amplitude",
+        "fold_replay_error": "Absolute amplitude difference",
+        "fold_residual": "Norm of exterior equation residual",
+        "bracket_width": "Arclength fold bracket width",
+        "dp_darc": "Amplitude component of arc tangent",
+        "mode_status": "Generalized eigenproblem solver status",
+        "eta_max": "Leading generalized eigenvalue",
+        "eta_second": "Second generalized eigenvalue",
+        "generalized_gap": "1-eta_max",
+        "mode_residual": "Generalized eigenpair residual norm",
+        "physical_sigma_upper": "Trial upper bound on physical smallest singular value",
+        "physical_rayleigh": "Physical Jacobian Rayleigh quotient",
+        "physical_spd_lower": "Positive-gap lower bound proxy from parent",
+        "fold_transversality": "Physical parameter forcing projection, signed",
+        "fold_curvature": "Physical second derivative projection, signed",
+        "square_root_factor": "Parent leading displacement per sqrt(delta)",
+        "coordinate_gap_slope": "First gap Taylor coefficient in z",
+        "v69_coordinate_gap_prediction": "Coordinate gap slope times square_root_factor",
+        "fold_p_linear_coefficient": "First amplitude Taylor coefficient",
+        "fold_p_quadratic_coefficient": "Second amplitude Taylor coefficient",
+        "normal_form_coefficient_error": "Absolute difference from -1/square_root_factor\u00b2",
+        "bank_columns": "Number of common forcing profiles",
+        "v69_gap_slope": "Authenticated v69 signed slope",
+        "v69_gap_slope_error": "Absolute comparison error"
+      }
+    },
+    "jet_coefficients.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "shell_length",
+        "order"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "order": "Taylor coefficient index n (also number of rows for rank)",
+        "field_coefficient_norm": "Norm y_n",
+        "parameter_coefficient": "Signed p_n",
+        "gap_coefficient": "Signed gamma_n",
+        "right_fixed_gauge_norm": "Norm of overlap-gauge right coefficient",
+        "field_jet_residual": "Bordered recurrence residual norm",
+        "eigen_jet_residual": "Eigenvector recurrence residual norm",
+        "right_gauge_error": "Absolute overlap-gauge defect",
+        "dual_coefficient_norm": "Norm ell_n",
+        "unit_right_coefficient_norm": "Norm of unit-gauge right coefficient",
+        "dual_pairing_coefficient_error": "Absolute Taylor coefficient of pairing defect",
+        "unit_norm_coefficient_error": "Absolute coefficient of squared norm defect",
+        "dual_jet_rank": "Numerical rank of first n normalized dual rows",
+        "full_space_nullity": "Exterior dimension minus numerical rank",
+        "dual_jet_min_singular": "Smallest singular value of normalized rows",
+        "dual_jet_max_singular": "Largest singular value of normalized rows"
+      }
+    },
+    "source_coefficients.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "source",
+        "coefficient_index"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "source": "reference_k0 or reference/joint_k1..4",
+        "conditions": "Number k of cancelled jet rows",
+        "construction": "Reference-only or joint projection",
+        "coefficient_index": "Zero-based basis index: radial-center index times 3 plus axial power",
+        "coefficient": "Signed shared physical-force basis coefficient",
+        "constraint_rank": "Numerical rank of normalized bank rows",
+        "bank_nullity": "18 minus rank",
+        "smallest_retained_singular": "Smallest retained normalized-row singular value",
+        "largest_singular": "Largest normalized-row singular value",
+        "normalized_constraint_residual": "Euclidean norm of normalized constraint matrix times coefficient vector"
+      }
+    },
+    "source_constraints.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "shell_length",
+        "source"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "source": "reference_k0 or reference/joint_k1..4",
+        "conditions": "Number k of cancelled jet rows",
+        "construction": "Reference-only or joint projection",
+        "source_norm": "Preconditioned source norm before unit normalization",
+        "physical_force_weighted_norm": "Parent weighted norm of sampled unnormalized physical force",
+        "ell0_coupling": "Signed ell_0 dot unit preconditioned source",
+        "ell1_coupling": "Signed ell_1 dot unit preconditioned source",
+        "ell2_coupling": "Signed ell_2 dot unit preconditioned source",
+        "ell3_coupling": "Signed ell_3 dot unit preconditioned source",
+        "ell4_coupling": "Signed ell_4 dot unit preconditioned source",
+        "cancelled_max": "Largest absolute coupling among intended cancelled rows (0 if k=0)",
+        "leading_predicted_pole_coefficient": "Signed ell_k dot b divided by coordinate gap slope"
+      }
+    },
+    "transport_response.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "shell_length",
+        "branch",
+        "delta_target",
+        "source"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "branch": "Sign of z, -1 or +1",
+        "z": "Signed local coordinate phi0 dot (y-y0), normalized field",
+        "delta_target": "Requested squared-distance scale",
+        "delta_p": "Actual p_fold minus solved p",
+        "gap": "Signed generalized gap 1-eta",
+        "field_residual": "Euclidean bordered nonlinear residual",
+        "mode_residual": "Generalized eigenproblem residual norm",
+        "source": "reference_k0 or reference/joint_k1..4",
+        "conditions": "Number k of cancelled jet rows",
+        "coupling": "Signed current dual dot unit source",
+        "signed_pole": "Coupling divided by signed gap",
+        "pole_gain": "Absolute signed pole for Euclidean unit source",
+        "regular_gain": "Norm of deflated response",
+        "full_gain": "Norm of pole plus regular response",
+        "regular_residual": "Norm of regular equation residual",
+        "direct_reconstruction_error": "Selected independent full-solve relative error, otherwise missing",
+        "jet_coupling_prediction": "Fourth-order scalar Taylor prediction",
+        "leading_pole_prediction": "Signed leading pole prediction at z",
+        "lower_order_leakage_prediction": "Sum of intended cancelled lower terms divided by current gap",
+        "coupling_resolution_proxy": "Heuristic floor, not a rigorous bound",
+        "resolved": "Absolute actual coupling above proxy",
+        "leading_coefficient_resolved": "Magnitude of leading Taylor numerator above proxy"
+      }
+    },
+    "jet_validation.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "shell_length",
+        "branch",
+        "delta_target",
+        "order"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "branch": "Sign of z, -1 or +1",
+        "z": "Signed local coordinate phi0 dot (y-y0), normalized field",
+        "delta_target": "Requested squared-distance scale",
+        "delta_p": "Actual p_fold minus solved p",
+        "gap": "Signed generalized gap 1-eta",
+        "field_residual": "Euclidean bordered nonlinear residual",
+        "mode_residual": "Generalized eigenproblem residual norm",
+        "order": "Truncation order 1..4",
+        "field_error": "Norm of actual minus Taylor field",
+        "parameter_error": "Absolute amplitude error",
+        "dual_error": "Norm of actual minus Taylor dual",
+        "gap_error": "Absolute gap error"
+      }
+    },
+    "scaling_fits.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "shell_length",
+        "source",
+        "branch"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 synthetic",
+        "case": "Parent geometry label",
+        "L": "Interior half-domain face distance, model length",
+        "dz": "Axial grid spacing, model length",
+        "shell_length": "Realized exterior length, model length",
+        "group": "Common-source group name",
+        "radius_v66": "Parent estimated amplitude radius",
+        "multiplier": "Fixed parent multiplier",
+        "source": "reference_k0 or reference/joint_k1..4",
+        "branch": "Sign of z, -1 or +1",
+        "conditions": "Number k of cancelled jet rows",
+        "resolved_points": "Number of samples passing proxy and positive pole",
+        "expected_exponent": "Nominal (k-1)/2; not guaranteed",
+        "measured_exponent": "OLS slope of log pole vs log actual delta, missing if <3 points",
+        "smallest_resolved_delta": "Minimum actual delta in fit; missing if none"
+      }
+    }
+  }
+}

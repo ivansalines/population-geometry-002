@@ -1,0 +1,89 @@
+./PARENT_V66_OUTPUT_SHA256.txt: OK
+./PARENT_V67_OUTPUT_SHA256.txt: OK
+./PARENT_V68_OUTPUT_SHA256.txt: OK
+./PARENT_V69_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_authentication.log: OK
+./preflight/schema_hotfix.log: OK
+./preflight/schema_hotfix_self_test.log: OK
+./preflight/self_test.log: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V70 SELF TEST PASS {"dual_jet_errors": [[0.00023951302684110357, 4.674515279487444e-06, 1.195332403428087e-07, 3.4624981379891136e-09], [5.931562183720617e-05, 5.767740077888147e-07, 7.360343519211354e-09, 1.0586195308174092e-10], [1.4759971361132417e-05, 7.16352983096517e-08, 4.5607781259814515e-10, 2.777505436875994e-12]], "first_dual_relative_error": 3.878308481160411e-10, "first_gap_error": 2.4348745242264158e-11, "max_eigen_jet_residual": 2.631005733332326e-13, "max_transported_reference_residual": 0.00015270352073316635, "max_joint_constraint_residual": 6.2095510753447305e-15, "max_direct_reconstruction": 4.4336618940188243e-13}
+V70 V69 AUTHENTICATED 9
+V69 V68 AUTHENTICATED 8
+V68 V67 AUTHENTICATED 14
+V67 V66 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+V70 JETS 216 close90 40.000000000000526 v69 gap error 1.3065104553788842e-11
+V70 JETS 216 close90 50.02506265664226 v69 gap error 1.2900347456934469e-11
+V70 GROUP COMPLETE 216 ['close90'] 288
+V70 JETS 216 close75 40.000000000000526 v69 gap error 5.87256909767575e-11
+V70 JETS 216 close75 50.02506265664226 v69 gap error 5.856137796911298e-11
+V70 GROUP COMPLETE 216 ['close75'] 288
+V70 JETS 216 close60 40.000000000000526 v69 gap error 7.359446385635238e-12
+V70 JETS 216 close60 50.02506265664226 v69 gap error 7.525313705514236e-12
+V70 GROUP COMPLETE 216 ['close60'] 288
+V70 JETS 216 close50 40.000000000000526 v69 gap error 5.3748783201967854e-11
+V70 JETS 216 close50 50.02506265664226 v69 gap error 5.392264412762415e-11
+V70 GROUP COMPLETE 216 ['close50'] 288
+V70 JETS 216 close40 40.000000000000526 v69 gap error 3.4082514588362756e-11
+V70 JETS 216 close40 50.02506265664226 v69 gap error 3.3907321395076906e-11
+V70 GROUP COMPLETE 216 ['close40'] 288
+V70 JETS 216 close25 40.000000000000526 v69 gap error 3.427258477017858e-11
+V70 JETS 216 close25 50.02506265664226 v69 gap error 3.409383886321393e-11
+V70 GROUP COMPLETE 216 ['close25'] 288
+V70 JETS 216 base 40.000000000000526 v69 gap error 6.336042801535768e-12
+V70 JETS 216 base 50.02506265664226 v69 gap error 6.5143446192905685e-12
+V70 JETS 216 axial2 40.000000000000526 v69 gap error 5.948463943639126e-11
+V70 JETS 216 axial2 50.02506265664226 v69 gap error 5.929656765601976e-11
+V70 GROUP COMPLETE 216 ['base', 'axial2'] 576
+V70 JETS 1269 close90 40.000000000000526 v69 gap error 8.85063133893027e-11
+V70 JETS 1269 close90 50.02506265664226 v69 gap error 8.85072015677224e-11
+V70 GROUP COMPLETE 1269 ['close90'] 288
+V70 JETS 1269 close75 40.000000000000526 v69 gap error 8.211265001278889e-11
+V70 JETS 1269 close75 50.02506265664226 v69 gap error 8.211453739193075e-11
+V70 GROUP COMPLETE 1269 ['close75'] 288
+V70 JETS 1269 close60 40.000000000000526 v69 gap error 1.6841128491762447e-10
+V70 JETS 1269 close60 50.02506265664226 v69 gap error 1.6841106287301955e-10
+V70 GROUP COMPLETE 1269 ['close60'] 288
+V70 JETS 1269 close50 40.000000000000526 v69 gap error 1.0494860536169881e-10
+V70 JETS 1269 close50 50.02506265664226 v69 gap error 1.0494916047321112e-10
+V70 GROUP COMPLETE 1269 ['close50'] 288
+V70 JETS 1269 close40 40.000000000000526 v69 gap error 2.5780377832518298e-11
+V70 JETS 1269 close40 50.02506265664226 v69 gap error 2.5780710899425685e-11
+V70 GROUP COMPLETE 1269 ['close40'] 288
+V70 JETS 1269 close25 40.000000000000526 v69 gap error 1.1186407355978645e-10
+V70 JETS 1269 close25 50.02506265664226 v69 gap error 1.1186518378281107e-10
+V70 GROUP COMPLETE 1269 ['close25'] 288
+V70 JETS 1269 base 40.000000000000526 v69 gap error 8.259448680547621e-11
+V70 JETS 1269 base 50.02506265664226 v69 gap error 8.259581907310576e-11
+V70 JETS 1269 axial2 40.000000000000526 v69 gap error 8.72280025987493e-11
+V70 JETS 1269 axial2 50.02506265664226 v69 gap error 8.722822464335422e-11
+V70 GROUP COMPLETE 1269 ['base', 'axial2'] 576
+V70 COMPLETE FINITE_SHELL_HIGHER_DUAL_JET_COMMON_SOURCE_DIAGNOSTIC_ONLY
