@@ -1,0 +1,132 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_authentication.log: OK
+./preflight/parent_trace_checks.csv: OK
+./preflight/parent_trace_checks.log: OK
+./preflight/parent_trace_series.csv: OK
+./preflight/self_test.log: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V65 SELF TEST PASS {'fd': np.float64(1.283626738711048e-08), 'field_ratios': [np.float64(64.71305312417631), np.float64(64.3535298896498)], 'tangent_ratios': [np.float64(63.961204660839165), np.float64(63.981707224360754)]}
+V65 PARTITION AND ADJOINT TEST PASS {'adjoint_closure': 3.0292258760486853e-28, 'euler_closure': 1.5870668800321336e-22, 'linear_residual': 7.905829215716639e-23}
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+V62 V61 AUTHENTICATED 10
+V63 V62 AUTHENTICATED 10
+V64 V63 AUTHENTICATED 11
+V65 V64 AUTHENTICATED 14
+Q216 close90 baseline -1.847510316e-08 direct/field (fixed map) 5.2177765
+Q216 close90 quartic_actual: lambda=-1.847510316e-08 residual=2.57e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close90 tangent_only: lambda=-3.935297882e-09 residual=2.52e-17 shift=1.454e-08 exterior_charge=0.000e+00
+Q216 close90 field_only: lambda=-1.568076356e-08 residual=2.48e-17 shift=2.794e-09 exterior_charge=0.000e+00
+Q216 close90 quintic_actual: lambda=-1.140916721e-09 residual=2.49e-17 shift=1.733e-08 exterior_charge=0.000e+00
+Q216 close90 quintic_charge: lambda=-1.159342883e-09 residual=2.53e-17 shift=1.732e-08 exterior_charge=2.121e-03
+Q216 close75 baseline -7.834119678e-10 direct/field (fixed map) 5.1166399
+Q216 close75 quartic_actual: lambda=-7.834119678e-10 residual=2.50e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close75 tangent_only: lambda=-1.520949835e-10 residual=2.51e-17 shift=6.313e-10 exterior_charge=0.000e+00
+Q216 close75 field_only: lambda=-6.598359853e-10 residual=2.51e-17 shift=1.236e-10 exterior_charge=0.000e+00
+Q216 close75 quintic_actual: lambda=-2.851880218e-11 residual=2.47e-17 shift=7.549e-10 exterior_charge=0.000e+00
+Q216 close75 quintic_charge: lambda=-2.870544145e-11 residual=2.52e-17 shift=7.547e-10 exterior_charge=7.346e-04
+Q216 close60 baseline -3.189047669e-11 direct/field (fixed map) 5.0614401
+Q216 close60 quartic_actual: lambda=-3.189047669e-11 residual=2.49e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close60 tangent_only: lambda=-5.832095714e-12 residual=2.48e-17 shift=2.606e-11 exterior_charge=0.000e+00
+Q216 close60 field_only: lambda=-2.673836507e-11 residual=2.49e-17 shift=5.152e-12 exterior_charge=0.000e+00
+Q216 close60 quintic_actual: lambda=-6.799823715e-13 residual=2.51e-17 shift=3.121e-11 exterior_charge=0.000e+00
+Q216 close60 quintic_charge: lambda=-6.817612998e-13 residual=2.48e-17 shift=3.121e-11 exterior_charge=2.523e-04
+Q216 close50 baseline -3.724271159e-12 direct/field (fixed map) 5.0395603
+Q216 close50 quartic_actual: lambda=-3.724271159e-12 residual=2.50e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close50 tangent_only: lambda=-6.631176012e-13 residual=2.50e-17 shift=3.061e-12 exterior_charge=0.000e+00
+Q216 close50 field_only: lambda=-3.116597085e-12 residual=2.51e-17 shift=6.077e-13 exterior_charge=0.000e+00
+Q216 close50 quintic_actual: lambda=-5.544341161e-14 residual=2.51e-17 shift=3.669e-12 exterior_charge=0.000e+00
+Q216 close50 quintic_charge: lambda=-5.552055185e-14 residual=2.52e-17 shift=3.669e-12 exterior_charge=1.234e-04
+Q216 close40 baseline -4.321568102e-13 direct/field (fixed map) 5.0250672
+Q216 close40 quartic_actual: lambda=-4.321568102e-13 residual=2.50e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close40 tangent_only: lambda=-7.546729505e-14 residual=2.57e-17 shift=3.567e-13 exterior_charge=0.000e+00
+Q216 close40 field_only: lambda=-3.611584932e-13 residual=2.51e-17 shift=7.100e-14 exterior_charge=0.000e+00
+Q216 close40 quintic_actual: lambda=-4.468977234e-15 residual=2.51e-17 shift=4.277e-13 exterior_charge=0.000e+00
+Q216 close40 quintic_charge: lambda=-4.472089982e-15 residual=2.50e-17 shift=4.277e-13 exterior_charge=6.024e-05
+Q216 close25 baseline -1.695155980e-14 direct/field (fixed map) 5.0120256
+Q216 close25 quartic_actual: lambda=-1.695155980e-14 residual=2.53e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close25 tangent_only: lambda=-2.896816691e-15 residual=2.52e-17 shift=1.405e-14 exterior_charge=0.000e+00
+Q216 close25 field_only: lambda=-1.414991934e-14 residual=2.50e-17 shift=2.802e-15 exterior_charge=0.000e+00
+Q216 close25 quintic_actual: lambda=-9.380030052e-17 residual=2.48e-17 shift=1.686e-14 exterior_charge=0.000e+00
+Q216 close25 quintic_charge: lambda=-1.896554464e-16 residual=2.52e-17 shift=1.676e-14 exterior_charge=2.052e-05
+Q216 base baseline -7.472535672e-17 direct/field (fixed map) 5.0024994
+Q216 base quartic_actual: lambda=-7.472535672e-17 residual=2.50e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 base tangent_only: lambda=-1.134181030e-17 residual=2.50e-17 shift=6.338e-17 exterior_charge=0.000e+00
+Q216 base field_only: lambda=-6.203760930e-17 residual=2.53e-17 shift=1.269e-17 exterior_charge=0.000e+00
+Q216 base quintic_actual: lambda=1.356353896e-18 residual=2.50e-17 shift=7.608e-17 exterior_charge=0.000e+00
+Q216 base quintic_charge: lambda=1.250429687e-18 residual=2.50e-17 shift=7.598e-17 exterior_charge=3.400e-06
+Q216 axial2 baseline -7.078524434e-17 direct/field (fixed map) 5.0024521
+Q216 axial2 quartic_actual: lambda=-7.078524434e-17 residual=3.89e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 axial2 tangent_only: lambda=-1.067862466e-17 residual=3.87e-17 shift=6.011e-17 exterior_charge=0.000e+00
+Q216 axial2 field_only: lambda=-5.871029226e-17 residual=3.84e-17 shift=1.207e-17 exterior_charge=0.000e+00
+Q216 axial2 quintic_actual: lambda=1.405980835e-18 residual=3.89e-17 shift=7.219e-17 exterior_charge=0.000e+00
+Q216 axial2 quintic_charge: lambda=1.398921131e-18 residual=3.85e-17 shift=7.218e-17 exterior_charge=3.400e-06
+Q1269 close90 baseline -4.807238594e-13 direct/field (fixed map) 5.0273406
+Q1269 close90 quartic_actual: lambda=-4.807238594e-13 residual=2.74e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close90 tangent_only: lambda=-8.370654885e-14 residual=2.70e-17 shift=3.970e-13 exterior_charge=0.000e+00
+Q1269 close90 field_only: lambda=-4.017522858e-13 residual=2.68e-17 shift=7.897e-14 exterior_charge=0.000e+00
+Q1269 close90 quintic_actual: lambda=-4.734974406e-15 residual=2.67e-17 shift=4.760e-13 exterior_charge=0.000e+00
+Q1269 close90 quintic_charge: lambda=-4.763254920e-15 residual=2.73e-17 shift=4.760e-13 exterior_charge=4.145e-05
+Q1269 close75 baseline -2.952507391e-15 direct/field (fixed map) 5.0069509
+Q1269 close75 quartic_actual: lambda=-2.952507391e-15 residual=2.75e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close75 tangent_only: lambda=-4.976035481e-16 residual=2.68e-17 shift=2.455e-15 exterior_charge=0.000e+00
+Q1269 close75 field_only: lambda=-2.462375610e-15 residual=2.66e-17 shift=4.901e-16 exterior_charge=0.000e+00
+Q1269 close75 quintic_actual: lambda=-7.471922729e-18 residual=2.70e-17 shift=2.945e-15 exterior_charge=0.000e+00
+Q1269 close75 quintic_charge: lambda=-7.603513146e-18 residual=2.74e-17 shift=2.945e-15 exterior_charge=7.644e-06
+Q1269 close60 baseline -1.724395311e-17 direct/field (fixed map) 4.9992052
+Q1269 close60 quartic_actual: lambda=-1.724395311e-17 residual=2.73e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close60 tangent_only: lambda=-2.216338380e-18 residual=2.74e-17 shift=1.503e-17 exterior_charge=0.000e+00
+Q1269 close60 field_only: lambda=-1.426589679e-17 residual=2.70e-17 shift=2.978e-18 exterior_charge=0.000e+00
+Q1269 close60 quintic_actual: lambda=7.616249372e-19 residual=2.70e-17 shift=1.801e-17 exterior_charge=0.000e+00
+Q1269 close60 quintic_charge: lambda=9.257862965e-19 residual=2.71e-17 shift=1.817e-17 exterior_charge=1.409e-06
+Q1269 close50 baseline -1.961788902e-19 direct/field (fixed map) 4.99714
+Q1269 close50 quartic_actual: lambda=-1.961788902e-19 residual=2.71e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close50 tangent_only: lambda=2.544278642e-19 residual=2.69e-17 shift=4.506e-19 exterior_charge=0.000e+00
+Q1269 close50 field_only: lambda=-2.480875984e-19 residual=2.74e-17 shift=-5.191e-20 exterior_charge=0.000e+00
+Q1269 close50 quintic_actual: lambda=2.544278642e-19 residual=2.69e-17 shift=4.506e-19 exterior_charge=0.000e+00
+Q1269 close50 quintic_charge: lambda=2.081829721e-19 residual=2.68e-17 shift=4.044e-19 exterior_charge=4.562e-07
+Q1269 close40 baseline 1.569260870e-19 direct/field (fixed map) 4.9962675
+Q1269 close40 quartic_actual: lambda=1.569260870e-19 residual=2.68e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close40 tangent_only: lambda=1.713356078e-19 residual=2.80e-17 shift=1.441e-20 exterior_charge=0.000e+00
+Q1269 close40 field_only: lambda=6.234589948e-20 residual=2.77e-17 shift=-9.458e-20 exterior_charge=0.000e+00
+Q1269 close40 quintic_actual: lambda=7.933473910e-20 residual=2.75e-17 shift=-7.759e-20 exterior_charge=0.000e+00
+Q1269 close40 quintic_charge: lambda=-2.472739894e-17 residual=2.68e-17 shift=-2.488e-17 exterior_charge=1.478e-07
+Q1269 close25 baseline -4.401249111e-21 direct/field (fixed map) 4.9960443
+Q1269 close25 quartic_actual: lambda=-4.401249111e-21 residual=2.70e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close25 tangent_only: lambda=-4.314856428e-21 residual=2.70e-17 shift=8.639e-23 exterior_charge=0.000e+00
+Q1269 close25 field_only: lambda=-4.449903199e-21 residual=2.70e-17 shift=-4.865e-23 exterior_charge=0.000e+00
+Q1269 close25 quintic_actual: lambda=-4.314856428e-21 residual=2.70e-17 shift=8.639e-23 exterior_charge=0.000e+00
+Q1269 close25 quintic_charge: lambda=-9.100704290e-19 residual=2.70e-17 shift=-9.057e-19 exterior_charge=2.725e-08
+Q1269 base baseline -5.306412884e-20 direct/field (fixed map) 4.9966639
+Q1269 base quartic_actual: lambda=-5.306412884e-20 residual=2.75e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 base tangent_only: lambda=-5.306410733e-20 residual=2.75e-17 shift=2.150e-26 exterior_charge=0.000e+00
+Q1269 base field_only: lambda=-5.306412884e-20 residual=2.75e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 base quintic_actual: lambda=-5.306410733e-20 residual=2.75e-17 shift=2.150e-26 exterior_charge=0.000e+00
+Q1269 base quintic_charge: lambda=-4.118532238e-20 residual=2.72e-17 shift=1.188e-20 exterior_charge=1.630e-09
+Q1269 axial2 baseline 4.808765871e-20 direct/field (fixed map) 4.9966723
+Q1269 axial2 quartic_actual: lambda=4.808765871e-20 residual=4.16e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 axial2 tangent_only: lambda=4.808767844e-20 residual=4.16e-17 shift=1.972e-26 exterior_charge=0.000e+00
+Q1269 axial2 field_only: lambda=4.808765871e-20 residual=4.16e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 axial2 quintic_actual: lambda=4.808767844e-20 residual=4.16e-17 shift=1.972e-26 exterior_charge=0.000e+00
+Q1269 axial2 quintic_charge: lambda=4.767383266e-20 residual=4.18e-17 shift=-4.138e-22 exterior_charge=1.630e-09
+V65 COMPLETE FINITE_DOMAIN_QUINTIC_STABLE_TAIL_AND_ASYMPTOTIC_PARTITION_DIAGNOSTIC_ONLY

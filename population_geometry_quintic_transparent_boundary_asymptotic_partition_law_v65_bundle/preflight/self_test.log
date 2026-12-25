@@ -1,0 +1,2 @@
+V65 SELF TEST PASS {'fd': np.float64(1.2835674778008954e-08), 'field_ratios': [np.float64(64.71305179782547), np.float64(64.35367155422514)], 'tangent_ratios': [np.float64(63.961201684706154), np.float64(63.981688367758245)]}
+V65 PARTITION AND ADJOINT TEST PASS {'adjoint_closure': 8.077935669463161e-28, 'euler_closure': 6.913842069918094e-23, 'linear_residual': 5.749537726802966e-23}
