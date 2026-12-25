@@ -1,0 +1,3 @@
+- Six-channel synthetic continuation: PASS; 614 states, 4 candidate coincidence pairs checked, 2 lambda values resolved, 1 resolved sign reversal. No three-point exponent.
+- v74 11-output and v58 213-output parent authentication: PASS; all four real source families replayed and seeds loaded.
+- Real 400-channel continuation: NOT EXECUTED locally.

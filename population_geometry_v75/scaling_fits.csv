@@ -1,0 +1,5 @@
+Q,group,experiment,resolved_levels,lambda_exponent,expected_exponent,lambda_slope_prediction
+216,close90,frozen_trace,2,,1.0,3.8266885421022914
+216,base,frozen_trace,2,,1.0,2.527311074449037
+1269,close90,frozen_trace,3,1.012842021979287,1.0,-0.5198973719267356
+1269,base,frozen_trace,3,1.0101373421977478,1.0,-0.7466429758470462

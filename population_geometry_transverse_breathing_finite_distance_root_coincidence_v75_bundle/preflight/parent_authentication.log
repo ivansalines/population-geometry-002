@@ -1,0 +1,6 @@
+V75 V74 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+216 close90 affine error 1.6695298590701035e-14 trace shape (400, 110) radial length 400 fold 1.003773376553633
+216 base affine error 8.21994003633363e-15 trace shape (400, 200) radial length 400 fold 1.003788232234341
+1269 close90 affine error 9.895934456143072e-15 trace shape (400, 110) radial length 400 fold 1.0023736193886708
+1269 base affine error 6.122463427175623e-15 trace shape (400, 200) radial length 400 fold 1.0025764904803198

@@ -1,0 +1,561 @@
+{
+  "version": "v75",
+  "sign_convention": "positive sheet minus negative sheet; lambda inherited unchanged from v74",
+  "files": {
+    "folds.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "fold_p": {
+          "meaning": "Fold continuation parameter.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "affine_replay_error": {
+          "meaning": "Maximum relative Euclidean coefficient error over archived affine sources.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "parent_jet_error": {
+          "meaning": "Maximum absolute discrepancy in normalized physical-chart numerator coefficients.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "chart_inverse_error": {
+          "meaning": "Norm of formal inverse series composition residual.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "m4": {
+          "meaning": "Unnormalized fourth coefficient of balanced source numerator.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "a5": {
+          "meaning": "Derivative of m5/m4 with respect to lambda at zero injection.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "b7": {
+          "meaning": "m7/m4 of balanced source at zero injection.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_slope_prediction": {
+          "meaning": "Leading prediction -b7/a5 for lambda_star/delta.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "max_jet_residual": {
+          "meaning": "Maximum field or eigen coefficient equation residual norm.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    },
+    "source_coefficients.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "index"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "level": {
+          "meaning": "Zero-based target distance index.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "target_delta": {
+          "meaning": "Prescribed positive distance p_fold-p.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "index": {
+          "meaning": "Zero-based coefficient index in deterministic 18-profile bank.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "coefficient": {
+          "meaning": "Unnormalized source coefficient.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    },
+    "breathing.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "variant"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "level": {
+          "meaning": "Zero-based target distance index.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "target_delta": {
+          "meaning": "Prescribed positive distance p_fold-p.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_value": {
+          "meaning": "Actual source intervention coefficient.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "injection_k": {
+          "meaning": "Injection coefficient in affine family; nominal v74 value is delta0 squared.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "variant": {
+          "meaning": "coincidence, minus, plus, balanced; parent_breathing uses native, balanced, balanced_visible.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "center": {
+          "meaning": "Arithmetic mean of the two root distances.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "signed_width": {
+          "meaning": "delta_plus minus delta_minus.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "absolute_width": {
+          "meaning": "Absolute signed full width.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "relative_width": {
+          "meaning": "Signed full width divided by center.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "width_uncertainty_proxy": {
+          "meaning": "Sum of root distance uncertainty proxies.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "split_resolved": {
+          "meaning": "Absolute full width greater than three times combined uncertainty.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "center_sensitivity": {
+          "meaning": "Mean of the two implicit root sensitivities.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "halfwidth_sensitivity": {
+          "meaning": "Half the positive minus negative root sensitivity.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    },
+    "coincidence.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "level": {
+          "meaning": "Zero-based target distance index.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "target_delta": {
+          "meaning": "Prescribed positive distance p_fold-p.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_star": {
+          "meaning": "Coincidence intervention in original v74 convention.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "injection_k": {
+          "meaning": "Injection coefficient in affine family; nominal v74 value is delta0 squared.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "injection_ratio": {
+          "meaning": "k/target_delta squared.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_prediction": {
+          "meaning": "Leading analytical estimate at target distance.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_uncertainty_proxy": {
+          "meaning": "Heuristic absolute propagated uncertainty in lambda.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "injection_ratio_uncertainty_proxy": {
+          "meaning": "Heuristic propagated absolute uncertainty in k/delta squared.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "condition_scaled": {
+          "meaning": "2-norm condition number after scaling and column normalization of the two-sheet coupling matrix.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "force_norm": {
+          "meaning": "Euclidean physical-forcing norm in inherited weighted discrete representation.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "construction_residual": {
+          "meaning": "Norm of both normalized coupling residuals at construction states.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "target_match_error": {
+          "meaning": "Maximum absolute discrepancy between requested and computed physical distance.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_resolved": {
+          "meaning": "abs(lambda_star)>3 times its uncertainty proxy.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "positive_injection": {
+          "meaning": "k>0.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "root_pair_available": {
+          "meaning": "Both roots independently bracketed and solved.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "verified_within_proxy": {
+          "meaning": "Width and center error each within three times combined root uncertainty proxy.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "reversal_resolved": {
+          "meaning": "Both perturbed widths resolved and opposite in sign.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "verified_width": {
+          "meaning": "Signed full width of fixed-source candidate roots, positive minus negative.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "verified_center_error": {
+          "meaning": "Fixed-source root mean minus target delta.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "width_uncertainty_proxy": {
+          "meaning": "Sum of root distance uncertainty proxies.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "fd_center": {
+          "meaning": "Central finite source difference of center at fixed k.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "fd_halfwidth": {
+          "meaning": "Central finite source difference of signed halfwidth at fixed k.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    },
+    "scaling_fits.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "resolved_levels": {
+          "meaning": "Count of eligible resolved coincidence points for regression.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_exponent": {
+          "meaning": "Slope of log abs(lambda_star) versus log target_delta when eligible.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "expected_exponent": {
+          "meaning": "Leading theoretical exponent (1).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_slope_prediction": {
+          "meaning": "Leading prediction -b7/a5 for lambda_star/delta.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    },
+    "roots.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "variant",
+        "branch"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "level": {
+          "meaning": "Zero-based target distance index.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "target_delta": {
+          "meaning": "Prescribed positive distance p_fold-p.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "lambda_value": {
+          "meaning": "Actual source intervention coefficient.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "injection_k": {
+          "meaning": "Injection coefficient in affine family; nominal v74 value is delta0 squared.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "variant": {
+          "meaning": "coincidence, minus, plus, balanced; parent_breathing uses native, balanced, balanced_visible.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "branch": {
+          "meaning": "Signed local coordinate sheet (-1 or +1).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "status": {
+          "meaning": "Numerical bracket status.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "force_norm": {
+          "meaning": "Euclidean physical-forcing norm in inherited weighted discrete representation.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "t": {
+          "meaning": "Oriented local coordinate, scaled by fold square-root factor relative to field displacement.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "delta": {
+          "meaning": "Numerically determined p_fold-p.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "numerator": {
+          "meaning": "Dual coupling divided by physical forcing norm.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "numerator_floor": {
+          "meaning": "Heuristic normalized coupling resolution floor.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "delta_uncertainty_proxy": {
+          "meaning": "Local root-distance uncertainty estimate from numerator floor and derivative.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "implicit_lambda_sensitivity": {
+          "meaning": "Derivative of root distance versus lambda at fixed k.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "field_residual": {
+          "meaning": "Bordered continuation residual norm.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    },
+    "parent_breathing.csv": {
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "variant",
+        "delta0"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 for synthetic).",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "group": {
+          "meaning": "Boundary trace configuration label.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "variant": {
+          "meaning": "coincidence, minus, plus, balanced; parent_breathing uses native, balanced, balanced_visible.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "delta0": {
+          "meaning": "Nominal parent injection distance.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "center": {
+          "meaning": "Arithmetic mean of the two root distances.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "signed_width": {
+          "meaning": "delta_plus minus delta_minus.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "absolute_width": {
+          "meaning": "Absolute signed full width.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "relative_width": {
+          "meaning": "Signed full width divided by center.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        },
+        "resolved": {
+          "meaning": "Archived v74 split_resolved flag.",
+          "units": "dimensionless model coordinates or inherited discrete model units; labels/flags have no unit",
+          "missing": "Unavailable or unresolved; never interpret as zero."
+        }
+      },
+      "generator": "scripts/inspect_population_geometry_v75.py"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_AFFINE_SOURCE_COINCIDENCE_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "out_dir": "population_geometry_v75",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v74": "85e7024ea6f9817d0a070ce4617aab1dac68e4ebf9d45a165d1ba201999bbc04",
+  "rows": {
+    "folds": 4,
+    "coincidence": 28,
+    "roots": 224,
+    "breathing": 108,
+    "scaling_fits": 4,
+    "source_coefficients": 504,
+    "parent_breathing": 61
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Finite radial and axial h/4 shell; fixed trace/multiplier.",
+    "Coincidence uses two adjustable source coefficients, not fixed injection.",
+    "Root searches use the same numerical continuation model; not an independent discretization.",
+    "Uncertainty proxies are not interval certificates.",
+    "Coincident scalar zeros do not imply coincident states or hysteresis."
+  ]
+}

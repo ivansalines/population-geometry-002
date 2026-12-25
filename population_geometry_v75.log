@@ -1,0 +1,67 @@
+./PARENT_V71_FROZEN_FOLDS.csv: OK
+./PARENT_V71_OUTPUT_SHA256.txt: OK
+./PARENT_V72_OUTPUT_SHA256.txt: OK
+./PARENT_V73_OUTPUT_SHA256.txt: OK
+./PARENT_V74_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_authentication.log: OK
+./preflight/self_test.log: OK
+./preflight/synthetic/breathing.csv: OK
+./preflight/synthetic/coincidence.csv: OK
+./preflight/synthetic/folds.csv: OK
+./preflight/synthetic/parent_breathing.csv: OK
+./preflight/synthetic/roots.csv: OK
+./preflight/synthetic/scaling_fits.csv: OK
+./preflight/synthetic/source_coefficients.csv: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/export_v72_plotly_boards.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/inspect_population_geometry_v71.py: OK
+./scripts/inspect_population_geometry_v72.py: OK
+./scripts/inspect_population_geometry_v73.py: OK
+./scripts/inspect_population_geometry_v74.py: OK
+./scripts/inspect_population_geometry_v75.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+./tests/v72_synthetic/crossover_design.csv: OK
+./tests/v72_synthetic/crossover_response.csv: OK
+./tests/v72_synthetic/folds.csv: OK
+./tests/v72_synthetic/source_coefficients.csv: OK
+./tests/v74_synthetic/coordinate_jets.csv: OK
+./tests/v74_synthetic/design.csv: OK
+./tests/v74_synthetic/folds.csv: OK
+./tests/v74_synthetic/roots.csv: OK
+./tests/v74_synthetic/scaling_fits.csv: OK
+./tests/v74_synthetic/sensitivity.csv: OK
+./tests/v74_synthetic/separation.csv: OK
+./tests/v74_synthetic/source_coefficients.csv: OK
+V75 V74 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+V75 GROUP COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} states 1218 verified 7
+V75 GROUP COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} states 1052 verified 6
+V75 GROUP COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} states 1081 verified 7
+V75 GROUP COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} states 1110 verified 7
+V75 COMPLETE FINITE_RADIAL_FROZEN_TRACE_AFFINE_SOURCE_COINCIDENCE_DIAGNOSTIC_ONLY
