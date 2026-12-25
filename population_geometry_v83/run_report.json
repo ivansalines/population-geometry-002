@@ -1,0 +1,60 @@
+{
+  "classification": "FINITE_RADIAL_STATIC_RESTRICTED_BANK_MOBILITY_FRONTIER_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent_v82": "population_geometry_v82",
+    "out_dir": "population_geometry_v83",
+    "levels": [
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.125,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "subset": false,
+    "self_test": false
+  },
+  "parent_v82_manifest": "afeeeae220c26793afa516a591d151693391376ceeae7be95f75617ec501235f",
+  "rows": {
+    "frontier": 142560,
+    "spectra": 77760,
+    "nullspaces": 51840,
+    "unconstrained": 51840,
+    "parent_replay": 21600,
+    "matched_parent": 12960,
+    "nullspace_overlap": 51840,
+    "mesh_comparison": 28512,
+    "independent_checks": 150
+  },
+  "optimizer_status_counts": {
+    "numerically_resolved": 111475,
+    "bound_loose": 31085
+  },
+  "monotonicity": {
+    "min_difference": -6.439293542825908e-15,
+    "violations_gt_1e_8": 0
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Six fixed source modes per axial center; no cross-center or nonlinear optimization.",
+    "Frontier uses normalized slice target efficiency, even for tail/whole objective.",
+    "Finite Gram eigendecomposition; tiny negative eigenvalues clipped; lower estimates are floating-point diagnostics, not interval certificates.",
+    "Unconstrained quotient restricted to resolved total Gram support at four cutoffs.",
+    "No new physical solves in this script; optional independent replay script. Matched parent comparison skips efficiencies below 1e-6; parent fallback is flagged.",
+    "Fixed radial resolution; static fixed trace and multiplier."
+  ],
+  "independent_checks": {
+    "max_physical_error": 6.325665411269435e-11,
+    "max_visible_vector_relative_error": 1.9404111993240997e-08,
+    "scope": "Sampled direct solves, not full frontier verification"
+  }
+}
