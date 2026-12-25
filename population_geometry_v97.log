@@ -1,0 +1,61 @@
+V97 TRANSPORT AND SIGN TESTS PASS
+V84 AUTHENTICATED 17 db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116
+V97 BANK {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 10.0, 'target_channel': 1, 'error': 0.0621983069181442, 'eta0': 0.5320415944103183}
+V97 BALANCE {'regular_sq': 6.468519053895052, 'hard_sq': 3.7211361431172976, 'transport_cross': 2.0314502197120707, 'relative_sq': 12.221105416724424, 'tangent_angle_deg': np.float64(101.9484344612378), 'regular_share': 0.5292908319932309, 'hard_share': 0.3044844157898328, 'cross_share': 0.16622475221693592, 'closure': 2.9070313671778485e-16, 'fixed_over_moving': 1.889320463447568, 'reference_only_increase': 0.5752686375526089, 'cross_increase': 0.31405182589495856} stencils 6 finite 16 consistent True
+V97 BANK {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1, 'error': 0.0592649167776107, 'eta0': 0.4394685959561811}
+V97 BALANCE {'regular_sq': 4.794764869844825, 'hard_sq': 4.276949236258064, 'transport_cross': 2.0381383146396828, 'relative_sq': 11.109852420742577, 'tangent_angle_deg': np.float64(103.00502413344798), 'regular_share': 0.43157772833172753, 'hard_share': 0.38496904137743665, 'cross_share': 0.18345323029083538, 'closure': 4.79670684756455e-16, 'fixed_over_moving': 2.3170797155486227, 'reference_only_increase': 0.8920039568898569, 'cross_increase': 0.4250757586587648} stencils 6 finite 16 consistent True
+V97 BANK {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1, 'error': 0.0758403080701828, 'eta0': 0.4330979560951963}
+V97 BALANCE {'regular_sq': 3.01189301549839, 'hard_sq': 11.321155965234537, 'transport_cross': 1.358557056036669, 'relative_sq': 15.691606036769594, 'tangent_angle_deg': np.float64(96.6802043047728), 'regular_share': 0.1919429412413698, 'hard_share': 0.7214784731853493, 'cross_share': 0.086578585573281, 'closure': 1.1320427209539772e-16, 'fixed_over_moving': 5.209881611340382, 'reference_only_increase': 3.7588174304262862, 'cross_increase': 0.4510641809140964} stencils 6 finite 16 consistent True
+V97 BANK {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1, 'error': 0.0759002202749252, 'eta0': 0.4317598191626912}
+V97 BALANCE {'regular_sq': 3.003579501867547, 'hard_sq': 11.225671019436781, 'transport_cross': 1.3308525096065822, 'relative_sq': 15.560103030910911, 'tangent_angle_deg': np.float64(96.58039582792583), 'regular_share': 0.19303082350423956, 'hard_share': 0.7214393758920769, 'cross_share': 0.08552980060368355, 'closure': 0.0, 'fixed_over_moving': 5.180519783556935, 'reference_only_increase': 3.7374309594458723, 'cross_increase': 0.4430888241110625} stencils 6 finite 16 consistent True
+V97 COMPLETE {'classification': 'STATIC_LOCAL_RELATIVE_ANGULAR_TRANSPORT', 'arguments': {'parent_v84': 'population_geometry_v84', 'parent_v96': 'population_geometry_v96', 'self_test': False, 'out_dir': 'population_geometry_v97'}, 'parent_v84': 'db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116', 'parent_v96': '40daac1356c0e63e18fd066de7b8677cf0167a3ed7543cf7f06459a08559267e', 'versions': {'python': '3.13.18', 'scipy': '1.17.1', 'numpy': '2.4.1', 'pandas': '3.0.3'}, 'rows': {'transport': 4, 'curvature': 20, 'reference_scan': 164, 'finite_transport': 64, 'stencil_checks': 24, 'coordinates': 96, 'vectors': 24, 'failed_points': 0}, 'consistent': 4, 'limitations': ['Unit-sphere transport along the shortest great-circle arc. Velocity is per unit gain, with radius fixed.', 'Selected local branches, float64 and finite differences. Dynamics, uniqueness and global optimality remain open.', 'Coordinate shares depend on basis. The zero-cross value is a comparison at fixed speeds.']}
+V59 PARENT AUTHENTICATED: 213 output files
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V97 INDEPENDENT PASS {'rows': 48, 'max_physical_error': 1.1188236648408301e-10, 'max_absolute_leakage_error': 7.8069439801709e-11, 'max_signed_slice_scaled_error': 1.974061813588442e-09, 'radii': [0.0592649167776107, 0.0621983069181442, 0.0758403080701828, 0.0759002202749252], 'scope': 'nominal and perturbed fields for hard aligned and regular witnesses at +.0001, +.0005 and +.002; all six signed slices'}

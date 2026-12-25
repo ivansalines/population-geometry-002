@@ -1,0 +1,2 @@
+V86 INDEPENDENT LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0
+V86 INDEPENDENT PASS {'rows': 4, 'max_physical_error': 5.874833393992379e-12, 'max_absolute_leakage_error': 6.058406554210194e-11, 'max_slice_gain_scaled_error': 8.673689513100056e-13, 'scope': 'sampled target 0, 1 percent disturbance, nominal and adversarial witnesses only'}
