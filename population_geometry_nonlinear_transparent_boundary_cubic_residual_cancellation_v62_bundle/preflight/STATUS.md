@@ -1,0 +1,2 @@
+# Preflight status
+Synthetic tests and complete authenticated original-grid runs for Q216 and Q1269 passed (final.log; results/). The first Q216 run finished all scientific calculations but failed at final report packaging because csv_dictionary.json was not yet staged (initial_reporting_failure.log). The dictionary is now included and the complete two-Q replay succeeded. Only base geometry executed locally; all other geometries remain server work. No checkpoints saved. The external shell is a fixed-trace comparison, not a fully coupled extended-domain equilibrium.

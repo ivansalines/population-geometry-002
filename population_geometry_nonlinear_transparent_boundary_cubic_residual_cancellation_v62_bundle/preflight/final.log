@@ -1,0 +1,16 @@
+V62 SELF TEST PASS: quadratic invariance, differentiated map, symmetric tangent, sparse/flux parity, independent exterior cubic error ratio 7.999041917388474
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+V62 V61 AUTHENTICATED 10
+Q216 base linear_actual: lambda=-2.051539800e-08 residual=2.51e-17 shift=0.000e+00 F=2.61e-17
+Q216 base tangent_only: lambda=-6.849868167e-09 residual=2.52e-17 shift=1.367e-08 F=2.61e-17
+Q216 base field_only: lambda=-1.369308818e-08 residual=2.51e-17 shift=6.822e-09 F=2.67e-17
+Q216 base quadratic_fixed: lambda=-1.704792458e-11 residual=2.52e-17 shift=2.050e-08 F=2.67e-17
+Q216 base quadratic_actual: lambda=-1.691640704e-11 residual=2.50e-17 shift=2.050e-08 F=2.72e-17
+Q1269 base linear_actual: lambda=-8.488861511e-13 residual=2.77e-17 shift=0.000e+00 F=2.65e-17
+Q1269 base tangent_only: lambda=-2.830739668e-13 residual=2.70e-17 shift=5.658e-13 F=2.65e-17
+Q1269 base field_only: lambda=-5.658338390e-13 residual=2.73e-17 shift=2.831e-13 F=2.92e-17
+Q1269 base quadratic_fixed: lambda=-9.925317444e-18 residual=2.68e-17 shift=8.489e-13 F=2.92e-17
+Q1269 base quadratic_actual: lambda=-9.890688244e-18 residual=2.74e-17 shift=8.489e-13 F=3.28e-17
+V62 COMPLETE FINITE_DOMAIN_QUADRATIC_STABLE_TAIL_AND_TANGENT_DIAGNOSTIC_ONLY

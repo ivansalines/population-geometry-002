@@ -1,0 +1,24 @@
+V62 SELF TEST PASS: quadratic invariance, differentiated map, symmetric tangent, sparse/flux parity, independent exterior cubic error ratio 7.999041917388474
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+V62 V61 AUTHENTICATED 10
+Q216 base linear_actual: lambda=-2.051539800e-08 residual=2.51e-17 shift=0.000e+00 F=2.61e-17
+Q216 base tangent_only: lambda=-6.849868167e-09 residual=2.52e-17 shift=1.367e-08 F=2.61e-17
+Q216 base field_only: lambda=-1.369308818e-08 residual=2.51e-17 shift=6.822e-09 F=2.67e-17
+Q216 base quadratic_fixed: lambda=-1.704792458e-11 residual=2.52e-17 shift=2.050e-08 F=2.67e-17
+Q216 base quadratic_actual: lambda=-1.691640704e-11 residual=2.50e-17 shift=2.050e-08 F=2.72e-17
+Traceback (most recent call last):
+  File "/tmp/v62work/population_geometry_nonlinear_transparent_boundary_cubic_residual_cancellation_v62_bundle/scripts/inspect_population_geometry_v62.py", line 226, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/tmp/v62work/population_geometry_nonlinear_transparent_boundary_cubic_residual_cancellation_v62_bundle/scripts/inspect_population_geometry_v62.py", line 225, in main
+    (out/'run_report.json').write_text(json.dumps(rep,indent=2)+'\n');(out/'scientific_summary.json').write_text(json.dumps(dict(rep,scan=v60.records(df),scaling=v60.records(sc),shell_scaling=v60.records(ss)),indent=2)+'\n');(out/'SCIENTIFIC_REPORT.md').write_text('# V62 results\n\n'+df[['Q','case','branch','lambda_odd','res_odd','shift','cross_nonlinear_tangent','cross_error']].to_string(index=False)+'\n\n## Scaling\n'+sc.to_string(index=False)+'\n\n## Independent shell scaling\n'+ss.to_string(index=False)+'\n\n## Limitations\n'+'\n'.join('- '+s for s in limits)+'\n');(out/'csv_dictionary.json').write_bytes((ROOT/'csv_dictionary.json').read_bytes());(out/'output_sha256.txt').write_text(''.join(f'{sha(f.read_bytes())}  {f.relative_to(out)}\n' for f in sorted(out.rglob('*')) if f.is_file() and f.name!='output_sha256.txt'));print('V62 COMPLETE',CLASS,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/v62work/population_geometry_nonlinear_transparent_boundary_cubic_residual_cancellation_v62_bundle/csv_dictionary.json'
