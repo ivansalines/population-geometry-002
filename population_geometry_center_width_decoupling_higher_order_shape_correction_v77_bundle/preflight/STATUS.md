@@ -1,0 +1,1 @@
+PASS: actual six-channel self-test and independent Decimal ideal-series test. Parent output manifests authenticated. Seven archived real v76 width-correction points pass the inherited 3u departure criterion; no synthetic first correction passes it. No full-size v77 continuation was run locally. Real-grid results are pending server execution.

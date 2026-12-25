@@ -1,0 +1,1205 @@
+{
+  "version": "v77",
+  "sign_convention": "positive minus negative sheet; W is signed half-width; derivative at fixed injection k, not total along coincidence trajectory.",
+  "files": {
+    "coefficients.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "order"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "order": {
+          "meaning": "Ordinary Taylor power",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "balanced": {
+          "meaning": "Coefficient of bc divided by m4",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_direction": {
+          "meaning": "Coefficient of bl divided by m4",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "injection_direction": {
+          "meaning": "Coefficient of bk divided by m4",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "coincidence.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "target_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical distance p_fold - p",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_star": {
+          "meaning": "Coincidence parameter",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "injection_k": {
+          "meaning": "Fixed injection for each local derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for lambda",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_resolved": {
+          "meaning": "Diagnostic resolution flag for lambda; true only under stated proxy threshold",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "positive_injection": {
+          "meaning": "Whether k > 0",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "condition_scaled": {
+          "meaning": "Condition of two-column normalized affine system",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_match_error": {
+          "meaning": "Maximum physical delta mismatch",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "construction_residual": {
+          "meaning": "Norm of two scalar numerators divided by physical force norm",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "derivative_stencil.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "target_delta",
+        "branch",
+        "relative_step"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical distance p_fold - p",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "branch": {
+          "meaning": "Signed local coordinate sheet (-1 or +1)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "relative_step": {
+          "meaning": "Centered physical delta stencil half-step divided by delta",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "numerator_lambda": {
+          "meaning": "Unnormalized derivative of numerator with respect to lambda",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "numerator_delta": {
+          "meaning": "Centered difference of unnormalized numerator with respect to physical delta at fixed source",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "delta_derivative_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for delta derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_derivative_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for lambda derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "root_sensitivity": {
+          "meaning": "Negative numerator_lambda / numerator_delta",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "folds.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "fold_p": {
+          "meaning": "Fold p; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "m4": {
+          "meaning": "Unnormalized quartic coefficient of bc",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "a5": {
+          "meaning": "Fifth coefficient of lambda direction divided by m4",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "a6": {
+          "meaning": "Sixth coefficient of lambda direction divided by m4",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_prefactor": {
+          "meaning": "-a6/2",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_prefactor": {
+          "meaning": "-a5/2",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "dominance_prefactor": {
+          "meaning": "Absolute ratio of leading width to center prefactors",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_slope_prediction": {
+          "meaning": "Lambda slope prediction; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "affine_replay_error": {
+          "meaning": "Affine replay error; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parent_jet_error": {
+          "meaning": "Parent jet error; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "chart_inverse_error": {
+          "meaning": "Chart inverse error; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "max_jet_residual": {
+          "meaning": "Max jet residual; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "parent_comparison.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "target_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical distance p_fold - p",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parent_lambda": {
+          "meaning": "Archived v75 coincidence coefficient",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "new_lambda": {
+          "meaning": "New coincidence coefficient",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_difference": {
+          "meaning": "New minus archived coefficient",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parent_reversal_resolved": {
+          "meaning": "Archived v75 orientation reversal resolution flag",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parent_fd_center": {
+          "meaning": "Archived v75 midpoint derivative finite difference",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parent_fd_halfwidth": {
+          "meaning": "Archived v75 half-width derivative finite difference",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "new_center": {
+          "meaning": "New stencil midpoint derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "new_halfwidth": {
+          "meaning": "New stencil half-width derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "root_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "target_delta",
+        "lambda_step"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical distance p_fold - p",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_step": {
+          "meaning": "Centered perturbation half-step at fixed injection",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "available": {
+          "meaning": "Both pairs of bracketed roots available",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "fd_center": {
+          "meaning": "Centered finite difference of midpoint from separate perturbed roots",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "fd_halfwidth": {
+          "meaning": "Centered finite difference of signed half-width from separate perturbed roots",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "fd_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for fd",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_error": {
+          "meaning": "Center error; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_error": {
+          "meaning": "Halfwidth error; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_fd_resolved": {
+          "meaning": "Diagnostic resolution flag for center fd; true only under stated proxy threshold",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_fd_resolved": {
+          "meaning": "Diagnostic resolution flag for halfwidth fd; true only under stated proxy threshold",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "scaling_fits.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "observable",
+        "max_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "observable": {
+          "meaning": "Fitted sensitivity or ratio",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "max_delta": {
+          "meaning": "Upper distance bound for fit",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "resolved_levels": {
+          "meaning": "Count entering fit",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "exponent": {
+          "meaning": "Unconstrained log-log slope; missing if fewer than 3 resolved points",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "expected_exponent": {
+          "meaning": "Analytic leading exponent, not imposed",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "sensitivity.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "target_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical distance p_fold - p",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_sensitivity": {
+          "meaning": "Derivative of midpoint M with respect to lambda at fixed k",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_sensitivity": {
+          "meaning": "Derivative of signed half-width W with respect to lambda at fixed k",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for center",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for halfwidth",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_resolved": {
+          "meaning": "Diagnostic resolution flag for center; true only under stated proxy threshold",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_resolved": {
+          "meaning": "Diagnostic resolution flag for halfwidth; true only under stated proxy threshold",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_resolved": {
+          "meaning": "Diagnostic resolution flag for lambda; true only under stated proxy threshold",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_leading": {
+          "meaning": "Analytic leading M prime",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_leading": {
+          "meaning": "Analytic leading W prime",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_jet7": {
+          "meaning": "Midpoint derivative predicted by seventh-order numerator jet",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_jet7": {
+          "meaning": "Half-width derivative predicted by seventh-order numerator jet",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_scaled": {
+          "meaning": "M prime divided by delta squared",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_scaled": {
+          "meaning": "W prime divided by delta to power 1.5",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "dominance": {
+          "meaning": "Absolute W prime / M prime",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_direct_term": {
+          "meaning": "-Le De/(De squared - Do squared)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_mixed_term": {
+          "meaning": "Lo Do/(De squared - Do squared)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_direct_term": {
+          "meaning": "-Lo De/(De squared - Do squared)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_mixed_term": {
+          "meaning": "Le Do/(De squared - Do squared)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_even": {
+          "meaning": "Even part of numerator lambda derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "lambda_odd": {
+          "meaning": "Odd part of numerator lambda derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "delta_even": {
+          "meaning": "Even part of numerator physical-distance derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "delta_odd": {
+          "meaning": "Odd part of numerator physical-distance derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parity_residual": {
+          "meaning": "Maximum absolute discrepancy in exact parity quotient identities",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "minus_stencil_change": {
+          "meaning": "Difference of Richardson derivative estimates on negative sheet",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "plus_stencil_change": {
+          "meaning": "Difference of Richardson derivative estimates on positive sheet",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_tangent": {
+          "meaning": "Midpoint derivative using directly differentiated equations",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_tangent": {
+          "meaning": "Half-width derivative using directly differentiated equations",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "tangent_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "target_delta",
+        "branch"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label (0 synthetic)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace label",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical distance p_fold - p",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "branch": {
+          "meaning": "Signed local coordinate sheet (-1 or +1)",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "analytic_numerator_delta": {
+          "meaning": "Derivative computed by bordered tangent and eigenvector equations",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "stencil_numerator_delta": {
+          "meaning": "Richardson-extrapolated numerical derivative",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "absolute_difference": {
+          "meaning": "Absolute difference; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "stencil_uncertainty_proxy": {
+          "meaning": "Diagnostic numerical uncertainty proxy for stencil",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "field_tangent_residual": {
+          "meaning": "Field tangent residual; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "eigen_tangent_relative_residual": {
+          "meaning": "Eigen tangent relative residual; see README and generator for formula",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "parameter_derivative_z": {
+          "meaning": "Derivative of p with respect to local regular z",
+          "units": "dimensionless model coordinates or inherited discrete model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "correction_coefficients.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label, zero synthetic",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen trace label",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "C0": {
+          "meaning": "Analytic leading center prefactor -a6/2",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "C1": {
+          "meaning": "Analytic first center correction coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "T0": {
+          "meaning": "Analytic leading half-width prefactor -a5/2",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "T1": {
+          "meaning": "Analytic first half-width correction coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "b6": {
+          "meaning": "Sixth normalized balanced-source coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "b7": {
+          "meaning": "Seventh normalized balanced-source coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "a5": {
+          "meaning": "Fifth normalized lambda-source coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "a6": {
+          "meaning": "Sixth normalized lambda-source coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "a7": {
+          "meaning": "Seventh normalized lambda-source coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "a8": {
+          "meaning": "Eighth normalized lambda-source coefficient",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_direct_correction": {
+          "meaning": "-a8/2",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_even_denominator_correction": {
+          "meaning": "3*b6*a6/4",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_mixed_correction": {
+          "meaning": "a5*b7/4",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "width_direct_correction": {
+          "meaning": "-a7/2",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "width_even_denominator_correction": {
+          "meaning": "3*b6*a5/4",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "normalized_constraint_leakage": {
+          "meaning": "Maximum magnitude of nominally zero constrained coefficients and i0+1",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "shape_corrections.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "observable"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label, zero synthetic",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen trace label",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical fold distance p_fold-p",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "observable": {
+          "meaning": "center or signed halfwidth",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "power": {
+          "meaning": "Leading theoretical exponent",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "measured": {
+          "meaning": "Signed stencil sensitivity at fixed k",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "uncertainty_proxy": {
+          "meaning": "Inherited conservative heuristic absolute sensitivity uncertainty",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "resolved": {
+          "meaning": "Sensitivity passes inherited resolution criteria",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "correction_resolved": {
+          "meaning": "Resolved sensitivity and departure from leading law exceeds 3 uncertainty proxies",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "normalized": {
+          "meaning": "Measured sensitivity divided by delta^power",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "normalized_uncertainty": {
+          "meaning": "Uncertainty divided by delta^power",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "leading_prefactor": {
+          "meaning": "Analytic C0 or T0",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "analytic_correction": {
+          "meaning": "Analytic C1 or T1",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "measured_correction": {
+          "meaning": "(normalized-leading_prefactor)/delta",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "correction_uncertainty": {
+          "meaning": "Normalized uncertainty divided by delta",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "leading_prediction": {
+          "meaning": "Leading prefactor times delta^power",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "corrected_prediction": {
+          "meaning": "(leading prefactor+analytic correction*delta)*delta^power",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet7_coincidence_prediction": {
+          "meaning": "Sensitivity from order-7 polynomial at its own equal-distance coincidence",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet8_coincidence_prediction": {
+          "meaning": "Sensitivity from order-8 polynomial at its own equal-distance coincidence",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet9_coincidence_prediction": {
+          "meaning": "Sensitivity from order-9 polynomial at its own equal-distance coincidence",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "leading_error": {
+          "meaning": "Absolute measurement minus leading prediction",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "corrected_error": {
+          "meaning": "Absolute measurement minus first-corrected prediction",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet9_error": {
+          "meaning": "Absolute measurement minus ninth-order polynomial prediction",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "correction_remainder_scaled": {
+          "meaning": "Signed difference from first-corrected prediction divided by delta^power",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet9_lambda": {
+          "meaning": "Lambda of ninth-order polynomial coincidence",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet9_k": {
+          "meaning": "Injection k of ninth-order polynomial coincidence",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "jet9_lambda_error": {
+          "meaning": "Absolute difference from real-grid coincidence lambda",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "correction_fits.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "observable",
+        "max_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label, zero synthetic",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen trace label",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "observable": {
+          "meaning": "center or signed halfwidth",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "max_delta": {
+          "meaning": "Upper distance bound in fit",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "correction_resolved_levels": {
+          "meaning": "Number of included resolved correction rows",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "analytic_slope": {
+          "meaning": "Predicted C1 or T1",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "fitted_slope_fixed_intercept": {
+          "meaning": "Least squares slope with analytic leading prefactor fixed, at least two rows",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "free_slope": {
+          "meaning": "Free-intercept least squares slope, at least three rows",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "free_intercept_offset": {
+          "meaning": "Free intercept minus analytic leading prefactor",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "holdout_normalized_rmse": {
+          "meaning": "RMSE of normalized departure on nearest held-out half after fitting farther half, at least four rows",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "relative_slope_error": {
+          "meaning": "Absolute fixed-intercept slope discrepancy divided by magnitude of analytic slope",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "v76_replay.csv": {
+      "generator": "scripts/inspect_population_geometry_v77.py",
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label, zero synthetic",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "experiment": {
+          "meaning": "Frozen trace label",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "level": {
+          "meaning": "Index of target distance",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical fold distance p_fold-p",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_previous": {
+          "meaning": "Archived v76 center sensitivity",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_current": {
+          "meaning": "Recomputed v77 center sensitivity",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_abs_error": {
+          "meaning": "Absolute previous/current center difference",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_previous": {
+          "meaning": "Archived v76 signed halfwidth sensitivity",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_current": {
+          "meaning": "Recomputed v77 signed halfwidth sensitivity",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_abs_error": {
+          "meaning": "Absolute previous/current halfwidth difference",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "center_both_resolved": {
+          "meaning": "Both parent and current center sensitivity resolved",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "halfwidth_both_resolved": {
+          "meaning": "Both parent and current halfwidth sensitivity resolved",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    },
+    "v76_width_correction_replay.csv": {
+      "generator": "scripts/replay_v76_width_correction.py",
+      "keys": [
+        "Q",
+        "group",
+        "target_delta"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Charge label, zero synthetic",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "group": {
+          "meaning": "Trace configuration",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "target_delta": {
+          "meaning": "Physical fold distance p_fold-p",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "T1_pred": {
+          "meaning": "Analytic first width correction from archived v76 jets",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "T1_est": {
+          "meaning": "Archived normalized width departure divided by delta",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "uncertainty": {
+          "meaning": "Uncertainty of T1_est",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        },
+        "resolved": {
+          "meaning": "Sensitivity passes inherited resolution criteria",
+          "units": "Inherited dimensionless model units; flags and labels unitless",
+          "missing": "Unavailable or unresolved; not zero"
+        }
+      }
+    }
+  }
+}
