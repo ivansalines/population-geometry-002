@@ -1,0 +1,47 @@
+{
+  "classification": "FINITE_RADIAL_STATIC_COOPERATIVE_ABLATION_ROBUSTNESS_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent_v84": "population_geometry_v84",
+    "out_dir": "population_geometry_v85",
+    "subset": false,
+    "self_test": false,
+    "all_regions_recovery": false
+  },
+  "parent_manifest": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "rows": {
+    "replay": 8640,
+    "ablation": 21600,
+    "recovery": 6720,
+    "network": 51840,
+    "robustness": 30240,
+    "radii": 12960,
+    "factor_checks": 720,
+    "independent_checks": 50
+  },
+  "max_bank_scaled_replay_error": 1.5934509397049436e-10,
+  "max_relative_replay_error": 6.61838713607801e-06,
+  "max_gram_reconstruction_error": 1.9306232095722826e-13,
+  "recovery_status_counts": {
+    "numerically_resolved": 5045,
+    "infeasible_capacity": 1148,
+    "bound_loose": 527
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1"
+  },
+  "limitations": [
+    "Static regular orthogonal odd response only; six modes at four fixed compact source centers; all 400 outputs in archived Grams for real data.",
+    "Gram factor reconstructed from CSV in float64; QR factors were not archived. Small eigenvalues and ratios near zero may be numerically unresolved.",
+    "Frozen ablation does not renormalize; recovery uses unit source norm and original joint absolute slice gain floor.",
+    "Box upper bound uses maximum numerator over 16 vertices and projection-based lower denominator; vertex ratio is only a sampled lower estimate of worst case. Ball bound uses operator norms. Bounds are mathematical inequalities evaluated in floating point, not interval certificates.",
+    "Recovery is a feasible candidate with optimizer diagnostic, not global certificate. Default recovery only for whole-optimized parent rows.",
+    "No nonlinear feedback or time dynamics. Independent solve is optional separate script."
+  ],
+  "independent_checks": {
+    "rows": 50,
+    "max_physical_error": 7.822444045020429e-11,
+    "max_absolute_leakage_error": 4.799452918424763e-10,
+    "scope": "sampled target 0 only, fixed states"
+  }
+}

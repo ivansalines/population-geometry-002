@@ -1,0 +1,1164 @@
+{
+  "audit": "Population Geometry v85",
+  "version": 85,
+  "source": "Authenticated v84 Gram and frontier CSV; optional independent v58-based physical reconstruction.",
+  "conventions": "All fractions are raw dimensionless ratios, not percentages; signs are preserved. Tail z>8.5, slice at z, whole axial domain. Model length and amplitude units are inherited from v84.",
+  "files": {
+    "ablation.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "mask"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "parent_optimizer_status": {
+          "meaning": "Archived v84 optimizer diagnostic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "mask": {
+          "meaning": "Four-bit retained-source mask: bits 0,1,2,3 correspond to z=2,4,6,8.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "kept_count": {
+          "meaning": "Number of retained source blocks.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "kept_centers": {
+          "meaning": "Space-separated axial centers retained.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "capacity": {
+          "meaning": "Maximum possible absolute slice gain fraction for a unit source in the retained subset.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "normalized_efficiency": {
+          "meaning": "Slice efficiency after hypothetical normalization of the frozen remaining input.",
+          "units": "model units"
+        },
+        "input_norm": {
+          "meaning": "Euclidean coefficient norm, equal to weighted forcing norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_gain": {
+          "meaning": "Absolute signed-slice target amplitude (absolute value).",
+          "units": "model units"
+        },
+        "target_efficiency": {
+          "meaning": "Absolute slice target gain divided by maximum joint unit-input gain.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c0": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c1": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c2": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c3": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c4": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c5": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c6": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c7": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c8": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c9": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c10": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c11": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c12": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c13": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c14": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c15": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c16": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c17": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c18": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c19": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c20": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c21": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c22": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c23": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_complement_norm": {
+          "meaning": "Slice norm of all radial outputs except target.",
+          "units": "model units"
+        },
+        "slice_target_norm": {
+          "meaning": "Slice norm of target output.",
+          "units": "model units"
+        },
+        "slice_leakage": {
+          "meaning": "Slice complement norm divided by target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_target_retention": {
+          "meaning": "Slice target norm divided by intact parent target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_complement_norm": {
+          "meaning": "Tail norm of all radial outputs except target.",
+          "units": "model units"
+        },
+        "tail_target_norm": {
+          "meaning": "Tail norm of target output.",
+          "units": "model units"
+        },
+        "tail_leakage": {
+          "meaning": "Tail complement norm divided by target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_target_retention": {
+          "meaning": "Tail target norm divided by intact parent target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_complement_norm": {
+          "meaning": "Whole norm of all radial outputs except target.",
+          "units": "model units"
+        },
+        "whole_target_norm": {
+          "meaning": "Whole norm of target output.",
+          "units": "model units"
+        },
+        "whole_leakage": {
+          "meaning": "Whole complement norm divided by target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_target_retention": {
+          "meaning": "Whole target norm divided by intact parent target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "factor_checks.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "measurement_region"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "measurement_region": {
+          "meaning": "Region where the metric is evaluated: slice, tail, whole.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "complement_min_relative_eigenvalue": {
+          "meaning": "Minimum complement Gram eigenvalue divided by largest.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_min_relative_eigenvalue": {
+          "meaning": "Minimum target Gram eigenvalue divided by largest.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "complement_reconstruction_error": {
+          "meaning": "Frobenius relative error between reconstructed and archived complement Gram.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_reconstruction_error": {
+          "meaning": "Frobenius relative error between reconstructed and archived target Gram.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "independent_checks.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "mode",
+        "mask"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "mode": {
+          "meaning": "Independent solve: frozen, recovery, or block_error_1pct.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "mask": {
+          "meaning": "Four-bit retained-source mask: bits 0,1,2,3 correspond to z=2,4,6,8.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "source_norm": {
+          "meaning": "Physical weighted source norm in independent solve.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "max_physical_error": {
+          "meaning": "Maximum physical equation residual diagnostic over the two sheets.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "source_metric_error": {
+          "meaning": "Frobenius deviation of physical source Gram from identity.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c0": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c1": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c2": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c3": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c4": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c5": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c6": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c7": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c8": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c9": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c10": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c11": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c12": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c13": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c14": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c15": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c16": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c17": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c18": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c19": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c20": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c21": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c22": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c23": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_actual_leakage": {
+          "meaning": "Slice direct physical solve complement/target ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_predicted_leakage": {
+          "meaning": "Slice archived-bank predicted complement/target ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_absolute_leakage_error": {
+          "meaning": "Slice absolute difference between actual and predicted ratios.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_actual_target_norm": {
+          "meaning": "Slice direct physical solve target norm.",
+          "units": "model units"
+        },
+        "slice_predicted_target_norm": {
+          "meaning": "Slice archived-bank predicted target norm.",
+          "units": "model units"
+        },
+        "tail_actual_leakage": {
+          "meaning": "Tail direct physical solve complement/target ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_predicted_leakage": {
+          "meaning": "Tail archived-bank predicted complement/target ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_absolute_leakage_error": {
+          "meaning": "Tail absolute difference between actual and predicted ratios.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_actual_target_norm": {
+          "meaning": "Tail direct physical solve target norm.",
+          "units": "model units"
+        },
+        "tail_predicted_target_norm": {
+          "meaning": "Tail archived-bank predicted target norm.",
+          "units": "model units"
+        },
+        "whole_actual_leakage": {
+          "meaning": "Whole direct physical solve complement/target ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_predicted_leakage": {
+          "meaning": "Whole archived-bank predicted complement/target ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_absolute_leakage_error": {
+          "meaning": "Whole absolute difference between actual and predicted ratios.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_actual_target_norm": {
+          "meaning": "Whole direct physical solve target norm.",
+          "units": "model units"
+        },
+        "whole_predicted_target_norm": {
+          "meaning": "Whole archived-bank predicted target norm.",
+          "units": "model units"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "network.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "measurement_region",
+        "component",
+        "center_a",
+        "center_b"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "parent_optimizer_status": {
+          "meaning": "Archived v84 optimizer diagnostic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "measurement_region": {
+          "meaning": "Region where the metric is evaluated: slice, tail, whole.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "component": {
+          "meaning": "Target or complement.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "center_a": {
+          "meaning": "First axial source center in pair.",
+          "units": "model units"
+        },
+        "center_b": {
+          "meaning": "Second axial source center in pair.",
+          "units": "model units"
+        },
+        "cross_squared": {
+          "meaning": "Signed pair cross term 2 dot(v_a,v_b) in squared response norm units.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "cross_over_diagonal": {
+          "meaning": "Signed cross_squared divided by all four individual squared norms in this region and component.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "pair_cosine": {
+          "meaning": "Dot product of pair responses divided by their norms.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "diagonal_a": {
+          "meaning": "Squared norm of individual response a.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "diagonal_b": {
+          "meaning": "Squared norm of individual response b.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "radii.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "measurement_region",
+        "leakage_limit"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "parent_optimizer_status": {
+          "meaning": "Archived v84 optimizer diagnostic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "measurement_region": {
+          "meaning": "Region where the metric is evaluated: slice, tail, whole.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "leakage_limit": {
+          "meaning": "Allowed complement/target norm ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "nominal_leakage": {
+          "meaning": "Unperturbed complement/target norm ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "nominal_meets_limit": {
+          "meaning": "True when nominal ratio is at or below limit.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "box_safe_radius": {
+          "meaning": "Sufficient relative block amplitude error radius; zero if nominal fails.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "ball_safe_radius": {
+          "meaning": "Sufficient arbitrary coefficient l2 error radius relative to nominal coefficient norm; zero if nominal fails.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "recovery.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "mask"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "parent_optimizer_status": {
+          "meaning": "Archived v84 optimizer diagnostic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "mask": {
+          "meaning": "Four-bit retained-source mask: bits 0,1,2,3 correspond to z=2,4,6,8.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "kept_count": {
+          "meaning": "Number of retained source blocks.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "capacity": {
+          "meaning": "Maximum possible absolute slice gain fraction for a unit source in the retained subset.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "feasible": {
+          "meaning": "Whether the subset can meet the original slice gain floor.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "recovery_status": {
+          "meaning": "Feasible candidate optimizer status or infeasible_capacity; not an interval certificate.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "input_norm": {
+          "meaning": "Euclidean coefficient norm, equal to weighted forcing norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_gain": {
+          "meaning": "Absolute signed-slice target amplitude (absolute value).",
+          "units": "model units"
+        },
+        "target_efficiency": {
+          "meaning": "Absolute slice target gain divided by maximum joint unit-input gain.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c0": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c1": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c2": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c3": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c4": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c5": {
+          "meaning": "Signed forcing coefficient for axial center 2, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c6": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c7": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c8": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c9": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c10": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c11": {
+          "meaning": "Signed forcing coefficient for axial center 4, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c12": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c13": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c14": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c15": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c16": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c17": {
+          "meaning": "Signed forcing coefficient for axial center 6, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c18": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 0.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c19": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 1.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c20": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 2.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c21": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 3.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c22": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 4.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "c23": {
+          "meaning": "Signed forcing coefficient for axial center 8, radial channel 5.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_complement_norm": {
+          "meaning": "Slice norm of all radial outputs except target.",
+          "units": "model units"
+        },
+        "slice_target_norm": {
+          "meaning": "Slice norm of target output.",
+          "units": "model units"
+        },
+        "slice_leakage": {
+          "meaning": "Slice complement norm divided by target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "slice_target_retention": {
+          "meaning": "Slice target norm divided by intact parent target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_complement_norm": {
+          "meaning": "Tail norm of all radial outputs except target.",
+          "units": "model units"
+        },
+        "tail_target_norm": {
+          "meaning": "Tail norm of target output.",
+          "units": "model units"
+        },
+        "tail_leakage": {
+          "meaning": "Tail complement norm divided by target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "tail_target_retention": {
+          "meaning": "Tail target norm divided by intact parent target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_complement_norm": {
+          "meaning": "Whole norm of all radial outputs except target.",
+          "units": "model units"
+        },
+        "whole_target_norm": {
+          "meaning": "Whole norm of target output.",
+          "units": "model units"
+        },
+        "whole_leakage": {
+          "meaning": "Whole complement norm divided by target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "whole_target_retention": {
+          "meaning": "Whole target norm divided by intact parent target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "replay.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "measurement_region",
+        "component"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "parent_optimizer_status": {
+          "meaning": "Archived v84 optimizer diagnostic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "measurement_region": {
+          "meaning": "Region where the metric is evaluated: slice, tail, whole.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "component": {
+          "meaning": "Target or complement.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "reconstructed_norm": {
+          "meaning": "Norm evaluated from reconstructed Gram factor.",
+          "units": "model units"
+        },
+        "archived_norm": {
+          "meaning": "Reference norm archived by v84 QR-based calculation.",
+          "units": "model units"
+        },
+        "relative_error": {
+          "meaning": "Absolute norm discrepancy divided by archived norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "bank_scaled_error": {
+          "meaning": "Absolute norm discrepancy divided by spectral norm of reconstructed factor.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    },
+    "robustness.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "region",
+        "min_efficiency",
+        "measurement_region",
+        "error"
+      ],
+      "columns": {
+        "Q": {
+          "meaning": "Population charge label (0 synthetic).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "group": {
+          "meaning": "Population case: base, close90, or synthetic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "experiment": {
+          "meaning": "Frozen-trace experiment identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "geometry": {
+          "meaning": "Axial discretization: reference or coarse.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "target_delta": {
+          "meaning": "Distance from fold in continuation parameter.",
+          "units": "model units"
+        },
+        "observable": {
+          "meaning": "Static response component identifier.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "z": {
+          "meaning": "Axial observation plane in model length units.",
+          "units": "model units"
+        },
+        "target_channel": {
+          "meaning": "Zero-based radial mode selected as target.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "region": {
+          "meaning": "Region optimized for the parent/recovery.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "min_efficiency": {
+          "meaning": "Required slice gain fraction of the original joint-bank maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "parent_optimizer_status": {
+          "meaning": "Archived v84 optimizer diagnostic.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "measurement_region": {
+          "meaning": "Region where the metric is evaluated: slice, tail, whole.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "error": {
+          "meaning": "Relative perturbation radius (fraction, not percent).",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "nominal_leakage": {
+          "meaning": "Unperturbed complement/target norm ratio.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "vertex_max_leakage": {
+          "meaning": "Largest sampled ratio among 16 independent block amplitude vertices.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "vertex_min_target_retention": {
+          "meaning": "Minimum target norm among 16 vertices divided by nominal target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "box_upper_leakage": {
+          "meaning": "Upper bound on ratio throughout block error box; infinity if denominator lower bound is nonpositive.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "box_target_lower_retention": {
+          "meaning": "Projection-based lower target norm divided by nominal norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "box_slice_gain_lower_efficiency": {
+          "meaning": "Lower bound on absolute slice target gain divided by original joint maximum.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "worst_vertex": {
+          "meaning": "Four-character +/- sign pattern for largest vertex ratio in center order 2,4,6,8.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "ball_upper_leakage": {
+          "meaning": "Operator norm upper bound for arbitrary coefficient l2 perturbation ball; infinity if denominator lower bound nonpositive.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        },
+        "ball_target_lower_retention": {
+          "meaning": "Operator norm lower bound for target norm divided by nominal target norm.",
+          "units": "dimensionless ratio, index, or categorical as described"
+        }
+      },
+      "missing_values": "Blank/NaN means undefined ratio, infeasible recovery, or prediction not sampled. Positive infinity in upper bound means no finite bound from this inequality. No imputation."
+    }
+  }
+}
