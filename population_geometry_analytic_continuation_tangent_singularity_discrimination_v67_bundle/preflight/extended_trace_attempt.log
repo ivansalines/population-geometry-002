@@ -1,0 +1,3 @@
+V67 SELF TEST PASS {'inverse_error': np.float64(1.2011078030554929e-15), 'fd_error': np.float64(8.492298791292204e-12), 'scalar_fold': 0.2499999999994554, 'scalar_bracket': 1.4926059277443642e-09}
+V67 V66 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files

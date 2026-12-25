@@ -1,0 +1,5 @@
+# Preflight status
+- PASS: synthetic inverse and finite difference Jacobian, exact scalar fold and two-circuit complex monodromy (see self_test.log).
+- PASS: authenticated v58 (213 outputs) and v66 (11 outputs) from actual sendbacks, Q216 close90 400 radial channels, shell length 40, real continuation and 24-order coefficients. The initial local replay produced all archived real_trace_v1 outputs; outer tool reported timeout but COMPLETE was present in the recovered log. No Q1269 or shell-length comparison was executed locally.
+- INCOMPLETE: extended real-trace run with local scaling and complex loop exceeded local time limit and did not emit completed CSVs. The full current program is ready for server execution but this extended path is not yet validated on authentic 400-channel data. Synthetic loop is an independent scalar benchmark, not a result on real traces.
+- Padé is exploratory; even the first real replay shows conditioning warnings and residue instability, so no complex singularity claim is made from the approximants.

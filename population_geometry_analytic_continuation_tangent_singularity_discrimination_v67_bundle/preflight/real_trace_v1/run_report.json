@@ -1,0 +1,75 @@
+{
+  "classification": "FINITE_SHELL_ANALYTIC_CONTINUATION_FOLD_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "/mnt/data/population_geometry_boundary_tail_scaling_intrinsic_spectral_subspace_persistence_v58_sendback.zip",
+    "parent_v66": "/mnt/data/population_geometry_all_order_transparent_boundary_convergence_radius_v66_sendback.zip",
+    "out_dir": "/tmp/v67/realtest",
+    "q": [
+      216
+    ],
+    "cases": [
+      "close90"
+    ],
+    "shell_lengths": [
+      40.0
+    ],
+    "order": 24,
+    "arc_step": 0.055,
+    "arc_min": 2e-05,
+    "max_steps": 100,
+    "post_steps": 7,
+    "max_p": 1.5,
+    "mode_stride": 5,
+    "angles": [
+      0.15,
+      0.5,
+      1.5707963267948966,
+      3.141592653589793
+    ],
+    "skip_complex": true,
+    "skip_series": false,
+    "self_test": false
+  },
+  "parent_v66": "0341b7baf0492428aa75ecb068f635113ec4245a93cd9ba3b96b0fb42dc5f746",
+  "parent_v58": "cdd18e37820875d2cfb7751773f071bdc7fb53b6e0afe4b05dd26f941f4fb445",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "rows": {
+    "arc": 45,
+    "folds": 1,
+    "fixed_newton": 8,
+    "complex_probes": 0,
+    "coefficients": 24,
+    "radius_fits": 18,
+    "pade_candidates": 28
+  },
+  "cases": [
+    {
+      "Q": 216,
+      "case": "close90",
+      "L": 11.027568922305763,
+      "dz": 0.10025062656641737,
+      "multiplier": 0.9415210792400548,
+      "shell_length": 40.000000000000526,
+      "radius_v66": 13.293702361137957,
+      "trace_max": 0.018730394884074714,
+      "source": "v58_cropped_seed_fixed_multiplier",
+      "arc_points": 45,
+      "fold_status": "NUMERICAL_SIMPLE_FOLD_CANDIDATE",
+      "fold_p": 1.0037968484420507,
+      "fold_physical_trace": 0.24994169588906123,
+      "fixed_converged": 5,
+      "complex_converged": 0
+    }
+  ],
+  "limitations": [
+    "Finite radial grid and finite matched-linear exterior; fixed multiplier and cropped v58 trace, not global equilibrium.",
+    "Generalized gap is not a physical singular value. physical_sigma_upper is a trial-vector upper bound; positive SPD lower uses estimated eigenvalue, not interval certified. No full singular spectrum.",
+    "Complex rays are path-dependent Newton probes, not a proof of absence of complex singularities. Pade poles and residues are finite-order candidates, may be spurious.",
+    "Tangent series uses radial amplitude derivative (direction x), not the v66 translation direction. Fold tests and numerical branch continuation do not certify infinite-dimensional or continuum bifurcation.",
+    "Failed Newton or arclength is not a proof of nonexistence; no-bracket is inconclusive."
+  ]
+}
