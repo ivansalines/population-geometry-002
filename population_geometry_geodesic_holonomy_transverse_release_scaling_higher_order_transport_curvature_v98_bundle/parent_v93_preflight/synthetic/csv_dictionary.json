@@ -1,0 +1,15 @@
+{
+  "global_frontier.csv": "Each computed source and actual ball witness, plus numeric global ratio bracket. scope: retry, dense_base, dense_refine, release_scale. probe_base/tight/wide use 2e-6 * max(1,final upper) times 1, .25, 4. probe_base_legacy_class isolates old sign threshold 2e-10 at the same probe ratio. Probe classification is not a continuous moving-sheet exclusion. top_slope_actual=|c_top|/(tau-lambda) at witness ratio; top_slope_predicted is the exact diagonal-source stationary expression beta*|g_top|/(tau*lambda-mu*(tau-lambda)); source_inner_distance measures departure of retained source from inner diagonal minimizer, not a stationarity certificate.",
+  "dual_interval_trials.csv": "One trial per adaptive tier; qtol and stage 0/1/2; all q limits normalized by q_scale. Bounds by inherited v92 analytical inequalities with unchanged numerical cushions. Ratio updates only at decisive signs and feasible oracle candidates.",
+  "multiplier_transition.csv": "Observed opposing classes at endpoints, either probe compatibility at stated offset or local mixture at independently solved moving-sheet root; index_width is floor interval width. Multiple crossings retained; absence of event not monotonicity.",
+  "local_sheet.csv": "Independent v91 hard-sheet roots with |mix| and right derivative. Undefined, closed or unsolved sheets are unresolved. Local admissibility does not establish global optimality.",
+  "turning_secants.csv": "Adjacent sampled radii with unique upward transition for the same criterion, secant derivative range from endpoint intervals. Missing or multiply classified sectors not bridged.",
+  "sampled_peak_candidates.csv": "All unique upward observed transition intervals whose upper endpoint >= max of their lower endpoints; only among eligible sampled radii, not continuous maxima or confidence intervals.",
+  "release_scaling.csv": "Offsets above an independently bracketed local mixture crossing; tau excess, top overlap and eligibility for a descriptive power law. Distance range includes crossing uncertainty.",
+  "release_fits.csv": "Log-linear numerical power-law fits on >=4 eligible samples, no asymptotic or continuous certification.",
+  "adaptive_retry.csv": "Archived unresolved v92 cells independently recomputed; archived lower rechecked, never adopted automatically. Synthetic control row if no true ambiguity. Disjoint brackets flagged.",
+  "parent_replay.csv": "Numeric replay of archived candidate upper and Gram factorization errors.",
+  "failed_cells.csv": "Explicit failed computations (no finite feasible oracle seed).",
+  "coverage.csv": "Per bank, radius and criterion: computed class counts, unresolved values, observed transition count. Probe counts are base floors only; local counts include all local evaluations.",
+  "parent_transition.csv": "Authenticated v92 fixed-probe intervals for descriptive comparison. Probe margin in v92 depended on initial upper, and used older sign threshold; not exactly identical to v93."
+}

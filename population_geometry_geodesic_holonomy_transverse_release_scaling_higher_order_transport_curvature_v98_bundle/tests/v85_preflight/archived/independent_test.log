@@ -1,0 +1,2 @@
+V85 INDEPENDENT LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036, 'z': 10.0, 'target_channel': 0, 'region': 'whole', 'min_efficiency': 0.1} 10
+V85 INDEPENDENT PASS {'rows': 10, 'max_physical_error': 6.242490103407959e-11, 'max_absolute_leakage_error': 9.681546941919805e-08, 'scope': 'sampled target 0 only, fixed states'}

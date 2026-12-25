@@ -1,0 +1,17 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,error,criterion,computed,unresolved,feasible_or_admissible,excluded_or_released,transition_count
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.04,probe_base,16,0,2,14,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.04,probe_tight,16,0,2,14,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.04,probe_wide,16,0,2,14,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.04,local_mix,45,13,13,19,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.06,probe_base,16,0,2,14,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.06,probe_tight,16,0,2,14,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.06,probe_wide,16,0,2,14,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.06,local_mix,37,13,14,10,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,probe_base,15,0,2,13,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,probe_tight,15,0,2,13,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,probe_wide,15,0,2,13,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,local_mix,40,12,13,15,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.12,probe_base,15,0,2,13,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.12,probe_tight,15,0,2,13,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.12,probe_wide,15,0,2,13,1
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.12,local_mix,44,12,12,20,1

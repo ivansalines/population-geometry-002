@@ -1,0 +1,2 @@
+Q,group,experiment,fold_p,radial_cells,axial_cells,h,shell_length,source_norm,preconditioned_source_norm,source_support_end,field_scale,affine_replay_error,parent_jet_error,chart_inverse_error,center_prefactor,halfwidth_prefactor,root_even_prefactor_norm,root_odd_prefactor_norm
+0,synthetic,frozen_trace,0.7413367899934468,6,120,0.1,12.0,15.394217047484185,34.87334780396229,8.0,0.2750264562889716,3.3860740751478645e-13,1.845257652736118e-15,5.551115123125783e-17,-0.6224142628270588,-0.3704237872981388,0.22729926988134022,0.5804757131062136
