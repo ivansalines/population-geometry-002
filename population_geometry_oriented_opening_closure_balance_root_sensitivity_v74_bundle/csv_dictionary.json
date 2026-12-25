@@ -1,0 +1,236 @@
+{
+  "schema_version": "v74.1",
+  "units": "Dimensionless model units; force normalization uses the archived weighted discrete force metric; no SI interpretation. Ratios are fractions, not percentages.",
+  "sign_convention": "Fold gauge aligned to v72 injection; relative_split=(delta_plus-delta_minus)/delta_mean.",
+  "missing": "Blank/NaN indicates unavailable or unresolved; no zero imputation.",
+  "files": {
+    "coordinate_jets.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "order": "Ordinary Taylor coefficient order, zero based.",
+        "s_of_t": "Coefficient of s(t)",
+        "t_of_s": "Coefficient of inverse t(s)",
+        "parameter": "Coefficient of p(t)",
+        "gap": "Coefficient of critical gap(t)"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "order"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "design.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "level": "Zero-based index of reference delta0.",
+        "variant": "Source construction family, see README.",
+        "delta0": "Prescribed positive reference distance in dimensionless fold parameter.",
+        "force_norm": "Weighted physical force norm sqrt(c^T G c)",
+        "native_ratio": "Native m5/m4",
+        "physical_ratio": "m5/m4 in physical signed chart",
+        "local_ratio": "n5/n4 in t chart",
+        "coordinate_balance": "2*d3, v73 leading cancellation target for n5/n4",
+        "leading_balance": "-m5/m4, leading physical split coefficient",
+        "seventh_ratio": "m7/m4",
+        "low_relative": "Maximum absolute m1..m3 divided by abs(m4)",
+        "injection_relative_error": "Relative error of target unnormalized zeroth coupling",
+        "m0": "Force-normalized numerator coefficient of s^0",
+        "m1": "Force-normalized numerator coefficient of s^1",
+        "m2": "Force-normalized numerator coefficient of s^2",
+        "m3": "Force-normalized numerator coefficient of s^3",
+        "m4": "Force-normalized numerator coefficient of s^4",
+        "m5": "Force-normalized numerator coefficient of s^5",
+        "m6": "Force-normalized numerator coefficient of s^6",
+        "m7": "Force-normalized numerator coefficient of s^7",
+        "n0": "Force-normalized numerator coefficient of t^0",
+        "n1": "Force-normalized numerator coefficient of t^1",
+        "n2": "Force-normalized numerator coefficient of t^2",
+        "n3": "Force-normalized numerator coefficient of t^3",
+        "n4": "Force-normalized numerator coefficient of t^4",
+        "n5": "Force-normalized numerator coefficient of t^5",
+        "n6": "Force-normalized numerator coefficient of t^6",
+        "n7": "Force-normalized numerator coefficient of t^7"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "variant"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "folds.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "fold_p": "Fold parameter",
+        "delta_cubic": "Cubic coefficient of delta(t)",
+        "delta_quadratic": "Quadratic coefficient of delta(t)",
+        "parameter_linear": "Numerical residual linear coefficient p(t)",
+        "gap_fold": "Critical generalized gap at fold",
+        "square_root_factor": "z/t scale",
+        "chart_inverse_error": "Norm of formal inverse composition residual",
+        "max_jet_residual": "Maximum field/eigen recursion residual",
+        "force_rank": "Retained Gram rank",
+        "gram_condition": "Retained force Gram eigenvalue ratio",
+        "rank4": "Rank of first four source rows",
+        "rank5": "Rank of first five source rows",
+        "rank_injection": "Rank of injection constraints m1..m5",
+        "rank6": "Rank of m0..m5 constraints",
+        "seventh_visibility": "Norm of projected seventh row in whitened force space",
+        "native_ratio": "Native m5/m4",
+        "balance_force_cost": "Balanced force norm before injection relative to native unit norm",
+        "ratio_scale": "Dimensionless m5/m4 intervention per unit lambda",
+        "correction_visibility": "Norm of projected fifth row",
+        "injection_visibility": "Norm of projected zeroth row"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "roots.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "level": "Zero-based index of reference delta0.",
+        "variant": "Source construction family, see README.",
+        "branch": "Signed local chart sheet, -1 or +1.",
+        "delta0": "Prescribed positive reference distance in dimensionless fold parameter.",
+        "model4_delta": "Physical delta predicted by degree-four numerator polynomial",
+        "model5_delta": "Physical delta predicted by degree-five polynomial",
+        "model7_delta": "Physical delta predicted by degree-seven polynomial",
+        "bracket_lo": "Lower abs(t) root bracket endpoint",
+        "bracket_hi": "Upper abs(t) root bracket endpoint",
+        "status": "NO_RESOLVED_BRACKET or BRACKETED_NUMERICAL_ROOT",
+        "t": "Signed t of independently computed root",
+        "delta": "Measured physical distance p_fold-p",
+        "gap": "Signed generalized gap at root",
+        "numerator": "Force-normalized coupling at root",
+        "numerator_floor": "Heuristic absolute coupling resolution threshold",
+        "field_residual": "Bordered field residual at root",
+        "slope": "dN/dt by central difference",
+        "delta_slope": "d(delta)/dt by central difference",
+        "delta_uncertainty_proxy": "Heuristic physical root uncertainty from numerator floor and slope",
+        "implicit_delta_sensitivity": "Implicit derivative d(delta)/d(lambda) along declared source direction"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "variant",
+        "branch"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "scaling_fits.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "variant": "Source construction family, see README.",
+        "resolved_pairs": "Count of eligible split_resolved pairs",
+        "relative_exponent": "Log-log fit of abs(relative_split) versus delta_mean; blank if fewer than three pairs",
+        "expected_exponent": "Conditional asymptotic prediction 0.5 or 1.5"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "variant"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "sensitivity.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "branch": "Signed local chart sheet, -1 or +1.",
+        "delta0": "Prescribed positive reference distance in dimensionless fold parameter.",
+        "implicit": "Implicit derivative d(delta)/d(lambda)",
+        "finite_difference": "Independent root secant over lambda +/-0.1",
+        "absolute_error": "Absolute difference of derivative estimates",
+        "relative_error": "Absolute error divided by abs(finite_difference)",
+        "fd_uncertainty_proxy": "Sum of perturbed-root uncertainty proxies divided by 0.2",
+        "fd_resolved": "Absolute finite difference exceeds three times uncertainty proxy"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "branch"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "separation.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "level": "Zero-based index of reference delta0.",
+        "variant": "Source construction family, see README.",
+        "delta0": "Prescribed positive reference distance in dimensionless fold parameter.",
+        "delta_mean": "Mean physical root distance",
+        "delta_minus": "Negative sheet physical root distance",
+        "delta_plus": "Positive sheet physical root distance",
+        "signed_split": "delta_plus minus delta_minus",
+        "relative_split": "Signed split divided by delta_mean",
+        "relative_uncertainty": "Sum of root uncertainty proxies divided by delta_mean",
+        "split_resolved": "Absolute split exceeds three times sum of root uncertainty proxies",
+        "leading_relative": "Leading prediction -m5/m4*sqrt(delta0)",
+        "seventh_relative": "Seventh-only prediction -m7/m4*delta0^(3/2)",
+        "jet7_relative": "Relative split from degree-seven polynomial roots",
+        "relative_model_error": "Measured relative split minus degree-seven prediction"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "variant"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    },
+    "source_coefficients.csv": {
+      "generator": "scripts/inspect_population_geometry_v74.py",
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic test.",
+        "group": "Seed configuration: close90/base or synthetic.",
+        "experiment": "Frozen boundary trace experiment.",
+        "level": "Zero-based index of reference delta0.",
+        "variant": "Source construction family, see README.",
+        "index": "Zero-based physical bank coefficient index.",
+        "coefficient": "Original coefficient multiplying deterministic physical force profile"
+      },
+      "keys": [
+        "Q",
+        "group",
+        "experiment",
+        "level",
+        "variant",
+        "index"
+      ],
+      "filters": "Use split_resolved/fd_resolved where present; root numerical values only for BRACKETED_NUMERICAL_ROOT."
+    }
+  }
+}

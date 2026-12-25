@@ -1,0 +1,43 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_ORIENTED_ROOT_BALANCE_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v72": "population_geometry_v72",
+    "parent_v73": "population_geometry_v73",
+    "out_dir": "population_geometry_v74",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v73": "d93d83d12b12d582e75ba23d3adc5f65d7a4484c6913ee61400411ec64efff61",
+  "parent_v72": "2c98d3dd5aac5c044afc971ab9f0b3809e90b46a48315e89283f71677f060eb4",
+  "rows": {
+    "folds": 4,
+    "design": 128,
+    "source_coefficients": 2304,
+    "coordinate_jets": 32,
+    "roots": 256,
+    "separation": 109,
+    "sensitivity": 8,
+    "scaling_fits": 20
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Finite radial and axial h/4 shell; fixed trace/multiplier.",
+    "Source-space interventions, not a nonlinear modification of the equilibrium.",
+    "Physical signed square-root coordinate ignores finite fold linear residual in the analytic chart.",
+    "Numerical brackets and heuristic uncertainty, not interval certificates.",
+    "Balanced exponent conditional on nonzero seventh coefficient and resolved lower-order residuals."
+  ]
+}
