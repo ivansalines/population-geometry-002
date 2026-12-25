@@ -1,0 +1,7 @@
+Q,group,experiment,convention,method,relative_error,projector_error
+0,synthetic,frozen_trace,signed_t,fine_constant,0.0006023353476441519,0.00024039064279473283
+0,synthetic,frozen_trace,signed_t,fine_linear,0.00018651781915242414,9.358258512181535e-05
+0,synthetic,frozen_trace,signed_t,three_grid_quadratic,0.00016331122494804294,8.38463645880496e-05
+0,synthetic,frozen_trace,unit_rows,fine_constant,0.0008454017970697677,0.00024039064279596505
+0,synthetic,frozen_trace,unit_rows,fine_linear,0.00012789217248790067,9.653088194576551e-05
+0,synthetic,frozen_trace,unit_rows,three_grid_quadratic,0.00011000609871748418,8.613060236013507e-05

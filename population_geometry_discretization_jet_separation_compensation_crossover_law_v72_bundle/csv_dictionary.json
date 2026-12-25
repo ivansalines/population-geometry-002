@@ -1,0 +1,323 @@
+{
+  "block_spectrum.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "convention",
+      "h_order",
+      "rtol",
+      "index"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "convention": "signed_t or unit_rows.",
+      "h_order": "Power of h/h_ref: 0, 2, 4.",
+      "rtol": "Relative SVD rank cutoff.",
+      "index": "Zero-based coefficient or singular value index within table.",
+      "singular_value": "Singular value of residual normalized block.",
+      "stack_rank": "Retained rank of all blocks through current order.",
+      "rank_increment": "Change in retained stacked rank after adding block.",
+      "stack_condition": "Largest / smallest retained singular value."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "crossover_design.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "source"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "source": "Fixed physical bank source identifier.",
+      "kind": "transport, local or controlled intervention.",
+      "requested_A_unscaled": "Requested signed leakage pole coefficient before force normalization.",
+      "requested_min_delta": "Injection target for concordant sign; opposite-sign root is sqrt(3) times target.",
+      "force_norm": "Weighted Euclidean physical force norm on indicated grid.",
+      "A": "Signed leading leakage pole coefficient per actual force norm.",
+      "B4": "Signed quartic pole coefficient per actual force norm.",
+      "same_sign": "True if A and B4 have concordant signs.",
+      "predicted_extremum_delta": "Two-term asymptotic minimum or root.",
+      "t0_coupling": "Signed t Taylor coefficient order 0 paired with source per actual force norm.",
+      "t1_coupling": "Signed t Taylor coefficient order 1 paired with source per actual force norm.",
+      "t2_coupling": "Signed t Taylor coefficient order 2 paired with source per actual force norm.",
+      "t3_coupling": "Signed t Taylor coefficient order 3 paired with source per actual force norm.",
+      "t4_coupling": "Signed t Taylor coefficient order 4 paired with source per actual force norm."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "crossover_extrema.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "source",
+      "branch"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "source": "Fixed physical bank source identifier.",
+      "kind": "transport, local or controlled intervention.",
+      "branch": "Signed local coordinate: -1 or +1.",
+      "A": "Signed leading leakage pole coefficient per actual force norm.",
+      "B4": "Signed quartic pole coefficient per actual force norm.",
+      "predicted_delta": "Two-term asymptotic minimum (same sign) or root (opposite sign).",
+      "same_sign": "True if A and B4 have concordant signs.",
+      "sampled_min_delta": "Actual delta at minimum among sampled nodes including unresolved.",
+      "sampled_min_pole": "Magnitude at sampled minimum.",
+      "min_resolved": "Sampled minimum exceeds numerical floor.",
+      "min_interior": "Minimum is not at either end of scan.",
+      "bracketed_root_delta": "Log-linear estimate between resolved opposite signs; blank if absent.",
+      "root_brackets": "Number of sign-change brackets between resolved samples.",
+      "min_ratio": "Sampled minimum delta divided by predicted delta.",
+      "root_ratio": "Estimated root delta divided by predicted delta."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "crossover_fits.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "branch"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "branch": "Signed local coordinate: -1 or +1.",
+      "usable_minima": "Count of resolved interior controlled same-sign minima.",
+      "expected_exponent": "Theoretical slope 1/2.",
+      "measured_exponent": "Log-log fit of minimum delta versus abs(A/B4), requires >=3 usable minima."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "crossover_response.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "source",
+      "branch",
+      "delta_target"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "source": "Fixed physical bank source identifier.",
+      "kind": "transport, local or controlled intervention.",
+      "branch": "Signed local coordinate: -1 or +1.",
+      "delta_target": "t^2; nominal distance, dimensionless p coordinate.",
+      "delta_p": "Actual p_fold minus corrected p.",
+      "t": "Signed square-root coordinate z/a.",
+      "gap": "Signed generalized critical gap.",
+      "field_residual": "Norm of bordered Newton residual.",
+      "signed_pole": "Measured signed critical pole coefficient per actual force norm.",
+      "pole": "Magnitude of signed_pole.",
+      "resolution_floor": "Heuristic pole magnitude floor per force norm.",
+      "resolved": "Measured coupling exceeds heuristic threshold.",
+      "two_term": "Signed A/t+B4*t^3 per force norm.",
+      "five_term": "Signed fourth-order Taylor numerator divided by measured gap and force norm.",
+      "lower_terms": "Taylor numerator orders 0..3 divided by measured gap and force norm.",
+      "quartic_term": "Taylor numerator order 4 divided by measured gap and force norm."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "folds.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "grid"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "grid": "h, h2, h4 or h8 relative axial spacing.",
+      "dz": "Axial mesh step in model length units.",
+      "shell_length": "Realized exterior length in model length units.",
+      "fold_p": "Fold position in dimensionless p=s/R_v66.",
+      "fold_residual": "Norm of preconditioned field residual at fold.",
+      "bracket_width": "Euclidean pseudo-arclength fold bracket width.",
+      "dp_darc": "Parameter derivative along continuation tangent.",
+      "mode_status": "Generalized mode solver status.",
+      "eta_max": "Largest generalized eigenvalue.",
+      "eta_second": "Second largest generalized eigenvalue.",
+      "generalized_gap": "1-eta_max.",
+      "mode_residual": "Norm of generalized eigenpair residual.",
+      "physical_sigma_upper": "Trial-vector upper estimate of smallest physical singular value.",
+      "physical_rayleigh": "Physical Jacobian Rayleigh quotient on critical mode.",
+      "physical_spd_lower": "Estimated positive-gap SPD lower bound, not certified.",
+      "fold_transversality": "Signed fold source projection.",
+      "fold_curvature": "Signed local nonlinear curvature projection.",
+      "square_root_factor": "Positive a with z approximately a times signed sqrt(delta).",
+      "parent_fold_p": "Archived v71 fold; blank for h8 or synthetic.",
+      "fold_replay_error": "Absolute replay difference, blank without archived fold.",
+      "physical_trace_peak": "Maximum unscaled physical boundary trace.",
+      "critical_trace_peak": "Maximum trace scaled to fold.",
+      "gap_z_slope": "First coefficient of gap in local z.",
+      "jet_residual": "Maximum eigen-jet equation residual."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "holdout.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "convention",
+      "method"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "convention": "signed_t or unit_rows.",
+      "method": "Matrix prediction method.",
+      "relative_error": "Frobenius error divided by truth norm.",
+      "projector_error": "Spectral norm of difference between row-space projectors."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "jet_comparison.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "convention"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "convention": "signed_t or unit_rows.",
+      "E0_norm": "Frobenius norm of interpolated E0 coefficient.",
+      "E2_norm": "Frobenius norm of interpolated E2 coefficient.",
+      "E4_norm": "Frobenius norm of interpolated E4 coefficient.",
+      "coarse_fine_E2_difference": "Frobenius norm of coarse/fine first divided difference disagreement.",
+      "richardson_pair_difference": "Frobenius norm of the two linear extrapolated E0 estimates difference.",
+      "projector_contraction": "Ratio of coarse to fine adjacent-grid projector distances.",
+      "interpolation_residual": "Maximum Frobenius reconstruction residual on three training matrices."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "jet_entries.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "convention",
+      "h_order",
+      "dual_order",
+      "whitened_index"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "convention": "signed_t or unit_rows.",
+      "h_order": "Power of h/h_ref: 0, 2, 4.",
+      "dual_order": "Taylor coefficient order in signed t.",
+      "whitened_index": "Zero-based whitened force coordinate.",
+      "value": "Numerical matrix element in the indicated coordinates."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "source_coefficients.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "source",
+      "index"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "source": "Fixed physical bank source identifier.",
+      "index": "Zero-based coefficient or singular value index within table.",
+      "coefficient": "Physical bank coefficient (same across transported grids)."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "source_transport.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "grid",
+      "source"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "grid": "h, h2, h4 or h8 relative axial spacing.",
+      "dz": "Axial mesh step in model length units.",
+      "shell_length": "Realized exterior length in model length units.",
+      "source": "Fixed physical bank source identifier.",
+      "force_norm": "Weighted Euclidean physical force norm on indicated grid.",
+      "ell0_coupling": "Raw local z Taylor coefficient order 0 paired with transported source.",
+      "ell1_coupling": "Raw local z Taylor coefficient order 1 paired with transported source.",
+      "ell2_coupling": "Raw local z Taylor coefficient order 2 paired with transported source.",
+      "ell3_coupling": "Raw local z Taylor coefficient order 3 paired with transported source.",
+      "ell4_coupling": "Raw local z Taylor coefficient order 4 paired with transported source.",
+      "cancelled_max": "Maximum absolute coupling among local z orders 0..3.",
+      "leading_per_force": "Local z order-4 coupling per force norm."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  },
+  "whitener.csv": {
+    "key": [
+      "Q",
+      "group",
+      "experiment",
+      "physical_index",
+      "whitened_index"
+    ],
+    "columns": {
+      "Q": "Charge label; 0 synthetic, 216 or 1269 real.",
+      "group": "Seed case or synthetic.",
+      "experiment": "Frozen physical trace experiment.",
+      "physical_index": "Zero-based physical bank coefficient.",
+      "whitened_index": "Zero-based whitened force coordinate.",
+      "value": "Numerical matrix element in the indicated coordinates."
+    },
+    "missing": "Blank numeric cells are not available/applicable, never zero. No holdout table unless requested.",
+    "generator": "scripts/inspect_population_geometry_v72.py",
+    "units": "Dimensionless model coordinates and weighted model norms unless explicitly marked model length."
+  }
+}

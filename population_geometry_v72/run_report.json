@@ -1,0 +1,47 @@
+{
+  "classification": "FINITE_RADIAL_AXIAL_DISCRETIZATION_JET_SIGNED_CROSSOVER_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v71": "population_geometry_v71",
+    "out_dir": "population_geometry_v72",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "holdout_h8": false,
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v71": "8479d3eaa19c43e97526b1ec8e14d3e919efe4d0a0710aa098a219c3017348ef",
+  "rows": {
+    "folds": 12,
+    "whitener": 1296,
+    "jet_entries": 1728,
+    "jet_comparison": 8,
+    "block_spectrum": 384,
+    "holdout": 0,
+    "source_coefficients": 1152,
+    "source_transport": 84,
+    "crossover_design": 64,
+    "crossover_response": 4480,
+    "crossover_extrema": 128,
+    "crossover_fits": 8
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Three-grid quadratic interpolation is not independent validation; optional h8 holdout only measures matrix and source transport.",
+    "Finite radial operator, fixed trace/multiplier and exterior length.",
+    "Gauge aligned signed t and row-normalized jets are coordinate-dependent diagnostics.",
+    "Controlled contamination deliberately designed locally at h4, not a held-out transport test.",
+    "Pole only, no regular inverse or nonlinear finite-forcing response. Resolution floor heuristic.",
+    "Minima sampled, roots bracketed and log-linearly estimated, not certified."
+  ]
+}

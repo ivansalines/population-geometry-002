@@ -1,0 +1,64 @@
+./PARENT_V71_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_schema.log: OK
+./preflight/self_test.log: OK
+./preflight/synthetic/block_spectrum.csv: OK
+./preflight/synthetic/crossover_design.csv: OK
+./preflight/synthetic/crossover_extrema.csv: OK
+./preflight/synthetic/crossover_fits.csv: OK
+./preflight/synthetic/crossover_response.csv: OK
+./preflight/synthetic/folds.csv: OK
+./preflight/synthetic/holdout.csv: OK
+./preflight/synthetic/jet_comparison.csv: OK
+./preflight/synthetic/jet_entries.csv: OK
+./preflight/synthetic/source_coefficients.csv: OK
+./preflight/synthetic/source_transport.csv: OK
+./preflight/synthetic/whitener.csv: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/inspect_population_geometry_v71.py: OK
+./scripts/inspect_population_geometry_v72.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V72 V71 AUTHENTICATED 12
+V59 PARENT AUTHENTICATED: 213 output files
+V72 FOLD {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} 0 1.0037968484420516
+V72 FOLD {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} 1 1.0037780696252834
+V72 FOLD {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} 2 1.003773376553633
+V72 GROUP COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'}
+V72 FOLD {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0 1.0038114810445118
+V72 FOLD {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 1 1.0037928807421603
+V72 FOLD {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 2 1.003788232234341
+V72 GROUP COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'}
+V72 FOLD {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} 0 1.0024167951381315
+V72 FOLD {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} 1 1.0023822512340095
+V72 FOLD {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} 2 1.0023736193886708
+V72 GROUP COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'}
+V72 FOLD {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0 1.0026206612112336
+V72 FOLD {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 1 1.0025853211640101
+V72 FOLD {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 2 1.0025764904803198
+V72 GROUP COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'}
+V72 COMPLETE FINITE_RADIAL_AXIAL_DISCRETIZATION_JET_SIGNED_CROSSOVER_DIAGNOSTIC_ONLY

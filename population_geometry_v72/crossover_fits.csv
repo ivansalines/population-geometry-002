@@ -1,0 +1,9 @@
+Q,group,experiment,branch,usable_minima,expected_exponent,measured_exponent
+216,close90,frozen_trace,-1,2,0.5,
+216,close90,frozen_trace,1,2,0.5,
+216,base,frozen_trace,-1,2,0.5,
+216,base,frozen_trace,1,2,0.5,
+1269,close90,frozen_trace,-1,3,0.5,0.5003125985140344
+1269,close90,frozen_trace,1,3,0.5,0.5000406190814226
+1269,base,frozen_trace,-1,3,0.5,0.500288417397311
+1269,base,frozen_trace,1,3,0.5,0.500055328522962
