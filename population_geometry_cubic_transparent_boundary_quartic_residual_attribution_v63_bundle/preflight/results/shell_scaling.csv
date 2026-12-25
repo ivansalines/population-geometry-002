@@ -1,0 +1,9 @@
+Q,case,branch,observable,exponent
+216,base,cubic_actual,quadratic_error,3.0008558308553805
+216,base,cubic_actual,cubic_error,4.0010546648449665
+216,base,cubic_actual,quadratic_tangent_error,3.0011414930178555
+216,base,cubic_actual,cubic_tangent_error,4.001303936754319
+216,base,quadratic_actual,quadratic_error,3.000855830379842
+216,base,quadratic_actual,cubic_error,4.001054448650989
+216,base,quadratic_actual,quadratic_tangent_error,3.0011414924303534
+216,base,quadratic_actual,cubic_tangent_error,4.001303832863481

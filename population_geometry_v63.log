@@ -1,0 +1,99 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/base216_charge.log: OK
+./preflight/initial_reporting_failure.log: OK
+./preflight/results/SCIENTIFIC_REPORT.md: OK
+./preflight/results/boundary_intervention.png: OK
+./preflight/results/boundary_scan.csv: OK
+./preflight/results/csv_dictionary.json: OK
+./preflight/results/explicit_shell.csv: OK
+./preflight/results/intervention_ratios.csv: OK
+./preflight/results/output_sha256.txt: OK
+./preflight/results/relaxation.csv: OK
+./preflight/results/residual_scaling.csv: OK
+./preflight/results/run_report.json: OK
+./preflight/results/scientific_summary.json: OK
+./preflight/results/shell_scaling.csv: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V63 SELF TEST PASS: cubic directional derivative, Euler homogeneity, fourth-order shell errors, sparse/flux parity {'fd': np.float64(2.746333092759288e-09), 'field_ratios': [np.float64(16.003648658054967), np.float64(16.001824645334906)], 'tangent_ratios': [np.float64(16.003661387359983), np.float64(16.001831671862252)]}
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+V62 V61 AUTHENTICATED 10
+V63 V62 AUTHENTICATED 10
+Q216 close50 quadratic_actual: lambda=-2.248152623e-08 residual=2.48e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close50 tangent_only: lambda=-5.789897821e-09 residual=2.49e-17 shift=1.669e-08 exterior_charge=0.000e+00
+Q216 close50 field_only: lambda=-1.696083853e-08 residual=2.46e-17 shift=5.521e-09 exterior_charge=0.000e+00
+Q216 close50 cubic_actual: lambda=-2.685875137e-10 residual=2.50e-17 shift=2.221e-08 exterior_charge=0.000e+00
+Q216 close50 cubic_charge: lambda=-2.688431634e-10 residual=2.51e-17 shift=2.221e-08 exterior_charge=1.234e-04
+Q216 close25 quadratic_actual: lambda=-6.200123263e-10 residual=2.51e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 close25 tangent_only: lambda=-1.569729925e-10 residual=2.48e-17 shift=4.630e-10 exterior_charge=0.000e+00
+Q216 close25 field_only: lambda=-4.660506982e-10 residual=2.52e-17 shift=1.540e-10 exterior_charge=0.000e+00
+Q216 close25 cubic_actual: lambda=-3.008645421e-12 residual=2.49e-17 shift=6.170e-10 exterior_charge=0.000e+00
+Q216 close25 cubic_charge: lambda=-3.009307741e-12 residual=2.50e-17 shift=6.170e-10 exterior_charge=2.052e-05
+Q216 base quadratic_actual: lambda=-1.691640697e-11 residual=2.51e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 base tangent_only: lambda=-4.252180012e-12 residual=2.51e-17 shift=1.266e-11 exterior_charge=0.000e+00
+Q216 base field_only: lambda=-1.269754716e-11 residual=2.49e-17 shift=4.219e-12 exterior_charge=0.000e+00
+Q216 base cubic_actual: lambda=-3.330817627e-14 residual=2.51e-17 shift=1.688e-11 exterior_charge=0.000e+00
+Q216 base cubic_charge: lambda=-3.330943789e-14 residual=2.49e-17 shift=1.688e-11 exterior_charge=3.400e-06
+Q216 add25_N quadratic_actual: lambda=-4.603285535e-13 residual=2.55e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 add25_N tangent_only: lambda=-1.153595221e-13 residual=2.50e-17 shift=3.450e-13 exterior_charge=0.000e+00
+Q216 add25_N field_only: lambda=-3.453366541e-13 residual=2.47e-17 shift=1.150e-13 exterior_charge=0.000e+00
+Q216 add25_N cubic_actual: lambda=-3.675691165e-16 residual=2.51e-17 shift=4.600e-13 exterior_charge=0.000e+00
+Q216 add25_N cubic_charge: lambda=-3.675805897e-16 residual=2.49e-17 shift=4.600e-13 exterior_charge=5.624e-07
+Q216 add50_N quadratic_actual: lambda=-1.252682238e-14 residual=2.56e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 add50_N tangent_only: lambda=-3.135118147e-15 residual=2.51e-17 shift=9.392e-15 exterior_charge=0.000e+00
+Q216 add50_N field_only: lambda=-9.395676656e-15 residual=2.51e-17 shift=3.131e-15 exterior_charge=0.000e+00
+Q216 add50_N cubic_actual: lambda=-3.973074527e-18 residual=2.51e-17 shift=1.252e-14 exterior_charge=0.000e+00
+Q216 add50_N cubic_charge: lambda=-1.521397684e-16 residual=2.53e-17 shift=1.237e-14 exterior_charge=9.298e-08
+Q216 axial2 quadratic_actual: lambda=-1.612210954e-11 residual=3.83e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 axial2 tangent_only: lambda=-4.052615966e-12 residual=3.84e-17 shift=1.207e-11 exterior_charge=0.000e+00
+Q216 axial2 field_only: lambda=-1.210136413e-11 residual=3.85e-17 shift=4.021e-12 exterior_charge=0.000e+00
+Q216 axial2 cubic_actual: lambda=-3.185944073e-14 residual=3.87e-17 shift=1.609e-11 exterior_charge=0.000e+00
+Q216 axial2 cubic_charge: lambda=-3.186059572e-14 residual=3.84e-17 shift=1.609e-11 exterior_charge=3.400e-06
+Q1269 close50 quadratic_actual: lambda=-8.092450303e-13 residual=2.69e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close50 tangent_only: lambda=-2.028383498e-13 residual=2.73e-17 shift=6.064e-13 exterior_charge=0.000e+00
+Q1269 close50 field_only: lambda=-6.070213788e-13 residual=2.73e-17 shift=2.022e-13 exterior_charge=0.000e+00
+Q1269 close50 cubic_actual: lambda=-6.146520693e-16 residual=2.69e-17 shift=8.086e-13 exterior_charge=0.000e+00
+Q1269 close50 cubic_charge: lambda=-6.144465327e-16 residual=2.75e-17 shift=8.086e-13 exterior_charge=4.562e-07
+Q1269 close25 quadratic_actual: lambda=-2.823982535e-15 residual=2.69e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 close25 tangent_only: lambda=-7.067962069e-16 residual=2.74e-17 shift=2.117e-15 exterior_charge=0.000e+00
+Q1269 close25 field_only: lambda=-2.117590404e-15 residual=2.75e-17 shift=7.064e-16 exterior_charge=0.000e+00
+Q1269 close25 cubic_actual: lambda=-4.042464787e-19 residual=2.71e-17 shift=2.824e-15 exterior_charge=0.000e+00
+Q1269 close25 cubic_charge: lambda=-1.471344187e-18 residual=2.74e-17 shift=2.823e-15 exterior_charge=2.725e-08
+Q1269 base quadratic_actual: lambda=-9.986444599e-18 residual=2.72e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 base tangent_only: lambda=-2.544059949e-18 residual=2.72e-17 shift=7.442e-18 exterior_charge=0.000e+00
+Q1269 base field_only: lambda=-7.446297977e-18 residual=2.77e-17 shift=2.540e-18 exterior_charge=0.000e+00
+Q1269 base cubic_actual: lambda=-4.438398111e-21 residual=2.72e-17 shift=9.982e-18 exterior_charge=0.000e+00
+Q1269 base cubic_charge: lambda=5.878608889e-21 residual=2.73e-17 shift=9.992e-18 exterior_charge=1.630e-09
+Q1269 add25_N quadratic_actual: lambda=-7.188814417e-20 residual=2.72e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 add25_N tangent_only: lambda=-4.574060605e-20 residual=2.79e-17 shift=2.615e-20 exterior_charge=0.000e+00
+Q1269 add25_N field_only: lambda=-9.668424082e-21 residual=2.72e-17 shift=6.222e-20 exterior_charge=0.000e+00
+Q1269 add25_N cubic_actual: lambda=1.665456548e-20 residual=2.74e-17 shift=8.854e-20 exterior_charge=0.000e+00
+Q1269 add25_N cubic_charge: lambda=2.660747061e-20 residual=2.75e-17 shift=9.850e-20 exterior_charge=9.761e-11
+Q1269 add50_N quadratic_actual: lambda=-2.418677014e-20 residual=2.77e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 add50_N tangent_only: lambda=-2.398258725e-20 residual=2.78e-17 shift=2.042e-22 exterior_charge=0.000e+00
+Q1269 add50_N field_only: lambda=-2.403284387e-20 residual=2.74e-17 shift=1.539e-22 exterior_charge=0.000e+00
+Q1269 add50_N cubic_actual: lambda=-2.398258725e-20 residual=2.78e-17 shift=2.042e-22 exterior_charge=0.000e+00
+Q1269 add50_N cubic_charge: lambda=9.126174820e-20 residual=2.80e-17 shift=1.154e-19 exterior_charge=5.848e-12
+Q1269 axial2 quadratic_actual: lambda=-8.606138574e-18 residual=4.21e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q1269 axial2 tangent_only: lambda=-2.282041013e-18 residual=4.18e-17 shift=6.324e-18 exterior_charge=0.000e+00
+Q1269 axial2 field_only: lambda=-6.341853981e-18 residual=4.22e-17 shift=2.264e-18 exterior_charge=0.000e+00
+Q1269 axial2 cubic_actual: lambda=-1.761856978e-20 residual=4.16e-17 shift=8.589e-18 exterior_charge=0.000e+00
+Q1269 axial2 cubic_charge: lambda=4.614625977e-20 residual=4.17e-17 shift=8.652e-18 exterior_charge=1.630e-09
+V63 COMPLETE FINITE_DOMAIN_CUBIC_STABLE_TAIL_AND_EXTERIOR_CHARGE_DIAGNOSTIC_ONLY

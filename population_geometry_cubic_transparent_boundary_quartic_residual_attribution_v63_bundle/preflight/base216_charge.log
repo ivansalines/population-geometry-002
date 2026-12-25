@@ -1,0 +1,12 @@
+V63 SELF TEST PASS: cubic directional derivative, Euler homogeneity, fourth-order shell errors, sparse/flux parity {'fd': np.float64(2.7462295596973016e-09), 'field_ratios': [np.float64(16.003648658458278), np.float64(16.001824647636493)], 'tangent_ratios': [np.float64(16.003661389221424), np.float64(16.00183168023876)]}
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+V62 V61 AUTHENTICATED 10
+V63 V62 AUTHENTICATED 10
+Q216 base quadratic_actual: lambda=-1.691640697e-11 residual=2.53e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 base tangent_only: lambda=-4.252180012e-12 residual=2.50e-17 shift=1.266e-11 exterior_charge=0.000e+00
+Q216 base field_only: lambda=-1.269754727e-11 residual=2.51e-17 shift=4.219e-12 exterior_charge=0.000e+00
+Q216 base cubic_actual: lambda=-3.330828278e-14 residual=2.49e-17 shift=1.688e-11 exterior_charge=0.000e+00
+Q216 base cubic_charge: lambda=-3.330944592e-14 residual=2.50e-17 shift=1.688e-11 exterior_charge=3.400e-06
+V63 COMPLETE FINITE_DOMAIN_CUBIC_STABLE_TAIL_AND_EXTERIOR_CHARGE_DIAGNOSTIC_ONLY

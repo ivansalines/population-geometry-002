@@ -1,0 +1,157 @@
+{
+  "boundary_scan.csv": {
+    "keys": [
+      "Q",
+      "case",
+      "branch"
+    ],
+    "columns": {
+      "Q": "Fixed interior charge label",
+      "case": "Parent geometry key",
+      "branch": "Intervention key (README)",
+      "L": "Axial half-domain face distance",
+      "dz": "Axial cell spacing",
+      "tail_amplitude": "Incoming fundamental amplitude at face from least-squares fit over distances 1\u20135 using matched linear profile, radial weights excluding dz",
+      "lambda_odd": "Signed normalized odd Ritz value",
+      "res_odd": "Weighted norm of odd eigen residual",
+      "sign_resolved": "abs(lambda_odd)>10*res_odd",
+      "shift": "lambda_odd minus quadratic_actual baseline",
+      "shift_resolved": "abs(shift)>10*(res_odd+quadratic_residual)",
+      "multiplier": "Interior constraint multiplier",
+      "map_mismatch": "Maximum ghost-factor mismatch to actual multiplier for equilibrium map",
+      "field_distance": "Weighted norm of field change from baseline",
+      "cross_multiplier": "Signed multiplier difference",
+      "cross_potential": "Signed cross-Green local potential term",
+      "cross_error": "Absolute discrepancy between summed cross terms and eigenvalue shift",
+      "cross_bound": "Sum of eigen residual norms divided by overlap",
+      "overlap": "Absolute normalized weighted odd mode overlap",
+      "quadratic_lambda": "Reconstructed quadratic baseline signed odd Ritz value",
+      "quadratic_residual": "Baseline odd eigenvector residual",
+      "v62_replay_error": "Absolute discrepancy against authenticated v62 quadratic_actual; missing for novel geometries",
+      "force_equilibrium": "Weighted force norm of underlying solved equilibrium, not counterfactual tangent",
+      "interior_charge": "Interior weighted squared norm, fraction of Q",
+      "exterior_charge_used": "Exterior nonlinear shell norm fraction used in charge branch; zero denotes excluded by convention",
+      "total_charge_error": "Absolute deviation of interior plus included exterior charge from 1",
+      "cross_linear": "Signed cross-Green change of linear ghost map",
+      "cross_quadratic": "Signed cross-Green change of quadratic derivative",
+      "cross_cubic": "Signed cross-Green cubic derivative contribution",
+      "cubic_cut_relative": "Relative change in cubic ghost term when cut divided by 100; only checked baseline and cubic actual",
+      "cubic_jac_cut_relative": "Relative Frobenius change in cubic derivative under stricter cutoff; same branches",
+      "charge_shell_length": "Requested charge-only nonlinear shell length, at least 60 axial units",
+      "charge_shell_delta": "Absolute change of exterior norm fraction at shell length plus five units"
+    },
+    "missing": "NaN/blank means not computed or undefined; unresolved numerical values are retained with flags.",
+    "units": "Dimensionless model/grid units. Rates are numerical relaxation operator eigenvalues, not physical time rates."
+  },
+  "relaxation.csv": {
+    "keys": [
+      "Q",
+      "case",
+      "branch",
+      "match_iteration",
+      "iteration"
+    ],
+    "columns": {
+      "Q": "Charge label",
+      "case": "Geometry",
+      "branch": "Solved equilibrium branch",
+      "match_iteration": "Outer matching/charge iteration",
+      "iteration": "Newton iteration",
+      "force": "Weighted stationary force norm",
+      "multiplier": "Constraint multiplier",
+      "interior_target": "Prescribed interior norm squared for current solve",
+      "interior_error": "Absolute deviation from prescribed norm",
+      "accepted_alpha": "Accepted line-search step; 0 if no step taken"
+    },
+    "missing": "Blank/NaN means not calculated, undefined or excluded by resolution rule.",
+    "units": "Dimensionless model/grid units; charge values are fractions of Q; eigenvalues are numerical relaxation rates."
+  },
+  "explicit_shell.csv": {
+    "keys": [
+      "Q",
+      "case",
+      "branch",
+      "amplitude_factor",
+      "shell_length"
+    ],
+    "columns": {
+      "Q": "Charge label",
+      "case": "Geometry",
+      "branch": "Trace source",
+      "amplitude_factor": "Factor applied to both trace and direction",
+      "cubic_shell_cells": "Number of perturbative exterior cells",
+      "quadratic_error": "Norm of exact nonlinear ghost correction minus B",
+      "cubic_error": "Norm of exact nonlinear ghost correction minus B and C",
+      "quadratic_tangent_error": "Norm of exact nonlinear directional correction minus DB",
+      "cubic_tangent_error": "Norm of exact nonlinear directional correction minus DB and DC",
+      "cubic_norm": "Norm of scaled cubic term",
+      "cubic_tangent_norm": "Norm of scaled cubic tangent action",
+      "shell_cells": "Number of explicit nonlinear shell cells",
+      "shell_length": "Actual explicit shell length",
+      "shell_iterations": "Nonlinear fixed-point iterations",
+      "shell_tangent_iterations": "Linearized shell fixed-point iterations",
+      "shell_residual": "Norm of recurrence residual",
+      "shell_tangent_residual": "Norm of differentiated recurrence residual",
+      "shell_charge_fraction": "Weighted exterior squared norm (both axial halves), fraction of Q"
+    },
+    "missing": "Blank/NaN means not calculated, undefined or excluded by resolution rule.",
+    "units": "Dimensionless model/grid units; charge values are fractions of Q; eigenvalues are numerical relaxation rates."
+  },
+  "residual_scaling.csv": {
+    "keys": [
+      "Q",
+      "branch",
+      "observable"
+    ],
+    "columns": {
+      "Q": "Charge label",
+      "branch": "Intervention",
+      "observable": "Signed Ritz value or shift; fit magnitude",
+      "n_resolved": "Number of resolved distance samples excluding axial2",
+      "exponent": "Slope of ln(abs(observable)) against ln(tail amplitude)",
+      "log_prefactor": "Intercept",
+      "log_rms": "Root mean square log fit error",
+      "same_sign": "All included signed observations share a sign"
+    },
+    "missing": "Blank/NaN means not calculated, undefined or excluded by resolution rule.",
+    "units": "Dimensionless model/grid units; charge values are fractions of Q; eigenvalues are numerical relaxation rates."
+  },
+  "shell_scaling.csv": {
+    "keys": [
+      "Q",
+      "case",
+      "branch",
+      "observable"
+    ],
+    "columns": {
+      "Q": "Charge label",
+      "case": "Geometry",
+      "branch": "Trace source",
+      "observable": "Field or tangent error of quadratic/cubic maps",
+      "exponent": "Slope of ln(error) versus ln(amplitude factor), shorter shell used for each factor"
+    },
+    "missing": "Blank/NaN means not calculated, undefined or excluded by resolution rule.",
+    "units": "Dimensionless model/grid units; charge values are fractions of Q; eigenvalues are numerical relaxation rates."
+  },
+  "intervention_ratios.csv": {
+    "keys": [
+      "Q",
+      "case"
+    ],
+    "columns": {
+      "Q": "Charge label",
+      "case": "Geometry",
+      "tangent_shift": "Tangent-only Ritz shift from quadratic baseline",
+      "field_shift": "Field-only Ritz shift from quadratic baseline",
+      "ratio": "Tangent shift divided by field shift, only when both resolved",
+      "ratio_resolved": "Both shifts satisfy residual test",
+      "nonadditivity": "Full cubic shift minus both isolated shifts",
+      "quartic_coefficient": "Resolved quadratic baseline lambda/A^4",
+      "quintic_coefficient": "Resolved cubic actual lambda/A^5",
+      "charge_shift": "Cubic charge Ritz minus cubic actual Ritz",
+      "charge_shift_resolved": "Charge shift exceeds ten times sum of odd Ritz residuals"
+    },
+    "missing": "Blank/NaN means not calculated, undefined or excluded by resolution rule.",
+    "units": "Dimensionless model/grid units; charge values are fractions of Q; eigenvalues are numerical relaxation rates."
+  }
+}

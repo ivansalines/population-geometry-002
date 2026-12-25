@@ -1,0 +1,24 @@
+V63 SELF TEST PASS: cubic directional derivative, Euler homogeneity, fourth-order shell errors, sparse/flux parity {'fd': np.float64(2.7462295596973016e-09), 'field_ratios': [np.float64(16.003648658458278), np.float64(16.001824647636493)], 'tangent_ratios': [np.float64(16.003661389221424), np.float64(16.00183168023876)]}
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+V62 V61 AUTHENTICATED 10
+V63 V62 AUTHENTICATED 10
+Q216 base quadratic_actual: lambda=-1.691640697e-11 residual=2.53e-17 shift=0.000e+00 exterior_charge=0.000e+00
+Q216 base tangent_only: lambda=-4.252180012e-12 residual=2.50e-17 shift=1.266e-11 exterior_charge=0.000e+00
+Q216 base field_only: lambda=-1.269754727e-11 residual=2.51e-17 shift=4.219e-12 exterior_charge=0.000e+00
+Q216 base cubic_actual: lambda=-3.330828278e-14 residual=2.49e-17 shift=1.688e-11 exterior_charge=0.000e+00
+Traceback (most recent call last):
+  File "/mnt/data/population_geometry_cubic_transparent_boundary_quartic_residual_attribution_v63_bundle/scripts/inspect_population_geometry_v63.py", line 226, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/population_geometry_cubic_transparent_boundary_quartic_residual_attribution_v63_bundle/scripts/inspect_population_geometry_v63.py", line 225, in main
+    (out/'run_report.json').write_text(json.dumps(rep,indent=2)+'\n');(out/'scientific_summary.json').write_text(json.dumps(dict(rep,scan=v60.records(df),scaling=v60.records(sc),ratios=v60.records(ra),shell_scaling=v60.records(ss)),indent=2)+'\n');(out/'SCIENTIFIC_REPORT.md').write_text('# V63 results\n\n'+df[['Q','case','branch','lambda_odd','res_odd','shift','cross_cubic','cross_error']].to_string(index=False)+'\n\n## Scaling\n'+sc.to_string(index=False)+'\n\n## Ratios\n'+ra.to_string(index=False)+'\n\n## Independent shell scaling\n'+ss.to_string(index=False)+'\n\n## Limitations\n'+'\n'.join('- '+s for s in limits)+'\n');(out/'csv_dictionary.json').write_bytes((ROOT/'csv_dictionary.json').read_bytes());(out/'output_sha256.txt').write_text(''.join(f'{sha(f.read_bytes())}  {f.relative_to(out)}\n' for f in sorted(out.rglob('*')) if f.is_file() and f.name!='output_sha256.txt'));print('V63 COMPLETE',CLASS,flush=True)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/population_geometry_cubic_transparent_boundary_quartic_residual_attribution_v63_bundle/csv_dictionary.json'
