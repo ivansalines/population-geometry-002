@@ -1,0 +1,4 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,error,window_high,window_low,count,gap_exponent,gap_prefactor,log_rms
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.0946905320882797,0.0005,2e-05,4,1.996042886706747,6.838977736713262,0.00216891263474927
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.0946905320882797,0.001,2e-05,5,1.9934885941017424,6.6719229029665055,0.0049145159390008184
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.0946905320882797,0.002,2e-05,6,1.9890484467245058,6.400517415582704,0.01055968127962618

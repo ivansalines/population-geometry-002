@@ -1,0 +1,12 @@
+{
+  "implicit_frontier.csv": "Independent two-coordinate Newton root at each archived radius and each localized turning point. eta is guaranteed gain floor; error is ball radius. Derivatives are with respect to error as a fraction (not percent). Ratio/secular/explicit contributions sum to eta_prime; three curvature contributions sum to eta_second. All normalized using positive top eigenvalue. Implicit residuals and conditioning explicitly recorded.",
+  "turning_points.csv": "Observed adjacent analytic derivative sign change brackets refined numerically, plus turning_kind, sign endpoints and stencil agreement count. Not continuous interval certificates.",
+  "turning_zoom.csv": "Independently re-solved local front around turning root at signed radius offsets; same fields as implicit_frontier.",
+  "stencil_checks.csv": "Independent re-solved 3- and 5-point central first/second derivative stencils at multiple radii and steps; no polynomial fitted to analytic derivatives.",
+  "partial_checks.csv": "Independent directional finite differences of A,D,k at fixed coordinates (ratio, log secular shift and implicit tangent); scaled and absolute errors. Directional steps scaled by direction norm.",
+  "parent_replay.csv": "Comparison of new direct implicit root gain with authenticated v93 local mixture interval. interval_distance is zero inside prior bracket.",
+  "global_frontier.csv": "Sampled independent v93 global numerical ratio bracket at offsets on both sides of local turning gain; real oracle candidate and signed channels. Local mix is not a global certificate.",
+  "dual_interval_trials.csv": "Full adaptive global trial ledger for turning gain-offset samples.",
+  "failed_points.csv": "Explicit failed roots/geometry/global probes, including phase. Empty means no observed failures, not proof of completeness.",
+  "turning_witnesses.csv": "Both antipodal hard-boundary branches at every localized turning point, signed top eigenaxis oriented by gain (gauge invariant). Includes actual two physical forcing vectors and six signed slices. The gain-aligned mixture endpoint is a static local stationarity orientation, not a physical time trajectory."
+}

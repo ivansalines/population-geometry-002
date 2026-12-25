@@ -1,0 +1,6 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,axis,min_efficiency,fixed_error,lower_coordinate,upper_coordinate,lower_active,upper_active,lower_margin,upper_margin
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,error,0.1,,0.004,0.012,True,False,-8.340550472496489e-15,0.021874137133930785
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,min_efficiency,,0.012,0.1,0.3,False,True,0.021874137133930785,-2.609024107869118e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,min_efficiency,,0.04,0.1,0.3,False,True,0.02329869940809637,-4.218847493575595e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,min_efficiency,,0.062,0.1,0.3,False,True,0.01568074323018573,-1.1657341758564144e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,min_efficiency,,0.1,0.1,0.3,False,True,0.008136089078232739,6.6058269965196814e-15

@@ -1,0 +1,7 @@
+{
+  "global_frontier.csv": "Each v91 continuation cell and extended gain floor: numerical global lower and independently evaluated feasible-source upper, gap/status, actual trust multiplier (scaled by trial matrix spectral norm), hard-boundary mix/right derivative, source and witness coefficients and signed six slices. Boundary status evaluated at final feasible witness ratio; near-boundary label is tolerance-based. No global proof if status unresolved. Independent hard-sheet candidate relation and a separate fixed-ratio boundary probe at global_upper+ratio_tolerance (gain or normalized quadratic exclusion, feasible or unresolved). Neither is inferred from the retained-source multiplier class. Probe classification is not a proof over all lower ratios of a moving sheet.",
+  "dual_interval_trials.csv": "Per ratio trial, full scalar multiplier interval lower and feasible dual upper for normalized quadratic; finite tail and cap, sampled best multiplier, adaptive interval node/evaluation counts and sign. Lower is analytic inequality evaluated in float64, not rigorous interval arithmetic.",
+  "parent_replay.csv": "Authenticated v91 source upper replay.",
+  "multiplier_transition.csv": "Refined floor brackets between boundary-feasible and boundary-excluded common-ratio probe classifications; uncertain midpoint stops refinement. Not a certified continuous transition or exact hard-case boundary.",
+  "independent_checks.csv": "Independent physical reconstructions of final source and full-ball oracle witness at sampled 4% cells."
+}

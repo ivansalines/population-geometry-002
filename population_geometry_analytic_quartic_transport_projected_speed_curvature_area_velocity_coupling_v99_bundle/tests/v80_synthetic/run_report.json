@@ -1,0 +1,51 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_SAMPLED_STATIC_TRANSFER_KERNEL_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v79": "population_geometry_v79",
+    "out_dir": "preflight/synthetic",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": true
+  },
+  "parent_v79": "6922f113ae58e3440df3e84889f09b126a7d74a6ce620d79763628e90c7fc519",
+  "rows": {
+    "folds": 2,
+    "source_catalog": 26,
+    "branch_checks": 104,
+    "attenuation": 312,
+    "signed_kernel": 6336,
+    "attenuation_fits": 144,
+    "shape_comparison": 288,
+    "superposition": 12,
+    "parent_replay": 39,
+    "mesh_comparison": 78,
+    "kernel_mesh_comparison": 264
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "limitations": [
+    "Static inverse, not retarded Green function; no time, flux or energy.",
+    "Finite sampled bump kernel (not delta impulse or complete operator); two input and up to six signed output channels.",
+    "Global pole removal and fold-mode projection are nonlocal; only full branch responses obey homogeneous physical equation beyond source.",
+    "Reference and coarser axial grid only; same radial grid, same trace/multiplier; no radial convergence.",
+    "Slice interpolation linear in signed modal coefficients, divided by sqrt(h) and force norm. Normalization at source edge may be ill-conditioned; raw gain retained.",
+    "Effective exponential fit is descriptive, not a spectral proof. No numerical resolution certificate for very small odd differences."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "curvature_sectors.csv": "Free root of (1-e\u00b2) lambda_min + e\u00b2 lambda_max=0 independent of v90 fit; predicted stiffness K=1/(2 compliance), sphere/two-branch sheet projected tangent, eigen gaps, capacity and source angle versus archived local candidate; empirical coefficients fitted to v90 positive resolved offsets <=0.02; all ratios and gain offsets dimensionless; angle in degrees. Unresolved status is explicit; e=0 empirical only.",
+  "sheet_continuation.csv": "Independent finite gain-offset continuation using secular minimization on hard sheet, exact ball oracle replay, plus/minus branch source vectors, signed six slices, predicted versus actual ratio and source angle. Parent nearest offset is a diagnostic only; compare parent_floor_difference before interpreting same-floor difference. Negative offsets retain free source.",
+  "projected_modes.csv": "22 intermediate spectral coordinates; projected Hessian eigenvalue, gain projection, normalized compliance contribution and unit-gain tangent coordinate. Eigenvector sign is not physical; contribution invariant.",
+  "parent_replay.csv": "Replay v90 lowest floor source with authenticated v84 matrices, per radius.",
+  "unresolved_continuation.csv": "Requested offsets excluded because hard-sheet continuation or oracle failed; not proof of no solution.",
+  "independent_checks.csv": "Optional direct physical nominal and analytic pair reconstruction at selected 4% cells.",
+  "ambient_cusp_probes.csv": "Three small positive angles in each of the two opposite top eigenvector directions. One-sided analytically predicted loss slope vs independent oracle slope bracket. No gain constraint on these fixed-source probes.",
+  "parent_path_geometry.csv": "All v90 adaptive cells in resolved sectors: archived finite change, predicted quadratic and tangent angle, actual displacement direction vs unit-gain tangent, top overlap at archived witness ratio and displacement top projection at free ratio."
+}

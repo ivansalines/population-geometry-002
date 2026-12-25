@@ -1,0 +1,47 @@
+{
+  "classification": "LOCAL_UNIT_SPHERE_GEODESIC_TRIANGLES",
+  "arguments": {
+    "parent_v84": "population_geometry_v84",
+    "parent_v97": "population_geometry_v97",
+    "out_dir": "population_geometry_v98",
+    "self_test": false
+  },
+  "parent_v84": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "parent_v96": "40daac1356c0e63e18fd066de7b8677cf0167a3ed7543cf7f06459a08559267e",
+  "parent_v97": "8d35cb5763f91d213500f1cd2e4340b367f4c7552b7c74f6e008584af492b6e9",
+  "versions": {
+    "python": "3.13.18",
+    "scipy": "1.17.1",
+    "numpy": "2.4.1",
+    "pandas": "3.0.3"
+  },
+  "rows": {
+    "release": 4,
+    "holonomy": 120,
+    "windows": 16,
+    "stencil_checks": 24,
+    "jets": 20,
+    "vectors": 24,
+    "failed_points": 0,
+    "independent_checks": 48
+  },
+  "consistent": 4,
+  "limitations": [
+    "Static derivatives per gain fraction at fixed radius. Local simple branches only.",
+    "The loop follows shortest geodesic segments. Curved branch paths would define a different loop.",
+    "Finite precision and overlapping windows. Post-cubic slopes are descriptive only."
+  ],
+  "independent_checks": {
+    "rows": 48,
+    "max_physical_error": 1.118813836670431e-10,
+    "max_absolute_leakage_error": 7.966938220249631e-11,
+    "max_signed_slice_scaled_error": 1.9864946926974193e-09,
+    "radii": [
+      0.0592649167776107,
+      0.0621983069181442,
+      0.0758403080701828,
+      0.0759002202749252
+    ],
+    "scope": "nominal and perturbed fields for hard aligned and regular witnesses at +.0002, +.001 and +.005; all six signed slices"
+  }
+}

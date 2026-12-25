@@ -1,0 +1,11 @@
+V99 CONSTANT, VARIABLE SPEED, OUT-OF-PLANE AND DEGENERACY TESTS PASS
+V99 BANK {'Q': np.int64(216), 'z': np.float64(10.0), 'target_delta': np.float64(0.006), 'target_channel': np.int64(1)}
+V99 C4 2634.9936271547  area 18.84029%  mixed 21.79855%  speed 59.36115%  FD 4/6  windows 2/4  consistent_local  arc C4 -276.35982864  arc windows 1/4  resolved_local
+V99 BANK {'Q': np.int64(216), 'z': np.float64(14.0), 'target_delta': np.float64(0.006), 'target_channel': np.int64(1)}
+V99 C4 2185.6146303573  area 19.05454%  mixed 21.71193%  speed 59.23354%  FD 3/6  windows 2/4  consistent_local  arc C4 -278.49337387  arc windows 1/4  resolved_local
+V99 BANK {'Q': np.int64(1269), 'z': np.float64(14.0), 'target_delta': np.float64(0.006), 'target_channel': np.int64(1)}
+V99 C4 1054.4704274508  area 19.17078%  mixed 41.30124%  speed 39.52798%  FD 3/6  windows 2/4  consistent_local  arc C4 130.44966183  arc windows 1/4  resolved_local
+V99 BANK {'Q': np.int64(1269), 'z': np.float64(14.0), 'target_delta': np.float64(0.009), 'target_channel': np.int64(1)}
+V99 C4 1041.0892208705  area 19.11935%  mixed 41.28672%  speed 39.59393%  FD 3/6  windows 2/4  consistent_local  arc C4 127.83112005  arc windows 1/4  resolved_local
+V99 REPORT {'analytic': 4, 'branch_checks': 8, 'jets': 32, 'parameter_control': 20, 'finite': 120, 'windows': 16, 'stencil_checks': 24, 'vectors': 24}
+V99 MATRIX PASS 4

@@ -1,0 +1,3 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,min_efficiency,error,model,max_slice_gain,strategy,archived_upper,recomputed_upper,absolute_error,gram_error
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,0.01,ball,0.1819304869944633,gain_repaired,0.0661692879256934,0.06616928792569339,1.3877787807814457e-17,1.986105042440841e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,0.01,ball,0.1819304869944633,robust,0.0411875507401977,0.041187550740197594,1.0408340855860843e-16,1.986105042440841e-15

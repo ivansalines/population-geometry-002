@@ -1,0 +1,47 @@
+{
+  "classification": "STATIC_LOCAL_RELATIVE_ANGULAR_TRANSPORT",
+  "arguments": {
+    "parent_v84": "population_geometry_v84",
+    "parent_v96": "population_geometry_v96",
+    "self_test": false,
+    "out_dir": "population_geometry_v97"
+  },
+  "parent_v84": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "parent_v96": "40daac1356c0e63e18fd066de7b8677cf0167a3ed7543cf7f06459a08559267e",
+  "versions": {
+    "python": "3.13.18",
+    "scipy": "1.17.1",
+    "numpy": "2.4.1",
+    "pandas": "3.0.3"
+  },
+  "rows": {
+    "transport": 4,
+    "curvature": 20,
+    "reference_scan": 164,
+    "finite_transport": 64,
+    "stencil_checks": 24,
+    "coordinates": 96,
+    "vectors": 24,
+    "failed_points": 0,
+    "independent_checks": 48
+  },
+  "consistent": 4,
+  "limitations": [
+    "Unit-sphere transport along the shortest great-circle arc. Velocity is per unit gain, with radius fixed.",
+    "Selected local branches, float64 and finite differences. Dynamics, uniqueness and global optimality remain open.",
+    "Coordinate shares depend on basis. The zero-cross value is a comparison at fixed speeds."
+  ],
+  "independent_checks": {
+    "rows": 48,
+    "max_physical_error": 1.1188236648408301e-10,
+    "max_absolute_leakage_error": 7.8069439801709e-11,
+    "max_signed_slice_scaled_error": 1.974061813588442e-09,
+    "radii": [
+      0.0592649167776107,
+      0.0621983069181442,
+      0.0758403080701828,
+      0.0759002202749252
+    ],
+    "scope": "nominal and perturbed fields for hard aligned and regular witnesses at +.0001, +.0005 and +.002; all six signed slices"
+  }
+}

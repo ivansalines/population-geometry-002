@@ -1,0 +1,19 @@
+V99 CONSTANT, VARIABLE SPEED, OUT-OF-PLANE AND DEGENERACY TESTS PASS
+V84 AUTHENTICATED 17 13e0e51df48f832d7eba12cbfc094895ab85ea28557258035663055c1e1a4420
+V99 BANK {'Q': np.int64(0), 'z': np.float64(10.0), 'target_delta': np.float64(0.036), 'target_channel': np.int64(0)}
+V99 C4 59922.8130462021  area 18.26455%  mixed 79.51103%  speed 2.22442%  FD 2/6  windows 3/4  consistent_local  arc C4 55890.95365440  arc windows 3/4  resolved_local
+V99 REPORT {'analytic': 1, 'branch_checks': 2, 'jets': 8, 'parameter_control': 5, 'finite': 30, 'windows': 4, 'stencil_checks': 6, 'vectors': 6}
+V99 MATRIX PASS 1
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V99 INDEPENDENT PASS {'rows': 12, 'max_physical_error': 2.0790912965305795e-10, 'max_absolute_leakage_error': 1.0140277506565099e-11, 'max_signed_slice_scaled_error': 1.4094349647563522e-11, 'radii': [0.0946905320882797], 'scope': 'nominal and perturbed fields for hard aligned and regular witnesses at +.0003, +.0015 and +.004; all six signed slices'}
