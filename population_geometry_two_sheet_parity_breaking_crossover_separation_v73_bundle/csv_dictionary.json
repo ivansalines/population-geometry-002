@@ -1,0 +1,196 @@
+{
+  "scope": "Finite radial fixed trace h/4, nondimensional inherited variables; numerical diagnostics only",
+  "missing": "Blank means not available or not applicable; root fields absent for no resolved bracket; regression absent with fewer than three pairs.",
+  "units": "Inherited nondimensional coordinates/force normalization; no SI conversion.",
+  "files": {
+    "folds.csv": {
+      "description": "Fold replay and degree-six recurrence checks.",
+      "key": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "fold_p": "Replayed fold parameter p*",
+        "archived_fold_p": "Authenticated v72 fold parameter",
+        "square_root_factor": "a in z=a*t",
+        "delta_cubic": "d3=-p3*a^3 in delta(t)",
+        "delta_quadratic": "-p2*a^2, expected near one",
+        "gap_fold": "Generalized critical gap at numerical fold",
+        "max_jet_residual": "Maximum field/eigen recurrence residual norm"
+      }
+    },
+    "jets.csv": {
+      "description": "Taylor coefficients of normalized numerator, gap and parameter in aligned t.",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "source",
+        "order"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "source": "Exact archived v72 controlled injection name",
+        "order": "Ordinary Taylor coefficient order in t (not derivative)",
+        "numerator": "ell^T b / weighted physical force norm (coefficient in jets, actual in replay/roots)",
+        "gap": "Generalized critical gap (coefficient in jets, actual otherwise)",
+        "parameter": "Taylor coefficient of continuation parameter p",
+        "field_jet_residual": "Norm of field recursion equation residual",
+        "eigen_jet_residual": "Norm of eigen recursion equation residual"
+      }
+    },
+    "replay.csv": {
+      "description": "Recomputed states at archived v72 t nodes.",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "source",
+        "branch",
+        "t"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "source": "Exact archived v72 controlled injection name",
+        "branch": "Signed local coordinate sheet (-1 or +1)",
+        "t": "Aligned signed local coordinate z/a",
+        "delta": "Actual p_fold - p(t)",
+        "gap": "Generalized critical gap (coefficient in jets, actual otherwise)",
+        "numerator": "ell^T b / weighted physical force norm (coefficient in jets, actual in replay/roots)",
+        "numerator_floor": "Heuristic absolute numerator resolution proxy, per force norm",
+        "pole": "Signed scalar numerator/gap, per force norm",
+        "archived_pole": "v72 signed scalar pole",
+        "pole_difference": "Recomputed minus archived pole",
+        "numerator_jet_error": "Measured numerator minus sixth-order numerator polynomial",
+        "resolved": "Absolute numerator exceeds resolution proxy"
+      }
+    },
+    "parity.csv": {
+      "description": "Exact matched-|t| scalar pole parity products.",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "source",
+        "abs_t"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "source": "Exact archived v72 controlled injection name",
+        "abs_t": "Absolute aligned local coordinate |t|",
+        "delta_plus": "Actual distance at positive t or positive-sheet root",
+        "delta_minus": "Actual distance at negative t or negative-sheet root",
+        "N_even": "Half-sum of measured numerators",
+        "N_odd": "Half-difference of measured numerators, positive minus negative",
+        "inv_gap_even": "Half-sum of reciprocal gaps",
+        "inv_gap_odd": "Half-difference of reciprocal gaps",
+        "pole_even": "Half-sum of signed poles",
+        "pole_odd": "Half-difference of signed poles",
+        "even_from_gap": "N_even * inv_gap_even",
+        "even_from_numerator": "N_odd * inv_gap_odd",
+        "odd_from_even_numerator": "N_even * inv_gap_odd",
+        "odd_from_odd_numerator": "N_odd * inv_gap_even",
+        "closure_error": "Absolute algebraic reconstruction error (max of even and odd in parity; split in separation)",
+        "numerator_even_jet": "Even terms 0,2,4,6 evaluated at |t|",
+        "numerator_odd_jet": "Odd terms 1,3,5 evaluated at |t|",
+        "even_floor": "Mean of two pole-resolution proxies",
+        "odd_numerator_floor": "Mean of two numerator-resolution proxies"
+      }
+    },
+    "roots.csv": {
+      "description": "Numerical numerator-zero brackets and refinements, not certified.",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "source",
+        "branch"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "source": "Exact archived v72 controlled injection name",
+        "branch": "Signed local coordinate sheet (-1 or +1)",
+        "symmetric_t": "|n0/n4|^(1/4)",
+        "symmetric_delta": "Symmetric reference t^2",
+        "brackets": "Number of resolved sign-changing numerator brackets",
+        "status": "NO_RESOLVED_BRACKET or BRACKETED_NUMERICAL_ROOT",
+        "abs_t": "Absolute aligned local coordinate |t|",
+        "delta": "Actual p_fold - p(t)",
+        "numerator": "ell^T b / weighted physical force norm (coefficient in jets, actual in replay/roots)",
+        "numerator_floor": "Heuristic absolute numerator resolution proxy, per force norm",
+        "gap": "Generalized critical gap (coefficient in jets, actual otherwise)",
+        "bracket_lo": "Lower bracket endpoint |t|",
+        "bracket_hi": "Upper bracket endpoint |t|",
+        "slope": "Central numerical derivative of numerator with respect to |t|",
+        "t_uncertainty_proxy": "Numerator floor divided by magnitude of slope",
+        "delta_uncertainty_proxy": "Propagated delta uncertainty proxy; sum of sheet proxies in separation",
+        "field_residual": "Nonlinear corrected state residual norm",
+        "jet4_root": "Root in |t| from order-4 numerator polynomial near symmetric reference, if bracketed",
+        "jet5_root": "Root in |t| from order-5 numerator polynomial near symmetric reference, if bracketed",
+        "jet6_root": "Root in |t| from order-6 numerator polynomial near symmetric reference, if bracketed"
+      }
+    },
+    "separation.csv": {
+      "description": "Paired roots and symmetric exact decomposition of signed delta split.",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "source"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "source": "Exact archived v72 controlled injection name",
+        "symmetric_delta": "Symmetric reference t^2",
+        "delta_mean": "Mean actual root distances",
+        "delta_minus": "Actual distance at negative t or negative-sheet root",
+        "delta_plus": "Actual distance at positive t or positive-sheet root",
+        "signed_delta_split": "delta_plus minus delta_minus",
+        "relative_split": "Signed actual split divided by delta mean",
+        "relative_t2_split": "Signed split in squared root coordinate divided by its mean",
+        "shape_split": "Symmetric difference across root radii, averaged over sheets",
+        "coordinate_split": "Symmetric sheet difference, averaged over root radii",
+        "closure_error": "Absolute algebraic reconstruction error (max of even and odd in parity; split in separation)",
+        "relative_shape": "shape_split / delta_mean",
+        "relative_coordinate": "coordinate_split / delta_mean",
+        "leading_n5_relative": "-(n5/n4)*symmetric_t",
+        "leading_odd_jet_relative": "-(n1*r+n3*r^3+n5*r^5)/(n4*r^4), r=symmetric_t",
+        "leading_coordinate_relative": "2*d3*symmetric_t",
+        "leading_total_relative": "Leading odd jet plus leading coordinate relative prediction",
+        "delta_uncertainty_proxy": "Propagated delta uncertainty proxy; sum of sheet proxies in separation",
+        "split_resolved": "Absolute delta split exceeds three times summed proxy"
+      }
+    },
+    "separation_fits.csv": {
+      "description": "Group regression for relative separation on resolved root pairs.",
+      "key": [
+        "Q",
+        "group",
+        "experiment"
+      ],
+      "columns": {
+        "Q": "Population charge label; Q=0 synthetic only",
+        "group": "Seed configuration name",
+        "experiment": "Frozen boundary trace experiment",
+        "pairs": "Number of paired bracketed roots",
+        "resolved_pairs": "Number of pairs retained for regression",
+        "relative_split_exponent": "Slope log(abs(relative split)) vs log(delta mean), if >=3 retained pairs",
+        "expected_exponent": "Leading theoretical exponent 0.5"
+      }
+    }
+  }
+}

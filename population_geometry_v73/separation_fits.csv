@@ -1,0 +1,5 @@
+Q,group,experiment,pairs,resolved_pairs,relative_split_exponent,expected_exponent
+216,close90,frozen_trace,2,0,,0.5
+216,base,frozen_trace,2,1,,0.5
+1269,close90,frozen_trace,3,2,,0.5
+1269,base,frozen_trace,3,2,,0.5

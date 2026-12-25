@@ -1,0 +1,2 @@
+V73 GROUP COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} states 164 pairs 3
+V73 SELF TEST PASS {"rows": {"folds": 1, "jets": 56, "replay": 560, "parity": 280, "roots": 8, "separation": 3, "separation_fits": 1}, "max_parity_closure": 4.976077884741515e-21, "max_root_split_closure": 0.0, "max_replay_difference": 2.21362037552996e-11, "fits": [{"Q": 0, "group": "synthetic", "experiment": "frozen_trace", "pairs": 3, "resolved_pairs": 1, "relative_split_exponent": null, "expected_exponent": 0.5}]}

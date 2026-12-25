@@ -1,0 +1,40 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_TWO_SHEET_NUMERATOR_PARITY_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v72": "population_geometry_v72",
+    "out_dir": "population_geometry_v73",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v72": "2c98d3dd5aac5c044afc971ab9f0b3809e90b46a48315e89283f71677f060eb4",
+  "rows": {
+    "folds": 4,
+    "jets": 224,
+    "replay": 2240,
+    "parity": 1120,
+    "roots": 32,
+    "separation": 10,
+    "separation_fits": 4
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Finite radial and axial h/4 shell, fixed trace/multiplier. No independent continuum test.",
+    "Signed scalar pole in aligned Euclidean eigenvector gauge; not vector parity or full inverse.",
+    "Roots use resolved sign brackets and numerical solver; uncertainty proxies are heuristic, not certified.",
+    "Gap affects pole parity but cannot move a numerator zero while nonzero.",
+    "Odd numerator and coordinate decomposition depend on chosen local coordinate; exact symmetric finite difference partition."
+  ]
+}
