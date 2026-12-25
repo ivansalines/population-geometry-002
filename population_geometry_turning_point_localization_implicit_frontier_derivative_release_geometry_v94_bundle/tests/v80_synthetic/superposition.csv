@@ -1,0 +1,13 @@
+Q,group,experiment,geometry,target_delta,observable,relative_error
+0,synthetic,frozen_trace,reference,0.036,full_odd,1.0956804669733458e-12
+0,synthetic,frozen_trace,reference,0.036,regular_odd,2.4262277662147904e-11
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,2.4283117249162225e-11
+0,synthetic,frozen_trace,reference,0.024,full_odd,1.6150934455605177e-12
+0,synthetic,frozen_trace,reference,0.024,regular_odd,5.4416346235276864e-11
+0,synthetic,frozen_trace,reference,0.024,regular_orthogonal_odd,5.4446836952159873e-11
+0,synthetic,frozen_trace,reference,0.012,full_odd,2.985029692276461e-13
+0,synthetic,frozen_trace,reference,0.012,regular_odd,2.0402858216680993e-11
+0,synthetic,frozen_trace,reference,0.012,regular_orthogonal_odd,2.040957030393031e-11
+0,synthetic,frozen_trace,coarse,0.036,full_odd,1.1135097907131926e-12
+0,synthetic,frozen_trace,coarse,0.036,regular_odd,2.4561499645117814e-11
+0,synthetic,frozen_trace,coarse,0.036,regular_orthogonal_odd,2.458146839122079e-11

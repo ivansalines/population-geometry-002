@@ -1,0 +1,5 @@
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.25 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.25 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.25 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.25 adversarial
+V93 INDEPENDENT PASS {'rows': 4, 'max_physical_error': 2.0082858496322952e-10, 'max_absolute_leakage_error': 5.874356556745397e-12, 'max_signed_slice_scaled_error': 1.4997985333773232e-11, 'radii': [0.25], 'scope': 'final feasible source, nominal and ball oracle witness; dense base floors .5/.8 at 4% and 12% when present, otherwise available base samples; all six signed slices'}

@@ -1,0 +1,2 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,error,min_efficiency,archive_scope,old_status,old_lower,old_upper,old_gap,new_status,new_lower,new_upper,new_gap,max_stage,brackets_disjoint
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.004,0.0692378912675799,parent,resolved_numeric_bracket,0.0238031329879909,0.0238051430087768,2.010020785942618e-06,resolved_numeric_bracket,0.023801343008776798,0.023805143008777188,3.8000000003902967e-06,0,False
