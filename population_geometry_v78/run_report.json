@@ -1,0 +1,43 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_QUASISTATIC_SPATIAL_TRANSPORT_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v76": "population_geometry_v76",
+    "out_dir": "population_geometry_v78",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v76": "8d810545274d176b1d7de1357fda67e00e6771456679087fbfc73b2a2e8dd427",
+  "parent_v74": "85e7024ea6f9817d0a070ce4617aab1dac68e4ebf9d45a165d1ba201999bbc04",
+  "rows": {
+    "folds": 4,
+    "branch_checks": 72,
+    "parity_profiles": 288,
+    "axial_profiles": 459648,
+    "radial_channels": 115200,
+    "spatial_bands": 2016,
+    "scaling_fits": 192,
+    "root_field_checks": 48
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Finite radial and axial h/4 shell; fixed base trace shape/multiplier.",
+    "Root motion changes trace amplitude, while the body-source probe holds p fixed; these are distinct experiments.",
+    "Even/odd refers to matched distance on the two sheets, not spatial reflection.",
+    "Spatial norm is not energy or flux. No time, velocity, causal propagation or nutation established.",
+    "Inherited root resolution flags are proxies, not interval certificates. Full/regular/pole response fits are exploratory; no independent mesh refinement."
+  ]
+}

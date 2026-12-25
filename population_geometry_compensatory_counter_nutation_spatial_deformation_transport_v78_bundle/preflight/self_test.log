@@ -1,0 +1,5 @@
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.036 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.024 root M/W resolved False True
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.012 root M/W resolved False False
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.006 root M/W resolved False False
+V78 SELF TEST PASS
