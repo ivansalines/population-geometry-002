@@ -1,0 +1,189 @@
+./PARENT_V71_FROZEN_FOLDS.csv: OK
+./PARENT_V71_OUTPUT_SHA256.txt: OK
+./PARENT_V72_OUTPUT_SHA256.txt: OK
+./PARENT_V73_OUTPUT_SHA256.txt: OK
+./PARENT_V74_OUTPUT_SHA256.txt: OK
+./PARENT_V75_OUTPUT_SHA256.txt: OK
+./PARENT_V76_OUTPUT_SHA256.txt: OK
+./PARENT_V77_OUTPUT_SHA256.txt: OK
+./PARENT_V78_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_authentication.log: OK
+./preflight/self_test.log: OK
+./preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./preflight/synthetic/axial_profiles.csv: OK
+./preflight/synthetic/body_checks.csv: OK
+./preflight/synthetic/body_radial.csv: OK
+./preflight/synthetic/body_robustness.csv: OK
+./preflight/synthetic/body_spatial.csv: OK
+./preflight/synthetic/branch_checks.csv: OK
+./preflight/synthetic/csv_dictionary.json: OK
+./preflight/synthetic/folds.csv: OK
+./preflight/synthetic/geometry_attribution.csv: OK
+./preflight/synthetic/output_sha256.txt: OK
+./preflight/synthetic/parent_replay.csv: OK
+./preflight/synthetic/parity_profiles.csv: OK
+./preflight/synthetic/radial_channels.csv: OK
+./preflight/synthetic/robustness_folds.csv: OK
+./preflight/synthetic/robustness_ratios.csv: OK
+./preflight/synthetic/root_field_checks.csv: OK
+./preflight/synthetic/root_radial.csv: OK
+./preflight/synthetic/root_spatial.csv: OK
+./preflight/synthetic/run_report.json: OK
+./preflight/synthetic/scaling_fits.csv: OK
+./preflight/synthetic/spatial_bands.csv: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/export_v72_plotly_boards.py: OK
+./scripts/export_v75_transverse_dominance.py: OK
+./scripts/export_v78_spatial_transport.py: OK
+./scripts/export_v79_attribution_board.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/inspect_population_geometry_v71.py: OK
+./scripts/inspect_population_geometry_v72.py: OK
+./scripts/inspect_population_geometry_v73.py: OK
+./scripts/inspect_population_geometry_v74.py: OK
+./scripts/inspect_population_geometry_v75.py: OK
+./scripts/inspect_population_geometry_v76.py: OK
+./scripts/inspect_population_geometry_v77.py: OK
+./scripts/inspect_population_geometry_v78.py: OK
+./scripts/inspect_population_geometry_v79.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/replay_v76_width_correction.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/test_v77_formal_series.py: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+./scripts/v79_root_attribution.py: OK
+./tests/v72_synthetic/crossover_design.csv: OK
+./tests/v72_synthetic/crossover_response.csv: OK
+./tests/v72_synthetic/folds.csv: OK
+./tests/v72_synthetic/source_coefficients.csv: OK
+./tests/v74_synthetic/coordinate_jets.csv: OK
+./tests/v74_synthetic/design.csv: OK
+./tests/v74_synthetic/folds.csv: OK
+./tests/v74_synthetic/roots.csv: OK
+./tests/v74_synthetic/scaling_fits.csv: OK
+./tests/v74_synthetic/sensitivity.csv: OK
+./tests/v74_synthetic/separation.csv: OK
+./tests/v74_synthetic/source_coefficients.csv: OK
+./tests/v75_synthetic/breathing.csv: OK
+./tests/v75_synthetic/coincidence.csv: OK
+./tests/v75_synthetic/folds.csv: OK
+./tests/v75_synthetic/parent_breathing.csv: OK
+./tests/v75_synthetic/roots.csv: OK
+./tests/v75_synthetic/scaling_fits.csv: OK
+./tests/v75_synthetic/source_coefficients.csv: OK
+./tests/v76_synthetic/coincidence.csv: OK
+./tests/v76_synthetic/folds.csv: OK
+./tests/v76_synthetic/sensitivity.csv: OK
+./tests/v77_synthetic/coefficients.csv: OK
+./tests/v77_synthetic/coincidence.csv: OK
+./tests/v77_synthetic/correction_coefficients.csv: OK
+./tests/v77_synthetic/correction_fits.csv: OK
+./tests/v77_synthetic/derivative_stencil.csv: OK
+./tests/v77_synthetic/folds.csv: OK
+./tests/v77_synthetic/parent_comparison.csv: OK
+./tests/v77_synthetic/root_checks.csv: OK
+./tests/v77_synthetic/scaling_fits.csv: OK
+./tests/v77_synthetic/sensitivity.csv: OK
+./tests/v77_synthetic/shape_corrections.csv: OK
+./tests/v77_synthetic/tangent_checks.csv: OK
+./tests/v78_synthetic/axial_profiles.csv: OK
+./tests/v78_synthetic/branch_checks.csv: OK
+./tests/v78_synthetic/folds.csv: OK
+./tests/v78_synthetic/parity_profiles.csv: OK
+./tests/v78_synthetic/radial_channels.csv: OK
+./tests/v78_synthetic/root_field_checks.csv: OK
+./tests/v78_synthetic/scaling_fits.csv: OK
+./tests/v78_synthetic/spatial_bands.csv: OK
+V78 V76 AUTHENTICATED 12
+V75 V74 AUTHENTICATED 11
+V79 V77 AUTHENTICATED 16
+V79 V78 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.036 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.018 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.009 root M/W resolved False True
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.006 root M/W resolved False False
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.006}
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.036 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.018 root M/W resolved False True
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.009 root M/W resolved False False
+V78 LEVEL COMPLETE {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.006 root M/W resolved False False
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.006}
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.036 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.018 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.009 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} delta 0.006 root M/W resolved False True
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.006}
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.036 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.018 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.009 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} delta 0.006 root M/W resolved False True
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.006}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.018}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.009}
+V79 ROBUSTNESS LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.006}
+V79 COMPLETE FINITE_RADIAL_FROZEN_TRACE_STATIC_ORTHOGONAL_TRANSMISSION_DIAGNOSTIC_ONLY

@@ -1,0 +1,13 @@
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.036 root M/W resolved True True
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.024 root M/W resolved False True
+V78 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} delta 0.012 root M/W resolved False False
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.024}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.012}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.024}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.012}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.036}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.024}
+V79 ROBUSTNESS LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'longer', 'target_delta': 0.012}
+V79 SELF TEST PASS

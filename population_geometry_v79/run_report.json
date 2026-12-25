@@ -1,0 +1,63 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_STATIC_ORTHOGONAL_TRANSMISSION_DIAGNOSTIC_ONLY",
+  "synthetic": false,
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v76": "population_geometry_v76",
+    "parent_v77": "population_geometry_v77",
+    "parent_v78": "population_geometry_v78",
+    "out_dir": "population_geometry_v79",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "synthetic_design": null,
+  "parent_v77": "07e5e512560cc9101884796da36bab039c1f8a9f9af9ade699d151493154ec92",
+  "parent_v78": "4c88ac287c1ba300afcc8f163fc9cf2c6cb63f5a4a625a07728857c14cbe522a",
+  "rows": {
+    "folds": 4,
+    "branch_checks": 32,
+    "parity_profiles": 128,
+    "axial_profiles": 204288,
+    "radial_channels": 51200,
+    "spatial_bands": 896,
+    "scaling_fits": 192,
+    "root_field_checks": 32,
+    "geometry_attribution": 32,
+    "root_spatial": 1024,
+    "root_radial": 51200,
+    "robustness_folds": 12,
+    "body_checks": 192,
+    "body_robustness": 1152,
+    "body_spatial": 9216,
+    "body_radial": 460800,
+    "parent_replay": 224,
+    "robustness_ratios": 1152
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Static, not causal propagation. Root attribution is reference grid only.",
+    "Fixed tangent v77 counterfactual is algebraic, not a new physical solution.",
+    "Body source support is varied on reference grid; h/2 coarsening and +10 length use original support only. No radial refinement.",
+    "Original source coefficients are fixed and not re-darkened on altered domains.",
+    "Common observation plane z>10; squared norm is not energy. Inherited root resolution flags are proxies."
+  ]
+}

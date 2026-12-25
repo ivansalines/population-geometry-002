@@ -1,0 +1,1255 @@
+# V79 static deformation robustness
+
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_STATIC_ORTHOGONAL_TRANSMISSION_DIAGNOSTIC_ONLY",
+  "synthetic": false,
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v76": "population_geometry_v76",
+    "parent_v77": "population_geometry_v77",
+    "parent_v78": "population_geometry_v78",
+    "out_dir": "population_geometry_v79",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "synthetic_design": null,
+  "parent_v77": "07e5e512560cc9101884796da36bab039c1f8a9f9af9ade699d151493154ec92",
+  "parent_v78": "4c88ac287c1ba300afcc8f163fc9cf2c6cb63f5a4a625a07728857c14cbe522a",
+  "rows": {
+    "folds": 4,
+    "branch_checks": 32,
+    "parity_profiles": 128,
+    "axial_profiles": 204288,
+    "radial_channels": 51200,
+    "spatial_bands": 896,
+    "scaling_fits": 192,
+    "root_field_checks": 32,
+    "geometry_attribution": 32,
+    "root_spatial": 1024,
+    "root_radial": 51200,
+    "robustness_folds": 12,
+    "body_checks": 192,
+    "body_robustness": 1152,
+    "body_spatial": 9216,
+    "body_radial": 460800,
+    "parent_replay": 224,
+    "robustness_ratios": 1152
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Static, not causal propagation. Root attribution is reference grid only.",
+    "Fixed tangent v77 counterfactual is algebraic, not a new physical solution.",
+    "Body source support is varied on reference grid; h/2 coarsening and +10 length use original support only. No radial refinement.",
+    "Original source coefficients are fixed and not re-darkened on altered domains.",
+    "Common observation plane z>10; squared norm is not energy. Inherited root resolution flags are proxies."
+  ]
+}
+
+## Attribution
+   Q   group   experiment  level  target_delta parity  center_resolved  halfwidth_resolved  orthogonal_norm  center_fraction  width_fraction  signed_cross_fraction  quadratic_closure  leading_orthogonal_vector_relative_error  leading_error  corrected_error  without_mixed_error   mixed_norm  mixed_relative_to_actual  center_correction_norm  width_correction_norm
+ 216 close90 frozen_trace      0         0.036   even             True                True         0.001153         0.521836        0.108127               0.370037       6.370597e-16                                       NaN   1.434073e-04     1.360670e-05         2.770885e-05 1.426890e-05                  0.012375            9.146396e-05           4.519707e-05
+ 216 close90 frozen_trace      0         0.036    odd             True                True         0.002614         0.002309        0.925666               0.072025       1.456987e-15                                  0.218463   3.429982e-04     3.239154e-05         3.412942e-05 2.151544e-06                  0.000823            1.379144e-05           2.997441e-04
+ 216 close90 frozen_trace      2         0.018   even             True                True         0.000267         0.525637        0.106709               0.367654       4.166786e-16                                       NaN   1.689933e-05     8.039729e-07         2.563762e-06 1.772991e-06                  0.006632            1.136491e-05           5.591012e-06
+ 216 close90 frozen_trace      2         0.018    odd             True                True         0.000839         0.000602        0.962051               0.037347       1.975260e-16                                  0.102963   5.626683e-05     2.652864e-06         2.803056e-06 1.881981e-07                  0.000224            1.206354e-06           5.267222e-05
+ 216 close90 frozen_trace      4         0.009   even            False                True         0.000064         0.527575        0.105983               0.366442       4.982911e-17                                       NaN   2.055616e-06     5.162757e-08         2.717319e-07 2.209756e-07                  0.003430            1.416458e-06           6.952916e-07
+ 216 close90 frozen_trace      4         0.009    odd            False                True         0.000283         0.000154        0.980826               0.019021       1.176832e-15                                  0.050025   9.589810e-06     2.233877e-07         2.365209e-07 1.654920e-08                  0.000059            1.060807e-07           9.283986e-06
+ 216 close90 frozen_trace      5         0.006   even            False               False         0.000028         0.528261        0.105722               0.366017       6.460302e-17                                       NaN   6.062975e-07     1.333299e-08         7.862667e-08 6.541091e-08                  0.002312            4.192853e-07           2.056616e-07
+ 216 close90 frozen_trace      5         0.006    odd            False               False         0.000152         0.000069        0.987171               0.012760       1.972966e-15                                  0.033022   3.436202e-06     5.054252e-08         5.371686e-08 3.996848e-09                  0.000026            2.561988e-08           3.365781e-06
+ 216    base frozen_trace      0         0.036   even             True                True         0.002673         0.553265        0.093805               0.352930       2.370721e-16                                       NaN   4.155070e-04     4.664007e-05         8.826770e-05 4.210342e-05                  0.015750            2.690530e-04           1.188640e-04
+ 216    base frozen_trace      0         0.036    odd             True                True         0.005745         0.002641        0.920956               0.076403       1.064932e-15                                  0.266773   9.380409e-04     1.062399e-04         1.112641e-04 6.252053e-06                  0.001088            3.995242e-05           8.004700e-04
+ 216    base frozen_trace      2         0.018   even            False                True         0.000609         0.557288        0.092380               0.350333       2.857302e-16                                       NaN   4.850698e-05     2.745835e-06         7.940978e-06 5.233290e-06                  0.008597            3.344223e-05           1.470701e-05
+ 216    base frozen_trace      2         0.018    odd            False                True         0.001807         0.000691        0.959555               0.039755       1.710351e-15                                  0.124251   1.520380e-04     8.614710e-06         9.048752e-06 5.469928e-07                  0.000303            3.495442e-06           1.407076e-04
+ 216    base frozen_trace      4         0.009   even            False               False         0.000145         0.559411        0.091619               0.348970       2.736981e-16                                       NaN   5.904419e-06     2.056676e-07         8.559734e-07 6.523531e-07                  0.004485            4.168724e-06           1.829148e-06
+ 216    base frozen_trace      4         0.009    odd            False               False         0.000603         0.000177        0.979535               0.020288       1.409348e-15                                  0.060019   2.575765e-05     7.148954e-07         7.529054e-07 4.810509e-08                  0.000080            3.074054e-07           2.480507e-05
+ 216    base frozen_trace      5         0.006   even            False               False         0.000064         0.560388        0.091244               0.348368       1.120255e-15                                       NaN   1.781632e-06     9.609667e-08         2.890943e-07 1.931131e-07                  0.003030            1.234048e-06           5.410671e-07
+ 216    base frozen_trace      5         0.006    odd            False               False         0.000322         0.000079        0.986290               0.013630       6.554845e-16                                  0.039525   9.204840e-06     1.543293e-07         1.635996e-07 1.161844e-08                  0.000036            7.424518e-08           8.993217e-06
+1269 close90 frozen_trace      0         0.036   even             True                True         0.001931         0.430812        0.170661               0.398528       1.702942e-16                                       NaN   5.135215e-05     2.585964e-06         1.133666e-05 8.770395e-06                  0.004541            2.272319e-05           3.485217e-05
+1269 close90 frozen_trace      0         0.036    odd             True                True         0.005402         0.001268        0.947778               0.050954       3.628863e-16                                  0.088657   2.284792e-04     3.767938e-06         4.871099e-06 1.330741e-06                  0.000246            3.447813e-06           2.296970e-04
+1269 close90 frozen_trace      2         0.018   even             True                True         0.000475         0.437040        0.167572               0.395389       9.388371e-16                                       NaN   6.552716e-06     1.513291e-07         1.244557e-06 1.094431e-06                  0.002304            2.835558e-06           4.338474e-06
+1269 close90 frozen_trace      2         0.018    odd             True                True         0.001841         0.000333        0.973359               0.026308       8.784560e-16                                  0.044044   4.047020e-05     2.880184e-07         3.839788e-07 1.171348e-07                  0.000064            3.034841e-07           4.053588e-05
+1269 close90 frozen_trace      4         0.009   even             True                True         0.000118         0.440153        0.166047               0.393800       1.014639e-15                                       NaN   8.287440e-07     6.742413e-09         1.433337e-07 1.366975e-07                  0.001161            3.541692e-07           5.412381e-07
+1269 close90 frozen_trace      4         0.009    odd             True                True         0.000639         0.000085        0.986546               0.013369       9.806563e-16                                  0.021944   7.155887e-06     2.386332e-08         3.223808e-08 1.033290e-08                  0.000016            2.677148e-08           7.160228e-06
+1269 close90 frozen_trace      5         0.006   even            False                True         0.000052         0.441205        0.165532               0.393263       4.558117e-16                                       NaN   2.483922e-07     1.367200e-09         3.915091e-08 4.049292e-08                  0.000776            1.049130e-07           1.602635e-07
+1269 close90 frozen_trace      5         0.006    odd            False                True         0.000346         0.000038        0.991001               0.008961       4.812357e-16                                  0.014610   2.596427e-06     5.997973e-09         7.986578e-09 2.498175e-09                  0.000007            6.472514e-09           2.597712e-06
+1269    base frozen_trace      0         0.036   even             True                True         0.001715         0.386386        0.201656               0.411958       7.919928e-16                                       NaN   1.086210e-05     3.238520e-06         1.556569e-05 1.240877e-05                  0.007236            7.671000e-06           1.707262e-05
+1269    base frozen_trace      0         0.036    odd             True                True         0.005205         0.000962        0.954313               0.044724       6.878632e-16                                  0.064015   1.037018e-04     8.167316e-06         9.667813e-06 1.879467e-06                  0.000361            1.161871e-06           1.127183e-04
+1269    base frozen_trace      2         0.018   even             True                True         0.000427         0.392731        0.197942               0.409327       1.454166e-16                                       NaN   1.454253e-06     1.956178e-07         1.738196e-06 1.548094e-06                  0.003629            9.570190e-07           2.125044e-06
+1269    base frozen_trace      2         0.018    odd             True                True         0.001798         0.000253        0.976687               0.023060       5.980459e-16                                  0.032161   1.912826e-05     6.843055e-07         8.148814e-07 1.654198e-07                  0.000092            1.022611e-07           1.988740e-05
+1269    base frozen_trace      4         0.009   even             True                True         0.000106         0.395892        0.196118               0.407990       4.386435e-16                                       NaN   1.886021e-07     1.146997e-08         2.044345e-07 1.933361e-07                  0.001818            1.195188e-07           2.650890e-07
+1269    base frozen_trace      4         0.009    odd             True                True         0.000628         0.000065        0.988225               0.011710       6.714539e-17                                  0.016113   3.447482e-06     5.835820e-08         6.980988e-08 1.459138e-08                  0.000023            9.020268e-09           3.512437e-06
+1269    base frozen_trace      5         0.006   even            False                True         0.000047         0.396945        0.195513               0.407541       6.025648e-16                                       NaN   5.668414e-08     1.888246e-09         5.907274e-08 5.726795e-08                  0.001213            3.540257e-08           7.849242e-08
+1269    base frozen_trace      5         0.006    odd            False                True         0.000340         0.000029        0.992124               0.007847       1.112033e-15                                  0.010750   1.259173e-06     1.347776e-08         1.624469e-08 3.527659e-09                  0.000010            2.180769e-09           1.274245e-06
+
+## Robustness
+   Q   group   experiment  target_delta observable parity  component  geometry   source   gain_ratio  common_far_gain_ratio  far_fraction_difference  common_far_fraction_difference
+ 216 close90 frozen_trace         0.036       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.036       full   even      total reference   narrow 4.426580e-01           1.787760e-01             6.903534e-02                   -1.043403e-03
+ 216 close90 frozen_trace         0.036       full   even orthogonal reference   narrow 4.428099e-01           1.574213e-01             6.814980e-02                   -1.228884e-03
+ 216 close90 frozen_trace         0.036       full    odd      total reference   narrow 7.428205e-01           2.762839e+00             5.316455e-01                    1.697666e-02
+ 216 close90 frozen_trace         0.036       full    odd orthogonal reference   narrow 2.852393e-01           2.996036e-01             1.612454e-01                    8.785001e-05
+ 216 close90 frozen_trace         0.036    regular   even      total reference   narrow 4.426228e-01           1.778857e-01             6.885689e-02                   -1.045400e-03
+ 216 close90 frozen_trace         0.036    regular   even orthogonal reference   narrow 4.428164e-01           1.603664e-01             6.812700e-02                   -1.222176e-03
+ 216 close90 frozen_trace         0.036    regular    odd      total reference   narrow 2.833836e-01           2.416199e-01             1.558190e-01                   -3.611209e-04
+ 216 close90 frozen_trace         0.036    regular    odd orthogonal reference   narrow 2.854490e-01           2.971988e-01             1.613109e-01                    7.148442e-05
+ 216 close90 frozen_trace         0.036       pole   even      total reference   narrow 1.580898e+03           1.217646e+02             1.566846e-01                   -2.345492e-02
+ 216 close90 frozen_trace         0.036       pole   even orthogonal reference   narrow 2.799380e+04           2.374093e+04             1.991151e-01                   -3.363601e-02
+ 216 close90 frozen_trace         0.036       pole    odd      total reference   narrow 3.617972e+04           2.677186e+04             4.360189e-01                   -1.763244e-02
+ 216 close90 frozen_trace         0.036       pole    odd orthogonal reference   narrow 7.062984e+02           5.556507e+02             1.071768e-01                   -3.501894e-02
+ 216 close90 frozen_trace         0.036       full   even      total reference  shifted 1.533997e+00           2.364965e+00            -5.592019e-03                    1.716597e-03
+ 216 close90 frozen_trace         0.036       full   even orthogonal reference  shifted 1.522494e+00           2.731360e+00            -4.537559e-03                    3.120613e-03
+ 216 close90 frozen_trace         0.036       full    odd      total reference  shifted 2.505393e+01           1.053114e+02             1.558863e-02                    2.204909e-02
+ 216 close90 frozen_trace         0.036       full    odd orthogonal reference  shifted 2.894824e+00           7.942650e+00             1.419557e-03                    5.554234e-03
+ 216 close90 frozen_trace         0.036    regular   even      total reference  shifted 1.522139e+00           2.235078e+00            -5.867192e-03                    1.441444e-03
+ 216 close90 frozen_trace         0.036    regular   even orthogonal reference  shifted 1.515047e+00           2.452446e+00            -5.378988e-03                    2.279185e-03
+ 216 close90 frozen_trace         0.036    regular    odd      total reference  shifted 2.948616e+00           2.634256e+00            -6.726830e-03                   -2.669866e-04
+ 216 close90 frozen_trace         0.036    regular    odd orthogonal reference  shifted 2.884278e+00           6.127429e+00            -1.145570e-03                    2.989029e-03
+ 216 close90 frozen_trace         0.036       pole   even      total reference  shifted 3.127797e+04           3.099784e+04            -6.102395e-02                   -4.207379e-04
+ 216 close90 frozen_trace         0.036       pole   even orthogonal reference  shifted 1.034553e+06           8.825763e+05            -2.310194e-01                   -3.261277e-02
+ 216 close90 frozen_trace         0.036       pole    odd      total reference  shifted 1.327417e+06           9.910926e+05            -1.098888e-01                   -1.724638e-02
+ 216 close90 frozen_trace         0.036       pole    odd orthogonal reference  shifted 3.197821e+04           5.232359e+04            -1.027081e-02                    1.541237e-01
+ 216 close90 frozen_trace         0.036       full   even      total reference    broad 1.322859e+00           2.190301e+00            -5.137438e-03                    2.171177e-03
+ 216 close90 frozen_trace         0.036       full   even orthogonal reference    broad 1.321212e+00           2.207215e+00            -5.138976e-03                    2.519196e-03
+ 216 close90 frozen_trace         0.036       full    odd      total reference    broad 2.426701e+00           7.978592e+00             6.516038e-03                    1.297650e-02
+ 216 close90 frozen_trace         0.036       full    odd orthogonal reference    broad 1.560409e+00           1.565921e+00            -4.128656e-03                    6.021578e-06
+ 216 close90 frozen_trace         0.036    regular   even      total reference    broad 1.321832e+00           2.197915e+00            -5.108286e-03                    2.200351e-03
+ 216 close90 frozen_trace         0.036    regular   even orthogonal reference    broad 1.320847e+00           2.190732e+00            -5.195253e-03                    2.462920e-03
+ 216 close90 frozen_trace         0.036    regular    odd      total reference    broad 1.579687e+00           1.445514e+00            -6.674983e-03                   -2.151391e-04
+ 216 close90 frozen_trace         0.036    regular    odd orthogonal reference    broad 1.560288e+00           1.562680e+00            -4.131988e-03                    2.610776e-06
+ 216 close90 frozen_trace         0.036       pole   even      total reference    broad 6.145422e+03           1.454073e+03            -8.287715e-02                   -2.227394e-02
+ 216 close90 frozen_trace         0.036       pole   even orthogonal reference    broad 8.735071e+04           7.387998e+04            -2.325079e-01                   -3.410128e-02
+ 216 close90 frozen_trace         0.036       pole    odd      total reference    broad 1.132654e+05           8.347201e+04            -1.104481e-01                   -1.780564e-02
+ 216 close90 frozen_trace         0.036       pole    odd orthogonal reference    broad 2.976895e+03           5.451892e+02            -2.532039e-01                   -8.880939e-02
+ 216 close90 frozen_trace         0.018       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.018       full   even      total reference   narrow 4.425452e-01           1.788213e-01             6.894550e-02                   -1.035482e-03
+ 216 close90 frozen_trace         0.018       full   even orthogonal reference   narrow 4.427074e-01           1.572409e-01             6.805267e-02                   -1.224344e-03
+ 216 close90 frozen_trace         0.018       full    odd      total reference   narrow 1.377483e+00           5.524270e+00             5.609694e-01                    1.905013e-02
+ 216 close90 frozen_trace         0.018       full    odd orthogonal reference   narrow 2.850573e-01           3.030480e-01             1.593103e-01                    1.024566e-04
+ 216 close90 frozen_trace         0.018    regular   even      total reference   narrow 4.425107e-01           1.778344e-01             6.876700e-02                   -1.037676e-03
+ 216 close90 frozen_trace         0.018    regular   even orthogonal reference   narrow 4.427140e-01           1.601748e-01             6.803049e-02                   -1.217693e-03
+ 216 close90 frozen_trace         0.018    regular    odd      total reference   narrow 2.830500e-01           2.399509e-01             1.540719e-01                   -3.553279e-04
+ 216 close90 frozen_trace         0.018    regular    odd orthogonal reference   narrow 2.852670e-01           3.007319e-01             1.593819e-01                    8.762755e-05
+ 216 close90 frozen_trace         0.018       pole   even      total reference   narrow 6.560381e+03           5.661532e+02             1.635216e-01                   -2.216035e-02
+ 216 close90 frozen_trace         0.018       pole   even orthogonal reference   narrow 2.283708e+05           1.946696e+05             2.028850e-01                   -3.211696e-02
+ 216 close90 frozen_trace         0.018       pole    odd      total reference   narrow 2.923092e+05           2.187525e+05             4.398874e-01                   -1.666416e-02
+ 216 close90 frozen_trace         0.018       pole    odd orthogonal reference   narrow 2.989769e+03           2.240008e+03             1.016814e-01                   -3.871721e-02
+ 216 close90 frozen_trace         0.018       full   even      total reference  shifted 1.532238e+00           2.361980e+00            -5.553416e-03                    1.703223e-03
+ 216 close90 frozen_trace         0.018       full   even orthogonal reference  shifted 1.520917e+00           2.719079e+00            -4.537844e-03                    3.077077e-03
+ 216 close90 frozen_trace         0.018       full    odd      total reference  shifted 4.991914e+01           2.095126e+02             1.477059e-02                    2.098471e-02
+ 216 close90 frozen_trace         0.018       full    odd orthogonal reference  shifted 2.874548e+00           7.969025e+00             1.394140e-03                    5.260581e-03
+ 216 close90 frozen_trace         0.018    regular   even      total reference  shifted 1.520483e+00           2.234891e+00            -5.820500e-03                    1.436143e-03
+ 216 close90 frozen_trace         0.018    regular   even orthogonal reference  shifted 1.513523e+00           2.444192e+00            -5.362085e-03                    2.252836e-03
+ 216 close90 frozen_trace         0.018    regular    odd      total reference  shifted 2.926284e+00           2.573889e+00            -6.499840e-03                   -2.858631e-04
+ 216 close90 frozen_trace         0.018    regular    odd orthogonal reference  shifted 2.864595e+00           6.137333e+00            -1.041414e-03                    2.825009e-03
+ 216 close90 frozen_trace         0.018       pole   even      total reference  shifted 1.294022e+05           1.305726e+05            -5.760052e-02                    4.056921e-04
+ 216 close90 frozen_trace         0.018       pole   even orthogonal reference  shifted 8.529564e+06           7.292754e+06            -2.277780e-01                   -3.160150e-02
+ 216 close90 frozen_trace         0.018       pole    odd      total reference  shifted 1.087744e+07           8.177429e+06            -1.071738e-01                   -1.646991e-02
+ 216 close90 frozen_trace         0.018       pole    odd orthogonal reference  shifted 1.344370e+05           2.232587e+05            -4.924604e-03                    1.551560e-01
+ 216 close90 frozen_trace         0.018       full   even      total reference    broad 1.323086e+00           2.191187e+00            -5.099938e-03                    2.156701e-03
+ 216 close90 frozen_trace         0.018       full   even orthogonal reference    broad 1.321431e+00           2.206467e+00            -5.109637e-03                    2.505283e-03
+ 216 close90 frozen_trace         0.018       full    odd      total reference    broad 4.274255e+00           1.677697e+01             1.198120e-02                    1.819533e-02
+ 216 close90 frozen_trace         0.018       full    odd orthogonal reference    broad 1.559178e+00           1.577819e+00            -3.847513e-03                    1.892793e-05
+ 216 close90 frozen_trace         0.018    regular   even      total reference    broad 1.322050e+00           2.198936e+00            -5.070527e-03                    2.186116e-03
+ 216 close90 frozen_trace         0.018    regular   even orthogonal reference    broad 1.321063e+00           2.189916e+00            -5.165880e-03                    2.449041e-03
+ 216 close90 frozen_trace         0.018    regular    odd      total reference    broad 1.578321e+00           1.438844e+00            -6.427330e-03                   -2.133526e-04
+ 216 close90 frozen_trace         0.018    regular    odd orthogonal reference    broad 1.559070e+00           1.574425e+00            -3.850848e-03                    1.557577e-05
+ 216 close90 frozen_trace         0.018       pole   even      total reference    broad 2.556808e+04           6.304217e+03            -7.897550e-02                   -2.096928e-02
+ 216 close90 frozen_trace         0.018       pole   even orthogonal reference    broad 7.223426e+05           6.149561e+05            -2.285121e-01                   -3.233552e-02
+ 216 close90 frozen_trace         0.018       pole    odd      total reference    broad 9.260265e+05           6.916634e+05            -1.074498e-01                   -1.674597e-02
+ 216 close90 frozen_trace         0.018       pole    odd orthogonal reference    broad 1.265815e+04           2.222463e+03            -2.456216e-01                   -8.554102e-02
+ 216 close90 frozen_trace         0.009       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.009       full   even      total reference   narrow 4.424911e-01           1.788453e-01             6.890094e-02                   -1.031718e-03
+ 216 close90 frozen_trace         0.009       full   even orthogonal reference   narrow 4.426582e-01           1.571522e-01             6.800437e-02                   -1.222249e-03
+ 216 close90 frozen_trace         0.009       full    odd      total reference   narrow 2.685300e+00           1.105263e+01             5.659228e-01                    1.967315e-02
+ 216 close90 frozen_trace         0.009       full    odd orthogonal reference   narrow 2.849737e-01           3.048094e-01             1.583695e-01                    1.090437e-04
+ 216 close90 frozen_trace         0.009    regular   even      total reference   narrow 4.424570e-01           1.778108e-01             6.872238e-02                   -1.034011e-03
+ 216 close90 frozen_trace         0.009    regular   even orthogonal reference   narrow 4.426649e-01           1.600809e-01             6.798250e-02                   -1.215623e-03
+ 216 close90 frozen_trace         0.009    regular    odd      total reference   narrow 2.828933e-01           2.392166e-01             1.532288e-01                   -3.516531e-04
+ 216 close90 frozen_trace         0.009    regular    odd orthogonal reference   narrow 2.851832e-01           3.025472e-01             1.584440e-01                    9.498311e-05
+ 216 close90 frozen_trace         0.009       pole   even      total reference   narrow 2.672890e+04           2.460322e+03             1.669185e-01                   -2.152443e-02
+ 216 close90 frozen_trace         0.009       pole   even orthogonal reference   narrow 1.844615e+06           1.576540e+06             2.047701e-01                   -3.136103e-02
+ 216 close90 frozen_trace         0.009       pole    odd      total reference   narrow 2.349560e+06           1.768361e+06             4.418198e-01                   -1.619076e-02
+ 216 close90 frozen_trace         0.009       pole    odd orthogonal reference   narrow 1.230972e+04           8.990740e+03             9.943149e-02                   -4.033066e-02
+ 216 close90 frozen_trace         0.009       full   even      total reference  shifted 1.531325e+00           2.360645e+00            -5.534174e-03                    1.697379e-03
+ 216 close90 frozen_trace         0.009       full   even orthogonal reference  shifted 1.520096e+00           2.713153e+00            -4.537383e-03                    3.056755e-03
+ 216 close90 frozen_trace         0.009       full    odd      total reference  shifted 9.978128e+01           4.181814e+02             1.434713e-02                    2.044208e-02
+ 216 close90 frozen_trace         0.009       full    odd orthogonal reference  shifted 2.864612e+00           7.984876e+00             1.385074e-03                    5.124349e-03
+ 216 close90 frozen_trace         0.009    regular   even      total reference  shifted 1.519621e+00           2.234898e+00            -5.797450e-03                    1.434103e-03
+ 216 close90 frozen_trace         0.009    regular   even orthogonal reference  shifted 1.512727e+00           2.440228e+00            -5.353446e-03                    2.240692e-03
+ 216 close90 frozen_trace         0.009    regular    odd      total reference  shifted 2.915343e+00           2.546754e+00            -6.387246e-03                   -2.923281e-04
+ 216 close90 frozen_trace         0.009    regular    odd orthogonal reference  shifted 2.854936e+00           6.144755e+00            -9.896345e-04                    2.749636e-03
+ 216 close90 frozen_trace         0.009       pole   even      total reference  shifted 5.264280e+05           5.361376e+05            -5.591737e-02                    8.081757e-04
+ 216 close90 frozen_trace         0.009       pole   even orthogonal reference  shifted 6.926144e+07           5.928581e+07            -2.261701e-01                   -3.110234e-02
+ 216 close90 frozen_trace         0.009       pole    odd      total reference  shifted 8.805714e+07           6.642734e+07            -1.058472e-01                   -1.609333e-02
+ 216 close90 frozen_trace         0.009       pole    odd orthogonal reference  shifted 5.514020e+05           9.228649e+05            -2.180191e-03                    1.557017e-01
+ 216 close90 frozen_trace         0.009       full   even      total reference    broad 1.323192e+00           2.191577e+00            -5.081816e-03                    2.149737e-03
+ 216 close90 frozen_trace         0.009       full   even orthogonal reference    broad 1.321534e+00           2.206042e+00            -5.095582e-03                    2.498556e-03
+ 216 close90 frozen_trace         0.009       full    odd      total reference    broad 8.366237e+00           3.447919e+01             1.363163e-02                    1.972658e-02
+ 216 close90 frozen_trace         0.009       full    odd orthogonal reference    broad 1.558562e+00           1.584652e+00            -3.713721e-03                    2.555404e-05
+ 216 close90 frozen_trace         0.009    regular   even      total reference    broad 1.322152e+00           2.199392e+00            -5.052281e-03                    2.179272e-03
+ 216 close90 frozen_trace         0.009    regular   even orthogonal reference    broad 1.321165e+00           2.189456e+00            -5.151814e-03                    2.442324e-03
+ 216 close90 frozen_trace         0.009    regular    odd      total reference    broad 1.577633e+00           1.435626e+00            -6.307086e-03                   -2.121685e-04
+ 216 close90 frozen_trace         0.009    regular    odd orthogonal reference    broad 1.558462e+00           1.581190e+00            -3.717032e-03                    2.223857e-05
+ 216 close90 frozen_trace         0.009       pole   even      total reference    broad 1.043072e+05           2.625407e+04            -7.705863e-02                   -2.033308e-02
+ 216 close90 frozen_trace         0.009       pole   even orthogonal reference    broad 5.874464e+06           5.017612e+06            -2.265346e-01                   -3.146685e-02
+ 216 close90 frozen_trace         0.009       pole    odd      total reference    broad 7.488234e+06           5.630613e+06            -1.059843e-01                   -1.623049e-02
+ 216 close90 frozen_trace         0.009       pole    odd orthogonal reference    broad 5.221403e+04           8.975263e+03            -2.417723e-01                   -8.389050e-02
+ 216 close90 frozen_trace         0.006       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216 close90 frozen_trace         0.006       full   even      total reference   narrow 4.424734e-01           1.788536e-01             6.888614e-02                   -1.030491e-03
+ 216 close90 frozen_trace         0.006       full   even orthogonal reference   narrow 4.426422e-01           1.571228e-01             6.798831e-02                   -1.221575e-03
+ 216 close90 frozen_trace         0.006       full    odd      total reference   narrow 4.002501e+00           1.658226e+01             5.657004e-01                    1.979509e-02
+ 216 close90 frozen_trace         0.006       full    odd orthogonal reference   narrow 2.849468e-01           3.054016e-01             1.580597e-01                    1.111366e-04
+ 216 close90 frozen_trace         0.006    regular   even      total reference   narrow 4.424394e-01           1.778033e-01             6.870756e-02                   -1.032818e-03
+ 216 close90 frozen_trace         0.006    regular   even orthogonal reference   narrow 4.426489e-01           1.600499e-01             6.796654e-02                   -1.214958e-03
+ 216 close90 frozen_trace         0.006    regular    odd      total reference   narrow 2.828426e-01           2.389862e-01             1.529521e-01                   -3.503254e-04
+ 216 close90 frozen_trace         0.006    regular    odd orthogonal reference   narrow 2.851564e-01           3.031586e-01             1.581351e-01                    9.733087e-05
+ 216 close90 frozen_trace         0.006       pole   even      total reference   narrow 6.051079e+04           5.694437e+03             1.680475e-01                   -2.131413e-02
+ 216 close90 frozen_trace         0.006       pole   even orthogonal reference   narrow 6.244816e+06           5.342079e+06             2.054058e-01                   -3.110629e-02
+ 216 close90 frozen_trace         0.006       pole    odd      total reference   narrow 7.941065e+06           5.988317e+06             4.424708e-01                   -1.603223e-02
+ 216 close90 frozen_trace         0.006       pole    odd orthogonal reference   narrow 2.796759e+04           2.025086e+04             9.875556e-02                   -4.083364e-02
+ 216 close90 frozen_trace         0.006       full   even      total reference  shifted 1.531016e+00           2.360222e+00            -5.527773e-03                    1.695549e-03
+ 216 close90 frozen_trace         0.006       full   even orthogonal reference  shifted 1.519817e+00           2.711208e+00            -4.537147e-03                    3.050185e-03
+ 216 close90 frozen_trace         0.006       full    odd      total reference  shifted 1.496721e+02           6.269073e+02             1.420419e-02                    2.025999e-02
+ 216 close90 frozen_trace         0.006       full    odd orthogonal reference  shifted 2.861329e+00           7.990517e+00             1.382513e-03                    5.080394e-03
+ 216 close90 frozen_trace         0.006    regular   even      total reference  shifted 1.519328e+00           2.234913e+00            -5.789813e-03                    1.433509e-03
+ 216 close90 frozen_trace         0.006    regular   even orthogonal reference  shifted 1.512457e+00           2.438930e+00            -5.350542e-03                    2.236789e-03
+ 216 close90 frozen_trace         0.006    regular    odd      total reference  shifted 2.911729e+00           2.538138e+00            -6.349879e-03                   -2.940902e-04
+ 216 close90 frozen_trace         0.006    regular    odd orthogonal reference  shifted 2.851743e+00           6.147564e+00            -9.724655e-04                    2.725414e-03
+ 216 close90 frozen_trace         0.006       pole   even      total reference  shifted 1.191169e+06           1.216946e+06            -5.536049e-02                    9.407878e-04
+ 216 close90 frozen_trace         0.006       pole   even orthogonal reference  shifted 2.348943e+08           2.011428e+08            -2.256287e-01                   -3.093361e-02
+ 216 close90 frozen_trace         0.006       pole    odd      total reference  shifted 2.983262e+08           2.253121e+08            -1.054025e-01                   -1.596721e-02
+ 216 close90 frozen_trace         0.006       pole    odd orthogonal reference  shifted 1.251117e+06           2.099515e+06            -1.254515e-03                    1.558880e-01
+ 216 close90 frozen_trace         0.006       full   even      total reference    broad 1.323227e+00           2.191699e+00            -5.075866e-03                    2.147455e-03
+ 216 close90 frozen_trace         0.006       full   even orthogonal reference    broad 1.321567e+00           2.205893e+00            -5.090986e-03                    2.496346e-03
+ 216 close90 frozen_trace         0.006       full    odd      total reference    broad 1.255637e+01           5.220229e+01             1.388630e-02                    1.994210e-02
+ 216 close90 frozen_trace         0.006       full    odd orthogonal reference    broad 1.558357e+00           1.587060e+00            -3.670101e-03                    2.778062e-05
+ 216 close90 frozen_trace         0.006    regular   even      total reference    broad 1.322185e+00           2.199536e+00            -5.046292e-03                    2.177031e-03
+ 216 close90 frozen_trace         0.006    regular   even orthogonal reference    broad 1.321198e+00           2.189296e+00            -5.147215e-03                    2.440117e-03
+ 216 close90 frozen_trace         0.006    regular    odd      total reference    broad 1.577403e+00           1.434571e+00            -6.267523e-03                   -2.117344e-04
+ 216 close90 frozen_trace         0.006    regular    odd orthogonal reference    broad 1.558260e+00           1.583576e+00            -3.673401e-03                    2.447847e-05
+ 216 close90 frozen_trace         0.006       pole   even      total reference    broad 2.362407e+05           5.987154e+04            -7.642463e-02                   -2.012335e-02
+ 216 close90 frozen_trace         0.006       pole   even orthogonal reference    broad 1.993291e+07           1.704444e+07            -2.258712e-01                   -3.117607e-02
+ 216 close90 frozen_trace         0.006       pole    odd      total reference    broad 2.535993e+07           1.911193e+07            -1.054937e-01                   -1.605846e-02
+ 216 close90 frozen_trace         0.006       pole    odd orthogonal reference    broad 1.186966e+05           2.025945e+04            -2.404803e-01                   -8.333778e-02
+ 216 close90 frozen_trace         0.036       full   even      total    coarse original 1.003743e+00           1.009385e+00             1.017744e-04                    1.405696e-05
+ 216 close90 frozen_trace         0.036       full   even orthogonal    coarse original 1.003742e+00           1.009164e+00             1.049866e-04                    1.523788e-05
+ 216 close90 frozen_trace         0.036       full    odd      total    coarse original 1.004065e+00           1.017053e+00             1.747494e-04                    3.444403e-05
+ 216 close90 frozen_trace         0.036       full    odd orthogonal    coarse original 1.003720e+00           1.009486e+00             5.681124e-05                    9.803207e-06
+ 216 close90 frozen_trace         0.036    regular   even      total    coarse original 1.003743e+00           1.009388e+00             1.017566e-04                    1.406363e-05
+ 216 close90 frozen_trace         0.036    regular   even orthogonal    coarse original 1.003743e+00           1.009185e+00             1.051315e-04                    1.529607e-05
+ 216 close90 frozen_trace         0.036    regular    odd      total    coarse original 1.003715e+00           1.010162e+00             8.951826e-05                    1.704475e-05
+ 216 close90 frozen_trace         0.036    regular    odd orthogonal    coarse original 1.003720e+00           1.009455e+00             5.651815e-05                    9.750175e-06
+ 216 close90 frozen_trace         0.036       pole   even      total    coarse original 3.916916e+00           2.550570e+00            -6.256412e-02                   -1.359019e-02
+ 216 close90 frozen_trace         0.036       pole   even orthogonal    coarse original 1.112135e+02           9.508602e+01            -7.184591e-02                   -3.222661e-02
+ 216 close90 frozen_trace         0.036       pole    odd      total    coarse original 1.429311e+02           1.069369e+02            -5.300792e-02                   -1.715677e-02
+ 216 close90 frozen_trace         0.036       pole    odd orthogonal    coarse original 2.953037e+00           4.858979e+00             2.795441e-01                    1.568955e-01
+ 216 close90 frozen_trace         0.018       full   even      total    coarse original 1.003743e+00           1.009386e+00             1.010819e-04                    1.395415e-05
+ 216 close90 frozen_trace         0.018       full   even orthogonal    coarse original 1.003743e+00           1.009161e+00             1.043854e-04                    1.516646e-05
+ 216 close90 frozen_trace         0.018       full    odd      total    coarse original 1.004429e+00           1.024419e+00             2.545491e-04                    5.077213e-05
+ 216 close90 frozen_trace         0.018       full    odd orthogonal    coarse original 1.003720e+00           1.009462e+00             5.350983e-05                    9.029736e-06
+ 216 close90 frozen_trace         0.018    regular   even      total    coarse original 1.003743e+00           1.009389e+00             1.010648e-04                    1.396092e-05
+ 216 close90 frozen_trace         0.018    regular   even orthogonal    coarse original 1.003743e+00           1.009182e+00             1.045309e-04                    1.522466e-05
+ 216 close90 frozen_trace         0.018    regular    odd      total    coarse original 1.003715e+00           1.010173e+00             8.655353e-05                    1.630305e-05
+ 216 close90 frozen_trace         0.018    regular    odd orthogonal    coarse original 1.003719e+00           1.009432e+00             5.323609e-05                    8.982453e-06
+ 216 close90 frozen_trace         0.018       pole   even      total    coarse original 1.849420e+01           7.672694e+00            -7.329538e-02                   -1.848383e-02
+ 216 close90 frozen_trace         0.018       pole   even orthogonal    coarse original 9.119495e+02           7.814998e+02            -6.996532e-02                   -3.120770e-02
+ 216 close90 frozen_trace         0.018       pole    odd      total    coarse original 1.164782e+03           8.775708e+02            -5.084423e-02                   -1.637629e-02
+ 216 close90 frozen_trace         0.018       pole    odd orthogonal    coarse original 1.108902e+01           1.759338e+01             2.106328e-01                    1.339079e-01
+ 216 close90 frozen_trace         0.009       full   even      total    coarse original 1.003743e+00           1.009386e+00             1.007462e-04                    1.390493e-05
+ 216 close90 frozen_trace         0.009       full   even orthogonal    coarse original 1.003743e+00           1.009159e+00             1.040948e-04                    1.513270e-05
+ 216 close90 frozen_trace         0.009       full    odd      total    coarse original 1.005177e+00           1.039327e+00             4.211302e-04                    8.527867e-05
+ 216 close90 frozen_trace         0.009       full    odd orthogonal    coarse original 1.003719e+00           1.009447e+00             5.193340e-05                    8.664087e-06
+ 216 close90 frozen_trace         0.009    regular   even      total    coarse original 1.003743e+00           1.009389e+00             1.007294e-04                    1.391176e-05
+ 216 close90 frozen_trace         0.009    regular   even orthogonal    coarse original 1.003743e+00           1.009180e+00             1.042406e-04                    1.519091e-05
+ 216 close90 frozen_trace         0.009    regular    odd      total    coarse original 1.003715e+00           1.010177e+00             8.510942e-05                    1.594332e-05
+ 216 close90 frozen_trace         0.009    regular    odd orthogonal    coarse original 1.003719e+00           1.009418e+00             5.166904e-05                    8.619623e-06
+ 216 close90 frozen_trace         0.009       pole   even      total    coarse original 7.756362e+01           2.867672e+01            -7.324211e-02                   -1.874100e-02
+ 216 close90 frozen_trace         0.009       pole   even orthogonal    coarse original 7.406788e+03           6.358161e+03            -6.881738e-02                   -3.061322e-02
+ 216 close90 frozen_trace         0.009       pole    odd      total    coarse original 9.424805e+03           7.131483e+03            -4.967805e-02                   -1.596324e-02
+ 216 close90 frozen_trace         0.009       pole    odd orthogonal    coarse original 4.473556e+01           6.986920e+01             1.867040e-01                    1.244201e-01
+ 216 close90 frozen_trace         0.006       full   even      total    coarse original 1.003743e+00           1.009386e+00             1.006358e-04                    1.388883e-05
+ 216 close90 frozen_trace         0.006       full   even orthogonal    coarse original 1.003743e+00           1.009158e+00             1.039994e-04                    1.512172e-05
+ 216 close90 frozen_trace         0.006       full    odd      total    coarse original 1.005954e+00           1.054496e+00             5.920750e-04                    1.210391e-04
+ 216 close90 frozen_trace         0.006       full    odd orthogonal    coarse original 1.003719e+00           1.009442e+00             5.141863e-05                    8.545246e-06
+ 216 close90 frozen_trace         0.006    regular   even      total    coarse original 1.003744e+00           1.009389e+00             1.006192e-04                    1.389568e-05
+ 216 close90 frozen_trace         0.006    regular   even orthogonal    coarse original 1.003743e+00           1.009179e+00             1.041453e-04                    1.517993e-05
+ 216 close90 frozen_trace         0.006    regular    odd      total    coarse original 1.003715e+00           1.010179e+00             8.463362e-05                    1.582504e-05
+ 216 close90 frozen_trace         0.006    regular    odd orthogonal    coarse original 1.003719e+00           1.009412e+00             5.115735e-05                    8.501713e-06
+ 216 close90 frozen_trace         0.006       pole   even      total    coarse original 1.764332e+02           6.400998e+01            -7.288967e-02                   -1.867405e-02
+ 216 close90 frozen_trace         0.006       pole   even orthogonal    coarse original 2.512675e+04           2.158291e+04            -6.841367e-02                   -3.040662e-02
+ 216 close90 frozen_trace         0.006       pole    odd      total    coarse original 3.193035e+04           2.419758e+04            -4.927874e-02                   -1.582269e-02
+ 216 close90 frozen_trace         0.006       pole    odd orthogonal    coarse original 1.012868e+02           1.578920e+02             1.827514e-01                    1.227531e-01
+ 216 close90 frozen_trace         0.036       full   even      total    longer original 1.000000e+00           1.000000e+00             1.703828e-13                    1.716494e-13
+ 216 close90 frozen_trace         0.036       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.341703e-13                    2.573833e-13
+ 216 close90 frozen_trace         0.036       full    odd      total    longer original 1.000000e+00           1.000000e+00             3.275765e-14                    3.318591e-14
+ 216 close90 frozen_trace         0.036       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.478585e-14                    5.421531e-14
+ 216 close90 frozen_trace         0.036    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.703672e-13                    1.716492e-13
+ 216 close90 frozen_trace         0.036    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.341582e-13                    2.573814e-13
+ 216 close90 frozen_trace         0.036    regular    odd      total    longer original 1.000000e+00           1.000000e+00             3.273857e-14                    3.315642e-14
+ 216 close90 frozen_trace         0.036    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.500703e-14                    5.426497e-14
+ 216 close90 frozen_trace         0.036       pole   even      total    longer original 1.000000e+00           1.000000e+00             4.038167e-11                    2.112373e-11
+ 216 close90 frozen_trace         0.036       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -2.565015e-10                   -7.134077e-11
+ 216 close90 frozen_trace         0.036       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -2.839224e-10                   -7.949427e-11
+ 216 close90 frozen_trace         0.036       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             8.774842e-11                    7.365762e-11
+ 216 close90 frozen_trace         0.018       full   even      total    longer original 1.000000e+00           1.000000e+00             1.698971e-13                    1.711461e-13
+ 216 close90 frozen_trace         0.018       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.353118e-13                    2.587234e-13
+ 216 close90 frozen_trace         0.018       full    odd      total    longer original 1.000000e+00           1.000000e+00             3.601112e-14                    3.651680e-14
+ 216 close90 frozen_trace         0.018       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.517530e-14                    5.485402e-14
+ 216 close90 frozen_trace         0.018    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.698381e-13                    1.711274e-13
+ 216 close90 frozen_trace         0.018    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.352805e-13                    2.587130e-13
+ 216 close90 frozen_trace         0.018    regular    odd      total    longer original 1.000000e+00           1.000000e+00             4.668575e-14                    3.870580e-14
+ 216 close90 frozen_trace         0.018    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.523167e-14                    5.485824e-14
+ 216 close90 frozen_trace         0.018       pole   even      total    longer original 1.000000e+00           1.000000e+00             1.124686e-10                    4.329201e-11
+ 216 close90 frozen_trace         0.018       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -2.062690e-09                   -8.980148e-10
+ 216 close90 frozen_trace         0.018       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -2.045587e-09                   -6.576492e-10
+ 216 close90 frozen_trace         0.018       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             2.216366e-10                    1.303376e-10
+ 216 close90 frozen_trace         0.009       full   even      total    longer original 1.000000e+00           1.000000e+00             1.696993e-13                    1.709555e-13
+ 216 close90 frozen_trace         0.009       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.358946e-13                    2.594288e-13
+ 216 close90 frozen_trace         0.009       full    odd      total    longer original 1.000000e+00           1.000000e+00             3.862882e-14                    3.823222e-14
+ 216 close90 frozen_trace         0.009       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.518917e-14                    5.533811e-14
+ 216 close90 frozen_trace         0.009    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.697704e-13                    1.709778e-13
+ 216 close90 frozen_trace         0.009    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.358756e-13                    2.594240e-13
+ 216 close90 frozen_trace         0.009    regular    odd      total    longer original 1.000000e+00           1.000000e+00             4.194561e-14                    3.889358e-14
+ 216 close90 frozen_trace         0.009    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.482748e-14                    5.528130e-14
+ 216 close90 frozen_trace         0.009       pole   even      total    longer original 1.000000e+00           1.000000e+00            -2.177133e-09                   -6.770453e-10
+ 216 close90 frozen_trace         0.009       pole   even orthogonal    longer original 9.999989e-01           9.999991e-01             9.046860e-08                    4.130895e-08
+ 216 close90 frozen_trace         0.009       pole    odd      total    longer original 9.999986e-01           9.999989e-01             8.760567e-08                    2.869085e-08
+ 216 close90 frozen_trace         0.009       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -4.058207e-09                   -1.734366e-09
+ 216 close90 frozen_trace         0.006       full   even      total    longer original 1.000000e+00           1.000000e+00             1.696716e-13                    1.709086e-13
+ 216 close90 frozen_trace         0.006       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.361132e-13                    2.596747e-13
+ 216 close90 frozen_trace         0.006       full    odd      total    longer original 1.000000e+00           1.000000e+00             3.771376e-14                    3.838141e-14
+ 216 close90 frozen_trace         0.006       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.552744e-14                    5.558488e-14
+ 216 close90 frozen_trace         0.006    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.696403e-13                    1.709006e-13
+ 216 close90 frozen_trace         0.006    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             2.361184e-13                    2.596760e-13
+ 216 close90 frozen_trace         0.006    regular    odd      total    longer original 1.000000e+00           1.000000e+00             4.111121e-14                    3.907790e-14
+ 216 close90 frozen_trace         0.006    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             6.570439e-14                    5.561881e-14
+ 216 close90 frozen_trace         0.006       pole   even      total    longer original 1.000000e+00           1.000000e+00             1.566933e-09                    4.996262e-10
+ 216 close90 frozen_trace         0.006       pole   even orthogonal    longer original 1.000002e+00           1.000001e+00            -9.653366e-08                   -4.394049e-08
+ 216 close90 frozen_trace         0.006       pole    odd      total    longer original 1.000002e+00           1.000001e+00            -9.316753e-08                   -3.045724e-08
+ 216 close90 frozen_trace         0.006       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             2.972915e-09                    1.324937e-09
+ 216    base frozen_trace         0.036       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.036       full   even      total reference   narrow 6.194183e-01           2.671986e-01             5.984651e-02                   -9.523339e-04
+ 216    base frozen_trace         0.036       full   even orthogonal reference   narrow 6.193726e-01           2.380587e-01             5.937853e-02                   -9.273251e-04
+ 216    base frozen_trace         0.036       full    odd      total reference   narrow 6.148672e-01           2.555318e+00             4.351960e-01                    2.151743e-02
+ 216    base frozen_trace         0.036       full    odd orthogonal reference   narrow 4.134983e-01           7.159833e-01             1.776042e-01                    2.996464e-03
+ 216    base frozen_trace         0.036    regular   even      total reference   narrow 6.194638e-01           2.682569e-01             5.995276e-02                   -9.506415e-04
+ 216    base frozen_trace         0.036    regular   even orthogonal reference   narrow 6.193650e-01           2.353004e-01             5.938551e-02                   -9.310246e-04
+ 216    base frozen_trace         0.036    regular    odd      total reference   narrow 4.126598e-01           6.533135e-01             1.727698e-01                    1.992137e-03
+ 216    base frozen_trace         0.036    regular    odd orthogonal reference   narrow 4.136042e-01           7.091744e-01             1.774624e-01                    2.909122e-03
+ 216    base frozen_trace         0.036       pole   even      total reference   narrow 2.176353e+03           2.887623e+02             1.802724e-01                   -2.365350e-02
+ 216    base frozen_trace         0.036       pole   even orthogonal reference   narrow 3.353620e+04           2.867901e+04             2.029982e-01                   -3.193089e-02
+ 216    base frozen_trace         0.036       pole    odd      total reference   narrow 4.271550e+04           3.219836e+04             4.412802e-01                   -1.641952e-02
+ 216    base frozen_trace         0.036       pole    odd orthogonal reference   narrow 9.798646e+02           5.348608e+02             5.637869e-02                   -6.539262e-02
+ 216    base frozen_trace         0.036       full   even      total reference  shifted 1.047319e+00           2.543748e+00            -1.482299e-03                    5.732308e-03
+ 216    base frozen_trace         0.036       full   even orthogonal reference  shifted 1.047510e+00           2.660695e+00            -1.118921e-03                    5.931779e-03
+ 216    base frozen_trace         0.036       full    odd      total reference  shifted 7.951639e+00           3.387274e+01             1.549257e-02                    2.267438e-02
+ 216    base frozen_trace         0.036       full    odd orthogonal reference  shifted 1.546009e+00           2.623573e+00            -3.880882e-03                    2.818934e-03
+ 216    base frozen_trace         0.036    regular   even      total reference  shifted 1.046289e+00           2.533805e+00            -1.522647e-03                    5.691968e-03
+ 216    base frozen_trace         0.036    regular   even orthogonal reference  shifted 1.046554e+00           2.621285e+00            -1.312868e-03                    5.737833e-03
+ 216    base frozen_trace         0.036    regular    odd      total reference  shifted 1.579291e+00           1.483360e+00            -7.337435e-03                   -1.557740e-04
+ 216    base frozen_trace         0.036    regular    odd orthogonal reference  shifted 1.546510e+00           2.326467e+00            -4.805777e-03                    1.894030e-03
+ 216    base frozen_trace         0.036       pole   even      total reference  shifted 2.349015e+04           1.082520e+04            -8.055949e-02                   -1.896398e-02
+ 216    base frozen_trace         0.036       pole   even orthogonal reference  shifted 5.684448e+05           4.883355e+05            -2.278924e-01                   -3.113498e-02
+ 216    base frozen_trace         0.036       pole    odd      total reference  shifted 7.199774e+05           5.464636e+05            -1.067044e-01                   -1.611956e-02
+ 216    base frozen_trace         0.036       pole    odd orthogonal reference  shifted 1.469072e+04           2.337808e+04            -2.288743e-02                    1.427363e-01
+ 216    base frozen_trace         0.036       full   even      total reference    broad 1.102914e+00           1.893568e+00            -4.935722e-03                    2.278884e-03
+ 216    base frozen_trace         0.036       full   even orthogonal reference    broad 1.103096e+00           1.943000e+00            -4.762994e-03                    2.287706e-03
+ 216    base frozen_trace         0.036       full    odd      total reference    broad 1.321992e+00           2.400070e+00            -4.145526e-03                    3.036285e-03
+ 216    base frozen_trace         0.036       full    odd orthogonal reference    broad 1.253269e+00           1.460914e+00            -6.161736e-03                    5.380799e-04
+ 216    base frozen_trace         0.036    regular   even      total reference    broad 1.102970e+00           1.898959e+00            -4.916405e-03                    2.298210e-03
+ 216    base frozen_trace         0.036    regular   even orthogonal reference    broad 1.103105e+00           1.944010e+00            -4.759538e-03                    2.291162e-03
+ 216    base frozen_trace         0.036    regular    odd      total reference    broad 1.259885e+00           1.705701e+00            -6.080200e-03                    1.101460e-03
+ 216    base frozen_trace         0.036    regular    odd orthogonal reference    broad 1.252733e+00           1.455240e+00            -6.175791e-03                    5.240170e-04
+ 216    base frozen_trace         0.036       pole   even      total reference    broad 3.181024e+03           3.918188e+03            -4.914322e-02                    1.245229e-02
+ 216    base frozen_trace         0.036       pole   even orthogonal reference    broad 1.880550e+04           1.668758e+04            -2.220179e-01                   -2.526050e-02
+ 216    base frozen_trace         0.036       pole    odd      total reference    broad 2.283697e+04           1.824073e+04            -1.043507e-01                   -1.376587e-02
+ 216    base frozen_trace         0.036       pole    odd orthogonal reference    broad 3.806478e+03           4.259420e+03            -1.421376e-01                    2.348615e-02
+ 216    base frozen_trace         0.018       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.018       full   even      total reference   narrow 6.198827e-01           2.666562e-01             5.988625e-02                   -9.518598e-04
+ 216    base frozen_trace         0.018       full   even orthogonal reference   narrow 6.198338e-01           2.375275e-01             5.941360e-02                   -9.263563e-04
+ 216    base frozen_trace         0.018       full    odd      total reference   narrow 1.034458e+00           4.584289e+00             5.346053e-01                    2.386717e-02
+ 216    base frozen_trace         0.018       full    odd orthogonal reference   narrow 4.148251e-01           7.086218e-01             1.759345e-01                    2.813787e-03
+ 216    base frozen_trace         0.018    regular   even      total reference   narrow 6.199278e-01           2.675871e-01             5.999087e-02                   -9.503806e-04
+ 216    base frozen_trace         0.018    regular   even orthogonal reference   narrow 6.198262e-01           2.347753e-01             5.942105e-02                   -9.300261e-04
+ 216    base frozen_trace         0.018    regular    odd      total reference   narrow 4.139014e-01           6.476955e-01             1.712180e-01                    1.855149e-03
+ 216    base frozen_trace         0.018    regular    odd orthogonal reference   narrow 4.149202e-01           7.010989e-01             1.757738e-01                    2.721464e-03
+ 216    base frozen_trace         0.018       pole   even      total reference   narrow 9.021465e+03           1.075358e+03             1.773393e-01                   -2.240927e-02
+ 216    base frozen_trace         0.018       pole   even orthogonal reference   narrow 2.831974e+05           2.436676e+05             2.071615e-01                   -3.024475e-02
+ 216    base frozen_trace         0.018       pole    odd      total reference   narrow 3.567827e+05           2.723917e+05             4.455792e-01                   -1.540256e-02
+ 216    base frozen_trace         0.018       pole    odd orthogonal reference   narrow 4.116595e+03           2.566988e+03             7.537663e-02                   -5.460368e-02
+ 216    base frozen_trace         0.018       full   even      total reference  shifted 1.045885e+00           2.542740e+00            -1.466738e-03                    5.735626e-03
+ 216    base frozen_trace         0.018       full   even orthogonal reference  shifted 1.046084e+00           2.658805e+00            -1.108844e-03                    5.928629e-03
+ 216    base frozen_trace         0.018       full    odd      total reference  shifted 1.590748e+01           6.722442e+01             1.459368e-02                    2.158764e-02
+ 216    base frozen_trace         0.018       full    odd orthogonal reference  shifted 1.537564e+00           2.608306e+00            -3.778837e-03                    2.754585e-03
+ 216    base frozen_trace         0.018    regular   even      total reference  shifted 1.044869e+00           2.533028e+00            -1.506044e-03                    5.696322e-03
+ 216    base frozen_trace         0.018    regular   even orthogonal reference  shifted 1.045130e+00           2.619781e+00            -1.300795e-03                    5.736679e-03
+ 216    base frozen_trace         0.018    regular    odd      total reference  shifted 1.570036e+00           1.479769e+00            -7.136938e-03                   -1.430087e-04
+ 216    base frozen_trace         0.018    regular    odd orthogonal reference  shifted 1.538082e+00           2.314994e+00            -4.677142e-03                    1.856278e-03
+ 216    base frozen_trace         0.018       pole   even      total reference  shifted 9.804337e+04           4.575251e+04            -7.663087e-02                   -1.778192e-02
+ 216    base frozen_trace         0.018       pole   even orthogonal reference  shifted 4.710859e+06           4.061875e+06            -2.243345e-01                   -2.987947e-02
+ 216    base frozen_trace         0.018       pole    odd      total reference  shifted 5.919465e+06           4.533768e+06            -1.038890e-01                   -1.526466e-02
+ 216    base frozen_trace         0.018       pole    odd orthogonal reference  shifted 6.227719e+04           1.005520e+05            -1.756521e-02                    1.435668e-01
+ 216    base frozen_trace         0.018       full   even      total reference    broad 1.102392e+00           1.893241e+00            -4.925425e-03                    2.276939e-03
+ 216    base frozen_trace         0.018       full   even orthogonal reference    broad 1.102574e+00           1.942852e+00            -4.751829e-03                    2.285644e-03
+ 216    base frozen_trace         0.018       full    odd      total reference    broad 1.431491e+00           3.305518e+00            -1.446656e-03                    5.547308e-03
+ 216    base frozen_trace         0.018       full    odd orthogonal reference    broad 1.251015e+00           1.449738e+00            -6.030348e-03                    5.030740e-04
+ 216    base frozen_trace         0.018    regular   even      total reference    broad 1.102448e+00           1.898738e+00            -4.905747e-03                    2.296620e-03
+ 216    base frozen_trace         0.018    regular   even orthogonal reference    broad 1.102583e+00           1.943858e+00            -4.748391e-03                    2.289083e-03
+ 216    base frozen_trace         0.018    regular    odd      total reference    broad 1.257764e+00           1.693202e+00            -5.953840e-03                    1.040089e-03
+ 216    base frozen_trace         0.018    regular    odd orthogonal reference    broad 1.250508e+00           1.445786e+00            -6.039483e-03                    4.939370e-04
+ 216    base frozen_trace         0.018       pole   even      total reference    broad 1.350086e+04           1.697338e+04            -4.565131e-02                    1.319765e-02
+ 216    base frozen_trace         0.018       pole   even orthogonal reference    broad 1.563581e+05           1.370624e+05            -2.214270e-01                   -2.697201e-02
+ 216    base frozen_trace         0.018       pole    odd      total reference    broad 1.924101e+05           1.511670e+05            -1.027580e-01                   -1.413361e-02
+ 216    base frozen_trace         0.018       pole    odd orthogonal reference    broad 1.643084e+04           1.863913e+04            -1.355026e-01                    2.562947e-02
+ 216    base frozen_trace         0.009       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.009       full   even      total reference   narrow 6.201168e-01           2.664026e-01             5.990647e-02                   -9.516672e-04
+ 216    base frozen_trace         0.009       full   even orthogonal reference   narrow 6.200664e-01           2.372779e-01             5.943147e-02                   -9.259018e-04
+ 216    base frozen_trace         0.009       full    odd      total reference   narrow 1.975451e+00           8.661180e+00             5.650858e-01                    2.297346e-02
+ 216    base frozen_trace         0.009       full    odd orthogonal reference   narrow 4.154910e-01           7.049787e-01             1.751258e-01                    2.728264e-03
+ 216    base frozen_trace         0.009    regular   even      total reference   narrow 6.201616e-01           2.672716e-01             6.001028e-02                   -9.502913e-04
+ 216    base frozen_trace         0.009    regular   even orthogonal reference   narrow 6.200588e-01           2.345295e-01             5.943916e-02                   -9.295564e-04
+ 216    base frozen_trace         0.009    regular    odd      total reference   narrow 4.145262e-01           6.450472e-01             1.704673e-01                    1.792022e-03
+ 216    base frozen_trace         0.009    regular    odd orthogonal reference   narrow 4.155810e-01           6.971121e-01             1.749563e-01                    2.633724e-03
+ 216    base frozen_trace         0.009       pole   even      total reference   narrow 3.673896e+04           4.145088e+03             1.758939e-01                   -2.179351e-02
+ 216    base frozen_trace         0.009       pole   even orthogonal reference   narrow 2.326211e+06           2.007496e+06             2.091893e-01                   -2.943009e-02
+ 216    base frozen_trace         0.009       pole    odd      total reference   narrow 2.914986e+06           2.239403e+06             4.476337e-01                   -1.491266e-02
+ 216    base frozen_trace         0.009       pole    odd orthogonal reference   narrow 1.689305e+04           1.120407e+04             8.560358e-02                   -4.897252e-02
+ 216    base frozen_trace         0.009       full   even      total reference  shifted 1.045166e+00           2.542198e+00            -1.459044e-03                    5.737559e-03
+ 216    base frozen_trace         0.009       full   even orthogonal reference  shifted 1.045369e+00           2.657843e+00            -1.103836e-03                    5.927326e-03
+ 216    base frozen_trace         0.009       full    odd      total reference  shifted 3.193350e+01           1.339460e+02             1.401626e-02                    2.091988e-02
+ 216    base frozen_trace         0.009       full    odd orthogonal reference  shifted 1.533380e+00           2.600440e+00            -3.730639e-03                    2.724084e-03
+ 216    base frozen_trace         0.009    regular   even      total reference  shifted 1.044158e+00           2.532597e+00            -1.497856e-03                    5.698748e-03
+ 216    base frozen_trace         0.009    regular   even orthogonal reference  shifted 1.044416e+00           2.619006e+00            -1.294824e-03                    5.736337e-03
+ 216    base frozen_trace         0.009    regular    odd      total reference  shifted 1.565454e+00           1.478164e+00            -7.040280e-03                   -1.366718e-04
+ 216    base frozen_trace         0.009    regular    odd orthogonal reference  shifted 1.533906e+00           2.309046e+00            -4.616374e-03                    1.838349e-03
+ 216    base frozen_trace         0.009       pole   even      total reference  shifted 4.006383e+05           1.882151e+05            -7.469251e-02                   -1.720265e-02
+ 216    base frozen_trace         0.009       pole   even orthogonal reference  shifted 3.834591e+07           3.312581e+07            -2.225585e-01                   -2.925515e-02
+ 216    base frozen_trace         0.009       pole    odd      total reference  shifted 4.799118e+07           3.692533e+07            -1.025032e-01                   -1.484657e-02
+ 216    base frozen_trace         0.009       pole    odd orthogonal reference  shifted 2.565437e+05           4.174049e+05            -1.480917e-02                    1.440215e-01
+ 216    base frozen_trace         0.009       full   even      total reference    broad 1.102130e+00           1.893049e+00            -4.920563e-03                    2.276041e-03
+ 216    base frozen_trace         0.009       full   even orthogonal reference    broad 1.102312e+00           1.942755e+00            -4.746494e-03                    2.284668e-03
+ 216    base frozen_trace         0.009       full    odd      total reference    broad 1.757344e+00           5.357738e+00             3.553743e-03                    1.045736e-02
+ 216    base frozen_trace         0.009       full    odd orthogonal reference    broad 1.249905e+00           1.444382e+00            -5.967714e-03                    4.870092e-04
+ 216    base frozen_trace         0.009    regular   even      total reference    broad 1.102187e+00           1.898596e+00            -4.900709e-03                    2.295895e-03
+ 216    base frozen_trace         0.009    regular   even orthogonal reference    broad 1.102321e+00           1.943759e+00            -4.743067e-03                    2.288095e-03
+ 216    base frozen_trace         0.009    regular    odd      total reference    broad 1.256717e+00           1.686947e+00            -5.892683e-03                    1.010926e-03
+ 216    base frozen_trace         0.009    regular    odd orthogonal reference    broad 1.249413e+00           1.441298e+00            -5.974461e-03                    4.802610e-04
+ 216    base frozen_trace         0.009       pole   even      total reference    broad 5.562288e+04           7.066986e+04            -4.393135e-02                    1.355851e-02
+ 216    base frozen_trace         0.009       pole   even orthogonal reference    broad 1.274277e+06           1.110023e+06            -2.211118e-01                   -2.780845e-02
+ 216    base frozen_trace         0.009       pole    odd      total reference    broad 1.578278e+06           1.229893e+06            -1.019485e-01                   -1.429186e-02
+ 216    base frozen_trace         0.009       pole    odd orthogonal reference    broad 6.828143e+04           7.802203e+04            -1.321063e-01                    2.672436e-02
+ 216    base frozen_trace         0.006       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+ 216    base frozen_trace         0.006       full   even      total reference   narrow 6.201950e-01           2.663206e-01             5.991326e-02                   -9.516094e-04
+ 216    base frozen_trace         0.006       full   even orthogonal reference   narrow 6.201441e-01           2.371970e-01             5.943747e-02                   -9.257545e-04
+ 216    base frozen_trace         0.006       full    odd      total reference   narrow 2.944040e+00           1.274268e+01             5.686616e-01                    2.224289e-02
+ 216    base frozen_trace         0.006       full    odd orthogonal reference   narrow 4.157133e-01           7.037695e-01             1.748599e-01                    2.700559e-03
+ 216    base frozen_trace         0.006    regular   even      total reference   narrow 6.202398e-01           2.671692e-01             6.001680e-02                   -9.502674e-04
+ 216    base frozen_trace         0.006    regular   even orthogonal reference   narrow 6.201365e-01           2.344499e-01             5.944524e-02                   -9.294040e-04
+ 216    base frozen_trace         0.006    regular    odd      total reference   narrow 4.147350e-01           6.441870e-01             1.702206e-01                    1.771719e-03
+ 216    base frozen_trace         0.006    regular    odd orthogonal reference   narrow 4.158016e-01           6.957903e-01             1.746876e-01                    2.605318e-03
+ 216    base frozen_trace         0.006       pole   even      total reference   narrow 8.316282e+04           9.212318e+03             1.754149e-01                   -2.158929e-02
+ 216    base frozen_trace         0.006       pole   even orthogonal reference   narrow 7.916046e+06           6.838636e+06             2.098897e-01                   -2.914792e-02
+ 216    base frozen_trace         0.006       pole    odd      total reference   narrow 9.900913e+06           7.622934e+06             4.483347e-01                   -1.474228e-02
+ 216    base frozen_trace         0.006       pole    odd orthogonal reference   narrow 3.834223e+04           2.594137e+04             8.911626e-02                   -4.706343e-02
+ 216    base frozen_trace         0.006       full   even      total reference  shifted 1.044926e+00           2.542012e+00            -1.456492e-03                    5.738243e-03
+ 216    base frozen_trace         0.006       full   even orthogonal reference  shifted 1.045131e+00           2.657520e+00            -1.102171e-03                    5.926931e-03
+ 216    base frozen_trace         0.006       full    odd      total reference  shifted 4.798420e+01           2.006712e+02             1.380757e-02                    2.068159e-02
+ 216    base frozen_trace         0.006       full    odd orthogonal reference  shifted 1.531991e+00           2.597783e+00            -3.714986e-03                    2.714149e-03
+ 216    base frozen_trace         0.006    regular   even      total reference  shifted 1.043920e+00           2.532447e+00            -1.495143e-03                    5.699592e-03
+ 216    base frozen_trace         0.006    regular   even orthogonal reference  shifted 1.044178e+00           2.618745e+00            -1.292844e-03                    5.736257e-03
+ 216    base frozen_trace         0.006    regular    odd      total reference  shifted 1.563933e+00           1.477655e+00            -7.008583e-03                   -1.345690e-04
+ 216    base frozen_trace         0.006    regular    odd orthogonal reference  shifted 1.532519e+00           2.307032e+00            -4.596632e-03                    1.832502e-03
+ 216    base frozen_trace         0.006       pole   even      total reference  shifted 9.079215e+05           4.275097e+05            -7.405048e-02                   -1.701136e-02
+ 216    base frozen_trace         0.006       pole   even orthogonal reference  shifted 1.301022e+08           1.124700e+08            -2.219350e-01                   -2.903296e-02
+ 216    base frozen_trace         0.006       pole    odd      total reference  shifted 1.625897e+08           1.253080e+08            -1.020147e-01                   -1.469885e-02
+ 216    base frozen_trace         0.006       pole    odd orthogonal reference  shifted 5.829632e+05           9.509940e+05            -1.387641e-02                    1.441789e-01
+ 216    base frozen_trace         0.006       full   even      total reference    broad 1.102043e+00           1.892980e+00            -4.918984e-03                    2.275752e-03
+ 216    base frozen_trace         0.006       full   even orthogonal reference    broad 1.102225e+00           1.942720e+00            -4.744751e-03                    2.284350e-03
+ 216    base frozen_trace         0.006       full    odd      total reference    broad 2.167946e+00           7.506605e+00             6.909075e-03                    1.378309e-02
+ 216    base frozen_trace         0.006       full    odd orthogonal reference    broad 1.249538e+00           1.442632e+00            -5.947277e-03                    4.818577e-04
+ 216    base frozen_trace         0.006    regular   even      total reference    broad 1.102100e+00           1.898545e+00            -4.899072e-03                    2.295663e-03
+ 216    base frozen_trace         0.006    regular   even orthogonal reference    broad 1.102234e+00           1.943722e+00            -4.741329e-03                    2.287773e-03
+ 216    base frozen_trace         0.006    regular    odd      total reference    broad 1.256370e+00           1.684862e+00            -5.872591e-03                    1.001423e-03
+ 216    base frozen_trace         0.006    regular    odd orthogonal reference    broad 1.249050e+00           1.439838e+00            -5.953240e-03                    4.758948e-04
+ 216    base frozen_trace         0.006       pole   even      total reference    broad 1.263934e+05           1.611571e+05            -4.336211e-02                    1.367701e-02
+ 216    base frozen_trace         0.006       pole   even orthogonal reference    broad 4.324911e+06           3.759681e+06            -2.209721e-01                   -2.807001e-02
+ 216    base frozen_trace         0.006       pole    odd      total reference    broad 5.367516e+06           4.171947e+06            -1.016472e-01                   -1.433138e-02
+ 216    base frozen_trace         0.006       pole    odd orthogonal reference    broad 1.556093e+05           1.782493e+05            -1.309625e-01                    2.709276e-02
+ 216    base frozen_trace         0.036       full   even      total    coarse original 1.001842e+00           1.007783e+00             1.051782e-04                    1.391820e-05
+ 216    base frozen_trace         0.036       full   even orthogonal    coarse original 1.001842e+00           1.007967e+00             1.037994e-04                    1.334490e-05
+ 216    base frozen_trace         0.036       full    odd      total    coarse original 1.002038e+00           1.007799e+00             1.162778e-04                    1.524839e-05
+ 216    base frozen_trace         0.036       full    odd orthogonal    coarse original 1.001886e+00           1.006611e+00             8.884176e-05                    1.417720e-05
+ 216    base frozen_trace         0.036    regular   even      total    coarse original 1.001842e+00           1.007784e+00             1.051729e-04                    1.392131e-05
+ 216    base frozen_trace         0.036    regular   even orthogonal    coarse original 1.001842e+00           1.007974e+00             1.038274e-04                    1.335918e-05
+ 216    base frozen_trace         0.036    regular    odd      total    coarse original 1.001884e+00           1.007592e+00             9.999638e-05                    1.510883e-05
+ 216    base frozen_trace         0.036    regular    odd orthogonal    coarse original 1.001886e+00           1.006626e+00             8.885878e-05                    1.422331e-05
+ 216    base frozen_trace         0.036       pole   even      total    coarse original 4.396003e+00           2.549182e+00            -6.882069e-02                   -1.598092e-02
+ 216    base frozen_trace         0.036       pole   even orthogonal    coarse original 1.138210e+02           9.818537e+01            -6.760925e-02                   -3.040721e-02
+ 216    base frozen_trace         0.036       pole    odd      total    coarse original 1.440557e+02           1.098859e+02            -4.904963e-02                   -1.589964e-02
+ 216    base frozen_trace         0.036       pole    odd orthogonal    coarse original 3.104940e+00           5.069372e+00             2.690597e-01                    1.551477e-01
+ 216    base frozen_trace         0.018       full   even      total    coarse original 1.001842e+00           1.007784e+00             1.050111e-04                    1.389519e-05
+ 216    base frozen_trace         0.018       full   even orthogonal    coarse original 1.001842e+00           1.007968e+00             1.036206e-04                    1.331924e-05
+ 216    base frozen_trace         0.018       full    odd      total    coarse original 1.002196e+00           1.008003e+00             1.293043e-04                    1.488312e-05
+ 216    base frozen_trace         0.018       full    odd orthogonal    coarse original 1.001886e+00           1.006589e+00             8.663661e-05                    1.380435e-05
+ 216    base frozen_trace         0.018    regular   even      total    coarse original 1.001842e+00           1.007785e+00             1.050061e-04                    1.389835e-05
+ 216    base frozen_trace         0.018    regular   even orthogonal    coarse original 1.001842e+00           1.007975e+00             1.036489e-04                    1.333355e-05
+ 216    base frozen_trace         0.018    regular    odd      total    coarse original 1.001884e+00           1.007595e+00             9.758846e-05                    1.464019e-05
+ 216    base frozen_trace         0.018    regular    odd orthogonal    coarse original 1.001886e+00           1.006605e+00             8.665928e-05                    1.385168e-05
+ 216    base frozen_trace         0.018       pole   even      total    coarse original 2.065645e+01           7.750395e+00            -7.590039e-02                   -1.953205e-02
+ 216    base frozen_trace         0.018       pole   even orthogonal    coarse original 9.370380e+02           8.106166e+02            -6.553006e-02                   -2.930663e-02
+ 216    base frozen_trace         0.018       pole    odd      total    coarse original 1.177801e+03           9.054502e+02            -4.681907e-02                   -1.510287e-02
+ 216    base frozen_trace         0.018       pole    odd orthogonal    coarse original 1.194248e+01           1.865914e+01             1.946680e-01                    1.287585e-01
+ 216    base frozen_trace         0.009       full   even      total    coarse original 1.001842e+00           1.007784e+00             1.049319e-04                    1.388457e-05
+ 216    base frozen_trace         0.009       full   even orthogonal    coarse original 1.001842e+00           1.007969e+00             1.035351e-04                    1.330710e-05
+ 216    base frozen_trace         0.009       full    odd      total    coarse original 1.002520e+00           1.008528e+00             1.600037e-04                    1.515628e-05
+ 216    base frozen_trace         0.009       full    odd orthogonal    coarse original 1.001886e+00           1.006577e+00             8.558340e-05                    1.363070e-05
+ 216    base frozen_trace         0.009    regular   even      total    coarse original 1.001842e+00           1.007785e+00             1.049271e-04                    1.388777e-05
+ 216    base frozen_trace         0.009    regular   even orthogonal    coarse original 1.001842e+00           1.007975e+00             1.035635e-04                    1.332142e-05
+ 216    base frozen_trace         0.009    regular    odd      total    coarse original 1.001884e+00           1.007596e+00             9.642169e-05                    1.441607e-05
+ 216    base frozen_trace         0.009    regular    odd orthogonal    coarse original 1.001885e+00           1.006593e+00             8.560882e-05                    1.367864e-05
+ 216    base frozen_trace         0.009       pole   even      total    coarse original 8.666836e+01           2.915655e+01            -7.529034e-02                   -1.957623e-02
+ 216    base frozen_trace         0.009       pole   even orthogonal    coarse original 7.623948e+03           6.608308e+03            -6.428870e-02                   -2.867353e-02
+ 216    base frozen_trace         0.009       pole    odd      total    coarse original 9.543733e+03           7.371283e+03            -4.561826e-02                   -1.468107e-02
+ 216    base frozen_trace         0.009       pole    odd orthogonal    coarse original 4.853770e+01           7.463469e+01             1.714539e-01                    1.192938e-01
+ 216    base frozen_trace         0.006       full   even      total    coarse original 1.001842e+00           1.007784e+00             1.049062e-04                    1.388116e-05
+ 216    base frozen_trace         0.006       full   even orthogonal    coarse original 1.001842e+00           1.007969e+00             1.035071e-04                    1.330316e-05
+ 216    base frozen_trace         0.006       full    odd      total    coarse original 1.002854e+00           1.009225e+00             1.928562e-04                    1.598877e-05
+ 216    base frozen_trace         0.006       full    odd orthogonal    coarse original 1.001885e+00           1.006573e+00             8.523946e-05                    1.357464e-05
+ 216    base frozen_trace         0.006    regular   even      total    coarse original 1.001842e+00           1.007785e+00             1.049014e-04                    1.388438e-05
+ 216    base frozen_trace         0.006    regular   even orthogonal    coarse original 1.001842e+00           1.007975e+00             1.035356e-04                    1.331747e-05
+ 216    base frozen_trace         0.006    regular    odd      total    coarse original 1.001884e+00           1.007596e+00             9.603820e-05                    1.434284e-05
+ 216    base frozen_trace         0.006    regular    odd orthogonal    coarse original 1.001885e+00           1.006590e+00             8.526579e-05                    1.362278e-05
+ 216    base frozen_trace         0.006       pole   even      total    coarse original 1.972658e+02           6.521400e+01            -7.483135e-02                   -1.946871e-02
+ 216    base frozen_trace         0.006       pole   even orthogonal    coarse original 2.586849e+04           2.243939e+04            -6.382879e-02                   -2.844260e-02
+ 216    base frozen_trace         0.006       pole    odd      total    coarse original 3.233294e+04           2.501672e+04            -4.518392e-02                   -1.452992e-02
+ 216    base frozen_trace         0.006       pole    odd orthogonal    coarse original 1.101089e+02           1.690157e+02             1.677970e-01                    1.177077e-01
+ 216    base frozen_trace         0.036       full   even      total    longer original 1.000000e+00           1.000000e+00             1.460134e-13                    1.470837e-13
+ 216    base frozen_trace         0.036       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.525645e-14                    9.194446e-14
+ 216    base frozen_trace         0.036       full    odd      total    longer original 1.000000e+00           1.000000e+00             1.166862e-13                    1.177676e-13
+ 216    base frozen_trace         0.036       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.183286e-13                    4.202877e-13
+ 216    base frozen_trace         0.036    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.460134e-13                    1.470846e-13
+ 216    base frozen_trace         0.036    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.526513e-14                    9.194902e-14
+ 216    base frozen_trace         0.036    regular    odd      total    longer original 1.000000e+00           1.000000e+00             1.174217e-13                    1.178244e-13
+ 216    base frozen_trace         0.036    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.184708e-13                    4.203424e-13
+ 216    base frozen_trace         0.036       pole   even      total    longer original 1.000000e+00           1.000000e+00            -2.377890e-11                    8.874672e-13
+ 216    base frozen_trace         0.036       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00             3.627024e-10                    2.135651e-10
+ 216    base frozen_trace         0.036       pole    odd      total    longer original 1.000000e+00           1.000000e+00             3.254016e-10                    1.212678e-10
+ 216    base frozen_trace         0.036       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -2.288719e-11                    2.534155e-11
+ 216    base frozen_trace         0.018       full   even      total    longer original 1.000000e+00           1.000000e+00             1.461036e-13                    1.471696e-13
+ 216    base frozen_trace         0.018       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.533105e-14                    9.207674e-14
+ 216    base frozen_trace         0.018       full    odd      total    longer original 1.000000e+00           1.000000e+00             1.137059e-13                    1.144380e-13
+ 216    base frozen_trace         0.018       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.174022e-13                    4.198579e-13
+ 216    base frozen_trace         0.018    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.460949e-13                    1.471664e-13
+ 216    base frozen_trace         0.018    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.533625e-14                    9.207804e-14
+ 216    base frozen_trace         0.018    regular    odd      total    longer original 1.000000e+00           1.000000e+00             1.148404e-13                    1.144503e-13
+ 216    base frozen_trace         0.018    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.173259e-13                    4.198753e-13
+ 216    base frozen_trace         0.018       pole   even      total    longer original 1.000000e+00           1.000000e+00             7.152885e-11                    3.060270e-11
+ 216    base frozen_trace         0.018       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -1.056244e-09                   -4.385566e-10
+ 216    base frozen_trace         0.018       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -1.021870e-09                   -3.220653e-10
+ 216    base frozen_trace         0.018       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             1.460264e-10                    9.803437e-11
+ 216    base frozen_trace         0.009       full   even      total    longer original 1.000000e+00           1.000000e+00             1.461782e-13                    1.472379e-13
+ 216    base frozen_trace         0.009       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.537268e-14                    9.214634e-14
+ 216    base frozen_trace         0.009       full    odd      total    longer original 1.000000e+00           1.000000e+00             1.125836e-13                    1.131495e-13
+ 216    base frozen_trace         0.009       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.173814e-13                    4.200828e-13
+ 216    base frozen_trace         0.009    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.461400e-13                    1.472249e-13
+ 216    base frozen_trace         0.009    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.536748e-14                    9.214439e-14
+ 216    base frozen_trace         0.009    regular    odd      total    longer original 1.000000e+00           1.000000e+00             1.132150e-13                    1.131469e-13
+ 216    base frozen_trace         0.009    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.173641e-13                    4.200262e-13
+ 216    base frozen_trace         0.009       pole   even      total    longer original 1.000000e+00           1.000000e+00             3.000764e-09                    9.544179e-10
+ 216    base frozen_trace         0.009       pole   even orthogonal    longer original 1.000002e+00           1.000002e+00            -1.078043e-07                   -4.918490e-08
+ 216    base frozen_trace         0.009       pole    odd      total    longer original 1.000002e+00           1.000002e+00            -1.006758e-07                   -3.294834e-08
+ 216    base frozen_trace         0.009       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             5.592876e-09                    2.479282e-09
+ 216    base frozen_trace         0.006       full   even      total    longer original 1.000000e+00           1.000000e+00             1.461938e-13                    1.472607e-13
+ 216    base frozen_trace         0.006       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.539003e-14                    9.217020e-14
+ 216    base frozen_trace         0.006       full    odd      total    longer original 1.000000e+00           1.000000e+00             1.119608e-13                    1.126768e-13
+ 216    base frozen_trace         0.006       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.169824e-13                    4.201158e-13
+ 216    base frozen_trace         0.006    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.461643e-13                    1.472509e-13
+ 216    base frozen_trace         0.006    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             8.539350e-14                    9.217388e-14
+ 216    base frozen_trace         0.006    regular    odd      total    longer original 1.000000e+00           1.000000e+00             1.110587e-13                    1.126920e-13
+ 216    base frozen_trace         0.006    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.169668e-13                    4.200730e-13
+ 216    base frozen_trace         0.006       pole   even      total    longer original 9.999995e-01           9.999996e-01             7.732167e-09                    2.444076e-09
+ 216    base frozen_trace         0.006       pole   even orthogonal    longer original 1.000006e+00           1.000005e+00            -4.170054e-07                   -1.901835e-07
+ 216    base frozen_trace         0.006       pole    odd      total    longer original 1.000008e+00           1.000006e+00            -3.876985e-07                   -1.268038e-07
+ 216    base frozen_trace         0.006       pole    odd orthogonal    longer original 9.999996e-01           9.999996e-01             1.451666e-08                    6.372486e-09
+1269 close90 frozen_trace         0.036       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.036       full   even      total reference   narrow 5.286966e-01           5.565574e-01             1.052832e-02                    9.215443e-07
+1269 close90 frozen_trace         0.036       full   even orthogonal reference   narrow 5.288019e-01           5.355340e-01             9.560775e-03                    1.108955e-07
+1269 close90 frozen_trace         0.036       full    odd      total reference   narrow 5.659364e-01           1.000128e+00             3.996467e-01                    1.222420e-03
+1269 close90 frozen_trace         0.036       full    odd orthogonal reference   narrow 3.687121e-01           5.387591e-01             1.837652e-01                    5.571533e-04
+1269 close90 frozen_trace         0.036    regular   even      total reference   narrow 5.284232e-01           4.863714e-01             1.008447e-02                   -1.302250e-06
+1269 close90 frozen_trace         0.036    regular   even orthogonal reference   narrow 5.287846e-01           5.155092e-01             9.548771e-03                   -2.145802e-07
+1269 close90 frozen_trace         0.036    regular    odd      total reference   narrow 3.659304e-01           4.963597e-01             2.159749e-01                    4.838455e-04
+1269 close90 frozen_trace         0.036    regular    odd orthogonal reference   narrow 3.608193e-01           4.567114e-01             1.679773e-01                    2.956341e-04
+1269 close90 frozen_trace         0.036       pole   even      total reference   narrow 4.852784e+02           6.281606e+02             4.465684e-01                    6.921282e-04
+1269 close90 frozen_trace         0.036       pole   even orthogonal reference   narrow 2.358343e+03           1.842670e+03             4.890947e-01                   -3.781329e-03
+1269 close90 frozen_trace         0.036       pole    odd      total reference   narrow 2.648542e+03           1.797370e+03             3.430034e-01                   -1.330071e-03
+1269 close90 frozen_trace         0.036       pole    odd orthogonal reference   narrow 5.202161e+02           6.171852e+02             5.785079e-01                    2.251328e-03
+1269 close90 frozen_trace         0.036       full   even      total reference  shifted 1.161537e+00           6.149302e+00             1.462601e-04                    2.302566e-04
+1269 close90 frozen_trace         0.036       full   even orthogonal reference  shifted 1.156424e+00           6.992748e+00             9.823140e-05                    1.539174e-04
+1269 close90 frozen_trace         0.036       full    odd      total reference  shifted 3.071647e+01           4.427640e+01            -3.671074e-03                    6.205821e-04
+1269 close90 frozen_trace         0.036       full    odd orthogonal reference  shifted 2.898443e+00           8.646653e+00             1.996585e-04                    3.877469e-03
+1269 close90 frozen_trace         0.036    regular   even      total reference  shifted 1.145755e+00           3.178837e+00            -2.693858e-05                    5.707059e-05
+1269 close90 frozen_trace         0.036    regular   even orthogonal reference  shifted 1.146996e+00           4.169315e+00            -2.829306e-06                    5.285693e-05
+1269 close90 frozen_trace         0.036    regular    odd      total reference  shifted 2.605899e+00           5.538030e+00            -2.267904e-03                    2.025711e-03
+1269 close90 frozen_trace         0.036    regular    odd orthogonal reference  shifted 2.599661e+00           5.681222e+00            -1.824759e-03                    1.853793e-03
+1269 close90 frozen_trace         0.036       pole   even      total reference  shifted 1.027983e+04           2.226750e+04            -4.323514e-03                    3.782704e-03
+1269 close90 frozen_trace         0.036       pole   even orthogonal reference  shifted 1.918294e+05           1.404714e+05            -7.084250e-02                   -4.502348e-03
+1269 close90 frozen_trace         0.036       pole    odd      total reference  shifted 2.203091e+05           1.360663e+05            -2.033143e-02                   -1.525056e-03
+1269 close90 frozen_trace         0.036       pole    odd orthogonal reference  shifted 1.320677e+04           2.119501e+04            -3.072227e-02                    8.703577e-03
+1269 close90 frozen_trace         0.036       full   even      total reference    broad 1.160801e+00           7.964488e-01            -8.850528e-05                   -4.508759e-06
+1269 close90 frozen_trace         0.036       full   even orthogonal reference    broad 1.160798e+00           5.504862e-01            -5.904053e-05                   -3.354516e-06
+1269 close90 frozen_trace         0.036       full    odd      total reference    broad 1.460961e+00           2.155528e+00            -3.614033e-03                    6.776233e-04
+1269 close90 frozen_trace         0.036       full    odd orthogonal reference    broad 1.308690e+00           1.528674e+00            -3.498923e-03                    1.788876e-04
+1269 close90 frozen_trace         0.036    regular   even      total reference    broad 1.161257e+00           8.487017e-01            -8.797882e-05                   -3.969659e-06
+1269 close90 frozen_trace         0.036    regular   even orthogonal reference    broad 1.160700e+00           5.369313e-01            -5.908798e-05                   -3.401744e-06
+1269 close90 frozen_trace         0.036    regular    odd      total reference    broad 1.314933e+00           1.492976e+00            -4.127054e-03                    1.665616e-04
+1269 close90 frozen_trace         0.036    regular    odd orthogonal reference    broad 1.317999e+00           1.585171e+00            -3.459333e-03                    2.192200e-04
+1269 close90 frozen_trace         0.036       pole   even      total reference    broad 7.831543e+02           4.097302e+02            -8.850316e-03                   -7.440979e-04
+1269 close90 frozen_trace         0.036       pole   even orthogonal reference    broad 3.842686e+03           2.524819e+03            -7.185712e-02                   -5.516973e-03
+1269 close90 frozen_trace         0.036       pole    odd      total reference    broad 4.555489e+03           2.415660e+03            -2.057861e-02                   -1.772245e-03
+1269 close90 frozen_trace         0.036       pole    odd orthogonal reference    broad 7.025327e+02           4.359421e+02            -4.282283e-02                   -3.396988e-03
+1269 close90 frozen_trace         0.018       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.018       full   even      total reference   narrow 5.287218e-01           5.558603e-01             1.054987e-02                    8.639575e-07
+1269 close90 frozen_trace         0.018       full   even orthogonal reference   narrow 5.288177e-01           5.294083e-01             9.579313e-03                    9.404681e-09
+1269 close90 frozen_trace         0.018       full    odd      total reference   narrow 9.015423e-01           1.485366e+00             3.965737e-01                    9.375592e-04
+1269 close90 frozen_trace         0.018       full    odd orthogonal reference   narrow 3.691580e-01           5.377352e-01             1.818708e-01                    5.166414e-04
+1269 close90 frozen_trace         0.018    regular   even      total reference   narrow 5.284392e-01           4.849072e-01             1.010002e-02                   -1.296274e-06
+1269 close90 frozen_trace         0.018    regular   even orthogonal reference   narrow 5.288007e-01           5.109920e-01             9.569555e-03                   -2.786652e-07
+1269 close90 frozen_trace         0.018    regular    odd      total reference   narrow 3.666136e-01           4.950978e-01             2.152803e-01                    4.505053e-04
+1269 close90 frozen_trace         0.018    regular    odd orthogonal reference   narrow 3.612085e-01           4.535219e-01             1.662517e-01                    2.654880e-04
+1269 close90 frozen_trace         0.018       pole   even      total reference   narrow 2.013252e+03           2.714945e+03             4.478530e-01                    7.491833e-04
+1269 close90 frozen_trace         0.018       pole   even orthogonal reference   narrow 1.952166e+04           1.467178e+04             4.726282e-01                   -4.047843e-03
+1269 close90 frozen_trace         0.018       pole    odd      total reference   narrow 2.217696e+04           1.424458e+04             3.196049e-01                   -1.370409e-03
+1269 close90 frozen_trace         0.018       pole    odd orthogonal reference   narrow 2.178177e+03           2.658471e+03             5.805231e-01                    2.484342e-03
+1269 close90 frozen_trace         0.018       full   even      total reference  shifted 1.159222e+00           5.987020e+00             1.286732e-04                    2.106648e-04
+1269 close90 frozen_trace         0.018       full   even orthogonal reference  shifted 1.153789e+00           6.668559e+00             8.131579e-05                    1.363643e-04
+1269 close90 frozen_trace         0.018       full    odd      total reference  shifted 6.042399e+01           8.134870e+01            -3.672255e-03                    4.443108e-04
+1269 close90 frozen_trace         0.018       full    odd orthogonal reference  shifted 2.863662e+00           8.501767e+00             1.072295e-04                    3.598608e-03
+1269 close90 frozen_trace         0.018    regular   even      total reference  shifted 1.143623e+00           3.029741e+00            -3.260791e-05                    4.938655e-05
+1269 close90 frozen_trace         0.018    regular   even orthogonal reference  shifted 1.144853e+00           3.925744e+00            -9.776204e-06                    4.527232e-05
+1269 close90 frozen_trace         0.018    regular    odd      total reference  shifted 2.579802e+00           5.379371e+00            -2.286011e-03                    1.831014e-03
+1269 close90 frozen_trace         0.018    regular    odd orthogonal reference  shifted 2.571738e+00           5.505687e+00            -1.841275e-03                    1.650270e-03
+1269 close90 frozen_trace         0.018       pole   even      total reference  shifted 4.216187e+04           9.436866e+04            -3.635169e-03                    3.669942e-03
+1269 close90 frozen_trace         0.018       pole   even orthogonal reference  shifted 1.536916e+06           1.117337e+06            -6.836244e-02                   -4.385698e-03
+1269 close90 frozen_trace         0.018       pole    odd      total reference  shifted 1.764900e+06           1.080805e+06            -1.935986e-02                   -1.458002e-03
+1269 close90 frozen_trace         0.018       pole    odd orthogonal reference  shifted 5.444401e+04           8.951769e+04            -2.791335e-02                    8.643185e-03
+1269 close90 frozen_trace         0.018       full   even      total reference    broad 1.160339e+00           7.824157e-01            -8.646615e-05                   -4.474560e-06
+1269 close90 frozen_trace         0.018       full   even orthogonal reference    broad 1.160328e+00           5.432187e-01            -5.833432e-05                   -3.285818e-06
+1269 close90 frozen_trace         0.018       full    odd      total reference    broad 1.851055e+00           2.955892e+00            -3.268982e-03                    8.475836e-04
+1269 close90 frozen_trace         0.018       full    odd orthogonal reference    broad 1.305983e+00           1.532339e+00            -3.317904e-03                    1.734751e-04
+1269 close90 frozen_trace         0.018    regular   even      total reference    broad 1.160800e+00           8.326459e-01            -8.597816e-05                   -3.983704e-06
+1269 close90 frozen_trace         0.018    regular   even orthogonal reference    broad 1.160227e+00           5.344805e-01            -5.836362e-05                   -3.315101e-06
+1269 close90 frozen_trace         0.018    regular    odd      total reference    broad 1.311931e+00           1.493252e+00            -3.955406e-03                    1.616191e-04
+1269 close90 frozen_trace         0.018    regular    odd orthogonal reference    broad 1.315199e+00           1.587694e+00            -3.280929e-03                    2.106158e-04
+1269 close90 frozen_trace         0.018       pole   even      total reference    broad 3.193064e+03           1.674039e+03            -7.968797e-03                   -6.636854e-04
+1269 close90 frozen_trace         0.018       pole   even orthogonal reference    broad 3.225890e+04           2.227753e+04            -6.884262e-02                   -4.865877e-03
+1269 close90 frozen_trace         0.018       pole    odd      total reference    broad 3.761886e+04           2.142293e+04            -1.947819e-02                   -1.576327e-03
+1269 close90 frozen_trace         0.018       pole    odd orthogonal reference    broad 2.880095e+03           1.785761e+03            -3.967983e-02                   -3.123296e-03
+1269 close90 frozen_trace         0.009       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.009       full   even      total reference   narrow 5.287362e-01           5.554908e-01             1.055933e-02                    8.357594e-07
+1269 close90 frozen_trace         0.009       full   even orthogonal reference   narrow 5.288273e-01           5.263624e-01             9.587938e-03                   -3.862903e-08
+1269 close90 frozen_trace         0.009       full    odd      total reference   narrow 1.646358e+00           2.459118e+00             3.675158e-01                    6.562114e-04
+1269 close90 frozen_trace         0.009       full    odd orthogonal reference   narrow 3.694118e-01           5.371767e-01             1.808933e-01                    4.972906e-04
+1269 close90 frozen_trace         0.009    regular   even      total reference   narrow 5.284490e-01           4.841831e-01             1.010671e-02                   -1.292889e-06
+1269 close90 frozen_trace         0.009    regular   even orthogonal reference   narrow 5.288104e-01           5.087815e-01             9.579341e-03                   -3.086792e-07
+1269 close90 frozen_trace         0.009    regular    odd      total reference   narrow 3.669874e-01           4.944541e-01             2.148773e-01                    4.346099e-04
+1269 close90 frozen_trace         0.009    regular    odd orthogonal reference   narrow 3.614357e-01           4.518884e-01             1.653661e-01                    2.512751e-04
+1269 close90 frozen_trace         0.009       pole   even      total reference   narrow 8.199780e+03           1.129757e+04             4.483996e-01                    7.754749e-04
+1269 close90 frozen_trace         0.009       pole   even orthogonal reference   narrow 1.588083e+05           1.169726e+05             4.644060e-01                   -4.165557e-03
+1269 close90 frozen_trace         0.009       pole    odd      total reference   narrow 1.813948e+05           1.132816e+05             3.084372e-01                   -1.384202e-03
+1269 close90 frozen_trace         0.009       pole    odd orthogonal reference   narrow 8.912796e+03           1.104217e+04             5.814586e-01                    2.596894e-03
+1269 close90 frozen_trace         0.009       full   even      total reference  shifted 1.158089e+00           5.907363e+00             1.205074e-04                    2.015231e-04
+1269 close90 frozen_trace         0.009       full   even orthogonal reference  shifted 1.152499e+00           6.507979e+00             7.353640e-05                    1.282911e-04
+1269 close90 frozen_trace         0.009       full    odd      total reference  shifted 1.199061e+02           1.557038e+02            -3.666599e-03                    3.657918e-04
+1269 close90 frozen_trace         0.009       full    odd orthogonal reference  shifted 2.846732e+00           8.429391e+00             6.355541e-05                    3.465997e-03
+1269 close90 frozen_trace         0.009    regular   even      total reference  shifted 1.142585e+00           2.958271e+00            -3.507700e-05                    4.593939e-05
+1269 close90 frozen_trace         0.009    regular   even orthogonal reference  shifted 1.143810e+00           3.809066e+00            -1.284530e-05                    4.190945e-05
+1269 close90 frozen_trace         0.009    regular    odd      total reference  shifted 2.567266e+00           5.300850e+00            -2.292938e-03                    1.739564e-03
+1269 close90 frozen_trace         0.009    regular    odd orthogonal reference  shifted 2.558248e+00           5.418038e+00            -1.847318e-03                    1.555163e-03
+1269 close90 frozen_trace         0.009       pole   even      total reference  shifted 1.707762e+05           3.889712e+05            -3.305569e-03                    3.615156e-03
+1269 close90 frozen_trace         0.009       pole   even orthogonal reference  shifted 1.230355e+07           8.911164e+06            -6.715119e-02                   -4.329017e-03
+1269 close90 frozen_trace         0.009       pole    odd      total reference  shifted 1.412801e+07           8.613571e+06            -1.889016e-02                   -1.425715e-03
+1269 close90 frozen_trace         0.009       pole    odd orthogonal reference  shifted 2.211060e+05           3.682923e+05            -2.653089e-02                    8.614977e-03
+1269 close90 frozen_trace         0.009       full   even      total reference    broad 1.160108e+00           7.754193e-01            -8.547179e-05                   -4.456081e-06
+1269 close90 frozen_trace         0.009       full   even orthogonal reference    broad 1.160092e+00           5.411618e-01            -5.800449e-05                   -3.249744e-06
+1269 close90 frozen_trace         0.009       full    odd      total reference    broad 2.930638e+00           4.575221e+00            -3.266269e-03                    7.661221e-04
+1269 close90 frozen_trace         0.009       full    odd orthogonal reference    broad 1.304630e+00           1.534158e+00            -3.231631e-03                    1.708105e-04
+1269 close90 frozen_trace         0.009    regular   even      total reference    broad 1.160570e+00           8.246235e-01            -8.500460e-05                   -3.988201e-06
+1269 close90 frozen_trace         0.009    regular   even orthogonal reference    broad 1.159989e+00           5.352838e-01            -5.802387e-05                   -3.269117e-06
+1269 close90 frozen_trace         0.009    regular    odd      total reference    broad 1.310436e+00           1.493352e+00            -3.873301e-03                    1.592012e-04
+1269 close90 frozen_trace         0.009    regular    odd orthogonal reference    broad 1.313799e+00           1.588905e+00            -3.196052e-03                    2.064296e-04
+1269 close90 frozen_trace         0.009       pole   even      total reference    broad 1.289906e+04           6.773759e+03            -7.545930e-03                   -6.252058e-04
+1269 close90 frozen_trace         0.009       pole   even orthogonal reference    broad 2.643001e+05           1.866871e+05            -6.738477e-02                   -4.562597e-03
+1269 close90 frozen_trace         0.009       pole    odd      total reference    broad 3.058026e+05           1.799345e+05            -1.894801e-02                   -1.483568e-03
+1269 close90 frozen_trace         0.009       pole    odd orthogonal reference    broad 1.166781e+04           7.235305e+03            -3.813388e-02                   -2.988016e-03
+1269 close90 frozen_trace         0.006       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269 close90 frozen_trace         0.006       full   even      total reference   narrow 5.287413e-01           5.553647e-01             1.056229e-02                    8.264519e-07
+1269 close90 frozen_trace         0.006       full   even orthogonal reference   narrow 5.288307e-01           5.253518e-01             9.590718e-03                   -5.424074e-08
+1269 close90 frozen_trace         0.006       full    odd      total reference   narrow 2.413715e+00           3.434172e+00             3.519410e-01                    5.413898e-04
+1269 close90 frozen_trace         0.006       full    odd orthogonal reference   narrow 3.695010e-01           5.369837e-01             1.805632e-01                    4.909716e-04
+1269 close90 frozen_trace         0.006    regular   even      total reference   narrow 5.284526e-01           4.839432e-01             1.010877e-02                   -1.291700e-06
+1269 close90 frozen_trace         0.006    regular   even orthogonal reference   narrow 5.288139e-01           5.080531e-01             9.582512e-03                   -3.183886e-07
+1269 close90 frozen_trace         0.006    regular    odd      total reference   narrow 3.671167e-01           4.942379e-01             2.147349e-01                    4.294231e-04
+1269 close90 frozen_trace         0.006    regular    odd orthogonal reference   narrow 3.615163e-01           4.513385e-01             1.650677e-01                    2.466611e-04
+1269 close90 frozen_trace         0.006       pole   even      total reference   narrow 1.856044e+04           2.576005e+04             4.485684e-01                    7.839206e-04
+1269 close90 frozen_trace         0.006       pole   even orthogonal reference   narrow 5.389357e+05           3.942608e+05             4.616693e-01                   -4.202436e-03
+1269 close90 frozen_trace         0.006       pole    odd      total reference   narrow 6.166754e+05           3.814893e+05             3.047910e-01                   -1.387884e-03
+1269 close90 frozen_trace         0.006       pole    odd orthogonal reference   narrow 2.020575e+04           2.516162e+04             5.817603e-01                    2.633847e-03
+1269 close90 frozen_trace         0.006       full   even      total reference  shifted 1.157715e+00           5.881029e+00             1.178734e-04                    1.985677e-04
+1269 close90 frozen_trace         0.006       full   even orthogonal reference  shifted 1.152073e+00           6.454714e+00             7.103824e-05                    1.256986e-04
+1269 close90 frozen_trace         0.006       full    odd      total reference  shifted 1.794030e+02           2.301050e+02            -3.663850e-03                    3.409695e-04
+1269 close90 frozen_trace         0.006       full    odd orthogonal reference  shifted 2.841156e+00           8.405265e+00             4.935390e-05                    3.422763e-03
+1269 close90 frozen_trace         0.006    regular   even      total reference  shifted 1.142242e+00           2.934916e+00            -3.584950e-05                    4.484505e-05
+1269 close90 frozen_trace         0.006    regular   even orthogonal reference  shifted 1.143466e+00           3.770975e+00            -1.381259e-05                    4.084778e-05
+1269 close90 frozen_trace         0.006    regular    odd      total reference  shifted 2.563162e+00           5.274792e+00            -2.294953e-03                    1.709916e-03
+1269 close90 frozen_trace         0.006    regular    odd orthogonal reference  shifted 2.553820e+00           5.388833e+00            -1.849023e-03                    1.524403e-03
+1269 close90 frozen_trace         0.006       pole   even      total reference  shifted 3.858580e+05           8.841367e+05            -3.197848e-03                    3.597116e-03
+1269 close90 frozen_trace         0.006       pole   even orthogonal reference  shifted 4.153195e+07           3.004258e+07            -6.675055e-02                   -4.310213e-03
+1269 close90 frozen_trace         0.006       pole    odd      total reference  shifted 4.768979e+07           2.903217e+07            -1.873540e-02                   -1.415070e-03
+1269 close90 frozen_trace         0.006       pole    odd orthogonal reference  shifted 5.000191e+05           8.365953e+05            -2.607335e-02                    8.605845e-03
+1269 close90 frozen_trace         0.006       full   even      total reference    broad 1.160030e+00           7.730907e-01            -8.514398e-05                   -4.449727e-06
+1269 close90 frozen_trace         0.006       full   even orthogonal reference    broad 1.160013e+00           5.407137e-01            -5.789784e-05                   -3.237473e-06
+1269 close90 frozen_trace         0.006       full    odd      total reference    broad 4.144357e+00           6.203318e+00            -3.349181e-03                    6.556390e-04
+1269 close90 frozen_trace         0.006       full    odd orthogonal reference    broad 1.304179e+00           1.534761e+00            -3.203481e-03                    1.699284e-04
+1269 close90 frozen_trace         0.006    regular   even      total reference    broad 1.160494e+00           8.219507e-01            -8.468389e-05                   -3.989342e-06
+1269 close90 frozen_trace         0.006    regular   even orthogonal reference    broad 1.159910e+00           5.358512e-01            -5.791378e-05                   -3.253407e-06
+1269 close90 frozen_trace         0.006    regular    odd      total reference    broad 1.309938e+00           1.493380e+00            -3.846466e-03                    1.584029e-04
+1269 close90 frozen_trace         0.006    regular    odd orthogonal reference    broad 1.313333e+00           1.589301e+00            -3.168376e-03                    2.050509e-04
+1269 close90 frozen_trace         0.006       pole   even      total reference    broad 2.911998e+04           1.530174e+04            -7.407599e-03                   -6.126343e-04
+1269 close90 frozen_trace         0.006       pole   even orthogonal reference    broad 8.990749e+05           6.396612e+05            -6.690485e-02                   -4.464513e-03
+1269 close90 frozen_trace         0.006       pole    odd      total reference    broad 1.037584e+06           6.169716e+05            -1.877368e-02                   -1.453348e-03
+1269 close90 frozen_trace         0.006       pole    odd orthogonal reference    broad 2.636568e+04           1.635153e+04            -3.762237e-02                   -2.943174e-03
+1269 close90 frozen_trace         0.036       full   even      total    coarse original 1.007049e+00           1.013675e+00             1.303952e-06                    1.124782e-07
+1269 close90 frozen_trace         0.036       full   even orthogonal    coarse original 1.007050e+00           1.014990e+00             1.005863e-06                    6.851431e-08
+1269 close90 frozen_trace         0.036       full    odd      total    coarse original 1.006526e+00           1.003024e+00            -3.361500e-05                   -3.999660e-06
+1269 close90 frozen_trace         0.036       full    odd orthogonal    coarse original 1.007081e+00           1.012086e+00             4.044760e-05                    4.891042e-06
+1269 close90 frozen_trace         0.036    regular   even      total    coarse original 1.007051e+00           1.014214e+00             1.374867e-06                    1.216498e-07
+1269 close90 frozen_trace         0.036    regular   even orthogonal    coarse original 1.007051e+00           1.015236e+00             1.017050e-06                    7.063632e-08
+1269 close90 frozen_trace         0.036    regular    odd      total    coarse original 1.007105e+00           1.012762e+00             5.233011e-05                    6.489406e-06
+1269 close90 frozen_trace         0.036    regular    odd orthogonal    coarse original 1.007106e+00           1.012710e+00             4.473501e-05                    5.478887e-06
+1269 close90 frozen_trace         0.036       pole   even      total    coarse original 2.938074e+00           6.300424e+00             3.061448e-02                    3.686744e-03
+1269 close90 frozen_trace         0.036       pole   even orthogonal    coarse original 5.273539e+01           3.891884e+01            -3.290313e-02                   -4.420563e-03
+1269 close90 frozen_trace         0.036       pole    odd      total    coarse original 6.053930e+01           3.771009e+01            -1.272046e-02                   -1.508885e-03
+1269 close90 frozen_trace         0.036       pole    odd orthogonal    coarse original 3.753116e+00           6.003377e+00             6.267874e-02                    8.609973e-03
+1269 close90 frozen_trace         0.018       full   even      total    coarse original 1.007049e+00           1.013750e+00             1.285437e-06                    1.095535e-07
+1269 close90 frozen_trace         0.018       full   even orthogonal    coarse original 1.007050e+00           1.015126e+00             1.002735e-06                    6.776349e-08
+1269 close90 frozen_trace         0.018       full    odd      total    coarse original 1.005989e+00           9.936187e-01            -1.104654e-04                   -1.336561e-05
+1269 close90 frozen_trace         0.018       full    odd orthogonal    coarse original 1.007087e+00           1.012142e+00             3.898819e-05                    4.634710e-06
+1269 close90 frozen_trace         0.018    regular   even      total    coarse original 1.007051e+00           1.014286e+00             1.353487e-06                    1.183221e-07
+1269 close90 frozen_trace         0.018    regular   even orthogonal    coarse original 1.007051e+00           1.015341e+00             1.011631e-06                    6.956869e-08
+1269 close90 frozen_trace         0.018    regular    odd      total    coarse original 1.007111e+00           1.012813e+00             5.075579e-05                    6.211042e-06
+1269 close90 frozen_trace         0.018    regular    odd orthogonal    coarse original 1.007112e+00           1.012771e+00             4.306260e-05                    5.190855e-06
+1269 close90 frozen_trace         0.018       pole   even      total    coarse original 9.803789e+00           2.353211e+01             3.616993e-02                    4.357968e-03
+1269 close90 frozen_trace         0.018       pole   even orthogonal    coarse original 4.179316e+02           3.051242e+02            -3.254150e-02                   -4.343926e-03
+1269 close90 frozen_trace         0.018       pole    odd      total    coarse original 4.802696e+02           2.951222e+02            -1.230888e-02                   -1.451981e-03
+1269 close90 frozen_trace         0.018       pole    odd orthogonal    coarse original 1.289087e+01           2.219166e+01             7.242625e-02                    9.963034e-03
+1269 close90 frozen_trace         0.009       full   even      total    coarse original 1.007049e+00           1.013787e+00             1.276210e-06                    1.081309e-07
+1269 close90 frozen_trace         0.009       full   even orthogonal    coarse original 1.007050e+00           1.015190e+00             1.001210e-06                    6.741874e-08
+1269 close90 frozen_trace         0.009       full    odd      total    coarse original 1.005104e+00           9.747845e-01            -2.614876e-04                   -3.167416e-05
+1269 close90 frozen_trace         0.009       full    odd orthogonal    coarse original 1.007090e+00           1.012171e+00             3.828239e-05                    4.512805e-06
+1269 close90 frozen_trace         0.009    regular   even      total    coarse original 1.007051e+00           1.014321e+00             1.342894e-06                    1.167086e-07
+1269 close90 frozen_trace         0.009    regular   even orthogonal    coarse original 1.007051e+00           1.015390e+00             1.009006e-06                    6.907295e-08
+1269 close90 frozen_trace         0.009    regular    odd      total    coarse original 1.007113e+00           1.012839e+00             4.999194e-05                    6.078243e-06
+1269 close90 frozen_trace         0.009    regular    odd orthogonal    coarse original 1.007115e+00           1.012802e+00             4.225572e-05                    5.054013e-06
+1269 close90 frozen_trace         0.009       pole   even      total    coarse original 3.785482e+01           9.406505e+01             3.710858e-02                    4.467127e-03
+1269 close90 frozen_trace         0.009       pole   even orthogonal    coarse original 3.347875e+03           2.437034e+03            -3.216537e-02                   -4.280642e-03
+1269 close90 frozen_trace         0.009       pole    odd      total    coarse original 3.846071e+03           2.355651e+03            -1.205230e-02                   -1.417945e-03
+1269 close90 frozen_trace         0.009       pole    odd orthogonal    coarse original 5.005029e+01           8.835780e+01             7.476621e-02                    1.027570e-02
+1269 close90 frozen_trace         0.006       full   even      total    coarse original 1.007049e+00           1.013799e+00             1.273139e-06                    1.076624e-07
+1269 close90 frozen_trace         0.006       full   even orthogonal    coarse original 1.007050e+00           1.015211e+00             1.000707e-06                    6.730815e-08
+1269 close90 frozen_trace         0.006       full    odd      total    coarse original 1.004479e+00           9.560000e-01            -4.108553e-04                   -4.978763e-05
+1269 close90 frozen_trace         0.006       full    odd orthogonal    coarse original 1.007091e+00           1.012180e+00             3.805062e-05                    4.473065e-06
+1269 close90 frozen_trace         0.006    regular   even      total    coarse original 1.007051e+00           1.014332e+00             1.339377e-06                    1.161779e-07
+1269 close90 frozen_trace         0.006    regular   even orthogonal    coarse original 1.007051e+00           1.015406e+00             1.008144e-06                    6.891309e-08
+1269 close90 frozen_trace         0.006    regular    odd      total    coarse original 1.007114e+00           1.012847e+00             4.974074e-05                    6.034888e-06
+1269 close90 frozen_trace         0.006    regular    odd orthogonal    coarse original 1.007116e+00           1.012813e+00             4.199101e-05                    5.009419e-06
+1269 close90 frozen_trace         0.006       pole   even      total    coarse original 8.482846e+01           2.126982e+02             3.719120e-02                    4.474510e-03
+1269 close90 frozen_trace         0.006       pole   even orthogonal    coarse original 1.130895e+04           8.225742e+03            -3.202489e-02                   -4.257688e-03
+1269 close90 frozen_trace         0.006       pole    odd      total    coarse original 1.298965e+04           7.949529e+03            -1.196322e-02                   -1.406236e-03
+1269 close90 frozen_trace         0.006       pole    odd orthogonal    coarse original 1.122970e+02           1.995826e+02             7.517273e-02                    1.032452e-02
+1269 close90 frozen_trace         0.036       full   even      total    longer original 1.000000e+00           1.000000e+00             8.131516e-20                    1.863472e-20
+1269 close90 frozen_trace         0.036       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             4.743385e-20                   -4.235165e-21
+1269 close90 frozen_trace         0.036       full    odd      total    longer original 1.000000e+00           1.000000e+00            -4.510281e-17                   -3.686287e-18
+1269 close90 frozen_trace         0.036       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.336809e-17                    6.938894e-18
+1269 close90 frozen_trace         0.036    regular   even      total    longer original 1.000000e+00           1.000000e+00            -3.388132e-19                   -3.049319e-20
+1269 close90 frozen_trace         0.036    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             1.084202e-19                    1.101143e-20
+1269 close90 frozen_trace         0.036    regular    odd      total    longer original 1.000000e+00           1.000000e+00            -1.058181e-16                   -1.170938e-17
+1269 close90 frozen_trace         0.036    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             3.989864e-17                    5.529431e-18
+1269 close90 frozen_trace         0.036       pole   even      total    longer original 1.000000e+00           1.000000e+00             1.553913e-13                    1.821633e-14
+1269 close90 frozen_trace         0.036       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -3.895245e-12                   -5.330892e-13
+1269 close90 frozen_trace         0.036       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -1.907609e-12                   -2.286136e-13
+1269 close90 frozen_trace         0.036       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             5.127634e-13                    6.779386e-14
+1269 close90 frozen_trace         0.018       full   even      total    longer original 1.000000e+00           1.000000e+00            -4.472334e-19                   -4.404571e-20
+1269 close90 frozen_trace         0.018       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             0.000000e+00                    2.541099e-21
+1269 close90 frozen_trace         0.018       full    odd      total    longer original 1.000000e+00           1.000000e+00            -1.561251e-16                   -1.756408e-17
+1269 close90 frozen_trace         0.018       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -6.505213e-17                   -6.776264e-18
+1269 close90 frozen_trace         0.018    regular   even      total    longer original 1.000000e+00           1.000000e+00            -1.734723e-18                   -1.982057e-19
+1269 close90 frozen_trace         0.018    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00            -1.016440e-19                   -1.101143e-20
+1269 close90 frozen_trace         0.018    regular    odd      total    longer original 1.000000e+00           1.000000e+00            -1.474515e-16                   -1.756408e-17
+1269 close90 frozen_trace         0.018    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -1.214306e-16                   -1.469094e-17
+1269 close90 frozen_trace         0.018       pole   even      total    longer original 1.000000e+00           1.000000e+00             7.730606e-12                    9.000205e-13
+1269 close90 frozen_trace         0.018       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -3.929736e-10                   -5.343559e-11
+1269 close90 frozen_trace         0.018       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -1.885360e-10                   -2.247271e-11
+1269 close90 frozen_trace         0.018       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             2.651113e-11                    3.476497e-12
+1269 close90 frozen_trace         0.009       full   even      total    longer original 1.000000e+00           1.000000e+00             5.692061e-19                    7.453890e-20
+1269 close90 frozen_trace         0.009       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             1.151965e-19                    5.082198e-21
+1269 close90 frozen_trace         0.009       full    odd      total    longer original 1.000000e+00           1.000000e+00            -3.295975e-17                   -2.168404e-18
+1269 close90 frozen_trace         0.009       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             1.014813e-16                    1.376937e-17
+1269 close90 frozen_trace         0.009    regular   even      total    longer original 1.000000e+00           1.000000e+00             5.692061e-19                    7.623297e-20
+1269 close90 frozen_trace         0.009    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             5.421011e-20                    8.470329e-22
+1269 close90 frozen_trace         0.009    regular    odd      total    longer original 1.000000e+00           1.000000e+00            -6.565928e-16                   -8.044780e-17
+1269 close90 frozen_trace         0.009    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             1.778092e-16                    2.043721e-17
+1269 close90 frozen_trace         0.009       pole   even      total    longer original 1.000000e+00           1.000000e+00            -1.312126e-11                   -1.522488e-12
+1269 close90 frozen_trace         0.009       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00             1.343259e-09                    1.820831e-10
+1269 close90 frozen_trace         0.009       pole    odd      total    longer original 1.000000e+00           1.000000e+00             6.383536e-10                    7.588667e-11
+1269 close90 frozen_trace         0.009       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -4.591818e-11                   -5.997505e-12
+1269 close90 frozen_trace         0.006       full   even      total    longer original 1.000000e+00           1.000000e+00             1.016440e-18                    1.270549e-19
+1269 close90 frozen_trace         0.006       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             5.217723e-19                    5.844527e-20
+1269 close90 frozen_trace         0.006       full    odd      total    longer original 1.000000e+00           1.000000e+00             4.102621e-16                    5.063224e-17
+1269 close90 frozen_trace         0.006       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -3.773024e-17                   -3.577867e-18
+1269 close90 frozen_trace         0.006    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.395910e-18                    1.711007e-19
+1269 close90 frozen_trace         0.006    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             5.759824e-19                    5.759824e-20
+1269 close90 frozen_trace         0.006    regular    odd      total    longer original 1.000000e+00           1.000000e+00             1.216909e-15                    1.481020e-16
+1269 close90 frozen_trace         0.006    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             3.183218e-16                    3.941075e-17
+1269 close90 frozen_trace         0.006       pole   even      total    longer original 1.000000e+00           1.000000e+00            -7.909779e-12                   -9.167612e-13
+1269 close90 frozen_trace         0.006       pole   even orthogonal    longer original 9.999999e-01           9.999999e-01             1.217483e-09                    1.648633e-10
+1269 close90 frozen_trace         0.006       pole    odd      total    longer original 9.999999e-01           9.999999e-01             5.767622e-10                    6.850446e-11
+1269 close90 frozen_trace         0.006       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -2.786952e-11                   -3.635284e-12
+1269    base frozen_trace         0.036       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.036       full   even      total reference   narrow 6.877742e-01           2.401278e-01             3.742643e-02                   -1.493157e-04
+1269    base frozen_trace         0.036       full   even orthogonal reference   narrow 6.872189e-01           2.021344e-01             3.634330e-02                   -1.404054e-04
+1269    base frozen_trace         0.036       full    odd      total reference   narrow 8.762755e-01           3.026960e-01             1.835971e-01                   -9.594910e-04
+1269    base frozen_trace         0.036       full    odd orthogonal reference   narrow 6.297320e-01           4.065295e-01             1.932468e-01                   -5.728651e-04
+1269    base frozen_trace         0.036    regular   even      total reference   narrow 6.871758e-01           2.317765e-01             3.700647e-02                   -1.507041e-04
+1269    base frozen_trace         0.036    regular   even orthogonal reference   narrow 6.872191e-01           2.062779e-01             3.632255e-02                   -1.398550e-04
+1269    base frozen_trace         0.036    regular    odd      total reference   narrow 6.368562e-01           4.510108e-01             2.140516e-01                   -5.432344e-04
+1269    base frozen_trace         0.036    regular    odd orthogonal reference   narrow 6.261088e-01           3.804735e-01             1.911931e-01                   -6.195707e-04
+1269    base frozen_trace         0.036       pole   even      total reference   narrow 7.891339e+02           3.444362e+02             1.594484e-01                   -8.148038e-04
+1269    base frozen_trace         0.036       pole   even orthogonal reference   narrow 5.179686e+03           3.439368e+03             4.363304e-01                   -5.594731e-03
+1269    base frozen_trace         0.036       pole    odd      total reference   narrow 6.298499e+03           3.345120e+03             2.686098e-01                   -1.870718e-03
+1269    base frozen_trace         0.036       pole    odd orthogonal reference   narrow 6.832455e+02           3.640827e+02             3.386341e-01                   -3.942343e-03
+1269    base frozen_trace         0.036       full   even      total reference  shifted 2.313543e+00           3.859974e+00            -1.791293e-03                    3.032970e-04
+1269    base frozen_trace         0.036       full   even orthogonal reference  shifted 2.314519e+00           3.904810e+00            -1.707010e-03                    2.837794e-04
+1269    base frozen_trace         0.036       full    odd      total reference  shifted 6.027464e+01           6.150877e+01            -8.439832e-03                    4.507196e-05
+1269    base frozen_trace         0.036       full    odd orthogonal reference  shifted 7.777378e+00           1.062403e+01            -6.910620e-03                    8.505788e-04
+1269    base frozen_trace         0.036    regular   even      total reference  shifted 2.296719e+00           2.743330e+00            -2.022063e-03                    7.256445e-05
+1269    base frozen_trace         0.036    regular   even orthogonal reference  shifted 2.295349e+00           3.076466e+00            -1.868380e-03                    1.224117e-04
+1269    base frozen_trace         0.036    regular    odd      total reference  shifted 7.403806e+00           6.429753e+00            -8.754682e-03                   -2.678851e-04
+1269    base frozen_trace         0.036    regular    odd orthogonal reference  shifted 7.423149e+00           6.722505e+00            -7.938625e-03                   -1.766829e-04
+1269    base frozen_trace         0.036       pole   even      total reference  shifted 2.055501e+04           4.536177e+04            -4.057069e-03                    3.895579e-03
+1269    base frozen_trace         0.036       pole   even orthogonal reference  shifted 4.321452e+05           3.125115e+05            -7.298298e-02                   -4.773623e-03
+1269    base frozen_trace         0.036       pole    odd      total reference  shifted 5.104856e+05           3.058362e+05            -2.146805e-02                   -1.670429e-03
+1269    base frozen_trace         0.036       pole    odd orthogonal reference  shifted 2.732324e+04           4.391349e+04            -3.057803e-02                    8.715761e-03
+1269    base frozen_trace         0.036       full   even      total reference    broad 1.161701e+00           2.191771e+00            -1.659346e-03                    4.352442e-04
+1269    base frozen_trace         0.036       full   even orthogonal reference    broad 1.162555e+00           2.275029e+00            -1.555880e-03                    4.349090e-04
+1269    base frozen_trace         0.036       full    odd      total reference    broad 3.454889e+00           4.492904e+00            -7.731883e-03                    7.530210e-04
+1269    base frozen_trace         0.036       full    odd orthogonal reference    broad 1.207212e+00           1.881416e+00            -6.357787e-03                    1.403411e-03
+1269    base frozen_trace         0.036    regular   even      total reference    broad 1.161256e+00           2.182636e+00            -1.663944e-03                    4.306842e-04
+1269    base frozen_trace         0.036    regular   even orthogonal reference    broad 1.161601e+00           2.251217e+00            -1.567191e-03                    4.236002e-04
+1269    base frozen_trace         0.036    regular    odd      total reference    broad 1.215026e+00           1.692679e+00            -7.461538e-03                    1.025259e-03
+1269    base frozen_trace         0.036    regular    odd orthogonal reference    broad 1.217132e+00           1.831315e+00            -6.520427e-03                    1.241514e-03
+1269    base frozen_trace         0.036       pole   even      total reference    broad 1.295296e+03           7.314078e+02            -8.638273e-03                   -6.856245e-04
+1269    base frozen_trace         0.036       pole   even orthogonal reference    broad 2.351993e+04           1.641247e+04            -7.334348e-02                   -5.134115e-03
+1269    base frozen_trace         0.036       pole    odd      total reference    broad 2.813855e+04           1.602098e+04            -2.155862e-02                   -1.761002e-03
+1269    base frozen_trace         0.036       pole    odd orthogonal reference    broad 9.974134e+02           6.433619e+02            -4.250877e-02                   -3.214979e-03
+1269    base frozen_trace         0.018       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.018       full   even      total reference   narrow 6.893482e-01           2.386543e-01             3.740384e-02                   -1.477216e-04
+1269    base frozen_trace         0.018       full   even orthogonal reference   narrow 6.887909e-01           2.016115e-01             3.635483e-02                   -1.387167e-04
+1269    base frozen_trace         0.018       full    odd      total reference   narrow 1.494850e+00           9.113017e-01             2.377677e-01                   -6.592503e-04
+1269    base frozen_trace         0.018       full    odd orthogonal reference   narrow 6.351658e-01           4.030616e-01             1.919436e-01                   -5.614559e-04
+1269    base frozen_trace         0.018    regular   even      total reference   narrow 6.887417e-01           2.305497e-01             3.699065e-02                   -1.490328e-04
+1269    base frozen_trace         0.018    regular   even orthogonal reference   narrow 6.887893e-01           2.056566e-01             3.633022e-02                   -1.381899e-04
+1269    base frozen_trace         0.018    regular    odd      total reference   narrow 6.425115e-01           4.492882e-01             2.124484e-01                   -5.361852e-04
+1269    base frozen_trace         0.018    regular    odd orthogonal reference   narrow 6.315995e-01           3.776177e-01             1.901060e-01                   -6.039920e-04
+1269    base frozen_trace         0.018       pole   even      total reference   narrow 3.222865e+03           1.431207e+03             1.575960e-01                   -7.279270e-04
+1269    base frozen_trace         0.018       pole   even orthogonal reference   narrow 4.251134e+04           2.927650e+04             4.483286e-01                   -5.047633e-03
+1269    base frozen_trace         0.018       pole    odd      total reference   narrow 5.094486e+04           2.854119e+04             2.816511e-01                   -1.694644e-03
+1269    base frozen_trace         0.018       pole    odd orthogonal reference   narrow 2.812280e+03           1.513700e+03             3.377638e-01                   -3.611513e-03
+1269    base frozen_trace         0.018       full   even      total reference  shifted 2.316172e+00           3.779407e+00            -1.797572e-03                    2.790473e-04
+1269    base frozen_trace         0.018       full   even orthogonal reference  shifted 2.316926e+00           3.809448e+00            -1.715847e-03                    2.584213e-04
+1269    base frozen_trace         0.018       full    odd      total reference  shifted 1.191125e+02           1.142133e+02            -8.332697e-03                   -8.453169e-05
+1269    base frozen_trace         0.018       full    odd orthogonal reference  shifted 7.776797e+00           1.035714e+01            -6.782860e-03                    7.272478e-04
+1269    base frozen_trace         0.018    regular   even      total reference  shifted 2.300348e+00           2.703281e+00            -2.012681e-03                    6.394759e-05
+1269    base frozen_trace         0.018    regular   even orthogonal reference  shifted 2.299163e+00           3.023325e+00            -1.863647e-03                    1.106215e-04
+1269    base frozen_trace         0.018    regular    odd      total reference  shifted 7.412787e+00           6.185217e+00            -8.567351e-03                   -3.187372e-04
+1269    base frozen_trace         0.018    regular    odd orthogonal reference  shifted 7.433369e+00           6.444656e+00            -7.743705e-03                   -2.334287e-04
+1269    base frozen_trace         0.018       pole   even      total reference  shifted 8.399121e+04           1.906990e+05            -3.455070e-03                    3.767519e-03
+1269    base frozen_trace         0.018       pole   even orthogonal reference  shifted 3.456244e+06           2.481728e+06            -7.050691e-02                   -4.650998e-03
+1269    base frozen_trace         0.018       pole    odd      total reference  shifted 4.082832e+06           2.426782e+06            -2.047207e-02                   -1.597257e-03
+1269    base frozen_trace         0.018       pole    odd orthogonal reference  shifted 1.122205e+05           1.842644e+05            -2.798812e-02                    8.623998e-03
+1269    base frozen_trace         0.018       full   even      total reference    broad 1.161932e+00           2.194372e+00            -1.645840e-03                    4.307796e-04
+1269    base frozen_trace         0.018       full   even orthogonal reference    broad 1.162764e+00           2.276561e+00            -1.544411e-03                    4.298573e-04
+1269    base frozen_trace         0.018       full    odd      total reference    broad 6.740730e+00           7.504168e+00            -7.997055e-03                    2.511106e-04
+1269    base frozen_trace         0.018       full    odd orthogonal reference    broad 1.205619e+00           1.880692e+00            -6.162744e-03                    1.347363e-03
+1269    base frozen_trace         0.018    regular   even      total reference    broad 1.161480e+00           2.184523e+00            -1.650745e-03                    4.258832e-04
+1269    base frozen_trace         0.018    regular   even orthogonal reference    broad 1.161801e+00           2.252543e+00            -1.555674e-03                    4.185948e-04
+1269    base frozen_trace         0.018    regular    odd      total reference    broad 1.212444e+00           1.688164e+00            -7.263716e-03                    9.848980e-04
+1269    base frozen_trace         0.018    regular    odd orthogonal reference    broad 1.215185e+00           1.825914e+00            -6.327993e-03                    1.182283e-03
+1269    base frozen_trace         0.018       pole   even      total reference    broad 5.206006e+03           3.332264e+03            -7.757836e-03                   -5.352472e-04
+1269    base frozen_trace         0.018       pole   even orthogonal reference    broad 1.931352e+05           1.362598e+05            -7.067813e-02                   -4.822212e-03
+1269    base frozen_trace         0.018       pole    odd      total reference    broad 2.295667e+05           1.330732e+05            -2.051475e-02                   -1.639928e-03
+1269    base frozen_trace         0.018       pole    odd orthogonal reference    broad 4.058479e+03           2.946461e+03            -3.901672e-02                   -2.404598e-03
+1269    base frozen_trace         0.009       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.009       full   even      total reference   narrow 6.901370e-01           2.379390e-01             3.738903e-02                   -1.469339e-04
+1269    base frozen_trace         0.009       full   even orthogonal reference   narrow 6.895791e-01           2.013898e-01             3.635772e-02                   -1.378843e-04
+1269    base frozen_trace         0.009       full    odd      total reference   narrow 2.914974e+00           2.235763e+00             2.744628e-01                   -4.239258e-04
+1269    base frozen_trace         0.009       full    odd orthogonal reference   narrow 6.379087e-01           4.014360e-01             1.912850e-01                   -5.554147e-04
+1269    base frozen_trace         0.009    regular   even      total reference   narrow 6.895265e-01           2.299612e-01             3.697948e-02                   -1.482083e-04
+1269    base frozen_trace         0.009    regular   even orthogonal reference   narrow 6.895766e-01           2.053795e-01             3.633109e-02                   -1.373697e-04
+1269    base frozen_trace         0.009    regular    odd      total reference   narrow 6.453551e-01           4.485081e-01             2.116288e-01                   -5.323367e-04
+1269    base frozen_trace         0.009    regular    odd orthogonal reference   narrow 6.343704e-01           3.763202e-01             1.895531e-01                   -5.959825e-04
+1269    base frozen_trace         0.009       pole   even      total reference   narrow 1.302482e+04           5.833968e+03             1.565673e-01                   -6.868936e-04
+1269    base frozen_trace         0.009       pole   even orthogonal reference   narrow 3.446400e+05           2.415121e+05             4.540970e-01                   -4.786460e-03
+1269    base frozen_trace         0.009       pole    odd      total reference   narrow 4.100494e+05           2.357098e+05             2.881205e-01                   -1.610109e-03
+1269    base frozen_trace         0.009       pole    odd orthogonal reference   narrow 1.140984e+04           6.172160e+03             3.371837e-01                   -3.451998e-03
+1269    base frozen_trace         0.009       full   even      total reference  shifted 2.317487e+00           3.741035e+00            -1.799944e-03                    2.677839e-04
+1269    base frozen_trace         0.009       full   even orthogonal reference  shifted 2.318128e+00           3.764234e+00            -1.719375e-03                    2.467344e-04
+1269    base frozen_trace         0.009       full    odd      total reference  shifted 2.370687e+02           2.200033e+02            -8.275225e-03                   -1.429018e-04
+1269    base frozen_trace         0.009       full    odd orthogonal reference  shifted 7.776745e+00           1.022474e+01            -6.717716e-03                    6.700646e-04
+1269    base frozen_trace         0.009    regular   even      total reference  shifted 2.302172e+00           2.685357e+00            -2.007599e-03                    6.013118e-05
+1269    base frozen_trace         0.009    regular   even orthogonal reference  shifted 2.301069e+00           2.999155e+00            -1.860773e-03                    1.053359e-04
+1269    base frozen_trace         0.009    regular    odd      total reference  shifted 7.417591e+00           6.064666e+00            -8.473785e-03                   -3.413520e-04
+1269    base frozen_trace         0.009    regular    odd orthogonal reference  shifted 7.438739e+00           6.307096e+00            -7.646332e-03                   -2.585109e-04
+1269    base frozen_trace         0.009       pole   even      total reference  shifted 3.395638e+05           7.826435e+05            -3.167175e-03                    3.705537e-03
+1269    base frozen_trace         0.009       pole   even orthogonal reference  shifted 2.764479e+07           1.977687e+07            -6.929920e-02                   -4.591655e-03
+1269    base frozen_trace         0.009       pole    odd      total reference  shifted 3.265724e+07           1.933095e+07            -1.999127e-02                   -1.562125e-03
+1269    base frozen_trace         0.009       pole    odd orthogonal reference  shifted 4.548831e+05           7.554716e+05            -2.671659e-02                    8.580403e-03
+1269    base frozen_trace         0.009       full   even      total reference    broad 1.162056e+00           2.195653e+00            -1.639160e-03                    4.285686e-04
+1269    base frozen_trace         0.009       full   even orthogonal reference    broad 1.162877e+00           2.277302e+00            -1.538747e-03                    4.273622e-04
+1269    base frozen_trace         0.009       full    odd      total reference    broad 1.346080e+01           1.356103e+01            -8.116934e-03                    1.538943e-05
+1269    base frozen_trace         0.009       full    odd orthogonal reference    broad 1.204748e+00           1.880090e+00            -6.067832e-03                    1.319949e-03
+1269    base frozen_trace         0.009    regular   even      total reference    broad 1.161601e+00           2.185453e+00            -1.644217e-03                    4.235135e-04
+1269    base frozen_trace         0.009    regular   even orthogonal reference    broad 1.161911e+00           2.253195e+00            -1.549979e-03                    4.161298e-04
+1269    base frozen_trace         0.009    regular    odd      total reference    broad 1.211099e+00           1.685749e+00            -7.167200e-03                    9.652333e-04
+1269    base frozen_trace         0.009    regular    odd orthogonal reference    broad 1.214140e+00           1.822969e+00            -6.234326e-03                    1.153496e-03
+1269    base frozen_trace         0.009       pole   even      total reference    broad 2.088025e+04           1.420013e+04            -7.334578e-03                   -4.618659e-04
+1269    base frozen_trace         0.009       pole   even orthogonal reference    broad 1.564996e+06           1.109836e+06            -6.938267e-02                   -4.675123e-03
+1269    base frozen_trace         0.009       pole    odd      total reference    broad 1.854423e+06           1.084120e+06            -2.001198e-02                   -1.582839e-03
+1269    base frozen_trace         0.009       pole    odd orthogonal reference    broad 1.638514e+04           1.258207e+04            -3.729945e-02                   -2.002455e-03
+1269    base frozen_trace         0.006       full   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       full   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       full    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       full    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006    regular   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006    regular   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006    regular    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006    regular    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       pole   even      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       pole   even orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       pole    odd      total reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       pole    odd orthogonal reference original 1.000000e+00           1.000000e+00             0.000000e+00                    0.000000e+00
+1269    base frozen_trace         0.006       full   even      total reference   narrow 6.904001e-01           2.377037e-01             3.738357e-02                   -1.466728e-04
+1269    base frozen_trace         0.006       full   even orthogonal reference   narrow 6.898421e-01           2.013214e-01             3.635825e-02                   -1.376086e-04
+1269    base frozen_trace         0.006       full    odd      total reference   narrow 4.382966e+00           3.570973e+00             2.860256e-01                   -3.440075e-04
+1269    base frozen_trace         0.006       full    odd orthogonal reference   narrow 6.388266e-01           4.009100e-01             1.910645e-01                   -5.533574e-04
+1269    base frozen_trace         0.006    regular   even      total reference   narrow 6.897884e-01           2.297686e-01             3.697527e-02                   -1.479352e-04
+1269    base frozen_trace         0.006    regular   even orthogonal reference   narrow 6.898393e-01           2.052918e-01             3.633093e-02                   -1.370982e-04
+1269    base frozen_trace         0.006    regular    odd      total reference   narrow 6.463050e-01           4.482597e-01             2.113531e-01                   -5.310111e-04
+1269    base frozen_trace         0.006    regular    odd orthogonal reference   narrow 6.352975e-01           3.759068e-01             1.893675e-01                   -5.932859e-04
+1269    base frozen_trace         0.006       pole   even      total reference   narrow 2.940607e+04           1.320912e+04             1.562100e-01                   -6.735589e-04
+1269    base frozen_trace         0.006       pole   even orthogonal reference   narrow 1.168392e+06           8.234354e+05             4.559842e-01                   -4.701201e-03
+1269    base frozen_trace         0.006       pole    odd      total reference   narrow 1.386833e+06           8.039457e+05             2.902661e-01                   -1.582433e-03
+1269    base frozen_trace         0.006       pole    odd orthogonal reference   narrow 2.579340e+04           1.397636e+04             3.369695e-01                   -3.399663e-03
+1269    base frozen_trace         0.006       full   even      total reference  shifted 2.317925e+00           3.728521e+00            -1.800628e-03                    2.641506e-04
+1269    base frozen_trace         0.006       full   even orthogonal reference  shifted 2.318529e+00           3.749524e+00            -1.720426e-03                    2.429779e-04
+1269    base frozen_trace         0.006       full    odd      total reference  shifted 3.550888e+02           3.258770e+02            -8.255515e-03                   -1.614281e-04
+1269    base frozen_trace         0.006       full    odd orthogonal reference  shifted 7.776763e+00           1.018074e+01            -6.695850e-03                    6.516333e-04
+1269    base frozen_trace         0.006    regular   even      total reference  shifted 2.302781e+00           2.679683e+00            -2.005852e-03                    5.892714e-05
+1269    base frozen_trace         0.006    regular   even orthogonal reference  shifted 2.301704e+00           2.991444e+00            -1.859746e-03                    1.036585e-04
+1269    base frozen_trace         0.006    regular    odd      total reference  shifted 7.419236e+00           6.024729e+00            -8.442635e-03                   -3.484997e-04
+1269    base frozen_trace         0.006    regular    odd orthogonal reference  shifted 7.440566e+00           6.261437e+00            -7.613916e-03                   -2.664149e-04
+1269    base frozen_trace         0.006       pole   even      total reference  shifted 7.667361e+05           1.776318e+06            -3.073125e-03                    3.685166e-03
+1269    base frozen_trace         0.006       pole   even orthogonal reference  shifted 9.329375e+07           6.665814e+07            -6.890073e-02                   -4.572114e-03
+1269    base frozen_trace         0.006       pole    odd      total reference  shifted 1.102103e+08           6.514593e+07            -1.983332e-02                   -1.550603e-03
+1269    base frozen_trace         0.006       pole    odd orthogonal reference  shifted 1.028037e+06           1.714050e+06            -2.629622e-02                    8.566191e-03
+1269    base frozen_trace         0.006       full   even      total reference    broad 1.162099e+00           2.196077e+00            -1.636943e-03                    4.278347e-04
+1269    base frozen_trace         0.006       full   even orthogonal reference    broad 1.162916e+00           2.277545e+00            -1.536869e-03                    4.265351e-04
+1269    base frozen_trace         0.006       full    odd      total reference    broad 2.021405e+01           1.962829e+01            -8.152530e-03                   -5.844303e-05
+1269    base frozen_trace         0.006       full    odd orthogonal reference    broad 1.204447e+00           1.879853e+00            -6.036582e-03                    1.310901e-03
+1269    base frozen_trace         0.006    regular   even      total reference    broad 1.161643e+00           2.185761e+00            -1.642051e-03                    4.227280e-04
+1269    base frozen_trace         0.006    regular   even orthogonal reference    broad 1.161948e+00           2.253411e+00            -1.548090e-03                    4.153136e-04
+1269    base frozen_trace         0.006    regular    odd      total reference    broad 1.210642e+00           1.684920e+00            -7.135381e-03                    9.587537e-04
+1269    base frozen_trace         0.006    regular    odd orthogonal reference    broad 1.213781e+00           1.821952e+00            -6.203480e-03                    1.144021e-03
+1269    base frozen_trace         0.006       pole   even      total reference    broad 4.702492e+04           3.262453e+04            -7.195968e-03                   -4.376761e-04
+1269    base frozen_trace         0.006       pole   even orthogonal reference    broad 5.304222e+06           3.767861e+06            -6.895591e-02                   -4.627295e-03
+1269    base frozen_trace         0.006       pole    odd      total reference    broad 6.278766e+06           3.680816e+06            -1.984699e-02                   -1.564278e-03
+1269    base frozen_trace         0.006       pole    odd orthogonal reference    broad 3.698458e+04           2.892494e+04            -3.673143e-02                   -1.869019e-03
+1269    base frozen_trace         0.036       full   even      total    coarse original 1.018310e+00           1.026288e+00             3.801879e-05                    2.674626e-06
+1269    base frozen_trace         0.036       full   even orthogonal    coarse original 1.018311e+00           1.026500e+00             3.677841e-05                    2.482184e-06
+1269    base frozen_trace         0.036       full    odd      total    coarse original 1.017288e+00           1.012919e+00            -5.685781e-05                   -9.337624e-06
+1269    base frozen_trace         0.036       full    odd orthogonal    coarse original 1.018241e+00           1.023651e+00             9.742098e-05                    1.046402e-05
+1269    base frozen_trace         0.036    regular   even      total    coarse original 1.018314e+00           1.026457e+00             3.839972e-05                    2.730409e-06
+1269    base frozen_trace         0.036    regular   even orthogonal    coarse original 1.018312e+00           1.026614e+00             3.698886e-05                    2.516399e-06
+1269    base frozen_trace         0.036    regular    odd      total    coarse original 1.018279e+00           1.024334e+00             1.146532e-04                    1.299822e-05
+1269    base frozen_trace         0.036    regular    odd orthogonal    coarse original 1.018276e+00           1.024319e+00             1.057453e-04                    1.169354e-05
+1269    base frozen_trace         0.036       pole   even      total    coarse original 4.736348e+00           1.080924e+01             3.500993e-02                    4.236011e-03
+1269    base frozen_trace         0.036       pole   even orthogonal    coarse original 1.062163e+02           7.718062e+01            -3.511104e-02                   -4.723232e-03
+1269    base frozen_trace         0.036       pole    odd      total    coarse original 1.255510e+02           7.553598e+01            -1.398437e-02                   -1.662521e-03
+1269    base frozen_trace         0.036       pole    odd orthogonal    coarse original 6.354652e+00           1.044729e+01             6.800237e-02                    9.375441e-03
+1269    base frozen_trace         0.018       full   even      total    coarse original 1.018309e+00           1.026314e+00             3.776911e-05                    2.649019e-06
+1269    base frozen_trace         0.018       full   even orthogonal    coarse original 1.018309e+00           1.026529e+00             3.654547e-05                    2.459181e-06
+1269    base frozen_trace         0.018       full    odd      total    coarse original 1.016447e+00           1.001986e+00            -2.137489e-04                   -2.964109e-05
+1269    base frozen_trace         0.018       full    odd orthogonal    coarse original 1.018247e+00           1.023729e+00             9.559311e-05                    1.014883e-05
+1269    base frozen_trace         0.018    regular   even      total    coarse original 1.018312e+00           1.026481e+00             3.814162e-05                    2.703418e-06
+1269    base frozen_trace         0.018    regular   even orthogonal    coarse original 1.018311e+00           1.026640e+00             3.674759e-05                    2.492034e-06
+1269    base frozen_trace         0.018    regular    odd      total    coarse original 1.018284e+00           1.024399e+00             1.125794e-04                    1.263880e-05
+1269    base frozen_trace         0.018    regular    odd orthogonal    coarse original 1.018281e+00           1.024398e+00             1.035989e-04                    1.132636e-05
+1269    base frozen_trace         0.018       pole   even      total    coarse original 1.730262e+01           4.235095e+01             3.746574e-02                    4.525589e-03
+1269    base frozen_trace         0.018       pole   even orthogonal    coarse original 8.471728e+02           6.108044e+02            -3.448420e-02                   -4.610246e-03
+1269    base frozen_trace         0.018       pole    odd      total    coarse original 1.001624e+03           5.972807e+02            -1.345912e-02                   -1.591594e-03
+1269    base frozen_trace         0.018       pole    odd orthogonal    coarse original 2.359396e+01           4.074408e+01             7.324121e-02                    1.007828e-02
+1269    base frozen_trace         0.009       full   even      total    coarse original 1.018308e+00           1.026326e+00             3.764470e-05                    2.636346e-06
+1269    base frozen_trace         0.009       full   even orthogonal    coarse original 1.018309e+00           1.026543e+00             3.642952e-05                    2.447805e-06
+1269    base frozen_trace         0.009       full    odd      total    coarse original 1.015383e+00           9.801861e-01            -5.278047e-04                   -7.014436e-05
+1269    base frozen_trace         0.009       full    odd orthogonal    coarse original 1.018250e+00           1.023769e+00             9.468275e-05                    9.994470e-06
+1269    base frozen_trace         0.009    regular   even      total    coarse original 1.018312e+00           1.026493e+00             3.801314e-05                    2.690079e-06
+1269    base frozen_trace         0.009    regular   even orthogonal    coarse original 1.018311e+00           1.026653e+00             3.662757e-05                    2.479995e-06
+1269    base frozen_trace         0.009    regular    odd      total    coarse original 1.018287e+00           1.024431e+00             1.115481e-04                    1.246302e-05
+1269    base frozen_trace         0.009    regular    odd orthogonal    coarse original 1.018284e+00           1.024437e+00             1.025334e-04                    1.114695e-05
+1269    base frozen_trace         0.009       pole   even      total    coarse original 6.819318e+01           1.710297e+02             3.769620e-02                    4.545768e-03
+1269    base frozen_trace         0.009       pole   even orthogonal    coarse original 6.787583e+03           4.880864e+03            -3.407360e-02                   -4.541808e-03
+1269    base frozen_trace         0.009       pole    odd      total    coarse original 8.022159e+03           4.771166e+03            -1.317576e-02                   -1.554096e-03
+1269    base frozen_trace         0.009       pole    odd orthogonal    coarse original 9.337992e+01           1.642479e+02             7.441004e-02                    1.021781e-02
+1269    base frozen_trace         0.006       full   even      total    coarse original 1.018308e+00           1.026330e+00             3.760329e-05                    2.632141e-06
+1269    base frozen_trace         0.006       full   even orthogonal    coarse original 1.018308e+00           1.026548e+00             3.639094e-05                    2.444032e-06
+1269    base frozen_trace         0.006       full    odd      total    coarse original 1.015148e+00           9.585874e-01            -8.438231e-04                   -1.108436e-04
+1269    base frozen_trace         0.006       full    odd orthogonal    coarse original 1.018251e+00           1.023782e+00             9.438000e-05                    9.943510e-06
+1269    base frozen_trace         0.006    regular   even      total    coarse original 1.018312e+00           1.026496e+00             3.797040e-05                    2.685657e-06
+1269    base frozen_trace         0.006    regular   even orthogonal    coarse original 1.018310e+00           1.026657e+00             3.658764e-05                    2.476003e-06
+1269    base frozen_trace         0.006    regular    odd      total    coarse original 1.018288e+00           1.024442e+00             1.112053e-04                    1.240502e-05
+1269    base frozen_trace         0.006    regular    odd orthogonal    coarse original 1.018285e+00           1.024451e+00             1.021795e-04                    1.108778e-05
+1269    base frozen_trace         0.006       pole   even      total    coarse original 1.533124e+02           3.871776e+02             3.765782e-02                    4.537857e-03
+1269    base frozen_trace         0.006       pole   even orthogonal    coarse original 2.292468e+04           1.647190e+04            -3.392997e-02                   -4.518237e-03
+1269    base frozen_trace         0.006       pole    odd      total    coarse original 2.709013e+04           1.609995e+04            -1.308041e-02                   -1.541548e-03
+1269    base frozen_trace         0.006       pole    odd orthogonal    coarse original 2.101840e+02           3.716394e+02             7.459352e-02                    1.023377e-02
+1269    base frozen_trace         0.036       full   even      total    longer original 1.000000e+00           1.000000e+00             4.336809e-18                    5.963112e-19
+1269    base frozen_trace         0.036       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             4.770490e-18                    4.878910e-19
+1269    base frozen_trace         0.036       full    odd      total    longer original 1.000000e+00           1.000000e+00             1.422473e-16                    2.233456e-17
+1269    base frozen_trace         0.036       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             1.595946e-16                    2.428613e-17
+1269    base frozen_trace         0.036    regular   even      total    longer original 1.000000e+00           1.000000e+00             1.734723e-18                    2.710505e-19
+1269    base frozen_trace         0.036    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             3.035766e-18                    3.523657e-19
+1269    base frozen_trace         0.036    regular    odd      total    longer original 1.000000e+00           1.000000e+00            -2.792905e-16                   -3.664603e-17
+1269    base frozen_trace         0.036    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             2.949030e-17                    2.818926e-18
+1269    base frozen_trace         0.036       pole   even      total    longer original 1.000000e+00           1.000000e+00             9.014109e-13                    1.057860e-13
+1269    base frozen_trace         0.036       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -2.633489e-11                   -3.612152e-12
+1269    base frozen_trace         0.036       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -1.371591e-11                   -1.648355e-12
+1269    base frozen_trace         0.036       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             3.006075e-12                    3.973939e-13
+1269    base frozen_trace         0.018       full   even      total    longer original 1.000000e+00           1.000000e+00             4.770490e-18                    6.776264e-19
+1269    base frozen_trace         0.018       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             3.035766e-18                    4.336809e-19
+1269    base frozen_trace         0.018       full    odd      total    longer original 1.000000e+00           1.000000e+00             6.071532e-17                    8.673617e-18
+1269    base frozen_trace         0.018       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             2.272488e-16                    3.014082e-17
+1269    base frozen_trace         0.018    regular   even      total    longer original 1.000000e+00           1.000000e+00            -3.035766e-18                   -3.523657e-19
+1269    base frozen_trace         0.018    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             4.336809e-18                    5.692061e-19
+1269    base frozen_trace         0.018    regular    odd      total    longer original 1.000000e+00           1.000000e+00             2.359224e-16                    3.382711e-17
+1269    base frozen_trace         0.018    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00             1.162265e-16                    1.810618e-17
+1269    base frozen_trace         0.018       pole   even      total    longer original 1.000000e+00           1.000000e+00             1.276214e-11                    1.488174e-12
+1269    base frozen_trace         0.018       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -7.572256e-10                   -1.032105e-10
+1269    base frozen_trace         0.018       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -3.868587e-10                   -4.624578e-11
+1269    base frozen_trace         0.018       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             4.420950e-11                    5.799717e-12
+1269    base frozen_trace         0.009       full   even      total    longer original 1.000000e+00           1.000000e+00             1.301043e-18                    2.981556e-19
+1269    base frozen_trace         0.009       full   even orthogonal    longer original 1.000000e+00           1.000000e+00             1.301043e-18                    2.710505e-19
+1269    base frozen_trace         0.009       full    odd      total    longer original 1.000000e+00           1.000000e+00             3.382711e-16                    4.770490e-17
+1269    base frozen_trace         0.009       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00             5.030698e-17                    1.029992e-17
+1269    base frozen_trace         0.009    regular   even      total    longer original 1.000000e+00           1.000000e+00             2.602085e-18                    3.252607e-19
+1269    base frozen_trace         0.009    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00             3.035766e-18                    3.794708e-19
+1269    base frozen_trace         0.009    regular    odd      total    longer original 1.000000e+00           1.000000e+00             1.160530e-15                    1.537399e-16
+1269    base frozen_trace         0.009    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -6.938894e-18                    2.710505e-18
+1269    base frozen_trace         0.009       pole   even      total    longer original 1.000000e+00           1.000000e+00             1.105697e-11                    1.285268e-12
+1269    base frozen_trace         0.009       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -1.322738e-09                   -1.797383e-10
+1269    base frozen_trace         0.009       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -6.694350e-10                   -7.981817e-11
+1269    base frozen_trace         0.009       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             3.905307e-11                    5.103962e-12
+1269    base frozen_trace         0.006       full   even      total    longer original 1.000000e+00           1.000000e+00            -4.770490e-18                   -5.149960e-19
+1269    base frozen_trace         0.006       full   even orthogonal    longer original 1.000000e+00           1.000000e+00            -3.469447e-18                   -3.252607e-19
+1269    base frozen_trace         0.006       full    odd      total    longer original 1.000000e+00           1.000000e+00            -9.887924e-17                   -9.540979e-18
+1269    base frozen_trace         0.006       full    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -7.979728e-17                   -7.047314e-18
+1269    base frozen_trace         0.006    regular   even      total    longer original 1.000000e+00           1.000000e+00            -3.903128e-18                   -2.710505e-19
+1269    base frozen_trace         0.006    regular   even orthogonal    longer original 1.000000e+00           1.000000e+00            -2.602085e-18                   -1.626303e-19
+1269    base frozen_trace         0.006    regular    odd      total    longer original 1.000000e+00           1.000000e+00            -1.491862e-16                   -2.688821e-17
+1269    base frozen_trace         0.006    regular    odd orthogonal    longer original 1.000000e+00           1.000000e+00            -3.191891e-16                   -4.965646e-17
+1269    base frozen_trace         0.006       pole   even      total    longer original 1.000000e+00           1.000000e+00             9.640466e-12                    1.119437e-12
+1269    base frozen_trace         0.006       pole   even orthogonal    longer original 1.000000e+00           1.000000e+00            -1.734777e-09                   -2.354881e-10
+1269    base frozen_trace         0.006       pole    odd      total    longer original 1.000000e+00           1.000000e+00            -8.751966e-10                   -1.042624e-10
+1269    base frozen_trace         0.006       pole    odd orthogonal    longer original 1.000000e+00           1.000000e+00             3.427168e-11                    4.473490e-12
