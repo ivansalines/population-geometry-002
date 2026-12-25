@@ -1,0 +1,40 @@
+{
+  "classification": "FINITE_DOMAIN_TAIL_SCALING_AND_CORE_SPECTRAL_SUBSPACE_DIAGNOSTIC_ONLY",
+  "parent_manifest": "389c66e3f41684bfba9e1ace74894d326171b71ef4b76ebbdd93b2707a3421bb",
+  "cases": 3,
+  "subspace_rows": 24,
+  "scaling_fits": 5,
+  "limitations": [
+    "Finite radial domain and axial cell discretization; vacuum edge is the axial infinite-domain threshold at fixed radial discretization, not a full continuum certificate.",
+    "Odd residual inclusion is local; sign-reliable threshold is ten times the residual, not an exact eigenvalue bound on a globally tracked branch.",
+    "Mixed precision defect correction, not arbitrary precision.",
+    "Core-restricted spectral comparison does not imply full-domain eigenvector equivalence; local Ritz coverage is diagnostic, not inertia certification.",
+    "Fixed spectral windows are chosen from v57; window-rank changes and small restriction singular values must be reported.",
+    "No physical-time dynamics or infinite-time exhaustion inference."
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "arguments": {
+    "out_dir": "/mnt/data/population_geometry_boundary_tail_scaling_intrinsic_spectral_subspace_persistence_v58_bundle/preflight/q216_subspace",
+    "q": [
+      216
+    ],
+    "cases": [
+      "base",
+      "add50_N",
+      "extend10"
+    ],
+    "spectral_cases": [
+      "base",
+      "extend10"
+    ],
+    "parent_only": false,
+    "no_polish": false,
+    "self_test": false,
+    "tol": 2e-12,
+    "max_newton": 12
+  }
+}

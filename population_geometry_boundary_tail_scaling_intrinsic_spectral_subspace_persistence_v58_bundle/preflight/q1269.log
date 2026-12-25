@@ -1,0 +1,5 @@
+V58 SELF TEST PASS: reflected vacuum tail, mixed precision odd defect correction, subspace SVD
+V58 PARENT AUTHENTICATED: 110 output files
+Q1269 base: L=20.05013 k=0.56143694 tail=4.273e-05 lambda=2.642170e-08 res=2.717e-17 reliable=True
+Q1269 extend10: L=30.07519 k=0.56143695 tail=1.536e-07 lambda=3.393792e-13 res=2.726e-17 reliable=True
+V58 COMPLETE FINITE_DOMAIN_TAIL_SCALING_AND_CORE_SPECTRAL_SUBSPACE_DIAGNOSTIC_ONLY

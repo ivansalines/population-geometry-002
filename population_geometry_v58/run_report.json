@@ -1,0 +1,58 @@
+{
+  "classification": "FINITE_DOMAIN_TAIL_SCALING_AND_CORE_SPECTRAL_SUBSPACE_DIAGNOSTIC_ONLY",
+  "parent_manifest": "389c66e3f41684bfba9e1ace74894d326171b71ef4b76ebbdd93b2707a3421bb",
+  "cases": 32,
+  "subspace_rows": 180,
+  "scaling_fits": 30,
+  "limitations": [
+    "Finite radial domain and axial cell discretization; vacuum edge is the axial infinite-domain threshold at fixed radial discretization, not a full continuum certificate.",
+    "Odd residual inclusion is local; sign-reliable threshold is ten times the residual, not an exact eigenvalue bound on a globally tracked branch.",
+    "Mixed precision defect correction, not arbitrary precision.",
+    "Core-restricted spectral comparison does not imply full-domain eigenvector equivalence; local Ritz coverage is diagnostic, not inertia certification.",
+    "Fixed spectral windows are chosen from v57; window-rank changes and small restriction singular values must be reported.",
+    "No physical-time dynamics or infinite-time exhaustion inference."
+  ],
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "arguments": {
+    "out_dir": "population_geometry_v58",
+    "q": null,
+    "cases": [
+      "base",
+      "dirichlet",
+      "add25_N",
+      "add25_D",
+      "add50_N",
+      "add50_D",
+      "add75_N",
+      "add75_D",
+      "extend10",
+      "extend10_dirichlet",
+      "add150_N",
+      "add150_D",
+      "extend20",
+      "axial2",
+      "add50_axial2",
+      "extend10_axial2"
+    ],
+    "spectral_cases": [
+      "base",
+      "dirichlet",
+      "add50_N",
+      "extend10",
+      "extend10_dirichlet",
+      "add150_N",
+      "extend20",
+      "axial2",
+      "extend10_axial2"
+    ],
+    "parent_only": false,
+    "no_polish": false,
+    "self_test": false,
+    "tol": 2e-12,
+    "max_newton": 12
+  }
+}

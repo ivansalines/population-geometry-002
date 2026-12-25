@@ -1,0 +1,2 @@
+Q,boundary,dZ,left,right,delta_L,kappa_mean,tail_exponent,comm_exponent,lambda_exponent,lambda_over_comm_exponent,both_sign_reliable
+1269,N,0.10025062656641737,base,extend10,10.025062656642,0.5614369455848811,0.5614148402653388,0.5617636777277903,1.1234421646069908,1.9998483510914509,True
