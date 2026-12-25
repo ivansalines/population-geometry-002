@@ -1,0 +1,13 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,criterion,error_low,error_high,slope_lower,slope_upper,slope_class
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,local_mix,0.04,0.06,-0.26208639144897355,-0.2620756626129123,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,local_mix,0.06,0.1,-0.09538054466247668,-0.09537458419799914,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,local_mix,0.1,0.12,0.15155315399170152,0.1515650749206566,rising
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_base,0.04,0.06,-0.2734374999999984,-0.2343749999999992,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_base,0.06,0.1,-0.09765625000000068,-0.0781250000000004,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_base,0.1,0.12,0.15625000000000092,0.1953125000000015,rising
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_tight,0.04,0.06,-0.2734374999999984,-0.2343749999999992,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_tight,0.06,0.1,-0.10742187500000011,-0.08789062500000054,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_tight,0.1,0.12,0.1757812500000012,0.2148437500000004,rising
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_wide,0.04,0.06,-0.2734374999999984,-0.2343749999999978,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_wide,0.06,0.1,-0.08789062500000054,-0.06835937500000096,falling
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,probe_wide,0.1,0.12,0.1562500000000023,0.1953125000000001,rising

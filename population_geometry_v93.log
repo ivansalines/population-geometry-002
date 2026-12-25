@@ -1,0 +1,191 @@
+V92 SOURCE DUAL / KNOWN HARD ROOT / INTERIOR AND INTERVAL BOUND TEST PASS
+V93 ADAPTIVE SIGN / AMBIGUOUS MIDPOINT TEST PASS
+V84 AUTHENTICATED 17 db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116
+V92 AUTHENTICATED dec5aeaaab77e0d608ebfed7216b0cd1395f670378657906eb4d4893baafc8d5
+V93 BANK 1 / 4 {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 10.0, 'target_channel': 1}
+V93 RADIUS 1 / 41 0.004 cells 59 events 4
+V93 RADIUS 2 / 41 0.01 cells 84 events 8
+V93 RADIUS 3 / 41 0.03 cells 114 events 12
+V93 RADIUS 4 / 41 0.035 cells 138 events 16
+V93 RADIUS 5 / 41 0.04 cells 170 events 20
+V93 RADIUS 6 / 41 0.0425 cells 195 events 24
+V93 RADIUS 7 / 41 0.045 cells 219 events 28
+V93 RADIUS 8 / 41 0.0475 cells 245 events 32
+V93 RADIUS 9 / 41 0.05 cells 277 events 36
+V93 RADIUS 10 / 41 0.0525 cells 304 events 40
+V93 RADIUS 11 / 41 0.055 cells 328 events 44
+V93 RADIUS 12 / 41 0.0575 cells 353 events 48
+V93 RADIUS 13 / 41 0.06 cells 385 events 52
+V93 RADIUS 14 / 41 0.0625 cells 408 events 56
+V93 RADIUS 15 / 41 0.065 cells 433 events 60
+V93 RADIUS 16 / 41 0.0675 cells 456 events 64
+V93 RADIUS 17 / 41 0.07 cells 487 events 68
+V93 RADIUS 18 / 41 0.0725 cells 510 events 72
+V93 RADIUS 19 / 41 0.075 cells 533 events 76
+V93 RADIUS 20 / 41 0.0775 cells 556 events 80
+V93 RADIUS 21 / 41 0.08 cells 586 events 84
+V93 RADIUS 22 / 41 0.0825 cells 611 events 88
+V93 RADIUS 23 / 41 0.085 cells 634 events 92
+V93 RADIUS 24 / 41 0.0875 cells 657 events 96
+V93 RADIUS 25 / 41 0.09 cells 680 events 100
+V93 RADIUS 26 / 41 0.0925 cells 703 events 104
+V93 RADIUS 27 / 41 0.095 cells 726 events 108
+V93 RADIUS 28 / 41 0.0975 cells 751 events 112
+V93 RADIUS 29 / 41 0.1 cells 780 events 116
+V93 RADIUS 30 / 41 0.105 cells 802 events 120
+V93 RADIUS 31 / 41 0.11 cells 824 events 124
+V93 RADIUS 32 / 41 0.115 cells 846 events 128
+V93 RADIUS 33 / 41 0.12 cells 875 events 132
+V93 RADIUS 34 / 41 0.13 cells 900 events 136
+V93 RADIUS 35 / 41 0.14 cells 922 events 140
+V93 RADIUS 36 / 41 0.15 cells 951 events 144
+V93 RADIUS 37 / 41 0.16 cells 973 events 148
+V93 RADIUS 38 / 41 0.18 cells 995 events 152
+V93 RADIUS 39 / 41 0.2 cells 1023 events 156
+V93 RADIUS 40 / 41 0.225 cells 1044 events 160
+V93 RADIUS 41 / 41 0.25 cells 1072 events 164
+V93 BANK 2 / 4 {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1}
+V93 RADIUS 1 / 41 0.004 cells 1131 events 168
+V93 RADIUS 2 / 41 0.01 cells 1156 events 172
+V93 RADIUS 3 / 41 0.03 cells 1183 events 176
+V93 RADIUS 4 / 41 0.035 cells 1206 events 180
+V93 RADIUS 5 / 41 0.04 cells 1236 events 184
+V93 RADIUS 6 / 41 0.0425 cells 1259 events 188
+V93 RADIUS 7 / 41 0.045 cells 1283 events 192
+V93 RADIUS 8 / 41 0.0475 cells 1306 events 196
+V93 RADIUS 9 / 41 0.05 cells 1338 events 200
+V93 RADIUS 10 / 41 0.0525 cells 1361 events 204
+V93 RADIUS 11 / 41 0.055 cells 1384 events 208
+V93 RADIUS 12 / 41 0.0575 cells 1407 events 212
+V93 RADIUS 13 / 41 0.06 cells 1437 events 216
+V93 RADIUS 14 / 41 0.0625 cells 1460 events 220
+V93 RADIUS 15 / 41 0.065 cells 1484 events 224
+V93 RADIUS 16 / 41 0.0675 cells 1509 events 228
+V93 RADIUS 17 / 41 0.07 cells 1539 events 232
+V93 RADIUS 18 / 41 0.0725 cells 1567 events 236
+V93 RADIUS 19 / 41 0.075 cells 1590 events 240
+V93 RADIUS 20 / 41 0.0775 cells 1613 events 244
+V93 RADIUS 21 / 41 0.08 cells 1643 events 248
+V93 RADIUS 22 / 41 0.0825 cells 1668 events 252
+V93 RADIUS 23 / 41 0.085 cells 1691 events 256
+V93 RADIUS 24 / 41 0.0875 cells 1714 events 260
+V93 RADIUS 25 / 41 0.09 cells 1737 events 264
+V93 RADIUS 26 / 41 0.0925 cells 1762 events 268
+V93 RADIUS 27 / 41 0.095 cells 1791 events 272
+V93 RADIUS 28 / 41 0.0975 cells 1814 events 276
+V93 RADIUS 29 / 41 0.1 cells 1843 events 280
+V93 RADIUS 30 / 41 0.105 cells 1865 events 284
+V93 RADIUS 31 / 41 0.11 cells 1887 events 288
+V93 RADIUS 32 / 41 0.115 cells 1912 events 292
+V93 RADIUS 33 / 41 0.12 cells 1941 events 296
+V93 RADIUS 34 / 41 0.13 cells 1963 events 300
+V93 RADIUS 35 / 41 0.14 cells 1985 events 304
+V93 RADIUS 36 / 41 0.15 cells 2014 events 308
+V93 RADIUS 37 / 41 0.16 cells 2036 events 312
+V93 RADIUS 38 / 41 0.18 cells 2058 events 316
+V93 RADIUS 39 / 41 0.2 cells 2086 events 320
+V93 RADIUS 40 / 41 0.225 cells 2107 events 324
+V93 RADIUS 41 / 41 0.25 cells 2135 events 328
+V93 BANK 3 / 4 {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.006, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1}
+V93 RADIUS 1 / 41 0.004 cells 2201 events 332
+V93 RADIUS 2 / 41 0.01 cells 2227 events 336
+V93 RADIUS 3 / 41 0.03 cells 2250 events 340
+V93 RADIUS 4 / 41 0.035 cells 2273 events 344
+V93 RADIUS 5 / 41 0.04 cells 2306 events 348
+V93 RADIUS 6 / 41 0.0425 cells 2329 events 352
+V93 RADIUS 7 / 41 0.045 cells 2352 events 356
+V93 RADIUS 8 / 41 0.0475 cells 2375 events 360
+V93 RADIUS 9 / 41 0.05 cells 2405 events 364
+V93 RADIUS 10 / 41 0.0525 cells 2430 events 368
+V93 RADIUS 11 / 41 0.055 cells 2454 events 372
+V93 RADIUS 12 / 41 0.0575 cells 2477 events 376
+V93 RADIUS 13 / 41 0.06 cells 2508 events 380
+V93 RADIUS 14 / 41 0.0625 cells 2533 events 384
+V93 RADIUS 15 / 41 0.065 cells 2556 events 388
+V93 RADIUS 16 / 41 0.0675 cells 2580 events 392
+V93 RADIUS 17 / 41 0.07 cells 2610 events 396
+V93 RADIUS 18 / 41 0.0725 cells 2633 events 400
+V93 RADIUS 19 / 41 0.075 cells 2659 events 404
+V93 RADIUS 20 / 41 0.0775 cells 2685 events 408
+V93 RADIUS 21 / 41 0.08 cells 2715 events 412
+V93 RADIUS 22 / 41 0.0825 cells 2738 events 416
+V93 RADIUS 23 / 41 0.085 cells 2762 events 420
+V93 RADIUS 24 / 41 0.0875 cells 2786 events 424
+V93 RADIUS 25 / 41 0.09 cells 2811 events 428
+V93 RADIUS 26 / 41 0.0925 cells 2834 events 432
+V93 RADIUS 27 / 41 0.095 cells 2858 events 436
+V93 RADIUS 28 / 41 0.0975 cells 2885 events 440
+V93 RADIUS 29 / 41 0.1 cells 2915 events 444
+V93 RADIUS 30 / 41 0.105 cells 2938 events 448
+V93 RADIUS 31 / 41 0.11 cells 2961 events 452
+V93 RADIUS 32 / 41 0.115 cells 2984 events 456
+V93 RADIUS 33 / 41 0.12 cells 3013 events 460
+V93 RADIUS 34 / 41 0.13 cells 3035 events 464
+V93 RADIUS 35 / 41 0.14 cells 3058 events 468
+V93 RADIUS 36 / 41 0.15 cells 3088 events 472
+V93 RADIUS 37 / 41 0.16 cells 3111 events 476
+V93 RADIUS 38 / 41 0.18 cells 3133 events 480
+V93 RADIUS 39 / 41 0.2 cells 3162 events 484
+V93 RADIUS 40 / 41 0.225 cells 3183 events 488
+V93 RADIUS 41 / 41 0.25 cells 3212 events 492
+V93 BANK 4 / 4 {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.009, 'observable': 'regular_orthogonal_odd', 'z': 14.0, 'target_channel': 1}
+V93 RADIUS 1 / 41 0.004 cells 3279 events 496
+V93 RADIUS 2 / 41 0.01 cells 3303 events 500
+V93 RADIUS 3 / 41 0.03 cells 3329 events 504
+V93 RADIUS 4 / 41 0.035 cells 3355 events 508
+V93 RADIUS 5 / 41 0.04 cells 3387 events 512
+V93 RADIUS 6 / 41 0.0425 cells 3410 events 516
+V93 RADIUS 7 / 41 0.045 cells 3434 events 520
+V93 RADIUS 8 / 41 0.0475 cells 3458 events 524
+V93 RADIUS 9 / 41 0.05 cells 3488 events 528
+V93 RADIUS 10 / 41 0.0525 cells 3514 events 532
+V93 RADIUS 11 / 41 0.055 cells 3537 events 536
+V93 RADIUS 12 / 41 0.0575 cells 3560 events 540
+V93 RADIUS 13 / 41 0.06 cells 3590 events 544
+V93 RADIUS 14 / 41 0.0625 cells 3613 events 548
+V93 RADIUS 15 / 41 0.065 cells 3637 events 552
+V93 RADIUS 16 / 41 0.0675 cells 3660 events 556
+V93 RADIUS 17 / 41 0.07 cells 3692 events 560
+V93 RADIUS 18 / 41 0.0725 cells 3717 events 564
+V93 RADIUS 19 / 41 0.075 cells 3742 events 568
+V93 RADIUS 20 / 41 0.0775 cells 3767 events 572
+V93 RADIUS 21 / 41 0.08 cells 3799 events 576
+V93 RADIUS 22 / 41 0.0825 cells 3822 events 580
+V93 RADIUS 23 / 41 0.085 cells 3845 events 584
+V93 RADIUS 24 / 41 0.0875 cells 3869 events 588
+V93 RADIUS 25 / 41 0.09 cells 3893 events 592
+V93 RADIUS 26 / 41 0.0925 cells 3920 events 596
+V93 RADIUS 27 / 41 0.095 cells 3944 events 600
+V93 RADIUS 28 / 41 0.0975 cells 3967 events 604
+V93 RADIUS 29 / 41 0.1 cells 3996 events 608
+V93 RADIUS 30 / 41 0.105 cells 4018 events 612
+V93 RADIUS 31 / 41 0.11 cells 4040 events 616
+V93 RADIUS 32 / 41 0.115 cells 4063 events 620
+V93 RADIUS 33 / 41 0.12 cells 4095 events 624
+V93 RADIUS 34 / 41 0.13 cells 4119 events 628
+V93 RADIUS 35 / 41 0.14 cells 4142 events 632
+V93 RADIUS 36 / 41 0.15 cells 4172 events 636
+V93 RADIUS 37 / 41 0.16 cells 4195 events 640
+V93 RADIUS 38 / 41 0.18 cells 4218 events 644
+V93 RADIUS 39 / 41 0.2 cells 4247 events 648
+V93 RADIUS 40 / 41 0.225 cells 4269 events 652
+V93 RADIUS 41 / 41 0.25 cells 4298 events 656
+V93 COMPLETE {"classification": "FINITE_STATIC_TURNING_FRONTIER_LOCAL_RELEASE_ADAPTIVE_NUMERICAL_DIAGNOSTIC", "arguments": {"parent_v84": "population_geometry_v84", "parent_v92": "population_geometry_v92", "out_dir": "population_geometry_v93", "radii": null, "floors": [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.8, 0.9], "scale_radii": null, "ratio_tol": 2e-06, "nodes": 160, "refine": 7, "mix_refine": 14, "self_test": false, "skip_retry": false}, "effective_radii": [0.004, 0.01, 0.03, 0.035, 0.04, 0.0425, 0.045, 0.0475, 0.05, 0.0525, 0.055, 0.0575, 0.06, 0.0625, 0.065, 0.0675, 0.07, 0.0725, 0.075, 0.0775, 0.08, 0.0825, 0.085, 0.0875, 0.09, 0.0925, 0.095, 0.0975, 0.1, 0.105, 0.11, 0.115, 0.12, 0.13, 0.14, 0.15, 0.16, 0.18, 0.2, 0.225, 0.25], "parent_v84_manifest": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116", "parent_v92_manifest": "dec5aeaaab77e0d608ebfed7216b0cd1395f670378657906eb4d4893baafc8d5", "versions": {"python": "3.13.18", "scipy": "1.17.1", "numpy": "2.4.1", "pandas": "3.0.3"}, "rows": {"coverage": 656, "parent_transition": 26, "global_frontier": 4298, "dual_interval_trials": 30669, "multiplier_transition": 656, "local_sheet": 6449, "turning_secants": 640, "sampled_peak_candidates": 70, "release_scaling": 280, "release_fits": 80, "adaptive_retry": 146, "parent_replay": 146, "failed_cells": 0}, "status_counts": {"resolved_numeric_bracket": 4298}, "stage_counts": {"0": 4151, "1": 128, "2": 19}, "retry_status_counts": {"resolved_numeric_bracket": 146}, "retry_real_ambiguous": 146, "retry_real_resolved": 146, "retry_disjoint_count": 0, "transition_counts": {"probe_base": 164, "probe_tight": 164, "probe_wide": 164, "local_mix": 164}, "turning_counts": {"falling": 340, "rising": 200, "overlap": 100}, "max_global_gap": 1.042633174064278e-05, "min_gain_margin": -2.225997164373439e-14, "limitations": ["Static frozen radial transfer only; no physical time evolution or dynamical stability claim.", "Exact trust-region reduction and analytic interval inequalities in real arithmetic; implementation is float64 with conservative numerical cushions, NOT an interval-arithmetic certificate.", "The global ratio bracket requires a strictly positive target-norm lower bound over the feasible gain set. Unresolved target positivity is reported separately.", "Adaptive sign thresholds retain the v92 numerical bound cushions; no directed rounding or rigorous interval certificate.", "Unresolved or inconsistent cells stay explicit. Retained source multiplier is a numerical diagnostic, not exact global branch identity.", "Probe compatibility depends on a stated finite ratio offset, and differs from the local mixture criterion at a moving-sheet root.", "Turning points are sampled secant/interval comparisons, not continuous extrema certificates.", "Release exponent fits are descriptive and conditional on a resolved local crossing and numerical interior samples.", "Frozen transfer, four selected reference banks; extension past 10% is an additive-ball counterfactual, not a dynamic trajectory."]}
+V59 PARENT AUTHENTICATED: 213 output files
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.04 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.12 adversarial
+V93 INDEPENDENT PASS {'rows': 16, 'max_physical_error': 1.2692094336332835e-10, 'max_absolute_leakage_error': 7.046163652546511e-11, 'max_signed_slice_scaled_error': 1.7033782518261274e-09, 'radii': [0.04, 0.12], 'scope': 'final feasible source, nominal and ball oracle witness; dense base floors .5/.8 at 4% and 12% when present, otherwise available base samples; all six signed slices'}
