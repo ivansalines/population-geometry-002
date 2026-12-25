@@ -1,0 +1,4 @@
+Q,group,experiment,geometry,h,shell_length,fold_p,fold_gap,field_scale,radial_cells,axial_cells
+0,synthetic,frozen_trace,reference,0.1,12.0,0.7413367899934468,3.7132519281612986e-12,0.2750264562889716,6,120
+0,synthetic,frozen_trace,coarse,0.2,12.0,0.7413401957698121,-1.977928931751194e-11,0.2708387568184517,6,60
+0,synthetic,frozen_trace,longer,0.1,16.0,0.7405189390154201,-2.3321566899880963e-11,0.2751214394444046,6,160

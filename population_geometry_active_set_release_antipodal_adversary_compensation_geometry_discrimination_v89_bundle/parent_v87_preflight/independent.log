@@ -1,0 +1,2 @@
+V87 INDEPENDENT LEVEL {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0
+V87 INDEPENDENT PASS {'rows': 2, 'max_physical_error': 5.557189464528193e-12, 'max_absolute_leakage_error': 6.248379938456061e-11, 'max_slice_gain_scaled_error': 2.3751907940474727e-13, 'scope': 'sampled target 0 at 1 percent and exceptional target 1 at 3 percent; nominal and adversarial witnesses only'}
