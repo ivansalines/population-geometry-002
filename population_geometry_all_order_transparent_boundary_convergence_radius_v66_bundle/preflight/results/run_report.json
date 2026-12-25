@@ -1,0 +1,50 @@
+{
+  "classification": "FINITE_RADIAL_DISCRETE_EXTERIOR_ANALYTIC_MAJORANT_AND_SERIES_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "/mnt/data/population_geometry_boundary_tail_scaling_intrinsic_spectral_subspace_persistence_v58_sendback.zip",
+    "parent_v65": "population_geometry_v65",
+    "out_dir": "population_geometry_all_order_transparent_boundary_convergence_radius_v66_bundle/preflight/results",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90"
+    ],
+    "order": 16,
+    "shell_length": 40.0,
+    "shell_extension": 10.0,
+    "scales": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "max_scale": 128.0,
+    "max_physical_trace": 1.0,
+    "probe_estimated_radius": true,
+    "replay_equilibrium": false,
+    "self_test": false
+  },
+  "parent_v58": "cdd18e37820875d2cfb7751773f071bdc7fb53b6e0afe4b05dd26f941f4fb445",
+  "parent_v65": "aa2d80ca62303c92accbb155ec6a7e2d51f11b41dfdcf99be8586f34fd050a37",
+  "rows": {
+    "bounds": 2,
+    "coefficients": 32,
+    "radius_fits": 24,
+    "direct_probes": 28,
+    "partial_sums": 390
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "limitations": [
+    "The analytic majorant applies to the exact discrete exterior operator at fixed multiplier and fixed radial grid, with matched linear far closure or the decaying infinite exterior. Floating-point inputs and computed values are not interval certified. It gives a sufficient lower bound, not an actual radius.",
+    "Norm ratios, root indicators and Domb-Sykes intercepts are finite-order diagnostics, not upper/lower bounds. Norm projections may mask cancellations. Failed direct Picard solves are not singularities.",
+    "Direct nonlinear and tangent solves use a finite exterior with matched linear far closure; two lengths quantify truncation sensitivity. The error indicator is not a rigorous forward bound. No claim of infinite-order numerical evaluation, global equilibrium transparency or continuum neutral eigenvalue.",
+    "By default traces are cropped v58 seeds, not re-equilibrated v65 fields. Optional replay reconstructs quintic equilibrium; no new all-order equilibrium or spectral correction is performed. Both trace and direction are scaled by the same complex amplitude.",
+    "The multiplier stays fixed during each amplitude scan. Reference coefficients are evaluated at half the analytic lower radius to reduce high-order underflow, then ratios are converted to the original amplitude parameter. Probes outside the majorant disk are empirical; their failure is not a radius upper bound. Radial resolution and finite radial boundary are inherited from v58. The analytic disk is along the selected trace, not a multivariable radius."
+  ]
+}

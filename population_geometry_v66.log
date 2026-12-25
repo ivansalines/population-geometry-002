@@ -1,0 +1,70 @@
+./PARENT_V65_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/actual.log: OK
+./preflight/base24.log: OK
+./preflight/base24_results/SCIENTIFIC_REPORT.md: OK
+./preflight/base24_results/bounds.csv: OK
+./preflight/base24_results/coefficients.csv: OK
+./preflight/base24_results/convergence.png: OK
+./preflight/base24_results/csv_dictionary.json: OK
+./preflight/base24_results/direct_probes.csv: OK
+./preflight/base24_results/output_sha256.txt: OK
+./preflight/base24_results/parent_v65_coefficients.csv: OK
+./preflight/base24_results/partial_sums.csv: OK
+./preflight/base24_results/radius_fits.csv: OK
+./preflight/base24_results/run_report.json: OK
+./preflight/base24_results/scientific_summary.json: OK
+./preflight/rejected_nonempty_output.log: OK
+./preflight/results/SCIENTIFIC_REPORT.md: OK
+./preflight/results/bounds.csv: OK
+./preflight/results/coefficients.csv: OK
+./preflight/results/convergence.png: OK
+./preflight/results/csv_dictionary.json: OK
+./preflight/results/direct_probes.csv: OK
+./preflight/results/output_sha256.txt: OK
+./preflight/results/parent_v65_coefficients.csv: OK
+./preflight/results/partial_sums.csv: OK
+./preflight/results/radius_fits.csv: OK
+./preflight/results/run_report.json: OK
+./preflight/results/scientific_summary.json: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V66 SELF TEST PASS: parent recurrence, Euler, real/complex direct solve, majorant {'potential_gap_min': 0.6444444444444444, 'trace_physical_max': 0.0047712016338077945, 'majorant_ball': np.float64(0.2655700945903557), 'majorant_radius_lower': np.float64(29.677853183327), 'majorant_contraction': np.float64(0.9883418305217697), 'unit_trace_inside_bound': True}
+V66 V65 AUTHENTICATED 15
+V59 PARENT AUTHENTICATED: 213 output files
+Q216 close90: lower radius=1.28361 estimated=13.2937 last ratio=0.070065 unit relative error=1.14e-15
+Q216 close75: lower radius=2.1927 estimated=22.4709 last ratio=0.0414501 unit relative error=9.77e-16
+Q216 close60: lower radius=3.74007 estimated=37.9994 last ratio=0.0245113 unit relative error=1.41e-15
+Q216 close50: lower radius=5.3035 estimated=53.623 last ratio=0.0173697 unit relative error=9.56e-16
+Q216 close40: lower radius=7.42177 estimated=74.7208 last ratio=0.0124652 unit relative error=1.16e-15
+Q216 close25: lower radius=11.6251 estimated=116.41 last ratio=0.00800112 unit relative error=9.04e-16
+Q216 base: lower radius=16.9344 estimated=168.797 last ratio=0.00551791 unit relative error=8.43e-16
+Q216 axial2: lower radius=16.9351 estimated=168.801 last ratio=0.00551777 unit relative error=1.13e-15
+Q1269 close90: lower radius=7.77088 estimated=87.1488 last ratio=0.0107099 unit relative error=7.64e-16
+Q1269 close75: lower radius=18.4649 estimated=203.854 last ratio=0.00457814 unit relative error=1e-15
+Q1269 close60: lower radius=43.7403 estimated=476.828 last ratio=0.00195712 unit relative error=8.17e-16
+Q1269 close50: lower radius=77.4775 estimated=838.651 last ratio=0.00111271 unit relative error=9.33e-16
+Q1269 close40: lower radius=136.44 estimated=1467.7 last ratio=0.000635792 unit relative error=8.57e-16
+Q1269 close25: lower radius=307.684 estimated=3282.47 last ratio=0.000284271 unit relative error=1.13e-15
+Q1269 base: lower radius=692.946 estimated=7325.98 last ratio=0.000127364 unit relative error=8.81e-16
+Q1269 axial2: lower radius=693.427 estimated=7330.64 last ratio=0.000127283 unit relative error=9.36e-16
+V66 COMPLETE FINITE_RADIAL_DISCRETE_EXTERIOR_ANALYTIC_MAJORANT_AND_SERIES_DIAGNOSTIC_ONLY

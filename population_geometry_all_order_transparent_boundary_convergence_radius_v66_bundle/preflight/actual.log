@@ -1,0 +1,6 @@
+V66 SELF TEST PASS: parent recurrence, Euler, real/complex direct solve, majorant {'potential_gap_min': 0.6444444444444444, 'trace_physical_max': 0.0047712016338077945, 'majorant_ball': np.float64(0.2655700945903557), 'majorant_radius_lower': np.float64(29.677853183327), 'majorant_contraction': np.float64(0.9883418305217697), 'unit_trace_inside_bound': True}
+V66 V65 AUTHENTICATED 15
+V59 PARENT AUTHENTICATED: 213 output files
+Q216 close90: lower radius=1.28361 estimated=13.1925 last ratio=0.0674782 unit relative error=1.05e-15
+Q1269 close90: lower radius=7.77088 estimated=87.0593 last ratio=0.010327 unit relative error=9.24e-16
+V66 COMPLETE FINITE_RADIAL_DISCRETE_EXTERIOR_ANALYTIC_MAJORANT_AND_SERIES_DIAGNOSTIC_ONLY

@@ -1,0 +1,9 @@
+V66 SELF TEST PASS: parent recurrence, Euler, real/complex direct solve, majorant {'potential_gap_min': 0.6444444444444444, 'trace_physical_max': 0.0047712016338077945, 'majorant_ball': np.float64(0.2655700945903557), 'majorant_radius_lower': np.float64(29.677853183327), 'majorant_contraction': np.float64(0.9883418305217697), 'unit_trace_inside_bound': True}
+Traceback (most recent call last):
+  File "/tmp/v66work/population_geometry_all_order_transparent_boundary_convergence_radius_v66_bundle/scripts/inspect_population_geometry_v66.py", line 217, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/tmp/v66work/population_geometry_all_order_transparent_boundary_convergence_radius_v66_bundle/scripts/inspect_population_geometry_v66.py", line 184, in main
+    out=Path(a.out_dir);assert not out.exists() or not any(out.iterdir());out.mkdir(parents=True,exist_ok=True)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

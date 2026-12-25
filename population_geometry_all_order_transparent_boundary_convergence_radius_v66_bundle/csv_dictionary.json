@@ -1,0 +1,199 @@
+{
+  "bounds.csv": {
+    "description": "Analytic majorant for exact discrete exterior, numerically evaluated.",
+    "keys": [
+      "Q",
+      "case"
+    ],
+    "columns": {
+      "Q": "Charge label Q (dimensionless)",
+      "case": "Parent geometry key; closeNN crops NN positive axial cells",
+      "L": "Axial half-domain face distance in model length units",
+      "dz": "Axial cell spacing in model length units",
+      "multiplier": "Fixed constraint multiplier in model units",
+      "source": "Trace provenance; default v58 seed, optional v65 quintic replay",
+      "potential_gap_min": "m0=min(1+16/R^2-multiplier), positive lower vacuum potential",
+      "trace_physical_max": "a=max absolute last-cell physical rho",
+      "majorant_ball": "b, strict analytic fixed point ball",
+      "majorant_radius_lower": "Sufficient radius in original complex scale s, not exact radius",
+      "majorant_contraction": "Lipschitz bound within b",
+      "unit_trace_inside_bound": "True iff R_lower>1",
+      "coefficient_scale": "Reference scale s0=0.5 R_lower used for high order recurrence",
+      "shell_length": "Short shell length in model units",
+      "long_shell_length": "Long shell length in model units"
+    },
+    "units": "Inherited dimensionless model units; amplitudes and ratios dimensionless; phase in radians; log is natural",
+    "missing": "Blank/NaN means undefined, failed, or not applicable; never replace by zero."
+  },
+  "coefficients.csv": {
+    "description": "All-order coefficient sequence, finite truncation.",
+    "keys": [
+      "Q",
+      "case",
+      "order"
+    ],
+    "columns": {
+      "Q": "Charge label Q (dimensionless)",
+      "case": "Parent geometry key; closeNN crops NN positive axial cells",
+      "L": "Axial half-domain face distance in model length units",
+      "dz": "Axial cell spacing in model length units",
+      "multiplier": "Fixed constraint multiplier in model units",
+      "source": "Trace provenance; default v58 seed, optional v65 quintic replay",
+      "order": "Homogeneous degree n including linear n=1",
+      "face_norm": "Euclidean weighted norm of nth ghost coefficient at original s=1",
+      "action_norm": "Euclidean weighted norm of DG_n(x)[d] at original s=1",
+      "shell_norm": "Euclidean norm over all short exterior cells of nth term",
+      "log_face_norm": "Natural logarithm of face_norm, retained even on underflow",
+      "log_action_norm": "Natural logarithm of action_norm",
+      "log_shell_norm": "Natural logarithm of shell_norm",
+      "reference_face_norm": "Face norm at coefficient reference scale s0",
+      "reference_action_norm": "Action norm at s0 with both trace and direction scaled",
+      "signed_projection": "Signed dot product of face coefficient with normalized first face term",
+      "face_ratio": "Face norm at n / face norm at n-1 (original scale)",
+      "action_ratio": "Analogous tangent ratio",
+      "root_radius": "Finite root indicator exp(-log_face_norm/n), not a bound",
+      "face_cut_relative": "Norm of short-minus-long face coefficient / short norm, at s0",
+      "action_cut_relative": "Analogous tangent coefficient cutoff check"
+    },
+    "units": "Inherited dimensionless model units; amplitudes and ratios dimensionless; phase in radians; log is natural",
+    "missing": "Blank/NaN means undefined, failed, or not applicable; never replace by zero."
+  },
+  "radius_fits.csv": {
+    "description": "Empirical finite-order diagnostics only.",
+    "keys": [
+      "Q",
+      "case",
+      "observable",
+      "window"
+    ],
+    "columns": {
+      "Q": "Charge label Q (dimensionless)",
+      "case": "Parent geometry key; closeNN crops NN positive axial cells",
+      "L": "Axial half-domain face distance in model length units",
+      "dz": "Axial cell spacing in model length units",
+      "multiplier": "Fixed constraint multiplier in model units",
+      "source": "Trace provenance; default v58 seed, optional v65 quintic replay",
+      "observable": "field_face, tangent_face, field_shell, absolute_projection",
+      "window": "Number of last valid ratios used",
+      "radius_estimate": "Reciprocal positive Domb\u2013Sykes intercept in original s; NaN for nonpositive intercept",
+      "ratio_intercept": "Least-squares intercept of ratio against 1/n, original scale",
+      "fit_rms": "RMS ratio residual in original scale",
+      "last_ratio_radius": "Reciprocal last valid norm ratio in original scale"
+    },
+    "units": "Inherited dimensionless model units; amplitudes and ratios dimensionless; phase in radians; log is natural",
+    "missing": "Blank/NaN means undefined, failed, or not applicable; never replace by zero."
+  },
+  "direct_probes.csv": {
+    "description": "Direct nonlinear solve; failure is not an upper bound on radius.",
+    "keys": [
+      "Q",
+      "case",
+      "amplitude",
+      "phase_rad"
+    ],
+    "columns": {
+      "Q": "Charge label Q (dimensionless)",
+      "case": "Parent geometry key; closeNN crops NN positive axial cells",
+      "L": "Axial half-domain face distance in model length units",
+      "dz": "Axial cell spacing in model length units",
+      "multiplier": "Fixed constraint multiplier in model units",
+      "source": "Trace provenance; default v58 seed, optional v65 quintic replay",
+      "amplitude": "Absolute scale |s|",
+      "phase_rad": "Argument of complex scale s in radians",
+      "within_majorant": "True iff |s|<R_lower",
+      "probe_kind": "fixed_scale, analytic_disk, analytic_disk_complex, estimated_radius_real, estimated_radius_complex",
+      "status": "Short shell nonlinear/tangent convergence status",
+      "iterations": "Short shell Picard iterations for field",
+      "tangent_iterations": "Short shell Picard iterations for tangent",
+      "field_residual": "Weighted recurrence residual norm in modal coordinates",
+      "tangent_residual": "Analogous differentiated recurrence residual",
+      "field_fixedpoint_defect": "Norm of final field correction minus one fixed-point update",
+      "tangent_fixedpoint_defect": "Analogous tangent fixed-point defect",
+      "max_physical_field": "Maximum exterior physical |rho| on short shell",
+      "correction_norm": "Short-shell nonlinear ghost correction norm excluding linear term",
+      "action_norm": "Short-shell tangent correction norm excluding linear term",
+      "long_status": "Long-shell convergence status",
+      "field_shell_delta": "Norm of difference between short and long nonlinear ghost correction",
+      "action_shell_delta": "Analogous tangent difference",
+      "long_field_residual": "Long-shell recurrence residual norm",
+      "long_tangent_residual": "Long-shell tangent recurrence residual norm",
+      "field_indicator": "Max of shell difference, short/long fixed-point defects, 1e-13 times long correction norm and tiny floor",
+      "action_indicator": "Analogous tangent numerical indicator"
+    },
+    "units": "Inherited dimensionless model units; amplitudes and ratios dimensionless; phase in radians; log is natural",
+    "missing": "Blank/NaN means undefined, failed, or not applicable; never replace by zero."
+  },
+  "partial_sums.csv": {
+    "description": "Only successful paired probes have partial sums.",
+    "keys": [
+      "Q",
+      "case",
+      "amplitude",
+      "phase_rad",
+      "order"
+    ],
+    "columns": {
+      "Q": "Charge label Q (dimensionless)",
+      "case": "Parent geometry key; closeNN crops NN positive axial cells",
+      "L": "Axial half-domain face distance in model length units",
+      "dz": "Axial cell spacing in model length units",
+      "multiplier": "Fixed constraint multiplier in model units",
+      "source": "Trace provenance; default v58 seed, optional v65 quintic replay",
+      "amplitude": "Absolute scale |s|",
+      "phase_rad": "Complex phase in radians",
+      "order": "Last included homogeneous term, n>=2",
+      "field_error": "Norm of long-shell truncated nonlinear ghost correction minus direct solution",
+      "action_error": "Analogous tangent action error",
+      "field_relative": "field_error / long-shell direct nonlinear correction norm",
+      "action_relative": "action_error / long-shell direct tangent correction norm",
+      "field_above_indicator": "True iff error >10 times field indicator",
+      "action_above_indicator": "True iff error >10 times tangent indicator",
+      "field_last_term": "Norm of last included long-shell field term at this complex scale",
+      "action_last_term": "Analogous tangent norm"
+    },
+    "units": "Inherited dimensionless model units; amplitudes and ratios dimensionless; phase in radians; log is natural",
+    "missing": "Blank/NaN means undefined, failed, or not applicable; never replace by zero."
+  },
+  "parent_v65_coefficients.csv": {
+    "keys": [
+      "Q",
+      "case",
+      "branch",
+      "amplitude_factor",
+      "order"
+    ],
+    "units": "Dimensionless weighted field/grid units; ratios dimensionless",
+    "missing": "First order has no preceding term; NaN for zero denominator. No convergence guarantee.",
+    "columns": {
+      "Q": "Charge label",
+      "case": "Geometry",
+      "branch": "Source equilibrium",
+      "amplitude_factor": "Common scale of boundary trace and direction",
+      "order": "Homogeneous polynomial degree (1\u20138)",
+      "coefficient_norm": "Euclidean weighted ghost coefficient norm at first exterior cell",
+      "action_norm": "Norm of analytic directional derivative applied to scaled direction",
+      "shell_norm": "Euclidean norm of homogeneous term over perturbative exterior cells",
+      "successive_ratio": "Coefficient norm divided by preceding degree norm",
+      "action_ratio": "Action norm divided by preceding degree action norm"
+    },
+    "description": "Exact authenticated v65 quintic_actual rows at amplitude_factor=1, filtered to requested geometries."
+  },
+  "replays.csv": {
+    "description": "Optional v65 quintic reconstruction, no all-order equilibrium",
+    "keys": [
+      "Q",
+      "case"
+    ],
+    "columns": {
+      "Q": "Charge label Q (dimensionless)",
+      "case": "Parent geometry key; closeNN crops NN positive axial cells",
+      "lambda_odd": "Reconstructed quintic signed odd Ritz value",
+      "res_odd": "Weighted Ritz residual",
+      "parent_lambda": "Authenticated v65 Ritz value",
+      "replay_error": "Absolute difference",
+      "force": "Weighted equilibrium residual norm",
+      "map_mismatch": "Maximum ghost factor difference at rematched multiplier"
+    },
+    "missing": "File absent unless optional replay requested."
+  }
+}
