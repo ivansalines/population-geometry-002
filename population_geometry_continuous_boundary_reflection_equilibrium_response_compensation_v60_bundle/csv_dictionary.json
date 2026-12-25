@@ -1,0 +1,151 @@
+{
+  "version": "v60",
+  "units": "Dimensionless model units; eigenvalues, shifts, multipliers and eigenpair residuals use inverse numerical relaxation time; not physical time.",
+  "sign_convention": "Positive eigenvalue means growth, negative decay in constrained numerical flow.",
+  "missing_values": "Blank CSV / null JSON: infinite beta at Dirichlet, no resolved root bracket, or unavailable endpoint comparison (row omitted).",
+  "files": {
+    "robin_scan.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "reflection_target"
+      ],
+      "columns": {
+        "Q": "Fixed charge, dimensionless model units.",
+        "case": "Parent v58 grid identifier.",
+        "L": "Positive axial boundary face coordinate, model length units.",
+        "dz": "Axial cell width, model length units.",
+        "reflection_target": "Prescribed signed fundamental reflection using parent kappa; +1 Neumann, -1 Dirichlet, 0 matched.",
+        "ghost": "Ratio of outside ghost cell to last inside cell.",
+        "beta": "Robin face coefficient, inverse model length; blank at exact Dirichlet (infinite).",
+        "kappa_reference": "Discrete fundamental decay exponent from parent Neumann state.",
+        "matched_amplitude": "Incoming fundamental face amplitude at matched equilibrium.",
+        "matched_lambda": "Odd Rayleigh quotient at matched equilibrium, inverse numerical relaxation time.",
+        "matched_residual": "Weighted norm of odd eigenpair residual at matched equilibrium, inverse numerical relaxation time.",
+        "force": "Weighted norm of constrained gradient force after equilibrium solve.",
+        "charge_error": "Absolute relative charge error, |weighted rho squared norm minus 1|.",
+        "multiplier": "Charge constraint multiplier.",
+        "lambda_equilibrated": "Odd Rayleigh quotient after re-equilibration.",
+        "res_equilibrated": "Weighted eigenpair residual norm after re-equilibration.",
+        "lambda_frozen": "Odd Rayleigh quotient at matched field and multiplier with target ghost.",
+        "res_frozen": "Weighted eigenpair residual norm of frozen operator.",
+        "total_shift": "Equilibrated lambda minus matched lambda.",
+        "frozen_shift": "Frozen lambda minus matched lambda.",
+        "equilibrium_shift": "Equilibrated lambda minus frozen lambda.",
+        "shift_residual_indicator": "Sum of matched and equilibrated residuals.",
+        "frozen_residual_indicator": "Sum of matched and frozen residuals.",
+        "response_residual_indicator": "Sum of equilibrated and frozen residuals.",
+        "total_resolved": "Absolute total shift exceeds 10 times shift residual indicator.",
+        "frozen_resolved": "Absolute frozen shift exceeds 10 times frozen residual indicator.",
+        "response_resolved": "Absolute equilibrium shift exceeds 10 times response residual indicator.",
+        "field_distance": "Weighted norm of difference from matched field.",
+        "mode_overlap_frozen": "Absolute weighted inner product of matched and frozen unit odd modes.",
+        "kappa_actual": "Fundamental discrete vacuum exponent at new multiplier.",
+        "reflection_actual": "Fundamental reflection recalculated at new multiplier.",
+        "tail_amplitude": "Incoming fundamental face amplitude fitted over face distances 1\u20135.",
+        "tail_log_rms": "RMS log error of fitted fundamental profile.",
+        "cross_direct": "Direct ghost contribution to cross-Green total shift.",
+        "cross_multiplier": "Difference of multipliers, cross-Green contribution.",
+        "cross_potential": "Cross-Green contribution of nonlinear diagonal potential change.",
+        "cross_response": "Sum of cross multiplier and cross potential.",
+        "cross_error": "Absolute difference between total shift and cross-Green sum.",
+        "cross_bound": "Sum of endpoint eigenpair residual norms divided by overlap.",
+        "overlap": "Positive signed overlap after odd mode alignment.",
+        "reflection_channel1": "Reflection of higher radial vacuum channel 1.",
+        "channel1_amplitude": "Signed incoming face coefficient of radial channel 1 from linear least squares (eigenvector sign arbitrary).",
+        "channel1_kappa": "Discrete vacuum decay exponent of radial channel 1.",
+        "channel1_reflected_square_proxy": "Channel 1 reflection times squared incoming coefficient; diagnostic proxy, not spectral attribution.",
+        "reflection_channel2": "Reflection of higher radial vacuum channel 2.",
+        "channel2_amplitude": "Signed incoming face coefficient of radial channel 2 from linear least squares (eigenvector sign arbitrary).",
+        "channel2_kappa": "Discrete vacuum decay exponent of radial channel 2.",
+        "channel2_reflected_square_proxy": "Channel 2 reflection times squared incoming coefficient; diagnostic proxy, not spectral attribution.",
+        "reflection_channel3": "Reflection of higher radial vacuum channel 3.",
+        "channel3_amplitude": "Signed incoming face coefficient of radial channel 3 from linear least squares (eigenvector sign arbitrary).",
+        "channel3_kappa": "Discrete vacuum decay exponent of radial channel 3.",
+        "channel3_reflected_square_proxy": "Channel 3 reflection times squared incoming coefficient; diagnostic proxy, not spectral attribution."
+      }
+    },
+    "reflection_pairs.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "reflection_abs"
+      ],
+      "columns": {
+        "Q": "Fixed charge, dimensionless model units.",
+        "case": "Parent v58 grid identifier.",
+        "L": "Positive axial boundary face coordinate, model length units.",
+        "reflection_abs": "Positive magnitude of paired target reflections.",
+        "odd_total": "Half difference of total shifts at +s and -s.",
+        "odd_frozen": "Half difference of frozen shifts.",
+        "odd_response": "Half difference of equilibrium shifts.",
+        "even_total": "Mean equilibrated lambda at \u00b1s minus matched lambda.",
+        "even_residual_indicator": "Mean paired residual plus matched residual.",
+        "even_resolved": "Absolute even total exceeds ten residual indicators.",
+        "odd_normalized": "Odd total divided by target magnitude and mean paired incoming amplitude squared.",
+        "matched_lambda": "Odd Rayleigh quotient at matched equilibrium, inverse numerical relaxation time.",
+        "matched_residual": "Weighted norm of odd eigenpair residual at matched equilibrium, inverse numerical relaxation time."
+      }
+    },
+    "neutrality_brackets.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "bracket_left"
+      ],
+      "columns": {
+        "Q": "Fixed charge, dimensionless model units.",
+        "case": "Parent v58 grid identifier.",
+        "L": "Positive axial boundary face coordinate, model length units.",
+        "matched_lambda": "Odd Rayleigh quotient at matched equilibrium, inverse numerical relaxation time.",
+        "matched_residual": "Weighted norm of odd eigenpair residual at matched equilibrium, inverse numerical relaxation time.",
+        "matched_sign_resolved": "Matched magnitude exceeds ten residuals.",
+        "matched_lambda_over_A2": "Matched Rayleigh quotient divided by matched tail amplitude squared.",
+        "bracket_count": "Number of sign-change intervals between consecutive sign-resolved targets.",
+        "bracket_left": "Left target reflection in sign-change interval.",
+        "bracket_right": "Right target reflection in sign-change interval.",
+        "lambda_left": "Equilibrated Rayleigh quotient at left target.",
+        "lambda_right": "Equilibrated Rayleigh quotient at right target.",
+        "root_linear_estimate": "Linear interpolation within interval, not certified root."
+      }
+    },
+    "endpoint_replay.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "reflection_target"
+      ],
+      "columns": {
+        "Q": "Fixed charge, dimensionless model units.",
+        "case": "Parent v58 grid identifier.",
+        "reflection_target": "Prescribed signed fundamental reflection using parent kappa; +1 Neumann, -1 Dirichlet, 0 matched.",
+        "parent_case": "Exact v58 endpoint grid identifier.",
+        "parent_lambda": "Archived v58 odd Rayleigh quotient.",
+        "new_lambda": "New equilibrium odd Rayleigh quotient.",
+        "absolute_difference": "Absolute difference of new and parent values.",
+        "residual_sum": "Sum of archived and new odd residuals; not a full equilibrium error bound."
+      }
+    },
+    "relaxation.csv": {
+      "keys": [
+        "Q",
+        "case",
+        "reflection_target",
+        "iteration"
+      ],
+      "columns": {
+        "Q": "Fixed charge, dimensionless model units.",
+        "case": "Parent v58 grid identifier.",
+        "reflection_target": "Prescribed signed fundamental reflection using parent kappa; +1 Neumann, -1 Dirichlet, 0 matched.",
+        "iteration": "Zero-based Newton iteration.",
+        "force": "Weighted norm of constrained gradient force after equilibrium solve.",
+        "multiplier": "Charge constraint multiplier.",
+        "charge_error": "Absolute relative charge error, |weighted rho squared norm minus 1|.",
+        "energy_per_Q": "Discrete conservative energy per charge, not historical centered-gradient energy.",
+        "accepted_alpha": "Accepted Newton line-search scale; zero when no step taken.",
+        "min_rho": "Minimum field value.",
+        "floor_fraction": "Fraction of cells at numerical floor."
+      }
+    }
+  }
+}

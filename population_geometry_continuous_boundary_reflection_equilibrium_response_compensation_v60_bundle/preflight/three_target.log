@@ -1,0 +1,7 @@
+V60 SELF TEST PASS: Robin reflection inversion, weighted stencil, cross-Green
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+Q1269 base r=-1.000 lambda=-2.6408049e-08 frozen_shift=-1.3214e-08 response=-1.3209e-08 residual=2.76e-17 F=2.81e-17
+Q1269 base r=+0.000 lambda=1.4825483e-11 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.74e-17 F=3.30e-17
+Q1269 base r=+1.000 lambda=2.6421700e-08 frozen_shift=1.3201e-08 response=1.3206e-08 residual=2.70e-17 F=3.69e-17
+V60 COMPLETE FINITE_DOMAIN_CONTINUOUS_ROBIN_AND_EQUILIBRIUM_RESPONSE_DIAGNOSTIC_ONLY

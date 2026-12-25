@@ -1,0 +1,168 @@
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/partial_near_match.log: OK
+./preflight/partial_near_match/endpoint_replay.csv: OK
+./preflight/partial_near_match/neutrality_brackets.csv: OK
+./preflight/partial_near_match/reflection_pairs.csv: OK
+./preflight/partial_near_match/relaxation.csv: OK
+./preflight/partial_near_match/robin_scan.csv: OK
+./preflight/postprocess_test.log: OK
+./preflight/three_target.log: OK
+./preflight/three_target/reflection_pairs.csv: OK
+./preflight/three_target/relaxation.csv: OK
+./preflight/three_target/robin_response.png: OK
+./preflight/three_target/robin_scan.csv: OK
+./preflight/three_target/run_report.json: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V60 SELF TEST PASS: Robin reflection inversion, weighted stencil, cross-Green
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+Q1269 base r=-1.000000 lambda=-2.6408049e-08 frozen_shift=-1.3214e-08 response=-1.3209e-08 residual=2.73e-17 F=2.81e-17
+Q1269 base r=-0.750000 lambda=-1.9800031e-08 frozen_shift=-9.9088e-09 response=-9.9061e-09 residual=2.71e-17 F=2.56e-17
+Q1269 base r=-0.500000 lambda=-1.3193714e-08 frozen_shift=-6.6050e-09 response=-6.6036e-09 residual=2.73e-17 F=2.64e-17
+Q1269 base r=-0.250000 lambda=-6.5888411e-09 frozen_shift=-3.3021e-09 response=-3.3016e-09 residual=2.72e-17 F=2.62e-17
+Q1269 base r=-0.100000 lambda=-2.6265110e-09 frozen_shift=-1.3207e-09 response=-1.3206e-09 residual=2.68e-17 F=2.64e-17
+Q1269 base r=-0.025000 lambda=-6.4549336e-10 frozen_shift=-3.3017e-10 response=-3.3015e-10 residual=2.70e-17 F=2.63e-17
+Q1269 base r=-0.001000 lambda=-1.1587081e-11 frozen_shift=-1.3207e-11 response=-1.3206e-11 residual=2.73e-17 F=2.71e-17
+Q1269 base r=-0.000500 lambda=1.6192025e-12 frozen_shift=-6.6034e-12 response=-6.6029e-12 residual=2.70e-17 F=2.63e-17
+Q1269 base r=+0.000000 lambda=1.4825483e-11 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.81e-17 F=3.30e-17
+Q1269 base r=+0.000500 lambda=2.8031759e-11 frozen_shift=6.6033e-12 response=6.6029e-12 residual=2.75e-17 F=2.63e-17
+Q1269 base r=+0.001000 lambda=4.1238031e-11 frozen_shift=1.3207e-11 response=1.3206e-11 residual=2.71e-17 F=2.58e-17
+Q1269 base r=+0.025000 lambda=6.7513451e-10 frozen_shift=3.3016e-10 response=3.3015e-10 residual=2.70e-17 F=2.62e-17
+Q1269 base r=+0.100000 lambda=2.6560048e-09 frozen_shift=1.3206e-09 response=1.3206e-09 residual=2.72e-17 F=2.57e-17
+Q1269 base r=+0.250000 lambda=6.6175090e-09 frozen_shift=3.3013e-09 response=3.3014e-09 residual=2.71e-17 F=2.64e-17
+Q1269 base r=+0.500000 lambda=1.3219419e-08 frozen_shift=6.6019e-09 response=6.6027e-09 residual=2.80e-17 F=2.64e-17
+Q1269 base r=+0.750000 lambda=1.9820753e-08 frozen_shift=9.9019e-09 response=9.9040e-09 residual=2.69e-17 F=3.05e-17
+Q1269 base r=+1.000000 lambda=2.6421700e-08 frozen_shift=1.3201e-08 response=1.3206e-08 residual=2.71e-17 F=3.69e-17
+Q1269 add50_N r=-1.000000 lambda=-9.4549273e-11 frozen_shift=-4.7284e-11 response=-4.7283e-11 residual=2.78e-17 F=2.67e-17
+Q1269 add50_N r=-0.750000 lambda=-7.0904062e-11 frozen_shift=-3.5461e-11 response=-3.5460e-11 residual=2.72e-17 F=2.65e-17
+Q1269 add50_N r=-0.500000 lambda=-4.7261384e-11 frozen_shift=-2.3639e-11 response=-2.3639e-11 residual=2.79e-17 F=2.62e-17
+Q1269 add50_N r=-0.250000 lambda=-2.3621026e-11 frozen_shift=-1.1819e-11 response=-1.1819e-11 residual=2.74e-17 F=2.52e-17
+Q1269 add50_N r=-0.100000 lambda=-9.4378456e-12 frozen_shift=-4.7275e-12 response=-4.7275e-12 residual=2.72e-17 F=2.66e-17
+Q1269 add50_N r=-0.025000 lambda=-2.3465303e-12 frozen_shift=-1.1819e-12 response=-1.1819e-12 residual=2.73e-17 F=2.61e-17
+Q1269 add50_N r=-0.001000 lambda=-7.7347215e-14 frozen_shift=-4.7275e-14 response=-4.7274e-14 residual=2.75e-17 F=3.70e-17
+Q1269 add50_N r=-0.000500 lambda=-3.0072716e-14 frozen_shift=-2.3637e-14 response=-2.3637e-14 residual=2.65e-17 F=3.09e-17
+Q1269 add50_N r=+0.000000 lambda=1.7201697e-14 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.76e-17 F=2.62e-17
+Q1269 add50_N r=+0.000500 lambda=6.4476161e-14 frozen_shift=2.3637e-14 response=2.3637e-14 residual=2.68e-17 F=3.08e-17
+Q1269 add50_N r=+0.001000 lambda=1.1175070e-13 frozen_shift=4.7275e-14 response=4.7274e-14 residual=2.71e-17 F=3.84e-17
+Q1269 add50_N r=+0.025000 lambda=2.3809143e-12 frozen_shift=1.1819e-12 response=1.1819e-12 residual=2.72e-17 F=2.64e-17
+Q1269 add50_N r=+0.100000 lambda=9.4719368e-12 frozen_shift=4.7274e-12 response=4.7274e-12 residual=2.66e-17 F=2.61e-17
+Q1269 add50_N r=+0.250000 lambda=2.3653477e-11 frozen_shift=1.1818e-11 response=1.1818e-11 residual=2.66e-17 F=2.73e-17
+Q1269 add50_N r=+0.500000 lambda=4.7287962e-11 frozen_shift=2.3635e-11 response=2.3635e-11 residual=2.76e-17 F=2.64e-17
+Q1269 add50_N r=+0.750000 lambda=7.0920805e-11 frozen_shift=3.5452e-11 response=3.5452e-11 residual=2.74e-17 F=2.64e-17
+Q1269 add50_N r=+1.000000 lambda=9.4552144e-11 frozen_shift=4.7267e-11 response=4.7268e-11 residual=2.72e-17 F=2.63e-17
+Q1269 extend10 r=-1.000000 lambda=-3.3937860e-13 frozen_shift=-1.6970e-13 response=-1.6970e-13 residual=2.70e-17 F=2.68e-17
+Q1269 extend10 r=-0.750000 lambda=-2.5452490e-13 frozen_shift=-1.2727e-13 response=-1.2727e-13 residual=2.71e-17 F=2.67e-17
+Q1269 extend10 r=-0.500000 lambda=-1.6967415e-13 frozen_shift=-8.4847e-14 response=-8.4847e-14 residual=2.75e-17 F=2.66e-17
+Q1269 extend10 r=-0.250000 lambda=-8.4826127e-14 frozen_shift=-4.2423e-14 response=-4.2423e-14 residual=2.67e-17 F=2.64e-17
+Q1269 extend10 r=-0.100000 lambda=-3.3919222e-14 frozen_shift=-1.6969e-14 response=-1.6970e-14 residual=2.82e-17 F=1.53e-16
+Q1269 extend10 r=-0.025000 lambda=-8.4651022e-15 frozen_shift=-4.2422e-15 response=-4.2422e-15 residual=2.80e-17 F=3.89e-17
+Q1269 extend10 r=-0.001000 lambda=-3.1992826e-16 frozen_shift=-1.6969e-16 response=-1.6951e-16 residual=2.73e-17 F=2.66e-17
+Q1269 extend10 r=-0.000500 lambda=-1.5032994e-16 frozen_shift=-8.4844e-17 response=-8.4757e-17 residual=2.78e-17 F=2.64e-17
+Q1269 extend10 r=+0.000000 lambda=1.9271747e-17 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.69e-17 F=2.64e-17
+Q1269 extend10 r=+0.000500 lambda=1.8914031e-16 frozen_shift=8.4844e-17 response=8.5025e-17 residual=2.76e-17 F=2.61e-17
+Q1269 extend10 r=+0.001000 lambda=3.5873857e-16 frozen_shift=1.6969e-16 response=1.6978e-16 residual=2.79e-17 F=2.63e-17
+Q1269 extend10 r=+0.025000 lambda=8.5036732e-15 frozen_shift=4.2422e-15 response=4.2422e-15 residual=2.71e-17 F=3.84e-17
+Q1269 extend10 r=+0.100000 lambda=3.3956146e-14 frozen_shift=1.6969e-14 response=1.6968e-14 residual=2.74e-17 F=1.53e-16
+Q1269 extend10 r=+0.250000 lambda=8.4862538e-14 frozen_shift=4.2422e-14 response=4.2422e-14 residual=2.75e-17 F=2.63e-17
+Q1269 extend10 r=+0.500000 lambda=1.6970333e-13 frozen_shift=8.4842e-14 response=8.4842e-14 residual=2.72e-17 F=2.62e-17
+Q1269 extend10 r=+0.750000 lambda=2.5454225e-13 frozen_shift=1.2726e-13 response=1.2726e-13 residual=2.75e-17 F=2.68e-17
+Q1269 extend10 r=+1.000000 lambda=3.3937927e-13 frozen_shift=1.6968e-13 response=1.6968e-13 residual=2.71e-17 F=2.69e-17
+Q1269 axial2 r=-1.000000 lambda=-2.6389679e-08 frozen_shift=-1.3204e-08 response=-1.3200e-08 residual=4.26e-17 F=4.26e-17
+Q1269 axial2 r=-0.750000 lambda=-1.9786259e-08 frozen_shift=-9.9019e-09 response=-9.8992e-09 residual=4.17e-17 F=4.08e-17
+Q1269 axial2 r=-0.500000 lambda=-1.3184539e-08 frozen_shift=-6.6004e-09 response=-6.5990e-09 residual=4.13e-17 F=3.99e-17
+Q1269 axial2 r=-0.250000 lambda=-6.5842615e-09 frozen_shift=-3.2998e-09 response=-3.2993e-09 residual=4.19e-17 F=4.12e-17
+Q1269 axial2 r=-0.100000 lambda=-2.6246882e-09 frozen_shift=-1.3198e-09 response=-1.3197e-09 residual=4.17e-17 F=4.02e-17
+Q1269 axial2 r=-0.025000 lambda=-6.4504879e-10 frozen_shift=-3.2994e-10 response=-3.2992e-10 residual=4.11e-17 F=4.05e-17
+Q1269 axial2 r=-0.001000 lambda=-1.1583519e-11 frozen_shift=-1.3198e-11 response=-1.3197e-11 residual=4.20e-17 F=4.10e-17
+Q1269 axial2 r=-0.000500 lambda=1.6135771e-12 frozen_shift=-6.5988e-12 response=-6.5983e-12 residual=4.19e-17 F=4.04e-17
+Q1269 axial2 r=+0.000000 lambda=1.4810670e-11 frozen_shift=0.0000e+00 response=0.0000e+00 residual=4.18e-17 F=4.93e-17
+Q1269 axial2 r=+0.000500 lambda=2.8007758e-11 frozen_shift=6.5988e-12 response=6.5983e-12 residual=4.23e-17 F=4.00e-17
+Q1269 axial2 r=+0.001000 lambda=4.1204842e-11 frozen_shift=1.3198e-11 response=1.3197e-11 residual=4.18e-17 F=4.07e-17
+Q1269 axial2 r=+0.025000 lambda=6.7466032e-10 frozen_shift=3.2993e-10 response=3.2992e-10 residual=4.17e-17 F=4.15e-17
+Q1269 axial2 r=+0.100000 lambda=2.6541526e-09 frozen_shift=1.3197e-09 response=1.3197e-09 residual=4.17e-17 F=4.06e-17
+Q1269 axial2 r=+0.250000 lambda=6.6129009e-09 frozen_shift=3.2990e-09 response=3.2991e-09 residual=4.17e-17 F=3.96e-17
+Q1269 axial2 r=+0.500000 lambda=1.3210219e-08 frozen_shift=6.5973e-09 response=6.5981e-09 residual=4.21e-17 F=4.26e-17
+Q1269 axial2 r=+0.750000 lambda=1.9806962e-08 frozen_shift=9.8950e-09 response=9.8971e-09 residual=4.18e-17 F=4.63e-17
+Q1269 axial2 r=+1.000000 lambda=2.6403318e-08 frozen_shift=1.3192e-08 response=1.3196e-08 residual=4.18e-17 F=5.77e-17
+Q216 base r=-1.000000 lambda=-1.7539400e-05 frozen_shift=-8.8190e-06 response=-8.7053e-06 residual=2.51e-17 F=2.77e-17
+Q216 base r=-0.750000 lambda=-1.3185806e-05 frozen_shift=-6.6208e-06 response=-6.5498e-06 residual=2.53e-17 F=2.55e-17
+Q216 base r=-0.500000 lambda=-8.8153488e-06 frozen_shift=-4.4183e-06 response=-4.3819e-06 residual=2.52e-17 F=2.73e-17
+Q216 base r=-0.250000 lambda=-4.4258660e-06 frozen_shift=-2.2114e-06 response=-2.1993e-06 residual=2.53e-17 F=2.68e-17
+Q216 base r=-0.100000 lambda=-1.7821374e-06 frozen_shift=-8.8509e-07 response=-8.8187e-07 residual=2.51e-17 F=1.42e-16
+Q216 base r=-0.025000 lambda=-4.5726165e-07 frozen_shift=-2.2134e-07 response=-2.2075e-07 residual=2.49e-17 F=3.26e-17
+Q216 base r=-0.001000 lambda=-3.2863394e-08 frozen_shift=-8.8544e-09 response=-8.8335e-09 residual=2.49e-17 F=2.67e-17
+Q216 base r=-0.000500 lambda=-2.4019477e-08 frozen_shift=-4.4272e-09 response=-4.4168e-09 residual=2.55e-17 F=2.66e-17
+Q216 base r=+0.000000 lambda=-1.5175466e-08 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.53e-17 F=2.73e-17
+Q216 base r=+0.000500 lambda=-6.3313608e-09 frozen_shift=4.4272e-09 response=4.4169e-09 residual=2.53e-17 F=2.65e-17
+Q216 base r=+0.001000 lambda=2.5128377e-09 frozen_shift=8.8545e-09 response=8.8338e-09 residual=2.48e-17 F=2.67e-17
+Q216 base r=+0.025000 lambda=4.2714489e-07 frozen_shift=2.2138e-07 response=2.2094e-07 residual=2.53e-17 F=3.32e-17
+Q216 base r=+0.100000 lambda=1.7555334e-06 frozen_shift=8.8581e-07 response=8.8490e-07 residual=2.51e-17 F=1.75e-16
+Q216 base r=+0.250000 lambda=4.4189361e-06 frozen_shift=2.2159e-06 response=2.2182e-06 residual=2.50e-17 F=2.70e-17
+Q216 base r=+0.500000 lambda=8.8787243e-06 frozen_shift=4.4363e-06 response=4.4576e-06 residual=2.54e-17 F=2.64e-17
+Q216 base r=+0.750000 lambda=1.3366497e-05 frozen_shift=6.6613e-06 response=6.7204e-06 residual=2.51e-17 F=2.62e-17
+Q216 base r=+1.000000 lambda=1.7884625e-05 frozen_shift=8.8908e-06 response=9.0090e-06 residual=2.52e-17 F=2.65e-17
+Q216 add50_N r=-1.000000 lambda=-4.8605060e-07 frozen_shift=-2.4323e-07 response=-2.4276e-07 residual=2.50e-17 F=2.62e-17
+Q216 add50_N r=-0.750000 lambda=-3.6467389e-07 frozen_shift=-1.8245e-07 response=-1.8216e-07 residual=2.50e-17 F=1.18e-16
+Q216 add50_N r=-0.500000 lambda=-2.4322347e-07 frozen_shift=-1.2166e-07 response=-1.2150e-07 residual=2.51e-17 F=5.02e-17
+Q216 add50_N r=-0.250000 lambda=-1.2168984e-07 frozen_shift=-6.0839e-08 response=-6.0787e-08 residual=2.51e-17 F=3.69e-17
+Q216 add50_N r=-0.100000 lambda=-4.8725815e-08 frozen_shift=-2.4338e-08 response=-2.4324e-08 residual=2.49e-17 F=2.77e-17
+Q216 add50_N r=-0.025000 lambda=-1.2230673e-08 frozen_shift=-6.0848e-09 response=-6.0822e-09 residual=2.51e-17 F=2.67e-17
+Q216 add50_N r=-0.001000 lambda=-5.5032033e-10 frozen_shift=-2.4340e-10 response=-2.4330e-10 residual=2.47e-17 F=2.65e-17
+Q216 add50_N r=-0.000500 lambda=-3.0696969e-10 frozen_shift=-1.2170e-10 response=-1.2165e-10 residual=2.49e-17 F=2.70e-17
+Q216 add50_N r=+0.000000 lambda=-6.3618651e-11 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.56e-17 F=2.68e-17
+Q216 add50_N r=+0.000500 lambda=1.7973280e-10 frozen_shift=1.2170e-10 response=1.2165e-10 residual=2.50e-17 F=2.70e-17
+Q216 add50_N r=+0.001000 lambda=4.2308466e-10 frozen_shift=2.4340e-10 response=2.4331e-10 residual=2.50e-17 F=2.68e-17
+Q216 add50_N r=+0.025000 lambda=1.2104455e-08 frozen_shift=6.0850e-09 response=6.0830e-09 residual=2.49e-17 F=2.64e-17
+Q216 add50_N r=+0.100000 lambda=4.8614882e-08 frozen_shift=2.4341e-08 response=2.4337e-08 residual=2.51e-17 F=2.79e-17
+Q216 add50_N r=+0.250000 lambda=1.2166450e-07 frozen_shift=6.0860e-08 response=6.0868e-08 residual=2.52e-17 F=3.85e-17
+Q216 add50_N r=+0.500000 lambda=2.4350378e-07 frozen_shift=1.2174e-07 response=1.2183e-07 residual=2.53e-17 F=1.08e-16
+Q216 add50_N r=+0.750000 lambda=3.6546344e-07 frozen_shift=1.8264e-07 response=1.8288e-07 residual=2.50e-17 F=2.74e-17
+Q216 add50_N r=+1.000000 lambda=4.8755271e-07 frozen_shift=2.4357e-07 response=2.4405e-07 residual=2.54e-17 F=2.68e-17
+Q216 extend10 r=-1.000000 lambda=-1.3305149e-08 frozen_shift=-6.6535e-09 response=-6.6514e-09 residual=2.52e-17 F=2.90e-17
+Q216 extend10 r=-0.750000 lambda=-9.9794553e-09 frozen_shift=-4.9903e-09 response=-4.9889e-09 residual=2.46e-17 F=2.81e-17
+Q216 extend10 r=-0.500000 lambda=-6.6534384e-09 frozen_shift=-3.3269e-09 response=-3.3262e-09 residual=2.51e-17 F=2.71e-17
+Q216 extend10 r=-0.250000 lambda=-3.3270547e-09 frozen_shift=-1.6635e-09 response=-1.6633e-09 residual=2.50e-17 F=2.63e-17
+Q216 extend10 r=-0.100000 lambda=-1.3310307e-09 frozen_shift=-6.6542e-10 response=-6.6535e-10 residual=2.50e-17 F=2.69e-17
+Q216 extend10 r=-0.025000 lambda=-3.3296059e-10 frozen_shift=-1.6636e-10 response=-1.6634e-10 residual=2.49e-17 F=2.74e-17
+Q216 extend10 r=-0.001000 lambda=-1.3569716e-11 frozen_shift=-6.6542e-12 response=-6.6538e-12 residual=2.48e-17 F=2.68e-17
+Q216 extend10 r=-0.000500 lambda=-6.9157130e-12 frozen_shift=-3.3271e-12 response=-3.3269e-12 residual=2.51e-17 F=1.52e-16
+Q216 extend10 r=+0.000000 lambda=-2.6167340e-13 frozen_shift=0.0000e+00 response=0.0000e+00 residual=2.52e-17 F=3.43e-17
+Q216 extend10 r=+0.000500 lambda=6.3923335e-12 frozen_shift=3.3271e-12 response=3.3269e-12 residual=2.49e-17 F=1.52e-16
+Q216 extend10 r=+0.001000 lambda=1.3046377e-11 frozen_shift=6.6542e-12 response=6.6538e-12 residual=2.50e-17 F=2.63e-17
+Q216 extend10 r=+0.025000 lambda=3.3244176e-10 frozen_shift=1.6636e-10 response=1.6635e-10 residual=2.53e-17 F=2.67e-17
+Q216 extend10 r=+0.100000 lambda=1.3305795e-09 frozen_shift=6.6543e-10 response=6.6541e-10 residual=2.53e-17 F=2.70e-17
+Q216 extend10 r=+0.250000 lambda=3.3269825e-09 frozen_shift=1.6636e-09 response=1.6636e-09 residual=2.52e-17 F=2.63e-17
+Q216 extend10 r=+0.500000 lambda=6.6547193e-09 frozen_shift=3.3273e-09 response=3.3277e-09 residual=2.49e-17 F=2.75e-17
+Q216 extend10 r=+0.750000 lambda=9.9829897e-09 frozen_shift=4.9911e-09 response=4.9921e-09 residual=2.51e-17 F=3.16e-17
+Q216 extend10 r=+1.000000 lambda=1.3311835e-08 frozen_shift=6.6550e-09 response=6.6571e-09 residual=2.49e-17 F=3.79e-17
+Q216 axial2 r=-1.000000 lambda=-1.7542407e-05 frozen_shift=-8.8205e-06 response=-8.7067e-06 residual=3.85e-17 F=4.16e-17
+Q216 axial2 r=-0.750000 lambda=-1.3188073e-05 frozen_shift=-6.6219e-06 response=-6.5509e-06 residual=3.90e-17 F=4.14e-17
+Q216 axial2 r=-0.500000 lambda=-8.8168708e-06 frozen_shift=-4.4191e-06 response=-4.3826e-06 residual=3.85e-17 F=4.13e-17
+Q216 axial2 r=-0.250000 lambda=-4.4266375e-06 frozen_shift=-2.2118e-06 response=-2.1997e-06 residual=3.92e-17 F=4.13e-17
+Q216 axial2 r=-0.100000 lambda=-1.7824553e-06 frozen_shift=-8.8524e-07 response=-8.8203e-07 residual=3.89e-17 F=1.49e-16
+Q216 axial2 r=-0.025000 lambda=-4.5735159e-07 frozen_shift=-2.2138e-07 response=-2.2078e-07 residual=3.88e-17 F=5.09e-17
+Q216 axial2 r=-0.001000 lambda=-3.2880258e-08 frozen_shift=-8.8560e-09 response=-8.8350e-09 residual=3.82e-17 F=4.08e-17
+Q216 axial2 r=-0.000500 lambda=-2.4034817e-08 frozen_shift=-4.4280e-09 response=-4.4175e-09 residual=3.88e-17 F=4.07e-17
+Q216 axial2 r=+0.000000 lambda=-1.5189283e-08 frozen_shift=0.0000e+00 response=0.0000e+00 residual=3.90e-17 F=4.06e-17
+Q216 axial2 r=+0.000500 lambda=-6.3436546e-09 frozen_shift=4.4280e-09 response=4.4176e-09 residual=3.87e-17 F=4.12e-17
+Q216 axial2 r=+0.001000 lambda=2.5020673e-09 frozen_shift=8.8560e-09 response=8.8353e-09 residual=3.86e-17 F=4.11e-17
+Q216 axial2 r=+0.025000 lambda=4.2720729e-07 frozen_shift=2.2142e-07 response=2.2097e-07 residual=3.87e-17 F=4.99e-17
+Q216 axial2 r=+0.100000 lambda=1.7558249e-06 frozen_shift=8.8596e-07 response=8.8505e-07 residual=3.87e-17 F=1.81e-16
+Q216 axial2 r=+0.250000 lambda=4.4196885e-06 frozen_shift=2.2163e-06 response=2.2186e-06 residual=3.81e-17 F=4.09e-17
+Q216 axial2 r=+0.500000 lambda=8.8802530e-06 frozen_shift=4.4371e-06 response=4.4584e-06 residual=3.96e-17 F=4.11e-17
+Q216 axial2 r=+0.750000 lambda=1.3368814e-05 frozen_shift=6.6624e-06 response=6.7216e-06 residual=3.99e-17 F=4.10e-17
+Q216 axial2 r=+1.000000 lambda=1.7887742e-05 frozen_shift=8.8924e-06 response=9.0106e-06 residual=3.85e-17 F=4.15e-17
+V60 COMPLETE FINITE_DOMAIN_CONTINUOUS_ROBIN_AND_EQUILIBRIUM_RESPONSE_DIAGNOSTIC_ONLY

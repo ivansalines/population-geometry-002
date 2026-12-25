@@ -1,0 +1,3 @@
+PASS: existing measured Q1269 near-match rows, root brackets, symmetric pairs, endpoint replay, finite JSON serialization
+   Q case         L  matched_lambda  matched_residual  matched_sign_resolved  matched_lambda_over_A2  bracket_count  bracket_left  bracket_right   lambda_left  lambda_right  root_linear_estimate
+1269 base 20.050125    1.482548e-11      2.741729e-17                   True                0.008123              1        -0.001        -0.0005 -1.158708e-11  1.619203e-12             -0.000561
