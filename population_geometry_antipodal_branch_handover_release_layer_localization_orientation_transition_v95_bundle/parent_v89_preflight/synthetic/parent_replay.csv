@@ -1,0 +1,7 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,error,anchor_error,anchor_eta,archived_upper,recomputed_upper,absolute_error,gram_error
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.0,0.0,0.1,0.0215640930762021,0.021564093076202148,4.85722573273506e-17,1.986105042440841e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.004,0.004,0.1,0.0269103357291194,0.026910335729119356,4.5102810375396984e-17,1.986105042440841e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.012,0.01,0.1,0.0406243601287024,0.04062436012870241,6.938893903907228e-18,1.986105042440841e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.04,0.04,0.1,0.0971453089569436,0.09714530895694452,9.298117831235686e-16,1.986105042440841e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.062,0.08,0.1,0.1572323602291715,0.1572323602291689,2.609024107869118e-15,1.986105042440841e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,0.1,0.1,0.1,0.1793908909297814,0.17939089092978128,1.1102230246251565e-16,1.986105042440841e-15

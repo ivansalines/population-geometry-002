@@ -1,0 +1,725 @@
+{
+  "version": "v81",
+  "missing_values": "Blank/NaN means undefined ratio or angle (zero denominator); absent rows mean unmatched sample or outside grid, not zero.",
+  "sign_convention": "positive minus negative sheet divided by two; canonical radial eigenvector sign fixed by largest absolute component.",
+  "tables": {
+    "attribution.csv": {
+      "purpose": "Exact recurrence contributions to vacuum defect",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi",
+        "term"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "kind": {
+          "definition": "extended or localized",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "xi": {
+          "definition": "Distance from snapped anchor in model length units",
+          "dtype_observed": "float64"
+        },
+        "term": {
+          "definition": "One of six exact recurrence contribution labels",
+          "dtype_observed": "object"
+        },
+        "term_gain": {
+          "definition": "All-channel norm of accumulated recurrence contribution",
+          "dtype_observed": "float64"
+        },
+        "relative_to_actual": {
+          "definition": "Term norm divided by actual vector norm",
+          "dtype_observed": "float64"
+        },
+        "defect_signed_share": {
+          "definition": "Dot(term, actual-vacuum)/norm(actual-vacuum)^2; signed, not positive fraction",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "branch_checks.csv": {
+      "purpose": "Physical solve checks per sheet",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "branch"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "branch": {
+          "definition": "Signed sheet (-1 or +1)",
+          "dtype_observed": "int64"
+        },
+        "gap": {
+          "definition": "Generalized critical eigenvalue gap",
+          "dtype_observed": "float64"
+        },
+        "field_residual": {
+          "definition": "Nonlinear state residual norm",
+          "dtype_observed": "float64"
+        },
+        "target_error": {
+          "definition": "Absolute error in fold distance",
+          "dtype_observed": "float64"
+        },
+        "physical_error": {
+          "definition": "Full physical equation residual norm divided by force norm",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "folds.csv": {
+      "purpose": "Recomputed fold and grid",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "h": {
+          "definition": "Axial spacing in model length units",
+          "dtype_observed": "float64"
+        },
+        "shell_length": {
+          "definition": "Actual exterior length in model length units",
+          "dtype_observed": "float64"
+        },
+        "fold_p": {
+          "definition": "Fold continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "radial_cells": {
+          "definition": "Number of radial grid cells",
+          "dtype_observed": "int64"
+        },
+        "axial_cells": {
+          "definition": "Number of axial grid cells",
+          "dtype_observed": "int64"
+        }
+      }
+    },
+    "mesh_comparison.csv": {
+      "purpose": "Matched axial-relative-distance reference/coarse comparison; anchor positions can differ by a cell",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "target_delta",
+        "source",
+        "observable",
+        "xi"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "xi": {
+          "definition": "Distance from snapped anchor in model length units",
+          "dtype_observed": "float64"
+        },
+        "reference_vacuum_error": {
+          "definition": "Reference-grid relative vector error of vacuum prediction",
+          "dtype_observed": "float64"
+        },
+        "coarse_vacuum_error": {
+          "definition": "Coarse-grid relative vector error of vacuum prediction",
+          "dtype_observed": "float64"
+        },
+        "gain_relative_error": {
+          "definition": "Absolute difference in coarse and reference measured gains / reference gain at matched relative node distance",
+          "dtype_observed": "float64"
+        },
+        "angle_difference_deg": {
+          "definition": "Absolute change in vacuum-vs-actual angle in degrees",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "orientation.csv": {
+      "purpose": "Cross-source orientation at equal relative distance",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "xi": {
+          "definition": "Distance from snapped anchor in model length units",
+          "dtype_observed": "float64"
+        },
+        "actual_cosine": {
+          "definition": "Cosine of actual source vector versus original at equal anchor-relative distance",
+          "dtype_observed": "float64"
+        },
+        "vacuum_cosine": {
+          "definition": "Cosine between two diagonal predictions at equal anchor-relative distance",
+          "dtype_observed": "float64"
+        },
+        "actual_angle_deg": {
+          "definition": "Angle between measured vectors of selected and original sources",
+          "dtype_observed": "float64"
+        },
+        "vacuum_angle_deg": {
+          "definition": "Angle between actual and vacuum (transfer/restart), or two vacuum forecasts (orientation), degrees",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "parent_replay.csv": {
+      "purpose": "Authenticated v80 signed kernel replay at exact archived observation planes",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "z"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "kind": {
+          "definition": "extended or localized",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "z": {
+          "definition": "Absolute axial position in model length units",
+          "dtype_observed": "int64"
+        },
+        "signed_relative_error": {
+          "definition": "Relative norm error of first six signed coefficients versus v80 at its exact observation plane",
+          "dtype_observed": "float64"
+        },
+        "all_gain_relative_error": {
+          "definition": "Relative error of all-channel norm versus v80",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "restart_windows.csv": {
+      "purpose": "Local continuation of vacuum baseline from downstream measured anchors",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "start_xi",
+        "end_xi"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "kind": {
+          "definition": "extended or localized",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "start_xi": {
+          "definition": "Restart window start distance from original anchor",
+          "dtype_observed": "float64"
+        },
+        "end_xi": {
+          "definition": "Restart window end distance from original anchor",
+          "dtype_observed": "float64"
+        },
+        "anchor_gain": {
+          "definition": "Same gain at measured anchor",
+          "dtype_observed": "float64"
+        },
+        "actual_gain": {
+          "definition": "Norm of all signed modal coefficients at observation, divided by sqrt(h) and force norm",
+          "dtype_observed": "float64"
+        },
+        "vacuum_relative_error": {
+          "definition": "Norm(actual-vacuum)/norm(actual)",
+          "dtype_observed": "float64"
+        },
+        "vacuum_angle_deg": {
+          "definition": "Angle between actual and vacuum (transfer/restart), or two vacuum forecasts (orientation), degrees",
+          "dtype_observed": "float64"
+        },
+        "closure_scaled_error": {
+          "definition": "Closure residual divided by sum of norms (transfer: max(actual, vacuum+terms); restart: actual+vacuum+terms)",
+          "dtype_observed": "float64"
+        },
+        "diagonal_potential_gain": {
+          "definition": "Mean-sheet potential, radial diagonal, acting on full odd field; all-channel norm over restart window",
+          "dtype_observed": "float64"
+        },
+        "offdiagonal_potential_gain": {
+          "definition": "Mean-sheet potential, radial off-diagonal, acting on full odd field; all-channel norm over restart window",
+          "dtype_observed": "float64"
+        },
+        "contrast_diagonal_gain": {
+          "definition": "Sheet-contrast potential, radial diagonal, acting on full even field; all-channel norm over restart window",
+          "dtype_observed": "float64"
+        },
+        "contrast_offdiagonal_gain": {
+          "definition": "Sheet-contrast potential, radial off-diagonal, acting on full even field; all-channel norm over restart window",
+          "dtype_observed": "float64"
+        },
+        "pole_removal_gain": {
+          "definition": "Nonlocal bookkeeping contribution of minus odd critical pole; all-channel norm over restart window",
+          "dtype_observed": "float64"
+        },
+        "fold_projection_gain": {
+          "definition": "Nonlocal bookkeeping contribution of minus fold-mode projection of regular odd field; all-channel norm over restart window",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "signed_channels.csv": {
+      "purpose": "First six signed coefficients, anchor, prediction and reconstruction",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi",
+        "channel"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "kind": {
+          "definition": "extended or localized",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "xi": {
+          "definition": "Distance from snapped anchor in model length units",
+          "dtype_observed": "float64"
+        },
+        "channel": {
+          "definition": "Zero-based vacuum radial mode index, canonical sign by largest component",
+          "dtype_observed": "int64"
+        },
+        "anchor": {
+          "definition": "Signed modal coefficient at anchor / sqrt(h) / force norm",
+          "dtype_observed": "float64"
+        },
+        "actual": {
+          "definition": "Signed measured modal coefficient / sqrt(h) / force norm",
+          "dtype_observed": "float64"
+        },
+        "vacuum": {
+          "definition": "Signed diagonal forecast coefficient, same units",
+          "dtype_observed": "float64"
+        },
+        "reconstructed": {
+          "definition": "Signed vacuum plus recurrence terms, same units",
+          "dtype_observed": "float64"
+        },
+        "diagonal_potential": {
+          "definition": "Mean-sheet potential, radial diagonal, acting on full odd field; signed coefficient in gain units",
+          "dtype_observed": "float64"
+        },
+        "offdiagonal_potential": {
+          "definition": "Mean-sheet potential, radial off-diagonal, acting on full odd field; signed coefficient in gain units",
+          "dtype_observed": "float64"
+        },
+        "contrast_diagonal": {
+          "definition": "Sheet-contrast potential, radial diagonal, acting on full even field; signed coefficient in gain units",
+          "dtype_observed": "float64"
+        },
+        "contrast_offdiagonal": {
+          "definition": "Sheet-contrast potential, radial off-diagonal, acting on full even field; signed coefficient in gain units",
+          "dtype_observed": "float64"
+        },
+        "pole_removal": {
+          "definition": "Nonlocal bookkeeping contribution of minus odd critical pole; signed coefficient in gain units",
+          "dtype_observed": "float64"
+        },
+        "fold_projection": {
+          "definition": "Nonlocal bookkeeping contribution of minus fold-mode projection of regular odd field; signed coefficient in gain units",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "transfer.csv": {
+      "purpose": "Measured versus diagonal filtering, all-channel norms and angle",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "target_delta": {
+          "definition": "Target fold_p minus p; dimensionless continuation parameter",
+          "dtype_observed": "float64"
+        },
+        "source": {
+          "definition": "Source catalog label from v80; localized pZ_cN or extended source",
+          "dtype_observed": "object"
+        },
+        "kind": {
+          "definition": "extended or localized",
+          "dtype_observed": "object"
+        },
+        "observable": {
+          "definition": "full_odd, regular_odd, or regular_orthogonal_odd; odd=(positive-negative)/2",
+          "dtype_observed": "object"
+        },
+        "xi": {
+          "definition": "Distance from snapped anchor in model length units",
+          "dtype_observed": "float64"
+        },
+        "z": {
+          "definition": "Absolute axial position in model length units",
+          "dtype_observed": "float64"
+        },
+        "anchor_z": {
+          "definition": "First mesh node at or beyond source support end",
+          "dtype_observed": "float64"
+        },
+        "source_end": {
+          "definition": "Nominal end of forcing support",
+          "dtype_observed": "float64"
+        },
+        "actual_gain": {
+          "definition": "Norm of all signed modal coefficients at observation, divided by sqrt(h) and force norm",
+          "dtype_observed": "float64"
+        },
+        "anchor_gain": {
+          "definition": "Same gain at measured anchor",
+          "dtype_observed": "float64"
+        },
+        "vacuum_gain": {
+          "definition": "Norm of diagonal vacuum prediction anchored at measured slice",
+          "dtype_observed": "float64"
+        },
+        "vacuum_relative_error": {
+          "definition": "Norm(actual-vacuum)/norm(actual)",
+          "dtype_observed": "float64"
+        },
+        "vacuum_amplitude_error": {
+          "definition": "Absolute difference of actual and vacuum norms divided by actual norm",
+          "dtype_observed": "float64"
+        },
+        "vacuum_angle_deg": {
+          "definition": "Angle between actual and vacuum (transfer/restart), or two vacuum forecasts (orientation), degrees",
+          "dtype_observed": "float64"
+        },
+        "closure_relative_error": {
+          "definition": "Norm(actual-reconstructed)/norm(actual)",
+          "dtype_observed": "float64"
+        },
+        "closure_scaled_error": {
+          "definition": "Closure residual divided by sum of norms (transfer: max(actual, vacuum+terms); restart: actual+vacuum+terms)",
+          "dtype_observed": "float64"
+        },
+        "actual_channel0_fraction": {
+          "definition": "Squared fundamental coefficient / squared all-channel norm",
+          "dtype_observed": "float64"
+        },
+        "vacuum_channel0_fraction": {
+          "definition": "Same fraction for diagonal prediction",
+          "dtype_observed": "float64"
+        },
+        "actual_anchor_angle_deg": {
+          "definition": "Angle between actual vector and anchor, degrees",
+          "dtype_observed": "float64"
+        },
+        "vacuum_anchor_angle_deg": {
+          "definition": "Angle between vacuum prediction and anchor, degrees",
+          "dtype_observed": "float64"
+        },
+        "sign_flip_channels": {
+          "definition": "Number of modes with opposite signs at anchor and observation above relative floor at each endpoint; heuristic only",
+          "dtype_observed": "int64"
+        },
+        "sign_test_relative_floor": {
+          "definition": "Fraction of all-channel norm used for endpoint sign screening, not an error certificate",
+          "dtype_observed": "float64"
+        }
+      }
+    },
+    "vacuum_modes.csv": {
+      "purpose": "All vacuum radial step factors",
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "channel"
+      ],
+      "generator": "scripts/inspect_population_geometry_v81.py",
+      "columns": {
+        "Q": {
+          "definition": "Population charge label (0 synthetic)",
+          "dtype_observed": "int64"
+        },
+        "group": {
+          "definition": "Frozen trace case",
+          "dtype_observed": "object"
+        },
+        "experiment": {
+          "definition": "Frozen trace experiment label",
+          "dtype_observed": "object"
+        },
+        "geometry": {
+          "definition": "reference h/4 or coarse h/2 (synthetic uses .1/.2)",
+          "dtype_observed": "object"
+        },
+        "channel": {
+          "definition": "Zero-based vacuum radial mode index, canonical sign by largest component",
+          "dtype_observed": "int64"
+        },
+        "kappa": {
+          "definition": "Discrete vacuum attenuation constant, inverse model length",
+          "dtype_observed": "float64"
+        },
+        "step_factor": {
+          "definition": "exp(-kappa*h)",
+          "dtype_observed": "float64"
+        }
+      }
+    }
+  }
+}

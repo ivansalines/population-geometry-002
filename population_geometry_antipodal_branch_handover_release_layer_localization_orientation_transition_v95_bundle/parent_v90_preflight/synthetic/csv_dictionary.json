@@ -1,0 +1,9 @@
+{
+  "hardcase_replay.csv": "All selected v89 retained sources; ref_* at oracle witness ratio, pair_* at selected fixed-source candidate (oracle or balanced mean root). pair_pair_angle in degrees; room_fraction=1-||p||²/e²; top_coupling relative to ||M c||; qsplit identity checked. dplus0..23,dminus0..23 are feasible perturbations when pair_valid; near flags compare both ratios with inherited ball upper. near_non_antipodal flags impose angle <170 degrees. NaN means unavailable, including radius zero.",
+  "parent_replay.csv": "Replay of every selected v89 retained upper with authenticated v84 matrices.",
+  "envelope.csv": "Adaptive floor samples around low-floor source capacity; signed gain margin, retained source, ratio bounds and finite price; delta bounds compare the two fixed-source oracle brackets, not global optima. baseline_censored means capacity at lower floor or outside upper tested range. baseline_disjoint_improvement flags better later source found, invalidating a resolved plateau. c0..23 and six raw signed slices.",
+  "envelope_summary.csv": "One row per bank/radius, candidate release capacity, active/near counts, censored/inconsistent baseline, conditional log-log exponent at positive offsets <=0.02 and fit R²; no exponent when insufficient nonoverlapping bracket comparisons.",
+  "exchange_history.csv": "Local exchange iteration trace including baseline initial/restart and up/down adaptive floor continuation.",
+  "adversarial_scenarios.csv": "Finite adversarial cuts by branch, radius and floor.",
+  "independent_checks.csv": "Optional direct physical reconstruction of nominal and analytic pair at sampled cells."
+}

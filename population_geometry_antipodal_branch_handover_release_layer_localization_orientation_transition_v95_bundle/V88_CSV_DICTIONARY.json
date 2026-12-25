@@ -1,0 +1,32 @@
+{
+  "all": "Q, group, experiment, geometry, target_delta, observable, z, target_channel, min_efficiency identify fixed bank; error is fractional Euclidean ball radius, 0.01 = 1%. Ratios dimensionless, not energy fractions. NaN denotes undefined diagnostics, e.g. zero witness orientation.",
+  "continuation.csv": {
+    "branch": "independent = reset fixed seed bank; forward/backward = previous result only, with backward seeded by top forward point; optimizer continuation, not physical evolution.",
+    "c0..c23": "Signed nominal coefficients in archived gauge; c indices 0..5,6..11,12..17,18..23 correspond to source z'=2,4,6,8.",
+    "d0..d23": "Signed adversarial witness coordinates, norm <= error.",
+    "x0..x23": "Effective coefficients c+d, not renormalized.",
+    "v0..v23": "Witness coordinates divided by radius (undefined at zero).",
+    "slice_raw_0..5": "Signed output slice coefficient A*c; witness_slice_raw: A*(c+d).",
+    "slice_eff_0..5": "Signed slice coefficient divided by corresponding row norm; witness equivalent uses c+d. No sign rectification.",
+    "source/effective/slice_max/min/abs_crest": "Signed max, min, signed value at largest absolute amplitude and their indices; slice extrema use row-normalized channels. Per-source crest_z*_index is local radial channel 0..5.",
+    "slope_*": "Finite difference divided by actual fractional radius increment along each optimizer path (no derivative certificate).",
+    "nominal_leakage, witness_leakage, tight_upper_leakage": "Whole-domain complement norm / target norm; witness is feasible lower, upper is floating-point full-ball upper estimate.",
+    "upper_leakage": "Coarse initial triangle or trust-region denominator bound before ratio bisection.",
+    "bracket_resolved": "Full-ball bracket gap <= 1e-6 * max(1,upper). Not interval certification.",
+    "near_active_sample_rank": "Rank of sampled near-active disturbance rows, singular value cutoff 1e-3 after radius normalization; not exact maximizer count.",
+    "source_step_angle, witness_step_angle": "Oriented degrees between consecutive source or adversarial vectors; NaN for zero vector or no prior.",
+    "repaired_seed_angle": "Angle to repaired first seed, not necessarily selected seed; seed column identifies lowest-upper initial seed.",
+    "complement/target_nominal/witness_pair_Z_Z": "Signed 2*x_i^T G_ij*x_j / sum_k x_k^T G_kk*x_k for the six source pairs; x=c or c+d; target uses target Gram. A negative term is destructive cross contribution, not dynamical flow.",
+    "cross_sum/closure_error/norm": "Sum of normalized cross terms, relative algebraic closure, and full norm from Gram.",
+    "gain_margin": "u^T c-error-min_efficiency, with signed target row u normalized.",
+    "source_angle_from_zero / source_l2_change_from_zero / source_max_abs_change_from_zero": "Oriented nominal source angle and Euclidean/max component deviation from the common independent zero-radius source.",
+    "witness_angle_to_fixed_direction": "Oriented degrees to the fixed archived witness direction nearest 1%. Undefined for vanishing witness."
+  },
+  "branch_comparison.csv": "At identical radius, oriented source/witness angles, max component difference, each retained estimate and gain, disjoint approximate brackets and lowest retained upper branch. Forward/backward separation is optimizer path dependence, not physical hysteresis.",
+  "fixed_source.csv": "Frozen independent zero-radius source, worst-ball response if bounded, plus/minus response to a single unit archived v87 witness nearest 1%. Fixed source is not repaired; may violate gain. Fixed-direction slice responses affine in radius, so no double sign flip beyond deadband.",
+  "sign_events.csv": "Signed brackets between successive samples outside specified deadband 1e-10 or .005. Reinversion = event number >=2 for same branch, quantity, and deadband. Bracket may span skipped deadband samples; not proof of continuous root or location.",
+  "exchange_history.csv": "Inherited v87 epigraph iteration ledger, retained candidate, trial objective and gain, solver state. Iteration oracle_gap = upper estimate minus sampled maximum, not full-ball bracket.",
+  "adversarial_scenarios.csv": "Inherited v87 cuts re-evaluated at final design; near-active flags and oriented angles.",
+  "parent_replay.csv": "Archive vs recomputed v87 full-ball upper estimates on authenticated v84 Gram factors.",
+  "independent_checks.csv": "Optional direct physical solver sample: predicted and actual signed slice coefficients and whole-domain leakage; not a full-ball independent physical scan."
+}

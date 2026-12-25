@@ -1,0 +1,288 @@
+{
+  "version": "v80",
+  "conventions": "Model units throughout; weighted normalized state coordinates. No energy, time or causal propagation. Blank/NaN is unavailable/undefined, not zero. Fits descriptive; all signed modal slices are linearly interpolated in z. Force normalization is per unit Euclidean weighted f. Source gauge: positive largest magnitude entry in vacuum eigenvector. Branch sign fixed by overlap with P.l. No extrapolation beyond last axial node.",
+  "files": {
+    "attenuation.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "kind": "extended, localized, or mixture",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "xi": "Distance from upper source support endpoint, model length",
+        "z": "Axial observation position, model length",
+        "cancellation_ratio": "Norm of odd (or projected odd) response divided by average norm of the two unprojected branch responses; small value warns about subtraction conditioning; not an error bound",
+        "edge_gain": "Norm of signed radial slice at source end divided by sqrt(h) and force norm",
+        "slice_gain": "Norm of signed radial slice at z divided by sqrt(h) and force norm",
+        "edge_normalized_gain": "Slice gain divided by edge gain; dimensionless",
+        "tail_gain": "Weighted field norm strictly beyond z divided by force norm; truncated finite domain",
+        "channel0_fraction": "Squared channel 0 coefficient divided by squared all-channel slice norm",
+        "edge_direction_cosine": "Signed cosine of local and edge radial vectors"
+      }
+    },
+    "attenuation_fits.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi_low",
+        "xi_high"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "xi_low": "Lower fit window bound, model length",
+        "xi_high": "Upper fit window bound, model length",
+        "points": "Count of samples in fit window; fit requires >=3",
+        "effective_decay": "Negative slope of log edge-normalized slice gain vs xi; inverse model length; may be negative",
+        "vacuum_kappa0": "Discrete fundamental vacuum decay -log(t0)/h, inverse model length"
+      }
+    },
+    "branch_checks.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "branch"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "branch": "Signed sheet coordinate, +1 or -1; fold eigenvector aligned with P.l",
+        "gap": "Signed generalized eigenvalue gap, 1-eta",
+        "target_error": "Absolute error in matched delta",
+        "field_residual": "Norm of nonlinear bordered state residual",
+        "physical_equation_error": "Norm of (H-D)u-f divided by force norm, reconstructed full branch",
+        "far_equation_error": "Same residual beyond source support divided by force norm",
+        "regular_equation_error": "Preconditioned regular equation residual divided by preconditioned force norm",
+        "direct_replay_error": "Full reconstructed vs direct solution relative difference; only original and mixture solved independently"
+      }
+    },
+    "folds.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "h": "Axial grid spacing, model length",
+        "shell_length": "Axial domain length, model length",
+        "fold_p": "Fold amplitude parameter",
+        "radial_cells": "Number of radial grid cells",
+        "axial_cells": "Number of axial grid cells",
+        "field_scale": "Conversion from weighted normalized state to physical weighted state"
+      }
+    },
+    "kernel_mesh_comparison.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "target_delta",
+        "source",
+        "observable",
+        "input_channel",
+        "source_center",
+        "z"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "input_channel": "Zero-based vacuum radial mode; -1 for extended or mixed",
+        "source_center": "Center of localized bump, model length; blank for extended/mixture",
+        "z": "Axial observation position, model length",
+        "channels": "Number of signed output channels compared",
+        "signed_vector_relative_error": "Norm of coarse-reference signed output vector difference divided by reference norm, first six channels",
+        "signed_vector_cosine": "Signed cosine of coarse and reference first-six-channel vectors",
+        "all_channel_gain_relative_error": "Relative difference of all-channel norm, coarse vs reference"
+      }
+    },
+    "mesh_comparison.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "target_delta",
+        "source",
+        "observable",
+        "xi"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "xi": "Distance from upper source support endpoint, model length",
+        "reference_gain": "Reference grid slice gain",
+        "coarse_gain": "Coarse grid slice gain",
+        "gain_relative_error": "Absolute coarse-reference gain difference divided by reference gain",
+        "reference_normalized": "Reference grid edge-normalized gain",
+        "coarse_normalized": "Coarse grid edge-normalized gain",
+        "normalized_relative_error": "Absolute coarse-reference normalized gain difference divided by reference normalized gain"
+      }
+    },
+    "parent_replay.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "kind": "extended, localized, or mixture",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "v79_gain": "Archived v79 common far gain beyond z=10",
+        "v80_gain": "Recomputed common far gain beyond z=10",
+        "relative_error": "Relative norm difference for superposition or absolute scalar replay discrepancy divided by reference magnitude"
+      }
+    },
+    "shape_comparison.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "xi"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "xi": "Distance from upper source support endpoint, model length",
+        "edge_gain_ratio": "Source edge gain divided by original edge gain at same grid/delta/observable",
+        "normalized_gain_ratio": "Source normalized gain divided by original normalized gain at same xi",
+        "normalized_vector_difference": "Relative norm of difference between source and original signed modal vectors, each divided by its edge gain",
+        "direction_cosine": "Signed cosine between source and original radial vectors at equal xi"
+      }
+    },
+    "signed_kernel.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "source",
+        "observable",
+        "output_channel",
+        "z"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "kind": "extended, localized, or mixture",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "input_channel": "Zero-based vacuum radial mode; -1 for extended or mixed",
+        "source_center": "Center of localized bump, model length; blank for extended/mixture",
+        "output_channel": "Zero-based vacuum radial mode; sign gauge largest absolute component positive",
+        "z": "Axial observation position, model length",
+        "separation": "z minus localized source center, signed model length",
+        "cancellation_ratio": "Norm of odd (or projected odd) response divided by average norm of the two unprojected branch responses; small value warns about subtraction conditioning; not an error bound",
+        "coefficient": "Signed output modal component at z divided by sqrt(h) and input force norm; finite bump kernel sample",
+        "all_channel_gain": "Norm over all radial modes of same slice per sqrt(h) and input force norm"
+      }
+    },
+    "source_catalog.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "source"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "source": "Source ID; original/narrow/broad/shifted or localized p<z>_c<channel>, mix",
+        "kind": "extended, localized, or mixture",
+        "support_start": "Lower source support endpoint, model length",
+        "support_end": "Upper source support endpoint, model length",
+        "source_center": "Center of localized bump, model length; blank for extended/mixture",
+        "input_channel": "Zero-based vacuum radial mode; -1 for extended or mixed",
+        "force_norm": "Euclidean norm of weighted physical forcing f",
+        "force_outside_support": "Norm of forcing outside declared support"
+      }
+    },
+    "superposition.csv": {
+      "primary_key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable"
+      ],
+      "columns": {
+        "Q": "Charge label; 0 identifies synthetic model",
+        "group": "Archived cropped equilibrium family, close90/base or synthetic",
+        "experiment": "Frozen trace experiment label",
+        "geometry": "reference = h/4 real; coarse = h/2 real (synthetic .1/.2)",
+        "target_delta": "Matched positive distance p_fold - p, dimensionless",
+        "observable": "full_odd, regular_odd, regular_orthogonal_odd; half difference positive minus negative sheet; orthogonal uses Euclidean fold mode",
+        "relative_error": "Relative norm difference for superposition or absolute scalar replay discrepancy divided by reference magnitude"
+      }
+    }
+  }
+}
