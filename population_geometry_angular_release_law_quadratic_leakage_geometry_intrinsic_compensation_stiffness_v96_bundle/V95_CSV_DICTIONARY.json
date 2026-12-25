@@ -1,0 +1,12 @@
+{
+  "handover.csv": "Pole-free signed regular root versus local hard sheet at a fixed v94 turning radius. gain_offset is fractional absolute difference in gain, multiply by 100 for percentage points. signed_excess = tau/L - 1; negative continuation is formal and not trust-region admissible. ratio_gap is local hard minus regular ratio (not a global bound). hard_right is hard room minus squared required aligned amplitude. Angles use physically gain-oriented axes.",
+  "branch_vectors.csv": "Two simultaneous hard maximizers and regular signed candidate at each sampled gain; negative excess is not admissible. c0..c23 nominal, d0..d23 witness, six physical signed slices. Both hard endpoints maximize for the hard source, not necessarily a globally optimal source.",
+  "bias_split.csv": "Fixed hard-pair source bias diagnostic, not fixed gain. q_split in units of positive top eigenvalue, expected 4 amplitude times oriented source top component.",
+  "release_brackets.csv": "Adjacent non-deadband opposite-sign numerical brackets for local hard right derivative and regular signed excess; not continuous certificates. global_separation_detection rows are adaptive numerical competitive-to-separated detection brackets (not roots or physical transition).",
+  "global_frontier.csv": "Independent sampled global minimax numerical bounds, full source/witness vectors, hard candidate separation and relative orientation. Returned hard witness may be either of two maximizing endpoints.",
+  "dual_interval_trials.csv": "Full independent global ratio search ledger.",
+  "gap_scaling.csv": "Conditional log-log fits of positive-side local hard-minus-regular ratio gap (not global convergence law).",
+  "parent_replay.csv": "Reconstructed root at v94 turning radius and gain versus parent.",
+  "failed_points.csv": "Explicit local/global failures; no suppression of unresolved roots.",
+  "independent_checks.csv": "Independent physical reconstructions on selected local and global witnesses; formal negative roots excluded."
+}
