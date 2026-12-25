@@ -1,0 +1,3 @@
+V83 INDEPENDENT LEVEL 0.036 18
+V83 INDEPENDENT LEVEL 0.036 18
+V83 INDEPENDENT PASS 36 {'max_physical_error': 4.384198579423101e-11, 'max_visible_vector_relative_error': 1.4969703857657168e-05, 'scope': 'Sampled direct solves, not full frontier verification'}
