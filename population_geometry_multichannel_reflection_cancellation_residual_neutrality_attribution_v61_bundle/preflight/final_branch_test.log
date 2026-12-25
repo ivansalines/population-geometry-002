@@ -1,0 +1,15 @@
+V61 SELF TEST PASS: channel reflection, weighted matrix/flux parity, self-adjointness, individual modes, cross-Green
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+Q1269 base scalar: lambda=1.48254826e-11 frozen=0.00000e+00 response=0.00000e+00 residual=2.76e-17 F=3.30e-17
+Q1269 base all: lambda=-8.48809995e-13 frozen=-7.83771e-12 response=-7.83658e-12 residual=2.72e-17 F=2.60e-17
+Q1269 base all_plus0: lambda=2.62403935e-09 frozen=1.30463e-09 response=1.30459e-09 residual=2.74e-17 F=2.72e-17
+Q1269 base all_minus0: lambda=-2.62558805e-09 frozen=-1.32027e-09 response=-1.32014e-09 residual=2.71e-17 F=2.65e-17
+Q1269 base all_plus1: lambda=1.56194264e-11 frozen=3.96992e-13 response=3.96952e-13 residual=2.69e-17 F=2.61e-17
+Q1269 base all_minus1: lambda=-1.73167911e-11 frozen=-1.60723e-11 response=-1.60699e-11 residual=2.74e-17 F=2.62e-17
+Q1269 base cum4: lambda=-8.48800566e-13 frozen=-7.83771e-12 response=-7.83658e-12 residual=2.74e-17 F=2.71e-17
+Q1269 base single1: lambda=-6.33515952e-13 frozen=-7.73005e-12 response=-7.72895e-12 residual=2.69e-17 F=2.65e-17
+Q1269 base single2: lambda=1.46118397e-11 frozen=-1.06835e-13 response=-1.06807e-13 residual=2.71e-17 F=2.66e-17
+Q1269 base single3: lambda=1.48238254e-11 frozen=-8.28775e-16 response=-8.28449e-16 residual=2.71e-17 F=3.44e-17
+V61 COMPLETE FINITE_DOMAIN_CHANNEL_SELECTIVE_BOUNDARY_COUNTERFACTUAL_DIAGNOSTIC_ONLY

@@ -1,0 +1,149 @@
+{
+  "channel_scan.csv": {
+    "key": [
+      "Q",
+      "case",
+      "branch"
+    ],
+    "generator": "scripts/inspect_population_geometry_v61.py",
+    "units": "Original nondimensional solver units; lengths in model grid units, rates in inverse numerical relaxation time; ratios and normalized quantities dimensionless.",
+    "sign_convention": "Positive odd Ritz value is growth in the numerical relaxation generator; signed shifts are branch minus scalar unless contrast specified.",
+    "missing": "Blank/NaN means not applicable or unresolved, never zero.",
+    "columns": {
+      "Q": "Fixed charge",
+      "case": "V58 geometry ID",
+      "branch": "Boundary policy",
+      "matching_iterations": "Outer matching loop iterations (0 for fixed map)",
+      "L": "Axial face coordinate",
+      "dz": "Axial cell width",
+      "lambda_equilibrated": "Odd Ritz value at equilibrium",
+      "res_equilibrated": "Equilibrated Ritz residual norm",
+      "sign_resolved": "Absolute Ritz value exceeds 10 residuals",
+      "lambda_frozen": "Odd Ritz value with reference field frozen",
+      "res_frozen": "Frozen Ritz residual norm",
+      "lambda_scalar": "Scalar baseline odd Ritz value",
+      "res_scalar": "Scalar baseline Ritz residual",
+      "v60_replay_error": "Absolute difference from authenticated V60 r=0 value",
+      "total_shift": "Equilibrated minus scalar Ritz value",
+      "frozen_shift": "Frozen minus scalar Ritz value",
+      "equilibrium_shift": "Equilibrated minus frozen Ritz value",
+      "shift_resolved": "Total shift exceeds 10 summed residuals",
+      "frozen_resolved": "Frozen shift exceeds 10 summed residuals",
+      "response_resolved": "Response exceeds 10 summed residuals",
+      "response_over_frozen": "Response divided by frozen shift, only when both resolved",
+      "force": "Stationary force norm",
+      "charge_error": "Absolute normalized charge error",
+      "field_distance": "Weighted distance from scalar equilibrium",
+      "multiplier": "Stationary constraint multiplier",
+      "reference_reflection_max": "Max absolute reflection at V58 reference decay",
+      "actual_reflection_max": "Max absolute reflection at current multiplier",
+      "cross_direct": "Sum of signed face-channel cross-Green terms",
+      "cross_multiplier": "Multiplier difference in cross-Green",
+      "cross_potential": "Potential difference in cross-Green",
+      "cross_response": "Cross multiplier plus potential",
+      "cross_error": "Absolute closure discrepancy",
+      "cross_bound": "Sum of eigenpair residuals divided by overlap",
+      "overlap": "Signed aligned odd mode overlap"
+    }
+  },
+  "radial_channels.csv": {
+    "key": [
+      "Q",
+      "case",
+      "branch",
+      "channel"
+    ],
+    "generator": "scripts/inspect_population_geometry_v61.py",
+    "units": "Original nondimensional solver units; lengths in model grid units, rates in inverse numerical relaxation time; ratios and normalized quantities dimensionless.",
+    "sign_convention": "Positive odd Ritz value is growth in the numerical relaxation generator; signed shifts are branch minus scalar unless contrast specified.",
+    "missing": "Blank/NaN means not applicable or unresolved, never zero.",
+    "columns": {
+      "Q": "Fixed charge",
+      "case": "Geometry ID",
+      "branch": "Boundary policy",
+      "channel": "Zero-based radial eigenchannel",
+      "mu": "Radial vacuum mass eigenvalue",
+      "kappa_reference": "Reference axial decay exponent",
+      "kappa_actual": "Axial decay exponent at current multiplier",
+      "ghost": "Face ghost coefficient",
+      "reflection_reference": "Reflection at reference decay",
+      "reflection_actual": "Reflection at current decay",
+      "tail_amplitude": "Signed fitted incoming amplitude, first 8 channels only",
+      "cross_direct_channel": "Signed direct cross-Green contribution of this channel"
+    }
+  },
+  "relaxation.csv": {
+    "key": [
+      "Q",
+      "case",
+      "branch",
+      "matching_iteration",
+      "iteration"
+    ],
+    "generator": "scripts/inspect_population_geometry_v61.py",
+    "units": "Original nondimensional solver units; lengths in model grid units, rates in inverse numerical relaxation time; ratios and normalized quantities dimensionless.",
+    "sign_convention": "Positive odd Ritz value is growth in the numerical relaxation generator; signed shifts are branch minus scalar unless contrast specified.",
+    "missing": "Blank/NaN means not applicable or unresolved, never zero.",
+    "columns": {
+      "Q": "Fixed charge",
+      "case": "Geometry ID",
+      "branch": "Boundary policy",
+      "matching_iteration": "Outer matching iteration (0 initial)",
+      "iteration": "Newton iteration",
+      "force": "Weighted force norm",
+      "multiplier": "Constraint multiplier",
+      "charge_error": "Absolute normalized charge error",
+      "energy_per_Q": "Conservative discrete energy per charge",
+      "accepted_alpha": "Accepted Newton line-search factor (0 if none)",
+      "min_rho": "Minimum field amplitude",
+      "floor_fraction": "Fraction at positivity floor"
+    }
+  },
+  "branch_contrasts.csv": {
+    "key": [
+      "Q",
+      "case",
+      "comparison"
+    ],
+    "generator": "scripts/inspect_population_geometry_v61.py",
+    "units": "Original nondimensional solver units; lengths in model grid units, rates in inverse numerical relaxation time; ratios and normalized quantities dimensionless.",
+    "sign_convention": "Positive odd Ritz value is growth in the numerical relaxation generator; signed shifts are branch minus scalar unless contrast specified.",
+    "missing": "Blank/NaN means not applicable or unresolved, never zero.",
+    "columns": {
+      "Q": "Fixed charge",
+      "case": "Geometry ID",
+      "comparison": "Named linear combination of branches, see compare()",
+      "lambda_equilibrated": "Signed contrast of equilibrated Ritz values",
+      "lambda_frozen": "Signed contrast of frozen Ritz values",
+      "equilibrium_shift": "Signed contrast of sequential responses",
+      "cross_direct": "Signed contrast of cross-Green direct terms",
+      "cross_response": "Signed contrast of cross-Green responses",
+      "spectral_residual_indicator": "Sum of absolute contrast weights times equilibrated residuals",
+      "resolved": "Equilibrated contrast exceeds 10 residual indicator"
+    }
+  },
+  "residual_scaling.csv": {
+    "key": [
+      "Q",
+      "branch",
+      "observable"
+    ],
+    "generator": "scripts/inspect_population_geometry_v61.py",
+    "units": "Original nondimensional solver units; lengths in model grid units, rates in inverse numerical relaxation time; ratios and normalized quantities dimensionless.",
+    "sign_convention": "Positive odd Ritz value is growth in the numerical relaxation generator; signed shifts are branch minus scalar unless contrast specified.",
+    "missing": "Blank/NaN means not applicable or unresolved, never zero.",
+    "columns": {
+      "Q": "Fixed charge",
+      "branch": "Boundary policy",
+      "observable": "Fitted observable (equilibrated Ritz value or shift)",
+      "n_resolved": "Count of resolved points at original axial resolution",
+      "exponent": "Log-log slope vs fundamental incoming amplitude",
+      "log_prefactor": "Intercept of natural-log fit",
+      "log_rms": "RMS natural-log fit error",
+      "L_min": "Minimum face position in fit",
+      "L_max": "Maximum face position in fit",
+      "sign_constant": "Whether signed observable keeps same sign",
+      "channel1_predicted_exponent": "Mean 2*kappa1/kappa0 over selected points"
+    }
+  }
+}

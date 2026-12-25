@@ -1,0 +1,8 @@
+V61 SELF TEST PASS: channel reflection, weighted matrix/flux parity, self-adjointness, individual modes, cross-Green
+V59 PARENT AUTHENTICATED: 213 output files
+V60 V59 AUTHENTICATED 10
+V61 V60 AUTHENTICATED 10
+Q1269 base scalar: lambda=1.48254826e-11 frozen=0.00000e+00 response=0.00000e+00 residual=2.76e-17 F=3.30e-17
+Q1269 base single1: lambda=-6.33515952e-13 frozen=-7.73005e-12 response=-7.72895e-12 residual=2.69e-17 F=2.65e-17
+Q1269 base all: lambda=-8.48809995e-13 frozen=-7.83771e-12 response=-7.83658e-12 residual=2.72e-17 F=2.60e-17
+V61 COMPLETE FINITE_DOMAIN_CHANNEL_SELECTIVE_BOUNDARY_COUNTERFACTUAL_DIAGNOSTIC_ONLY

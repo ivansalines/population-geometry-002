@@ -1,0 +1,61 @@
+{
+  "classification": "FINITE_DOMAIN_CHANNEL_SELECTIVE_BOUNDARY_COUNTERFACTUAL_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v59": "population_geometry_v59",
+    "parent_v60": "population_geometry_v60",
+    "out_dir": "population_geometry_v61",
+    "q": [
+      1269,
+      216
+    ],
+    "cases": [
+      "base",
+      "add50_N",
+      "extend10",
+      "axial2"
+    ],
+    "branches": [
+      "scalar",
+      "single1",
+      "single2",
+      "single3",
+      "cum2",
+      "cum3",
+      "cum4",
+      "cum8",
+      "all",
+      "all_plus0",
+      "all_minus0",
+      "all_plus1",
+      "all_minus1",
+      "scalar_actual",
+      "all_actual"
+    ],
+    "tol": 2e-16,
+    "max_newton": 15,
+    "save_checkpoints": false,
+    "self_test": false
+  },
+  "parent_v58": "cdd18e37820875d2cfb7751773f071bdc7fb53b6e0afe4b05dd26f941f4fb445",
+  "parent_v59": "f98750109178fc4ec90e699b5207d439bd0e2e4c0a6250b0032fd0f65f14b346",
+  "parent_v60": "fcdeafb277efb76d62694cf31fcf9fcc4617224c471c5d0c55079cec3a97cc0e",
+  "rows": 120,
+  "channel_rows": 48000,
+  "contrast_rows": 112,
+  "max_cross_error": 1.8763892584167912e-21,
+  "max_force": 1.6790884677691258e-16,
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1",
+    "longdouble_mantissa": 63
+  },
+  "limitations": [
+    "Fixed linear vacuum boundary map calibrated to v58 multiplier except *_actual branches, which iterate the multiplier to match. Frozen spectra hold the final map fixed; odd perturbations preserve charge multiplier to first order by parity. Neither map is an exact nonlinear transparent boundary.",
+    "All radial channels means all discrete eigenvectors on finite radial grid, not continuum. Odd mode is seeded local Ritz branch; residual indicators are not equilibrium-error bounds.",
+    "Frozen sequential shifts and cross-Green decomposition are distinct. Branch interaction measures nonadditivity, not unique causal attribution of nonlinear terms.",
+    "Mixed precision: longdouble field/flux, float64 radial eigenbasis and sparse solves. Very small shifts may be unresolved.",
+    "Optional checkpoints are server-only. No radial refinement or continuum certification."
+  ]
+}
