@@ -1,0 +1,420 @@
+{
+  "version": "v59",
+  "sign_convention": "Positive eigenvalue means growth in constrained numerical relaxation; N-D split, N+D common; all units nondimensional unless specified. No physical-time claim.",
+  "parent_manifest": "cdd18e37820875d2cfb7751773f071bdc7fb53b6e0afe4b05dd26f941f4fb445",
+  "files": {
+    "green_pairs.csv": {
+      "generator": "scripts/inspect_population_geometry_v59.py",
+      "primary_key": [
+        "Q",
+        "L",
+        "dZ"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Fixed charge label; winding=4 in all cases.",
+          "units": "count or index"
+        },
+        "L": {
+          "description": "Positive axial boundary face coordinate.",
+          "units": "model length"
+        },
+        "dZ": {
+          "description": "Axial grid cell width.",
+          "units": "model length"
+        },
+        "N_case": {
+          "description": "Parent Neumann case name.",
+          "units": "text"
+        },
+        "D_case": {
+          "description": "Parent Dirichlet case name.",
+          "units": "text"
+        },
+        "lambda_N": {
+          "description": "Recomputed odd Rayleigh quotient, N.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "lambda_D": {
+          "description": "Recomputed odd Rayleigh quotient, D.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "residual_N": {
+          "description": "Weighted norm of odd eigenpair residual, N.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "residual_D": {
+          "description": "Weighted norm of odd eigenpair residual, D.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "stationarity_N": {
+          "description": "Weighted force norm of N equilibrium.",
+          "units": "dimensionless model/numerical units"
+        },
+        "stationarity_D": {
+          "description": "Weighted force norm of D equilibrium.",
+          "units": "dimensionless model/numerical units"
+        },
+        "residual_bound": {
+          "description": "Conservative average of N/D residual norms (max of parent and recomputed averages).",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "overlap": {
+          "description": "Positive weighted overlap of normalized odd eigenvectors.",
+          "units": "dimensionless model/numerical units"
+        },
+        "split": {
+          "description": "Half difference (e_N-e_D)/2.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "common": {
+          "description": "Half sum (e_N+e_D)/2.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "split_resolved": {
+          "description": "Absolute split exceeds 10*residual_bound.",
+          "units": "boolean"
+        },
+        "common_resolved": {
+          "description": "Absolute common exceeds 10*residual_bound.",
+          "units": "boolean"
+        },
+        "flux": {
+          "description": "Exact cross-Green direct face term B.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "multiplier": {
+          "description": "Half difference of stationary multipliers U.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "potential": {
+          "description": "Weighted cross potential response P.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "equilibrium_response": {
+          "description": "U+P, from separately equilibrated backgrounds.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "identity_error": {
+          "description": "Absolute S-B-U-P.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "identity_residual_bound": {
+          "description": "Average recomputed residual divided by overlap.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "A2": {
+          "description": "Mean of squared fixed-exponent incoming tail amplitudes in window 1\u20135.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K": {
+          "description": "Split/A\u00b2.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K_flux": {
+          "description": "Direct face term/A\u00b2.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K_equilibrium": {
+          "description": "Equilibrium response/A\u00b2.",
+          "units": "dimensionless model/numerical units"
+        },
+        "flux_fraction": {
+          "description": "Direct boundary term B divided by split S.",
+          "units": "dimensionless model/numerical units"
+        },
+        "equilibrium_to_flux": {
+          "description": "(U+P)/B.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K_ground_flux": {
+          "description": "Ground vacuum radial channel contribution to B/A\u00b2.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K_higher_flux": {
+          "description": "Sum over all non-ground vacuum radial channels of B/A\u00b2.",
+          "units": "dimensionless model/numerical units"
+        },
+        "kappa0": {
+          "description": "Discrete decay exponent for vacuum radial ground channel at mean multiplier.",
+          "units": "inverse model length"
+        },
+        "kappa1": {
+          "description": "Discrete decay exponent for first excited vacuum radial channel.",
+          "units": "inverse model length"
+        },
+        "derivative_norm_squared": {
+          "description": "Weighted squared central-gradient norm of mean N/D equilibrium.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K_flux_derivative_prediction": {
+          "description": "Approximate direct coefficient 2*(sinh(kappa0*dZ)/dZ)^3/G.",
+          "units": "dimensionless model/numerical units"
+        },
+        "K_double_flux_prediction": {
+          "description": "Twice derivative-based direct coefficient; empirical full-K hypothesis.",
+          "units": "dimensionless model/numerical units"
+        },
+        "midpoint_u": {
+          "description": "<u,J0u> contribution to common shift.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "midpoint_v": {
+          "description": "<v,J0v> contribution to common shift.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "midpoint_coupling": {
+          "description": "2<u,dJ v> contribution to common shift.",
+          "units": "inverse numerical relaxation time (model units)"
+        }
+      },
+      "missing_values": "Blank mu/kappa for summed remainder; no row when a fit has fewer than three resolved points.",
+      "filters": "Pairs of N/D at equal Q,L,dZ only. Fits use 10x residual gate and at least three points."
+    },
+    "higher_channel_scaling.csv": {
+      "generator": "scripts/inspect_population_geometry_v59.py",
+      "primary_key": [
+        "Q"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Fixed charge label; winding=4 in all cases.",
+          "units": "count or index"
+        },
+        "n": {
+          "description": "Number of included data points.",
+          "units": "count or index"
+        },
+        "measured_decay": {
+          "description": "Negative slope of log|higher flux/A\u00b2| vs L.",
+          "units": "inverse model length"
+        },
+        "predicted_decay": {
+          "description": "Mean 2*(kappa1-kappa0).",
+          "units": "inverse model length"
+        },
+        "cubic_relative_decay": {
+          "description": "Mean kappa0; comparison with relative cubic scaling.",
+          "units": "inverse model length"
+        },
+        "log_rms": {
+          "description": "Natural-log residual RMS of higher-channel fit.",
+          "units": "dimensionless model/numerical units"
+        }
+      },
+      "missing_values": "Blank mu/kappa for summed remainder; no row when a fit has fewer than three resolved points.",
+      "filters": "Pairs of N/D at equal Q,L,dZ only. Fits use 10x residual gate and at least three points."
+    },
+    "power_fits.csv": {
+      "generator": "scripts/inspect_population_geometry_v59.py",
+      "primary_key": [
+        "Q",
+        "window",
+        "observable",
+        "drop_first"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Fixed charge label; winding=4 in all cases.",
+          "units": "count or index"
+        },
+        "window": {
+          "description": "Parent axial tail fit interval and amplitude convention.",
+          "units": "text"
+        },
+        "observable": {
+          "description": "Dependent variable fitted in log magnitude.",
+          "units": "text"
+        },
+        "drop_first": {
+          "description": "1: drop closest resolved boundary; 0: all resolved points.",
+          "units": "count or index"
+        },
+        "n": {
+          "description": "Number of included data points.",
+          "units": "count or index"
+        },
+        "slope": {
+          "description": "Free log-log exponent.",
+          "units": "dimensionless model/numerical units"
+        },
+        "loo_min": {
+          "description": "Minimum leave-one-out exponent.",
+          "units": "dimensionless model/numerical units"
+        },
+        "loo_max": {
+          "description": "Maximum leave-one-out exponent.",
+          "units": "dimensionless model/numerical units"
+        },
+        "free_log_rms": {
+          "description": "Root mean squared natural-log residual from free slope.",
+          "units": "dimensionless model/numerical units"
+        },
+        "fixed_power": {
+          "description": "Fixed theoretical exponent for comparison.",
+          "units": "dimensionless model/numerical units"
+        },
+        "fixed_coefficient": {
+          "description": "Geometric mean of |observable|/A^fixed_power.",
+          "units": "dimensionless model/numerical units"
+        },
+        "fixed_log_rms": {
+          "description": "Natural-log RMS residual from fixed exponent.",
+          "units": "dimensionless model/numerical units"
+        },
+        "min_signal_to_residual": {
+          "description": "Minimum magnitude divided by residual proxy over fitted points.",
+          "units": "dimensionless model/numerical units"
+        },
+        "same_sign": {
+          "description": "All included observations have the same sign.",
+          "units": "boolean"
+        }
+      },
+      "missing_values": "Blank mu/kappa for summed remainder; no row when a fit has fewer than three resolved points.",
+      "filters": "Pairs of N/D at equal Q,L,dZ only. Fits use 10x residual gate and at least three points."
+    },
+    "radial_flux_channels.csv": {
+      "generator": "scripts/inspect_population_geometry_v59.py",
+      "primary_key": [
+        "Q",
+        "L",
+        "dZ",
+        "channel"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Fixed charge label; winding=4 in all cases.",
+          "units": "count or index"
+        },
+        "L": {
+          "description": "Positive axial boundary face coordinate.",
+          "units": "model length"
+        },
+        "dZ": {
+          "description": "Axial grid cell width.",
+          "units": "model length"
+        },
+        "channel": {
+          "description": "Zero-based vacuum radial mode; -1 sums channels >=8.",
+          "units": "count or index"
+        },
+        "mu": {
+          "description": "Radial vacuum eigenvalue; blank for remainder.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "kappa": {
+          "description": "Discrete axial decay exponent; blank for remainder.",
+          "units": "inverse model length"
+        },
+        "flux": {
+          "description": "Exact cross-Green direct face term B.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "flux_fraction": {
+          "description": "Signed contribution of channel to total direct boundary term B.",
+          "units": "dimensionless model/numerical units"
+        },
+        "flux_over_A2": {
+          "description": "Channel contribution divided by mean squared amplitude.",
+          "units": "dimensionless model/numerical units"
+        }
+      },
+      "missing_values": "Blank mu/kappa for summed remainder; no row when a fit has fewer than three resolved points.",
+      "filters": "Pairs of N/D at equal Q,L,dZ only. Fits use 10x residual gate and at least three points."
+    },
+    "tail_window_common.csv": {
+      "generator": "scripts/inspect_population_geometry_v59.py",
+      "primary_key": [
+        "Q",
+        "L",
+        "dZ",
+        "window"
+      ],
+      "columns": {
+        "Q": {
+          "description": "Fixed charge label; winding=4 in all cases.",
+          "units": "count or index"
+        },
+        "L": {
+          "description": "Positive axial boundary face coordinate.",
+          "units": "model length"
+        },
+        "dZ": {
+          "description": "Axial grid cell width.",
+          "units": "model length"
+        },
+        "window": {
+          "description": "Parent axial tail fit interval and amplitude convention.",
+          "units": "text"
+        },
+        "A_N": {
+          "description": "Incoming ground-channel face amplitude for N.",
+          "units": "dimensionless model/numerical units"
+        },
+        "A_D": {
+          "description": "Incoming ground-channel face amplitude for D.",
+          "units": "dimensionless model/numerical units"
+        },
+        "A": {
+          "description": "Root mean square of A_N,A_D.",
+          "units": "dimensionless model/numerical units"
+        },
+        "split": {
+          "description": "Half difference (e_N-e_D)/2.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "common_raw": {
+          "description": "Unadjusted half sum of Rayleigh quotients.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "common_matched": {
+          "description": "A\u00b2/2*(e_N/A_N\u00b2+e_D/A_D\u00b2).",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "common_amplitude_mismatch": {
+          "description": "S*(A_N\u00b2-A_D\u00b2)/(A_N\u00b2+A_D\u00b2).",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "common_minus_mismatch": {
+          "description": "M minus mismatch; equals matched common times (1-delta\u00b2).",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "residual_bound": {
+          "description": "Conservative average of N/D residual norms (max of parent and recomputed averages).",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "matched_residual_bound": {
+          "description": "Weighted average of individual conservative residual norms after amplitude normalization.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "mismatch_residual_bound": {
+          "description": "Absolute delta times residual_bound; excludes tail-fit uncertainty.",
+          "units": "inverse numerical relaxation time (model units)"
+        },
+        "K": {
+          "description": "Split/A\u00b2.",
+          "units": "dimensionless model/numerical units"
+        },
+        "C_raw": {
+          "description": "Raw common/A\u00b3.",
+          "units": "dimensionless model/numerical units"
+        },
+        "C_matched": {
+          "description": "Matched common/A\u00b3.",
+          "units": "dimensionless model/numerical units"
+        },
+        "raw_resolved": {
+          "description": "Absolute raw common exceeds ten residual_bound.",
+          "units": "boolean"
+        },
+        "matched_resolved": {
+          "description": "Absolute matched common exceeds ten matched_residual_bound.",
+          "units": "boolean"
+        }
+      },
+      "missing_values": "Blank mu/kappa for summed remainder; no row when a fit has fewer than three resolved points.",
+      "filters": "Pairs of N/D at equal Q,L,dZ only. Fits use 10x residual gate and at least three points."
+    }
+  }
+}

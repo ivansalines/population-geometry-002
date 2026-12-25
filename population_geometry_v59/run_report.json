@@ -1,0 +1,28 @@
+{
+  "classification": "FINITE_DOMAIN_CROSS_GREEN_AND_HIGHER_ORDER_SCALING_DIAGNOSTIC_ONLY",
+  "parent_manifest": "cdd18e37820875d2cfb7751773f071bdc7fb53b6e0afe4b05dd26f941f4fb445",
+  "parent_files": 213,
+  "pairs": 12,
+  "window_rows": 72,
+  "fit_rows": 84,
+  "npz_generated": 0,
+  "precision_bits": 64,
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "out_dir": "population_geometry_v59",
+    "self_test": false
+  },
+  "limitations": [
+    "Existing v58 equilibria only; no new stationary solves, no new eigensolver, no continuum certification.",
+    "Residual-based inclusion assumes the tracked odd branch; not a global eigenvalue certificate. The 10x gate is a diagnostic, not a rigorous uncertainty bound on equilibrium or discretization.",
+    "Cross Green identity is exact for the discrete odd operators; contributions use approximate eigenvectors and measured equilibria.",
+    "Derivative-based prediction assumes an approximate translation generator and ground-channel dominance. Doubling the direct term is an empirical hypothesis, not a derivation.",
+    "Common shifts can be unresolved even if both individual eigenvalues are resolved. Amplitude-matched common shift depends on the fitted tail convention.",
+    "Higher radial channels at fixed radial discretization can induce noninteger corrections to the quadratic coefficient. Cubic fits are not proof of an asymptotic expansion."
+  ]
+}
