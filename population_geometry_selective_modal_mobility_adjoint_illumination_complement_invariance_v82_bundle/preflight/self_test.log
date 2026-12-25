@@ -1,0 +1,6 @@
+RECTANGULAR HIDDEN COMPLEMENT TEST PASS
+V82 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V82 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.024}
+V82 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.012}
+V82 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V82 SELF TEST PASS

@@ -1,0 +1,2 @@
+# Preflight
+Actual v81 output and source manifests checked locally. Six-mode physical synthetic test and rectangular hidden-complement algebra test passed. Independent combination tests use a bank-scaled tolerance because near-null signals are ill-conditioned; their relative errors and direct complement leakage are retained. The real 400-mode solve was NOT run locally. Offline board generated; browser visual test not performed.

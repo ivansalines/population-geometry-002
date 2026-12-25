@@ -1,0 +1,51 @@
+{
+  "classification": "FINITE_RADIAL_STATIC_RESTRICTED_BANK_ADJOINT_SELECTIVITY_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v81": "population_geometry_v81",
+    "out_dir": "population_geometry_v82",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": false
+  },
+  "parent_v81": "761bdf444dfa584398ab2e00fdf53067018dd5dd1f70e676c7252d2c845efd22",
+  "rows": {
+    "folds": 8,
+    "branch_checks": 960,
+    "parent_replay": 4320,
+    "bank_matrices": 25920,
+    "gram_matrices": 90720,
+    "selection": 21600,
+    "coefficients": 21600,
+    "independent_checks": 96,
+    "mesh_comparison": 4320
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Static, fixed trace/multiplier and state, no physical feedback or time reversal.",
+    "Six orthonormal weighted source modes per compact axial bump; separate source centers, no cross-center optimization.",
+    "All radial modes in slice/whole/tail complement, visible null only modes 0..5.",
+    "Ridge scale 1e-6 of largest complement Gram eigenvalue (with small floor); not exact minimum leakage without regularization.",
+    "Tail norm outside source support over finite shell; whole includes support.",
+    "Independent combination solves sampled at center 6,z=10, targets 0,2,5, maximum delta, orthogonal regular odd.",
+    "Ratios near small denominators ill-conditioned; target_resolved is relative diagnostic not certificate. Gram quadratic forms near cancellation are not certified; directly solved combinations independently checked.",
+    "Fixed radial resolution; axial reference/coarse comparison only."
+  ]
+}
