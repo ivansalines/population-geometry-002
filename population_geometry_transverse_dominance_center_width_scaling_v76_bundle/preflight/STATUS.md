@@ -1,0 +1,1 @@
+PASS: synthetic run, parity identity, independent tangent comparison, authenticated input manifests and source reconstruction. No real-grid continuation run locally. See actual CSVs and logs. Synthetic resolution flags exclude most near-fold sensitivities; no claim of fitted scaling on synthetic data.

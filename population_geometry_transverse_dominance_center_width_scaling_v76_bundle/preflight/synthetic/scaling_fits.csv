@@ -1,0 +1,10 @@
+Q,group,experiment,observable,max_delta,resolved_levels,exponent,expected_exponent
+0,synthetic,frozen_trace,center,0.036,1,,2.0
+0,synthetic,frozen_trace,center,0.018,0,,2.0
+0,synthetic,frozen_trace,center,0.009,0,,2.0
+0,synthetic,frozen_trace,halfwidth,0.036,2,,1.5
+0,synthetic,frozen_trace,halfwidth,0.018,0,,1.5
+0,synthetic,frozen_trace,halfwidth,0.009,0,,1.5
+0,synthetic,frozen_trace,dominance,0.036,1,,-0.5
+0,synthetic,frozen_trace,dominance,0.018,0,,-0.5
+0,synthetic,frozen_trace,dominance,0.009,0,,-0.5

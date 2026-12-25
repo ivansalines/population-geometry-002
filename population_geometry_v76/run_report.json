@@ -1,0 +1,43 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_CENTER_WIDTH_PARITY_SCALING_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v75": "population_geometry_v75",
+    "out_dir": "population_geometry_v76",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v75": "00b7ec90eef3d7636d2442df5e84bb146d5bd574ab30d86a12dab6dbf43f44ce",
+  "parent_v74": "85e7024ea6f9817d0a070ce4617aab1dac68e4ebf9d45a165d1ba201999bbc04",
+  "rows": {
+    "folds": 4,
+    "coefficients": 32,
+    "coincidence": 36,
+    "derivative_stencil": 216,
+    "tangent_checks": 72,
+    "sensitivity": 36,
+    "root_checks": 24,
+    "scaling_fits": 36,
+    "parent_comparison": 28
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Finite radial and axial h/4 shell; fixed trace/multiplier.",
+    "Coincidence uses two adjustable source coefficients. Derivatives hold injection fixed.",
+    "Numerical uncertainty proxies are not interval certificates; root FD proxy uses central slope.",
+    "Taylor truncation and stencil agreement are diagnostics; no dynamical memory."
+  ]
+}
