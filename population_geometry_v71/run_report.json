@@ -1,0 +1,52 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_AXIAL_TRANSPORT_CONDITIONING_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v70": "population_geometry_v70",
+    "out_dir": "population_geometry_v71",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "shell_length": 40.0,
+    "deltas": [
+      0.01,
+      0.003,
+      0.001,
+      0.0003,
+      0.0001,
+      3e-05,
+      1e-05,
+      1e-06
+    ],
+    "self_test": false,
+    "synthetic_output": null
+  },
+  "parent_v70": "d4e3c1975df9cf9286471a9751360b09c9fe8159f9ac1cabc2e0a28ebe32de7c",
+  "rows": {
+    "folds": 16,
+    "conditioning": 1600,
+    "subspace_transport": 56,
+    "source_design": 46,
+    "source_coefficients": 828,
+    "source_transport": 124,
+    "responses": 1984,
+    "scaling_fits": 248
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Only axial refinement, radial grid fixed. Frozen physical trace at last archived node; no interior recomputation.",
+    "h4 excluded from construction, but all_diagnostic SVD uses h4 only for reporting. Archived equilibrium experiment is two-grid only.",
+    "Force metric fixed on reference grid; actual force norms measured on each grid. No target reprojection.",
+    "Row-normalized constraints; numerical rank depends on tolerance and reference Gram whitening.",
+    "Resolution floor heuristic; no certification of fourth-order exponent or continuum limit."
+  ]
+}

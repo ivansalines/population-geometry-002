@@ -1,0 +1,9 @@
+Q,experiment,group,source,conditions,rtol,rank,nullity,objective_projected_norm,status,constraint_residual
+0,frozen_trace,synthetic,reference_anchor_k4,4,1e-09,4,14,2.3232559278596523,AVAILABLE,1.3055450971845835e-16
+0,frozen_trace,synthetic,reference_opt_k4,4,1e-09,4,14,0.0010754345343050773,AVAILABLE,4.8074067159589095e-17
+0,frozen_trace,synthetic,joint_opt_k3,3,1e-09,6,12,0.00041262037149655736,AVAILABLE,6.206335383118183e-17
+0,frozen_trace,synthetic,joint_opt_k4_tol1e-05,4,1e-05,6,12,0.00027219039685497115,AVAILABLE,1.3019012533342874e-05
+0,frozen_trace,synthetic,joint_opt_k4_tol1e-07,4,1e-07,8,10,2.293775825664262e-05,AVAILABLE,1.193812447098184e-16
+0,frozen_trace,synthetic,joint_opt_k4_tol1e-09,4,1e-09,8,10,2.293775825664262e-05,AVAILABLE,1.193812447098184e-16
+0,frozen_trace,synthetic,joint_opt_k4_tol1e-11,4,1e-11,8,10,2.293775825664262e-05,AVAILABLE,1.193812447098184e-16
+0,frozen_trace,synthetic,richardson_opt_k4,4,1e-09,4,14,0.0015363681219319515,AVAILABLE,1.0927381047259614e-16

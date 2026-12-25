@@ -1,0 +1,2 @@
+# Preflight status
+PASS: synthetic coupled exterior on three meshes, algebraic projected optimum, 144 responses and selected independent linear solves; authentic parent manifests and six archived seed schemas. See self_test.log, parent_schema.log and synthetic CSVs. No real 400-channel replay executed locally. Full server scan remains untested. Initial diagonal synthetic fixture exhausted the higher-order objective; it was replaced with a coupled six-channel fixture to test the full code path.

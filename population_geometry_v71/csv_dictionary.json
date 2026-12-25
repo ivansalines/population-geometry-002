@@ -1,0 +1,234 @@
+{
+  "version": "v71",
+  "units": "Dimensionless model units / weighted norms unless specified; no SI conversion.",
+  "missing": "Blank numeric CSV entries indicate not applicable, unavailable or unresolved; never zero.",
+  "sign": "Branch and coupling signs follow critical mode oriented toward linear amplitude response. Taylor coefficients include factorial denominators.",
+  "generator": "scripts/inspect_population_geometry_v71.py",
+  "files": {
+    "subspace_transport.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "conditions",
+        "from_grid",
+        "to_grid"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "conditions": "Number k of intended cancelled Taylor coefficients, ell0 through ell(k-1).",
+        "from_grid": "Origin grid in pair.",
+        "to_grid": "Target grid in pair.",
+        "projector_distance": "Spectral norm of difference between row-space orthoprojectors in common whitened coordinates.",
+        "projector_frobenius": "Frobenius norm of same projector difference.",
+        "rank_from": "Numerical origin row rank at 1e-9.",
+        "rank_to": "Numerical target row rank at 1e-9."
+      }
+    },
+    "source_coefficients.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "source",
+        "index"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "source": "Fixed source design identifier; see README.",
+        "index": "Zero-based singular-value index (conditioning) or original bank coefficient index (source_coefficients).",
+        "coefficient": "Signed coefficient in original deterministic physical force bank."
+      }
+    },
+    "source_transport.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "grid",
+        "source"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "grid": "h/h2/h4; h4 held out in frozen_trace.",
+        "dz": "Axial spacing in model units.",
+        "shell_length": "Realized axial shell length in model units.",
+        "source": "Fixed source design identifier; see README.",
+        "conditions": "Number k of intended cancelled Taylor coefficients, ell0 through ell(k-1).",
+        "force_norm": "Actual weighted norm of transported physical force.",
+        "preconditioned_norm": "Actual Euclidean norm of K applied to weighted force.",
+        "ell0_coupling": "Signed Taylor coefficient ell_0 dot fixed preconditioned RHS in local z coordinate.",
+        "ell1_coupling": "Signed Taylor coefficient ell_1 dot fixed preconditioned RHS in local z coordinate.",
+        "ell2_coupling": "Signed Taylor coefficient ell_2 dot fixed preconditioned RHS in local z coordinate.",
+        "ell3_coupling": "Signed Taylor coefficient ell_3 dot fixed preconditioned RHS in local z coordinate.",
+        "ell4_coupling": "Signed Taylor coefficient ell_4 dot fixed preconditioned RHS in local z coordinate.",
+        "cancelled_max": "Maximum absolute raw coupling among first k coefficients.",
+        "leading_per_force": "Signed kth raw coupling divided by actual weighted force norm.",
+        "leading_per_unit_rhs": "Signed kth raw coupling divided by actual preconditioned RHS norm.",
+        "L": "Archived interior boundary location in model units (not present in synthetic fixture).",
+        "multiplier": "Fixed archived multiplier (not present in synthetic fixture).",
+        "radius_scale": "Archived v66 amplitude normalization (not present in synthetic fixture)."
+      }
+    },
+    "folds.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "grid"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "grid": "h/h2/h4; h4 held out in frozen_trace.",
+        "dz": "Axial spacing in model units.",
+        "shell_length": "Realized axial shell length in model units.",
+        "fold_p": "Normalized real amplitude at reconstructed fold.",
+        "fold_residual": "Euclidean norm of normalized field equation residual at fold.",
+        "bracket_width": "Euclidean width of final arclength bracket.",
+        "dp_darc": "Oriented amplitude derivative along arclength.",
+        "mode_status": "Generalized eigensolve status.",
+        "eta_max": "Largest generalized eigenvalue of D phi = eta H phi.",
+        "eta_second": "Second largest generalized eigenvalue.",
+        "generalized_gap": "1 minus eta_max; signed.",
+        "mode_residual": "Euclidean norm of generalized eigen-equation residual.",
+        "physical_sigma_upper": "Trial-vector upper estimate of smallest singular value of H-D.",
+        "physical_rayleigh": "Critical trial-vector Rayleigh quotient of H-D.",
+        "physical_spd_lower": "Nonnegative lower estimate of H-D minimum on positive-gap side.",
+        "fold_transversality": "Signed physical fold parameter derivative projected on critical mode.",
+        "fold_curvature": "Signed physical second field derivative projected on critical mode.",
+        "square_root_factor": "Positive normal-form factor converting sqrt(delta) to local coordinate magnitude.",
+        "parent_fold_p": "Archived v70 fold amplitude if replay; null otherwise.",
+        "fold_replay_error": "Absolute amplitude difference to archived fold if available.",
+        "physical_trace_peak": "Maximum magnitude of unamplified physical boundary trace.",
+        "critical_trace_peak": "physical_trace_peak times radius_scale times fold_p.",
+        "gap_z_slope": "First Taylor coefficient of gap in oriented z.",
+        "jet_residual": "Maximum differentiated eigen-equation residual through order four.",
+        "force_rank": "Number of reference Gram eigenvalues retained.",
+        "reference_gram_condition": "Largest retained Gram eigenvalue divided by smallest.",
+        "L": "Archived interior boundary location in model units (not present in synthetic fixture).",
+        "multiplier": "Fixed archived multiplier (not present in synthetic fixture).",
+        "radius_scale": "Archived v66 amplitude normalization (not present in synthetic fixture)."
+      }
+    },
+    "source_design.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "source"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "source": "Fixed source design identifier; see README.",
+        "conditions": "Number k of intended cancelled Taylor coefficients, ell0 through ell(k-1).",
+        "rtol": "Relative SVD rank cutoff.",
+        "rank": "Retained numerical rank.",
+        "nullity": "Whitened bank dimension minus retained rank.",
+        "objective_projected_norm": "Norm of objective projected onto training nullspace; anchor uses anchor objective.",
+        "status": "AVAILABLE or EXHAUSTED.",
+        "constraint_residual": "Norm of row-normalized training constraint matrix times chosen unit whitened coefficient vector; null if exhausted."
+      }
+    },
+    "conditioning.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "conditions",
+        "matrix",
+        "rtol",
+        "index"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "conditions": "Number k of intended cancelled Taylor coefficients, ell0 through ell(k-1).",
+        "matrix": "Constraint set: h, h2, train_joint, all_diagnostic.",
+        "rtol": "Relative SVD rank cutoff.",
+        "index": "Zero-based singular-value index (conditioning) or original bank coefficient index (source_coefficients).",
+        "singular_value": "Singular value of row-normalized whitened constraint matrix.",
+        "relative_singular": "Singular value divided by largest.",
+        "rank": "Retained numerical rank.",
+        "nullity": "Whitened bank dimension minus retained rank.",
+        "retained_condition": "Largest divided by smallest retained singular value; null if rank zero."
+      }
+    },
+    "scaling_fits.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "grid",
+        "source",
+        "branch"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "grid": "h/h2/h4; h4 held out in frozen_trace.",
+        "source": "Fixed source design identifier; see README.",
+        "branch": "Signed z branch, -1 or +1.",
+        "conditions": "Number k of intended cancelled Taylor coefficients, ell0 through ell(k-1).",
+        "resolved_points": "Count of resolved positive pole magnitudes in branch fit.",
+        "measured_exponent": "Slope of log(pole_per_force) versus log(actual delta); null with fewer than three resolved points.",
+        "expected_exponent": "(k-1)/2 intended asymptotic order, not a measurement.",
+        "smallest_resolved_delta": "Minimum actual resolved delta; null when none."
+      }
+    },
+    "responses.csv": {
+      "keys": [
+        "Q",
+        "experiment",
+        "group",
+        "grid",
+        "source",
+        "branch",
+        "delta_target"
+      ],
+      "columns": {
+        "Q": "Population charge label; 0 synthetic fixture.",
+        "experiment": "frozen_trace or archived_equilibrium.",
+        "group": "Archived case label or synthetic group.",
+        "grid": "h/h2/h4; h4 held out in frozen_trace.",
+        "dz": "Axial spacing in model units.",
+        "shell_length": "Realized axial shell length in model units.",
+        "source": "Fixed source design identifier; see README.",
+        "conditions": "Number k of intended cancelled Taylor coefficients, ell0 through ell(k-1).",
+        "branch": "Signed z branch, -1 or +1.",
+        "delta_target": "Positive requested normal-form distance to fold.",
+        "delta_p": "Actual fold_p minus corrected amplitude.",
+        "z": "Signed local coordinate phi_* dot (y-y_*).",
+        "gap": "Signed generalized critical gap at corrected state.",
+        "field_residual": "Norm of corrected bordered field residual.",
+        "coupling": "Signed current dual dot transported preconditioned RHS.",
+        "coupling_floor": "Heuristic absolute coupling resolution threshold for this RHS.",
+        "resolved": "True if abs(coupling) exceeds coupling_floor.",
+        "leading_resolved": "True if absolute leading Taylor numerator exceeds coupling_floor.",
+        "leading_dominates": "True if leading numerator magnitude exceeds 10 times lower-order Taylor numerator magnitude.",
+        "pole_per_force": "Absolute current coupling/gap divided by actual weighted force norm.",
+        "pole_per_unit_rhs": "Absolute current coupling/gap divided by actual preconditioned RHS norm.",
+        "signed_pole_per_force": "Signed coupling/gap divided by actual weighted force norm.",
+        "regular_per_force": "Euclidean deflated regular response norm divided by weighted force norm.",
+        "full_per_force": "Euclidean full response norm divided by weighted force norm.",
+        "leading_pole_per_force": "Signed leading Taylor prediction cp[k]/g1*z^(k-1)/force_norm.",
+        "lower_leakage_per_force": "Signed lower-order Taylor numerator divided by actual gap and force norm.",
+        "direct_reconstruction_error": "Relative difference of independent full solve and pole+regular; null except selected smallest-delta tests.",
+        "L": "Archived interior boundary location in model units (not present in synthetic fixture).",
+        "multiplier": "Fixed archived multiplier (not present in synthetic fixture).",
+        "radius_scale": "Archived v66 amplitude normalization (not present in synthetic fixture)."
+      }
+    }
+  }
+}

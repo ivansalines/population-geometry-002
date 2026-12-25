@@ -1,0 +1,60 @@
+./PARENT_V70_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_schema.log: OK
+./preflight/self_test.log: OK
+./preflight/synthetic/conditioning.csv: OK
+./preflight/synthetic/folds.csv: OK
+./preflight/synthetic/responses.csv: OK
+./preflight/synthetic/scaling_fits.csv: OK
+./preflight/synthetic/source_coefficients.csv: OK
+./preflight/synthetic/source_design.csv: OK
+./preflight/synthetic/source_transport.csv: OK
+./preflight/synthetic/subspace_transport.csv: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/inspect_population_geometry_v71.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V71 SELF TEST PASS {"folds": [0.7414274503545122, 0.7413401957698121, 0.7413367899934465], "force_rank": 18, "responses": 144, "max_direct_reconstruction": 1.4967023998989096e-09, "max_jet_residual": 6.784466303702909e-13}
+V71 V70 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+V71 FOLD 216 close90 h 1.0037968484420516
+V71 FOLD 216 close90 h2 1.0037780696252834
+V71 FOLD 216 close90 h4 1.003773376553633
+V71 GROUP COMPLETE 216 close90 frozen_trace
+V71 FOLD 216 base h 1.0038114810445118
+V71 FOLD 216 base h2 1.0037928807421603
+V71 FOLD 216 base h4 1.003788232234341
+V71 GROUP COMPLETE 216 base frozen_trace
+V71 FOLD 1269 close90 h 1.0024167951381315
+V71 FOLD 1269 close90 h2 1.0023822512340095
+V71 FOLD 1269 close90 h4 1.0023736193886708
+V71 GROUP COMPLETE 1269 close90 frozen_trace
+V71 FOLD 1269 base h 1.0026206612112336
+V71 FOLD 1269 base h2 1.0025853211640101
+V71 FOLD 1269 base h4 1.0025764904803198
+V71 GROUP COMPLETE 1269 base frozen_trace
+V71 COMPLETE FINITE_RADIAL_FROZEN_TRACE_AXIAL_TRANSPORT_CONDITIONING_DIAGNOSTIC_ONLY
