@@ -1,0 +1,6 @@
+# Local preflight status
+
+- `self_test.log`: final implementation passed independent directional finite differences, Euler homogeneity, analytic directional versus dense quartic Jacobian, explicit nonlinear shell fifth-order error, sparse/flux parity, constrained linear response and adjoint closure. The grid for these tests is synthetic (12 radial cells, 20 axial half-grid cells).
+- `real_replay_attempt.log`: the initial full-size Q216 close50 replay authenticated all parent outputs and passed the original synthetic tests, but reached the local execution limit before a new eigenvalue or completed case. It is not a successful full-size spectral replay. The final implementation uses a cheaper analytic directional action for partition and shell checks.
+- `parent_trace_checks.csv` and `.log`: actual v58 base field and odd mode cropped by 50 axial cells, for Q216 and Q1269. The original v58 multiplier is retained. The traces were not re-equilibrated and the mode was not re-solved after cropping. These are genuine 400-channel map checks only, not a v64 spectral intervention. The v58 archive had already been authenticated in the real replay attempt. Field and tangent scaled together. The shell length is 40 axial units.
+- Full default v64 run, charge branches, new close75 geometries and refined-grid spectral comparison remain unexecuted locally.
