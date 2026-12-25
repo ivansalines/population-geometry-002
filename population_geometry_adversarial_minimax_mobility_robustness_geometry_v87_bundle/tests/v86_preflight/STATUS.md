@@ -1,0 +1,2 @@
+# Preflight status
+PASS: v84 and v85 real parent manifests authenticated; v85 sendback CRC and sendback manifest verified. Synthetic algebraic tests include trust-region hard case and negative-definite interior maximum, random disturbances, robust gain checks, and feasible candidate comparisons. Four independent synthetic field solves pass. Four real target-0 bank configurations analyzed (240 rows); no new real field solves performed locally. Full default scan and sampled physical verification remain server work. Board generated from real bank subset; no browser visual test.

@@ -1,0 +1,410 @@
+./PARENT_V71_FROZEN_FOLDS.csv: OK
+./PARENT_V71_OUTPUT_SHA256.txt: OK
+./PARENT_V72_OUTPUT_SHA256.txt: OK
+./PARENT_V73_OUTPUT_SHA256.txt: OK
+./PARENT_V74_OUTPUT_SHA256.txt: OK
+./PARENT_V75_OUTPUT_SHA256.txt: OK
+./PARENT_V76_OUTPUT_SHA256.txt: OK
+./PARENT_V77_OUTPUT_SHA256.txt: OK
+./PARENT_V78_OUTPUT_SHA256.txt: OK
+./PARENT_V79_OUTPUT_SHA256.txt: OK
+./PARENT_V80_OUTPUT_SHA256.txt: OK
+./PARENT_V81_OUTPUT_SHA256.txt: OK
+./PARENT_V82_OUTPUT_SHA256.txt: OK
+./PARENT_V83_OUTPUT_SHA256.txt: OK
+./PARENT_V84_OUTPUT_SHA256.txt: OK
+./PARENT_V85_OUTPUT_SHA256.txt: OK
+./PARENT_V86_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/independent.log: OK
+./preflight/real_subset.log: OK
+./preflight/real_subset/SCIENTIFIC_REPORT.md: OK
+./preflight/real_subset/adversarial_scenarios.csv: OK
+./preflight/real_subset/csv_dictionary.json: OK
+./preflight/real_subset/exchange_history.csv: OK
+./preflight/real_subset/output_sha256.txt: OK
+./preflight/real_subset/parent_replay.csv: OK
+./preflight/real_subset/robust_frontier.csv: OK
+./preflight/real_subset/run_report.json: OK
+./preflight/synthetic.log: OK
+./preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./preflight/synthetic/adversarial_scenarios.csv: OK
+./preflight/synthetic/csv_dictionary.json: OK
+./preflight/synthetic/exchange_history.csv: OK
+./preflight/synthetic/independent_checks.csv: OK
+./preflight/synthetic/output_sha256.txt: OK
+./preflight/synthetic/parent_replay.csv: OK
+./preflight/synthetic/robust_frontier.csv: OK
+./preflight/synthetic/run_report.json: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/export_v72_plotly_boards.py: OK
+./scripts/export_v75_transverse_dominance.py: OK
+./scripts/export_v78_spatial_transport.py: OK
+./scripts/export_v79_attribution_board.py: OK
+./scripts/export_v80_kernel_board.py: OK
+./scripts/export_v81_modal_board.py: OK
+./scripts/export_v82_illumination_board.py: OK
+./scripts/export_v83_frontier_board.py: OK
+./scripts/export_v84_cooperation_board.py: OK
+./scripts/export_v85_network_board.py: OK
+./scripts/export_v86_robust_board.py: OK
+./scripts/export_v87_minimax_board.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/inspect_population_geometry_v70.py: OK
+./scripts/inspect_population_geometry_v71.py: OK
+./scripts/inspect_population_geometry_v72.py: OK
+./scripts/inspect_population_geometry_v73.py: OK
+./scripts/inspect_population_geometry_v74.py: OK
+./scripts/inspect_population_geometry_v75.py: OK
+./scripts/inspect_population_geometry_v76.py: OK
+./scripts/inspect_population_geometry_v77.py: OK
+./scripts/inspect_population_geometry_v78.py: OK
+./scripts/inspect_population_geometry_v79.py: OK
+./scripts/inspect_population_geometry_v80.py: OK
+./scripts/inspect_population_geometry_v81.py: OK
+./scripts/inspect_population_geometry_v82.py: OK
+./scripts/inspect_population_geometry_v83.py: OK
+./scripts/inspect_population_geometry_v84.py: OK
+./scripts/inspect_population_geometry_v85.py: OK
+./scripts/inspect_population_geometry_v86.py: OK
+./scripts/inspect_population_geometry_v87.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/replay_v76_width_correction.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/test_v77_formal_series.py: OK
+./scripts/test_v81_recurrence.py: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+./scripts/v79_root_attribution.py: OK
+./scripts/verify_population_geometry_v83.py: OK
+./scripts/verify_population_geometry_v85.py: OK
+./scripts/verify_population_geometry_v86.py: OK
+./scripts/verify_population_geometry_v87.py: OK
+./tests/v72_synthetic/crossover_design.csv: OK
+./tests/v72_synthetic/crossover_response.csv: OK
+./tests/v72_synthetic/folds.csv: OK
+./tests/v72_synthetic/source_coefficients.csv: OK
+./tests/v74_synthetic/coordinate_jets.csv: OK
+./tests/v74_synthetic/design.csv: OK
+./tests/v74_synthetic/folds.csv: OK
+./tests/v74_synthetic/roots.csv: OK
+./tests/v74_synthetic/scaling_fits.csv: OK
+./tests/v74_synthetic/sensitivity.csv: OK
+./tests/v74_synthetic/separation.csv: OK
+./tests/v74_synthetic/source_coefficients.csv: OK
+./tests/v75_synthetic/breathing.csv: OK
+./tests/v75_synthetic/coincidence.csv: OK
+./tests/v75_synthetic/folds.csv: OK
+./tests/v75_synthetic/parent_breathing.csv: OK
+./tests/v75_synthetic/roots.csv: OK
+./tests/v75_synthetic/scaling_fits.csv: OK
+./tests/v75_synthetic/source_coefficients.csv: OK
+./tests/v76_synthetic/coincidence.csv: OK
+./tests/v76_synthetic/folds.csv: OK
+./tests/v76_synthetic/sensitivity.csv: OK
+./tests/v77_synthetic/coefficients.csv: OK
+./tests/v77_synthetic/coincidence.csv: OK
+./tests/v77_synthetic/correction_coefficients.csv: OK
+./tests/v77_synthetic/correction_fits.csv: OK
+./tests/v77_synthetic/derivative_stencil.csv: OK
+./tests/v77_synthetic/folds.csv: OK
+./tests/v77_synthetic/parent_comparison.csv: OK
+./tests/v77_synthetic/root_checks.csv: OK
+./tests/v77_synthetic/scaling_fits.csv: OK
+./tests/v77_synthetic/sensitivity.csv: OK
+./tests/v77_synthetic/shape_corrections.csv: OK
+./tests/v77_synthetic/tangent_checks.csv: OK
+./tests/v78_synthetic/axial_profiles.csv: OK
+./tests/v78_synthetic/branch_checks.csv: OK
+./tests/v78_synthetic/folds.csv: OK
+./tests/v78_synthetic/parity_profiles.csv: OK
+./tests/v78_synthetic/radial_channels.csv: OK
+./tests/v78_synthetic/root_field_checks.csv: OK
+./tests/v78_synthetic/scaling_fits.csv: OK
+./tests/v78_synthetic/spatial_bands.csv: OK
+./tests/v79_README.md: OK
+./tests/v79_csv_dictionary.json: OK
+./tests/v79_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v79_synthetic/axial_profiles.csv: OK
+./tests/v79_synthetic/body_checks.csv: OK
+./tests/v79_synthetic/body_radial.csv: OK
+./tests/v79_synthetic/body_robustness.csv: OK
+./tests/v79_synthetic/body_spatial.csv: OK
+./tests/v79_synthetic/branch_checks.csv: OK
+./tests/v79_synthetic/csv_dictionary.json: OK
+./tests/v79_synthetic/folds.csv: OK
+./tests/v79_synthetic/geometry_attribution.csv: OK
+./tests/v79_synthetic/output_sha256.txt: OK
+./tests/v79_synthetic/parent_replay.csv: OK
+./tests/v79_synthetic/parity_profiles.csv: OK
+./tests/v79_synthetic/radial_channels.csv: OK
+./tests/v79_synthetic/robustness_folds.csv: OK
+./tests/v79_synthetic/robustness_ratios.csv: OK
+./tests/v79_synthetic/root_field_checks.csv: OK
+./tests/v79_synthetic/root_radial.csv: OK
+./tests/v79_synthetic/root_spatial.csv: OK
+./tests/v79_synthetic/run_report.json: OK
+./tests/v79_synthetic/scaling_fits.csv: OK
+./tests/v79_synthetic/spatial_bands.csv: OK
+./tests/v80_README.md: OK
+./tests/v80_csv_dictionary.json: OK
+./tests/v80_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v80_synthetic/attenuation.csv: OK
+./tests/v80_synthetic/attenuation_fits.csv: OK
+./tests/v80_synthetic/branch_checks.csv: OK
+./tests/v80_synthetic/csv_dictionary.json: OK
+./tests/v80_synthetic/folds.csv: OK
+./tests/v80_synthetic/kernel_mesh_comparison.csv: OK
+./tests/v80_synthetic/mesh_comparison.csv: OK
+./tests/v80_synthetic/output_sha256.txt: OK
+./tests/v80_synthetic/parent_replay.csv: OK
+./tests/v80_synthetic/run_report.json: OK
+./tests/v80_synthetic/shape_comparison.csv: OK
+./tests/v80_synthetic/signed_kernel.csv: OK
+./tests/v80_synthetic/source_catalog.csv: OK
+./tests/v80_synthetic/superposition.csv: OK
+./tests/v81_README.md: OK
+./tests/v81_csv_dictionary.json: OK
+./tests/v81_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v81_synthetic/attribution.csv: OK
+./tests/v81_synthetic/branch_checks.csv: OK
+./tests/v81_synthetic/csv_dictionary.json: OK
+./tests/v81_synthetic/folds.csv: OK
+./tests/v81_synthetic/mesh_comparison.csv: OK
+./tests/v81_synthetic/orientation.csv: OK
+./tests/v81_synthetic/output_sha256.txt: OK
+./tests/v81_synthetic/parent_replay.csv: OK
+./tests/v81_synthetic/restart_windows.csv: OK
+./tests/v81_synthetic/run_report.json: OK
+./tests/v81_synthetic/signed_channels.csv: OK
+./tests/v81_synthetic/transfer.csv: OK
+./tests/v81_synthetic/vacuum_modes.csv: OK
+./tests/v82_README.md: OK
+./tests/v82_csv_dictionary.json: OK
+./tests/v82_synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v82_synthetic/bank_matrices.csv: OK
+./tests/v82_synthetic/branch_checks.csv: OK
+./tests/v82_synthetic/coefficients.csv: OK
+./tests/v82_synthetic/csv_dictionary.json: OK
+./tests/v82_synthetic/folds.csv: OK
+./tests/v82_synthetic/gram_matrices.csv: OK
+./tests/v82_synthetic/independent_checks.csv: OK
+./tests/v82_synthetic/mesh_comparison.csv: OK
+./tests/v82_synthetic/output_sha256.txt: OK
+./tests/v82_synthetic/parent_replay.csv: OK
+./tests/v82_synthetic/run_report.json: OK
+./tests/v82_synthetic/selection.csv: OK
+./tests/v83_README.md: OK
+./tests/v83_csv_dictionary.json: OK
+./tests/v83_preflight/STATUS.md: OK
+./tests/v83_preflight/independent_test.log: OK
+./tests/v83_preflight/real_subset.log: OK
+./tests/v83_preflight/real_subset/SCIENTIFIC_REPORT.md: OK
+./tests/v83_preflight/real_subset/csv_dictionary.json: OK
+./tests/v83_preflight/real_subset/frontier.csv: OK
+./tests/v83_preflight/real_subset/matched_parent.csv: OK
+./tests/v83_preflight/real_subset/mesh_comparison.csv: OK
+./tests/v83_preflight/real_subset/nullspace_overlap.csv: OK
+./tests/v83_preflight/real_subset/nullspaces.csv: OK
+./tests/v83_preflight/real_subset/output_sha256.txt: OK
+./tests/v83_preflight/real_subset/parent_replay.csv: OK
+./tests/v83_preflight/real_subset/run_report.json: OK
+./tests/v83_preflight/real_subset/spectra.csv: OK
+./tests/v83_preflight/real_subset/unconstrained.csv: OK
+./tests/v83_preflight/self_test.log: OK
+./tests/v83_preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v83_preflight/synthetic/csv_dictionary.json: OK
+./tests/v83_preflight/synthetic/frontier.csv: OK
+./tests/v83_preflight/synthetic/independent_checks.csv: OK
+./tests/v83_preflight/synthetic/matched_parent.csv: OK
+./tests/v83_preflight/synthetic/mesh_comparison.csv: OK
+./tests/v83_preflight/synthetic/nullspace_overlap.csv: OK
+./tests/v83_preflight/synthetic/nullspaces.csv: OK
+./tests/v83_preflight/synthetic/output_sha256.txt: OK
+./tests/v83_preflight/synthetic/parent_replay.csv: OK
+./tests/v83_preflight/synthetic/run_report.json: OK
+./tests/v83_preflight/synthetic/spectra.csv: OK
+./tests/v83_preflight/synthetic/unconstrained.csv: OK
+./tests/v84_README.md: OK
+./tests/v84_csv_dictionary.json: OK
+./tests/v84_preflight/STATUS.md: OK
+./tests/v84_preflight/self_test.log: OK
+./tests/v84_preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v84_preflight/synthetic/bank_matrices.csv: OK
+./tests/v84_preflight/synthetic/branch_checks.csv: OK
+./tests/v84_preflight/synthetic/cancellation.csv: OK
+./tests/v84_preflight/synthetic/csv_dictionary.json: OK
+./tests/v84_preflight/synthetic/folds.csv: OK
+./tests/v84_preflight/synthetic/frontier.csv: OK
+./tests/v84_preflight/synthetic/gram_matrices.csv: OK
+./tests/v84_preflight/synthetic/independent_checks.csv: OK
+./tests/v84_preflight/synthetic/mesh_comparison.csv: OK
+./tests/v84_preflight/synthetic/nullspace_overlap.csv: OK
+./tests/v84_preflight/synthetic/nullspaces.csv: OK
+./tests/v84_preflight/synthetic/output_sha256.txt: OK
+./tests/v84_preflight/synthetic/parent_replay.csv: OK
+./tests/v84_preflight/synthetic/run_report.json: OK
+./tests/v84_preflight/synthetic/single_frontier.csv: OK
+./tests/v84_preflight/synthetic/source_metric.csv: OK
+./tests/v84_preflight/synthetic/spectra.csv: OK
+./tests/v85_README.md: OK
+./tests/v85_csv_dictionary.json: OK
+./tests/v85_preflight/archived/STATUS.md: OK
+./tests/v85_preflight/archived/independent_test.log: OK
+./tests/v85_preflight/archived/real_subset.log: OK
+./tests/v85_preflight/archived/real_subset/SCIENTIFIC_REPORT.md: OK
+./tests/v85_preflight/archived/real_subset/ablation.csv: OK
+./tests/v85_preflight/archived/real_subset/csv_dictionary.json: OK
+./tests/v85_preflight/archived/real_subset/factor_checks.csv: OK
+./tests/v85_preflight/archived/real_subset/network.csv: OK
+./tests/v85_preflight/archived/real_subset/output_sha256.txt: OK
+./tests/v85_preflight/archived/real_subset/radii.csv: OK
+./tests/v85_preflight/archived/real_subset/recovery.csv: OK
+./tests/v85_preflight/archived/real_subset/replay.csv: OK
+./tests/v85_preflight/archived/real_subset/robustness.csv: OK
+./tests/v85_preflight/archived/real_subset/run_report.json: OK
+./tests/v85_preflight/archived/self_test.log: OK
+./tests/v85_preflight/archived/synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v85_preflight/archived/synthetic/ablation.csv: OK
+./tests/v85_preflight/archived/synthetic/csv_dictionary.json: OK
+./tests/v85_preflight/archived/synthetic/factor_checks.csv: OK
+./tests/v85_preflight/archived/synthetic/independent_checks.csv: OK
+./tests/v85_preflight/archived/synthetic/network.csv: OK
+./tests/v85_preflight/archived/synthetic/output_sha256.txt: OK
+./tests/v85_preflight/archived/synthetic/radii.csv: OK
+./tests/v85_preflight/archived/synthetic/recovery.csv: OK
+./tests/v85_preflight/archived/synthetic/replay.csv: OK
+./tests/v85_preflight/archived/synthetic/robustness.csv: OK
+./tests/v85_preflight/archived/synthetic/run_report.json: OK
+./tests/v86_README.md: OK
+./tests/v86_csv_dictionary.json: OK
+./tests/v86_preflight/STATUS.md: OK
+./tests/v86_preflight/independent.log: OK
+./tests/v86_preflight/real_subset.log: OK
+./tests/v86_preflight/real_subset/SCIENTIFIC_REPORT.md: OK
+./tests/v86_preflight/real_subset/csv_dictionary.json: OK
+./tests/v86_preflight/real_subset/output_sha256.txt: OK
+./tests/v86_preflight/real_subset/parent_replay.csv: OK
+./tests/v86_preflight/real_subset/robust_frontier.csv: OK
+./tests/v86_preflight/real_subset/run_report.json: OK
+./tests/v86_preflight/synthetic.log: OK
+./tests/v86_preflight/synthetic/SCIENTIFIC_REPORT.md: OK
+./tests/v86_preflight/synthetic/csv_dictionary.json: OK
+./tests/v86_preflight/synthetic/independent_checks.csv: OK
+./tests/v86_preflight/synthetic/output_sha256.txt: OK
+./tests/v86_preflight/synthetic/parent_replay.csv: OK
+./tests/v86_preflight/synthetic/robust_frontier.csv: OK
+./tests/v86_preflight/synthetic/run_report.json: OK
+V87 TRUST REGION EXCHANGE TEST PASS
+V84 AUTHENTICATED 17 db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116
+V86 AUTHENTICATED 6 912f77d7fc39e453780a014c9d8896d6b013cf96d3906237fb48e7b376982a4c
+V87 BANK 1 / 80
+V87 BANK 2 / 80
+V87 BANK 3 / 80
+V87 BANK 4 / 80
+V87 BANK 5 / 80
+V87 BANK 6 / 80
+V87 BANK 7 / 80
+V87 BANK 8 / 80
+V87 BANK 9 / 80
+V87 BANK 10 / 80
+V87 BANK 11 / 80
+V87 BANK 12 / 80
+V87 BANK 13 / 80
+V87 BANK 14 / 80
+V87 BANK 15 / 80
+V87 BANK 16 / 80
+V87 BANK 17 / 80
+V87 BANK 18 / 80
+V87 BANK 19 / 80
+V87 BANK 20 / 80
+V87 BANK 21 / 80
+V87 BANK 22 / 80
+V87 BANK 23 / 80
+V87 BANK 24 / 80
+V87 BANK 25 / 80
+V87 BANK 26 / 80
+V87 BANK 27 / 80
+V87 BANK 28 / 80
+V87 BANK 29 / 80
+V87 BANK 30 / 80
+V87 BANK 31 / 80
+V87 BANK 32 / 80
+V87 BANK 33 / 80
+V87 BANK 34 / 80
+V87 BANK 35 / 80
+V87 BANK 36 / 80
+V87 BANK 37 / 80
+V87 BANK 38 / 80
+V87 BANK 39 / 80
+V87 BANK 40 / 80
+V87 BANK 41 / 80
+V87 BANK 42 / 80
+V87 BANK 43 / 80
+V87 BANK 44 / 80
+V87 BANK 45 / 80
+V87 BANK 46 / 80
+V87 BANK 47 / 80
+V87 BANK 48 / 80
+V87 BANK 49 / 80
+V87 BANK 50 / 80
+V87 BANK 51 / 80
+V87 BANK 52 / 80
+V87 BANK 53 / 80
+V87 BANK 54 / 80
+V87 BANK 55 / 80
+V87 BANK 56 / 80
+V87 BANK 57 / 80
+V87 BANK 58 / 80
+V87 BANK 59 / 80
+V87 BANK 60 / 80
+V87 BANK 61 / 80
+V87 BANK 62 / 80
+V87 BANK 63 / 80
+V87 BANK 64 / 80
+V87 BANK 65 / 80
+V87 BANK 66 / 80
+V87 BANK 67 / 80
+V87 BANK 68 / 80
+V87 BANK 69 / 80
+V87 BANK 70 / 80
+V87 BANK 71 / 80
+V87 BANK 72 / 80
+V87 BANK 73 / 80
+V87 BANK 74 / 80
+V87 BANK 75 / 80
+V87 BANK 76 / 80
+V87 BANK 77 / 80
+V87 BANK 78 / 80
+V87 BANK 79 / 80
+V87 BANK 80 / 80
+V87 COMPLETE {'classification': 'FINITE_RADIAL_STATIC_LOCAL_ADVERSARIAL_EXCHANGE_DIAGNOSTIC_ONLY', 'arguments': {'parent_v84': 'population_geometry_v84', 'parent_v86': 'population_geometry_v86', 'out_dir': 'population_geometry_v87', 'subset': False, 'self_test': False, 'steps': 12}, 'parent_v84_manifest': 'db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116', 'parent_v86_manifest': '912f77d7fc39e453780a014c9d8896d6b013cf96d3906237fb48e7b376982a4c', 'rows': {'robust_frontier': 2400, 'exchange_history': 4149, 'adversarial_scenarios': 7349, 'parent_replay': 1600}, 'status_counts': {'exchange_improved': 800}, 'max_replay_error': 9.936496070395151e-15, 'max_oracle_gap': 4.720562740700984e-08, 'min_gain_margin': -2.4474866577861576e-13, 'limitations': ['Additive Euclidean ball only; block model deferred.', 'Fixed states, radial resolution, projected regular orthogonal odd field.', 'Nominal unit forcing, perturbed forcing not renormalized.', 'Nonconvex local epigraph exchange; no global minimax certificate.', 'Full-ball trust-region primal/dual estimates in float64, not interval certificates.', 'Near-active cuts are sampled historical witnesses, not proof of multiple exact maximizers.']}
+V59 PARENT AUTHENTICATED: 213 output files
+V87 INDEPENDENT LEVEL {'Q': 216, 'group': 'close90', 'experiment': 'frozen_trace'} 0.036 10.0
+V87 INDEPENDENT LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.036 10.0
+V87 INDEPENDENT LEVEL {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0
+V87 INDEPENDENT LEVEL {'Q': 1269, 'group': 'close90', 'experiment': 'frozen_trace'} 0.036 10.0
+V87 INDEPENDENT LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.036 10.0
+V87 INDEPENDENT LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0
+V87 INDEPENDENT LEVEL {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0
+V87 INDEPENDENT PASS {'rows': 14, 'max_physical_error': 7.493323075655188e-11, 'max_absolute_leakage_error': 4.3897482870924875e-11, 'max_slice_gain_scaled_error': 6.943339405757001e-11, 'scope': 'sampled target 0 at 1 percent and exceptional target 1 at 3 percent; nominal and adversarial witnesses only'}

@@ -1,0 +1,7 @@
+V87 TRUST REGION EXCHANGE TEST PASS
+V84 AUTHENTICATED 17 db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116
+V86 AUTHENTICATED 6 912f77d7fc39e453780a014c9d8896d6b013cf96d3906237fb48e7b376982a4c
+V87 BANK 1 / 3
+V87 BANK 2 / 3
+V87 BANK 3 / 3
+V87 COMPLETE {'classification': 'FINITE_RADIAL_STATIC_LOCAL_ADVERSARIAL_EXCHANGE_DIAGNOSTIC_ONLY', 'arguments': {'parent_v84': '../population_geometry_v84', 'parent_v86': '../population_geometry_v86', 'out_dir': 'preflight/real_subset', 'subset': True, 'self_test': False, 'steps': 12}, 'parent_v84_manifest': 'db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116', 'parent_v86_manifest': '912f77d7fc39e453780a014c9d8896d6b013cf96d3906237fb48e7b376982a4c', 'rows': {'robust_frontier': 21, 'exchange_history': 59, 'adversarial_scenarios': 87, 'parent_replay': 14}, 'status_counts': {'exchange_improved': 7}, 'max_replay_error': 3.486447242018187e-14, 'max_oracle_gap': 4.720562740700984e-08, 'min_gain_margin': 0.01933816821641013, 'limitations': ['Additive Euclidean ball only; block model deferred.', 'Fixed states, radial resolution, projected regular orthogonal odd field.', 'Nominal unit forcing, perturbed forcing not renormalized.', 'Nonconvex local epigraph exchange; no global minimax certificate.', 'Full-ball trust-region primal/dual estimates in float64, not interval certificates.', 'Near-active cuts are sampled historical witnesses, not proof of multiple exact maximizers.']}
