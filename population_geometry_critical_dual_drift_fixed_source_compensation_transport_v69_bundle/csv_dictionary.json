@@ -1,0 +1,173 @@
+{
+  "conventions": "Normalized weighted model coordinates of v67; lengths in model units; all other quantities dimensionless in those coordinates. Euclidean unit right mode and ell^T phi=1. Source vectors unit Euclidean norm except leakage probes; NaN/empty=not applicable or direct check not performed. Linear solver flags and residuals checked before output; nonlinear states must converge.",
+  "common": {
+    "Q": "W4 charge label",
+    "case": "crop or refinement label",
+    "L": "interior boundary coordinate",
+    "dz": "axial spacing",
+    "shell_length": "actual exterior length",
+    "radius_v66": "v66 amplitude radius estimate",
+    "multiplier": "fixed parent multiplier",
+    "delta_p": "positive distance below fold",
+    "branch": "signed displacement along fold mode",
+    "p": "s/R_v66",
+    "field_residual": "norm of nonlinear preconditioned residual",
+    "t": "branch*sqrt(delta_p), signed fold coordinate"
+  },
+  "mode_fields": {
+    "mode_status": "generalized eigensolve status",
+    "eta_max": "largest generalized eigenvalue",
+    "eta_second": "second largest generalized eigenvalue",
+    "generalized_gap": "1-eta_max",
+    "mode_residual": "norm of generalized eigenpair residual",
+    "physical_sigma_upper": "trial vector upper bound for physical minimum singular value",
+    "physical_rayleigh": "Rayleigh quotient of H-D on unit critical mode",
+    "physical_spd_lower": "numerical positive lower estimate; zero otherwise",
+    "fold_transversality": "negative projection of physical amplitude force on mode",
+    "fold_curvature": "projected second physical residual derivative",
+    "square_root_factor": "sqrt(abs(2 transversality/curvature))"
+  },
+  "tables": {
+    "fold_derivatives.csv": {
+      "key": [
+        "Q",
+        "case",
+        "shell_length"
+      ],
+      "includes": "common geometry and mode_fields",
+      "columns": {
+        "fold_p": "reconstructed fold parameter",
+        "parent_fold_p": "Authenticated v68 fold parameter",
+        "fold_replay_error": "absolute parameter difference",
+        "fold_residual": "nonlinear residual norm at fold",
+        "bracket_width": "field-parameter bracket norm",
+        "dp_darc": "signed parameter tangent",
+        "gap_slope": "Analytic d gamma/dt at fold",
+        "dual_slope_norm": "Euclidean norm of analytic d ell/dt",
+        "right_slope_norm": "Euclidean norm of d phi/dt",
+        "derivative_residual": "Relative residual of differentiated generalized eigenvector equation",
+        "gauge_residual": "Absolute phi dot phi prime",
+        "pairing_derivative": "Absolute derivative of ell dot phi",
+        "translation_sign": "Multiplier +/-1 applied to archived translation to oppose amplitude coupling at fold",
+        "archived_translation_overlap": "Original ell_fold dot translation direction, before sign or p scaling",
+        "fixed_pair_coefficient": "Oriented fold translation/amplitude coupling ratio",
+        "double_dark_rank": "Rank of normalized two covectors used in SVD",
+        "fold_dark_coupling": "Fold dual dot fixed dark source",
+        "double_dark_coupling": "Fold dual dot double-dark source",
+        "double_dark_drift": "Dual derivative dot double-dark source"
+      }
+    },
+    "dual_drift.csv": {
+      "key": [
+        "Q",
+        "case",
+        "shell_length",
+        "delta_p",
+        "branch"
+      ],
+      "includes": "common geometry fields and listed columns; t,p when applicable",
+      "columns": {
+        "gap": "Signed critical eigenvalue 1-eta",
+        "gap_over_t": "gap/t",
+        "gap_slope_error": "Relative error against analytic slope",
+        "dual_drift_norm": "norm(ell-ell_fold)",
+        "dual_derivative_error": "Relative error of one-sided dual derivative",
+        "right_derivative_error": "Relative error of one-sided right-mode derivative",
+        "field_residual": "Nonlinear residual norm",
+        "eta_second": "Second generalized eigenvalue"
+      }
+    },
+    "fixed_responses.csv": {
+      "key": [
+        "Q",
+        "case",
+        "shell_length",
+        "delta_p",
+        "branch",
+        "source"
+      ],
+      "includes": "common geometry fields and listed columns; t,p when applicable",
+      "columns": {
+        "source": "fold_dark, double_dark, amplitude, translation_fixed, paired_fixed, moving_dark; paired omitted if degenerate",
+        "coupling": "ell dot source",
+        "coupling_over_t": "coupling/t",
+        "fold_coupling": "ell_fold dot current source",
+        "predicted_coupling_slope": "ell_prime dot current source",
+        "pole_gain": "Euclidean pole norm for unit source",
+        "signed_pole": "coupling/gap",
+        "predicted_signed_limit": "ell_prime dot source / gap_prime, fixed dark sources only",
+        "pole_limit_error": "Absolute vector error against analytic pole limit, fixed dark only",
+        "regular_gain": "Norm of deflated response",
+        "full_gain": "Norm of direct response",
+        "full_limit_error": "Norm of difference from sum of fold regular and analytic pole limits, fixed dark only",
+        "reconstruction_error": "Relative error direct vs pole plus regular",
+        "linear_residual": "Norm of Jv-b",
+        "face_pole_gain": "Norm of pole restricted to first exterior cell"
+      }
+    },
+    "leakage.csv": {
+      "key": [
+        "Q",
+        "case",
+        "shell_length",
+        "delta_p",
+        "branch",
+        "scaling",
+        "epsilon"
+      ],
+      "includes": "common geometry fields and listed columns; t,p when applicable",
+      "columns": {
+        "scaling": "fixed, sqrt_delta, delta",
+        "epsilon": "Signed leakage coefficient before distance scaling",
+        "actual_leakage": "Coefficient times scaling factor",
+        "source_norm": "Norm of b0 + actual_leakage phi_fold",
+        "critical_coupling": "Dual dot contaminated source",
+        "signed_pole": "Coupling/gap",
+        "pole_gain": "Pole norm divided by source norm",
+        "full_gain": "Response norm divided by source norm",
+        "extra_response_norm": "Norm of leakage-only response, no renormalization",
+        "extra_pole_signed": "Signed leakage-only pole coefficient",
+        "predicted_extra_pole_signed": "Leading approximation actual_leakage/(gap_prime*t)",
+        "superposition_residual": "Relative residual of combined response",
+        "direct_relative_error": "Independent direct solve relative agreement, extreme fixed epsilon only",
+        "epsilon_for_unit_extra_pole": "Absolute leakage amplitude yielding unit pole norm at this state"
+      }
+    },
+    "sheet_symmetry.csv": {
+      "key": [
+        "Q",
+        "case",
+        "shell_length",
+        "delta_p"
+      ],
+      "includes": "common geometry fields and listed columns; t,p when applicable",
+      "columns": {
+        "central_dual_derivative_error": "Relative central difference error vs analytic dual derivative",
+        "central_right_derivative_error": "Relative central difference error vs analytic right derivative",
+        "central_gap_derivative_error": "Relative central difference error vs analytic gap derivative",
+        "fold_dark_pole_sheet_difference": "Norm of pole vector difference between branches",
+        "fold_dark_full_sheet_difference": "Norm of full response vector difference between branches",
+        "double_dark_max_pole": "Maximum double-dark pole norm over two branches"
+      }
+    },
+    "preflight/parent_v68_transport.csv": {
+      "key": [
+        "Q",
+        "case",
+        "shell_length"
+      ],
+      "includes": "common geometry fields and listed columns; t,p when applicable",
+      "columns": {
+        "coupling_slope": "Quadratic fit coefficient of t for archived fold-dark coupling",
+        "gap_slope": "Quadratic fit coefficient of t for archived critical gap",
+        "fitted_signed_limit": "Ratio of fitted slopes",
+        "nearest_branch_minus": "Signed pole coefficient at closest negative branch",
+        "nearest_branch_plus": "Signed pole coefficient at closest positive branch",
+        "max_nearest_limit_error": "Maximum absolute difference from fitted limit",
+        "coupling_intercept": "Fitted coupling intercept",
+        "gap_intercept": "Fitted gap intercept"
+      }
+    }
+  },
+  "generator": "scripts/inspect_population_geometry_v69.py; preflight parent fit: scripts/check_v69_parent_transport.py"
+}

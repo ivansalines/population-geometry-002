@@ -1,0 +1,5 @@
+     fitted_signed_limit           max_nearest_limit_error          
+                     min       max                     min       max
+Q                                                                   
+216            -0.139450 -0.123378                0.000016  0.000017
+1269           -0.292844 -0.255492                0.000046  0.000057

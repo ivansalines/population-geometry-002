@@ -1,0 +1,73 @@
+./PARENT_V66_OUTPUT_SHA256.txt: OK
+./PARENT_V67_OUTPUT_SHA256.txt: OK
+./PARENT_V68_OUTPUT_SHA256.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./preflight/STATUS.md: OK
+./preflight/parent_authentication.log: OK
+./preflight/parent_transport.log: OK
+./preflight/parent_v68_transport.csv: OK
+./preflight/parent_v68_transport.txt: OK
+./preflight/self_test.log: OK
+./requirements.txt: OK
+./scripts/check_v65_parent_traces.py: OK
+./scripts/check_v67_real_trace.py: OK
+./scripts/check_v69_parent_transport.py: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/inspect_population_geometry_v57.py: OK
+./scripts/inspect_population_geometry_v58.py: OK
+./scripts/inspect_population_geometry_v59.py: OK
+./scripts/inspect_population_geometry_v60.py: OK
+./scripts/inspect_population_geometry_v61.py: OK
+./scripts/inspect_population_geometry_v62.py: OK
+./scripts/inspect_population_geometry_v63.py: OK
+./scripts/inspect_population_geometry_v64.py: OK
+./scripts/inspect_population_geometry_v65.py: OK
+./scripts/inspect_population_geometry_v66.py: OK
+./scripts/inspect_population_geometry_v67.py: OK
+./scripts/inspect_population_geometry_v68.py: OK
+./scripts/inspect_population_geometry_v69.py: OK
+./scripts/make_sendback.sh: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+V69 SELF TEST PASS {"derivative_residual": 6.535477016612696e-13, "gap_slope": -1.4623303288298102, "central_dual_error": 9.847461978703785e-07, "central_gap_error": 5.538606176279603e-07, "dark_sheet_difference": [0.003544511263718127, 0.00035428714204332654, 0.00011202262141292212], "double_dark_pole": [0.0007562865113163665, 7.304424092873475e-05, 2.3038004057400742e-05], "max_reconstruction": 1.7814711544143166e-11, "max_superposition_residual": 1.474862547636248e-11}
+V69 V68 AUTHENTICATED 8
+V68 V67 AUTHENTICATED 14
+V67 V66 AUTHENTICATED 11
+V59 PARENT AUTHENTICATED: 213 output files
+V69 216 close90 40.000000000000526 gap slope -1.0006589024465091 central dual error 8.249462715260132e-07 dark sheet difference 8.910662255568407e-05
+V69 216 close90 50.02506265664226 gap slope -1.0006589024467922 central dual error 8.246942253345207e-07 dark sheet difference 8.910673191562145e-05
+V69 216 close75 40.000000000000526 gap slope -1.0010877161211886 central dual error 1.0034530191241576e-06 dark sheet difference 8.689639187222085e-05
+V69 216 close75 50.02506265664226 gap slope -1.0010877161214686 central dual error 1.0032105594391388e-06 dark sheet difference 8.68965013354832e-05
+V69 216 close60 40.000000000000526 gap slope -1.0014579100757104 central dual error 7.717633319676126e-07 dark sheet difference 8.510471048890873e-05
+V69 216 close60 50.02506265664226 gap slope -1.0014579100759935 central dual error 7.719144518826518e-07 dark sheet difference 8.51048203976163e-05
+V69 216 close50 40.000000000000526 gap slope -1.001674692255314 central dual error 1.0118206966041974e-06 dark sheet difference 8.407956597060574e-05
+V69 216 close50 50.02506265664226 gap slope -1.0016746922555995 central dual error 1.011493007478717e-06 dark sheet difference 8.407967667796059e-05
+V69 216 close40 40.000000000000526 gap slope -1.001870271761657 central dual error 7.193843368687156e-07 dark sheet difference 8.308431184671297e-05
+V69 216 close40 50.02506265664226 gap slope -1.0018702717619457 central dual error 7.191529934417755e-07 dark sheet difference 8.308442219928494e-05
+V69 216 close25 40.000000000000526 gap slope -1.0021242001173307 central dual error 6.350238166114562e-07 dark sheet difference 8.188135414343452e-05
+V69 216 close25 50.02506265664226 gap slope -1.0021242001176174 central dual error 6.348883855099479e-07 dark sheet difference 8.188146549421147e-05
+V69 216 base 40.000000000000526 gap slope -1.0023469477013736 central dual error 5.554442257117073e-07 dark sheet difference 8.086736827679007e-05
+V69 216 base 50.02506265664226 gap slope -1.0023469477016638 central dual error 5.55501076719471e-07 dark sheet difference 8.086747934364617e-05
+V69 216 axial2 40.000000000000526 gap slope -1.0024133653725589 central dual error 9.323568512662509e-07 dark sheet difference 7.977445113123648e-05
+V69 216 axial2 50.02506265664226 gap slope -1.0024133653728637 central dual error 9.318201009826318e-07 dark sheet difference 7.977456347499362e-05
+V69 1269 close90 40.000000000000526 gap slope -0.7221206460067541 central dual error 8.184294565971427e-07 dark sheet difference 0.0003114654719537059
+V69 1269 close90 50.02506265664226 gap slope -0.7221206460067546 central dual error 8.184291769184916e-07 dark sheet difference 0.00031146547246549444
+V69 1269 close75 40.000000000000526 gap slope -0.7260915262337182 central dual error 8.151000940248458e-07 dark sheet difference 0.00030021343768349857
+V69 1269 close75 50.02506265664226 gap slope -0.7260915262337201 central dual error 8.150995792597315e-07 dark sheet difference 0.00030021343730936577
+V69 1269 close60 40.000000000000526 gap slope -0.7293707261594354 central dual error 8.117441944353002e-07 dark sheet difference 0.0002909742159739643
+V69 1269 close60 50.02506265664226 gap slope -0.7293707261594349 central dual error 8.117436003978326e-07 dark sheet difference 0.0002909742150964955
+V69 1269 close50 40.000000000000526 gap slope -0.7312407572835181 central dual error 9.004990790555195e-07 dark sheet difference 0.0002854846491790619
+V69 1269 close50 50.02506265664226 gap slope -0.731240757283517 central dual error 9.004956705571261e-07 dark sheet difference 0.0002854846495401539
+V69 1269 close40 40.000000000000526 gap slope -0.7329118868241749 central dual error 8.105387536235049e-07 dark sheet difference 0.0002807008792938338
+V69 1269 close40 50.02506265664226 gap slope -0.7329118868241776 central dual error 8.10539675767927e-07 dark sheet difference 0.0002807008788675601
+V69 1269 close25 40.000000000000526 gap slope -0.7351620008831049 central dual error 8.076399719170498e-07 dark sheet difference 0.00027423009897075345
+V69 1269 close25 50.02506265664226 gap slope -0.7351620008831047 central dual error 8.076388789454846e-07 dark sheet difference 0.00027423009922134363
+V69 1269 base 40.000000000000526 gap slope -0.7376536765377999 central dual error 8.061372969866594e-07 dark sheet difference 0.00026684774698565716
+V69 1269 base 50.02506265664226 gap slope -0.7376536765378005 central dual error 8.061377600775286e-07 dark sheet difference 0.00026684774645904184
+V69 1269 axial2 40.000000000000526 gap slope -0.737758891133368 central dual error 8.063261830942338e-07 dark sheet difference 0.00026235532403997224
+V69 1269 axial2 50.02506265664226 gap slope -0.737758891133369 central dual error 8.063153524884973e-07 dark sheet difference 0.0002623553239466622
+V69 COMPLETE FINITE_SHELL_DUAL_DRIFT_AND_FIXED_COMPENSATION_DIAGNOSTIC_ONLY
