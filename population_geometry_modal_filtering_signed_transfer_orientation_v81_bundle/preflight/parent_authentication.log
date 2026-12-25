@@ -1,0 +1,14 @@
+SCIENTIFIC_REPORT.md: OK
+attenuation.csv: OK
+attenuation_fits.csv: OK
+branch_checks.csv: OK
+csv_dictionary.json: OK
+folds.csv: OK
+kernel_mesh_comparison.csv: OK
+mesh_comparison.csv: OK
+parent_replay.csv: OK
+run_report.json: OK
+shape_comparison.csv: OK
+signed_kernel.csv: OK
+source_catalog.csv: OK
+superposition.csv: OK

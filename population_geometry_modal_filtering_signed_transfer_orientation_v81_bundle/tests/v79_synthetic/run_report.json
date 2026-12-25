@@ -1,0 +1,83 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_STATIC_ORTHOGONAL_TRANSMISSION_DIAGNOSTIC_ONLY",
+  "synthetic": true,
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v76": "population_geometry_v76",
+    "parent_v77": "population_geometry_v77",
+    "parent_v78": "population_geometry_v78",
+    "out_dir": "population_geometry_v79",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": true,
+    "synthetic_output": "preflight/synthetic"
+  },
+  "synthetic_design": {
+    "deltas": [
+      0.036,
+      0.024,
+      0.012
+    ],
+    "geometries": {
+      "reference": [
+        0.1,
+        12.0
+      ],
+      "coarse": [
+        0.2,
+        12.0
+      ],
+      "longer": [
+        0.1,
+        16.0
+      ]
+    }
+  },
+  "parent_v77": "07e5e512560cc9101884796da36bab039c1f8a9f9af9ade699d151493154ec92",
+  "parent_v78": "4c88ac287c1ba300afcc8f163fc9cf2c6cb63f5a4a625a07728857c14cbe522a",
+  "rows": {
+    "folds": 1,
+    "branch_checks": 6,
+    "parity_profiles": 24,
+    "axial_profiles": 2880,
+    "radial_channels": 144,
+    "spatial_bands": 168,
+    "scaling_fits": 48,
+    "root_field_checks": 12,
+    "geometry_attribution": 6,
+    "root_spatial": 192,
+    "root_radial": 144,
+    "robustness_folds": 3,
+    "body_checks": 36,
+    "body_robustness": 216,
+    "body_spatial": 1728,
+    "body_radial": 1296,
+    "parent_replay": 42,
+    "robustness_ratios": 216
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "limitations": [
+    "Static, not causal propagation. Root attribution is reference grid only.",
+    "Fixed tangent v77 counterfactual is algebraic, not a new physical solution.",
+    "Body source support is varied on reference grid; h/2 coarsening and +10 length use original support only. No radial refinement.",
+    "Original source coefficients are fixed and not re-darkened on altered domains.",
+    "Common observation plane z>10; squared norm is not energy. Inherited root resolution flags are proxies."
+  ]
+}

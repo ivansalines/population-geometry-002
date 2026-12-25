@@ -1,0 +1,6 @@
+Q,group,experiment,variant,resolved_pairs,relative_exponent,expected_exponent
+0,synthetic,frozen_trace,native,4,0.4959509062913536,0.5
+0,synthetic,frozen_trace,balanced,2,,1.5
+0,synthetic,frozen_trace,balanced_visible,2,,1.5
+0,synthetic,frozen_trace,negative,3,0.6979952100385395,0.5
+0,synthetic,frozen_trace,positive,3,0.49213529571083836,0.5

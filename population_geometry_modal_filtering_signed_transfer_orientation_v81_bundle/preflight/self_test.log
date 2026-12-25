@@ -1,0 +1,5 @@
+V81 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.036}
+V81 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.024}
+V81 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'reference', 'target_delta': 0.012}
+V81 LEVEL COMPLETE {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace', 'geometry': 'coarse', 'target_delta': 0.036}
+V81 SELF TEST PASS

@@ -1,0 +1,50 @@
+{
+  "classification": "FINITE_RADIAL_FROZEN_TRACE_STATIC_MODAL_FILTERING_ATTRIBUTION_DIAGNOSTIC_ONLY",
+  "arguments": {
+    "parent": "population_geometry_v58",
+    "parent_v74": "population_geometry_v74",
+    "parent_v80": "population_geometry_v80",
+    "out_dir": "population_geometry_v81",
+    "q": [
+      216,
+      1269
+    ],
+    "cases": [
+      "close90",
+      "base"
+    ],
+    "deltas": [
+      0.036,
+      0.018,
+      0.009,
+      0.006
+    ],
+    "self_test": false
+  },
+  "parent_v80": "db9331aea33c2320d1a9b855d089f1f89d6200acc1b8ccf2216b3c16f49651cc",
+  "rows": {
+    "folds": 8,
+    "vacuum_modes": 3200,
+    "branch_checks": 480,
+    "transfer": 6480,
+    "attribution": 38880,
+    "signed_channels": 38880,
+    "orientation": 1620,
+    "restart_windows": 7200,
+    "parent_replay": 6240,
+    "mesh_comparison": 864
+  },
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.4.1",
+    "scipy": "1.17.1"
+  },
+  "limitations": [
+    "Static matched-linear far closure; no time, energy or causal propagation.",
+    "Full odd equation is decomposed into sheet-mean and sheet-contrast potentials, each split into radial diagonal and off-diagonal contributions.",
+    "Pole removal and fold projection are nonlocal bookkeeping terms, not physical local interactions.",
+    "Anchor snapped to first grid node at or beyond support; compare equal node distances.",
+    "All vector norms use all radial channels; signed CSV retains first six. No interval resolution certificate; small defects can be ill-conditioned.",
+    "Fixed radial grid; reference and coarser axial grid only."
+  ]
+}
