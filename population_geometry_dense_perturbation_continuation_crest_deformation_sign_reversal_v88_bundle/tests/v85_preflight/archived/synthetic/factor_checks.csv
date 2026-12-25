@@ -1,0 +1,7 @@
+Q,group,experiment,geometry,target_delta,observable,z,target_channel,measurement_region,complement_min_relative_eigenvalue,target_min_relative_eigenvalue,complement_reconstruction_error,target_reconstruction_error
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,slice,-2.4116264218168198e-14,-5.2545517134742584e-15,2.5507576006005962e-14,6.90726509888429e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,tail,-8.516035428457422e-15,-1.4860617837408743e-15,8.8557430145507e-15,2.003896238997064e-15
+0,synthetic,frozen_trace,reference,0.036,regular_orthogonal_odd,10.0,0,whole,3.4215035200553477e-16,-1.2141030130908086e-18,1.986105042440841e-15,9.04463685579505e-16
+0,synthetic,frozen_trace,reference,0.024,regular_orthogonal_odd,10.0,0,slice,-4.1619081871881395e-14,-7.313710181162469e-15,5.061677143276027e-14,9.470222822492807e-15
+0,synthetic,frozen_trace,reference,0.024,regular_orthogonal_odd,10.0,0,tail,-6.0308415992921635e-15,-1.1918301568363726e-15,5.879299431519004e-15,1.6534806618004802e-15
+0,synthetic,frozen_trace,reference,0.024,regular_orthogonal_odd,10.0,0,whole,3.5269035833528956e-16,-8.395104089420133e-19,4.635357447495522e-16,7.694912070221874e-16
