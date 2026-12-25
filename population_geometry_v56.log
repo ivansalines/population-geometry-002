@@ -1,0 +1,94 @@
+./ENVIRONMENT.txt: OK
+./README.md: OK
+./csv_dictionary.json: OK
+./inputs/parent_v55_sendback.zip: OK
+./preflight/diagnostics/W4_Q1269/SCIENTIFIC_REPORT.md: OK
+./preflight/diagnostics/W4_Q1269/csv_dictionary.json: OK
+./preflight/diagnostics/W4_Q1269/modal_replay.csv: OK
+./preflight/diagnostics/W4_Q1269/output_sha256.txt: OK
+./preflight/diagnostics/W4_Q1269/parent_modal_fit.csv: OK
+./preflight/diagnostics/W4_Q1269/run_report.json: OK
+./preflight/diagnostics/W4_Q1269/scientific_summary.json: OK
+./preflight/diagnostics/W4_Q1269/translation_boundary.csv: OK
+./preflight/diagnostics/W4_Q1269/translation_perturbations.csv: OK
+./preflight/diagnostics/W4_Q216/SCIENTIFIC_REPORT.md: OK
+./preflight/diagnostics/W4_Q216/csv_dictionary.json: OK
+./preflight/diagnostics/W4_Q216/modal_replay.csv: OK
+./preflight/diagnostics/W4_Q216/output_sha256.txt: OK
+./preflight/diagnostics/W4_Q216/parent_modal_fit.csv: OK
+./preflight/diagnostics/W4_Q216/run_report.json: OK
+./preflight/diagnostics/W4_Q216/scientific_summary.json: OK
+./preflight/diagnostics/W4_Q216/translation_boundary.csv: OK
+./preflight/diagnostics/W4_Q216/translation_perturbations.csv: OK
+./preflight/preflight.log: OK
+./preflight/short_full_grid.log: OK
+./preflight/short_full_grid_Q1269/SCIENTIFIC_REPORT.md: OK
+./preflight/short_full_grid_Q1269/continuation_summary.csv: OK
+./preflight/short_full_grid_Q1269/endpoint_comparison.csv: OK
+./preflight/short_full_grid_Q1269/field_history.csv: OK
+./preflight/short_full_grid_Q1269/field_mode_amplitudes.csv: OK
+./preflight/short_full_grid_Q1269/handover_summary.csv: OK
+./preflight/short_full_grid_Q1269/run_report.json: OK
+./requirements.txt: OK
+./scripts/inspect_population_geometry_v53.py: OK
+./scripts/inspect_population_geometry_v54.py: OK
+./scripts/inspect_population_geometry_v55.py: OK
+./scripts/inspect_population_geometry_v56.py: OK
+./scripts/run_on_server.sh: OK
+./scripts/toroid_solver_rigorous_par.py: OK
+Q216 tangent JVP parity 1.48e-16
+Q216 spectrum shift 0.02
+Q216 spectrum shift -0.227
+Q216 extended h=0.05: 1/2
+Q216 extended h=0.05: 2/2
+Q216 double h=0.05: 1/2
+Q216 double h=0.05: 2/2
+Q216 even_extended h=0.05: 1/2
+Q216 even_extended h=0.05: 2/2
+V56 SELF TEST PASS: modal crossing, local quotient, precision branches, charge, translation perturbations
+Q1269 authenticated parent; pair=(5, 6), eigenvalues=[-0.23983541 -0.2088111 ]
+Q1269 translation overlap=0.999999903; predictions={'t0_h0': 63.28701996063313, 't0_h0.2': 66.12617566019013, 't0_h0.1': 64.7066453269496, 't0_h0.05': 63.99684491816928, 't32_h0': 63.64189020786402, 't32_h0.2': 65.0613953920913, 't32_h0.1': 64.35166655703051, 't32_h0.05': 63.99678451932207}
+Q1269 extended h=0.2: 60/240
+Q1269 extended h=0.2: 120/240
+Q1269 extended h=0.2: 180/240
+Q1269 extended h=0.2: 240/240
+Q1269 extended h=0.1: 120/480
+Q1269 extended h=0.1: 240/480
+Q1269 extended h=0.1: 360/480
+Q1269 extended h=0.1: 480/480
+Q1269 extended h=0.05: 240/960
+Q1269 extended h=0.05: 480/960
+Q1269 extended h=0.05: 720/960
+Q1269 extended h=0.05: 960/960
+Q1269 double h=0.05: 240/960
+Q1269 double h=0.05: 480/960
+Q1269 double h=0.05: 720/960
+Q1269 double h=0.05: 960/960
+Q1269 even_extended h=0.05: 240/960
+Q1269 even_extended h=0.05: 480/960
+Q1269 even_extended h=0.05: 720/960
+Q1269 even_extended h=0.05: 960/960
+V56 COMPLETE Q1269 FINITE_HORIZON_MODAL_HANDOVER_AND_LOCAL_TRANSLATION_QUOTIENT_DIAGNOSTIC_ONLY diagnostics_only=False
+Q216 authenticated parent; pair=(5, 3), eigenvalues=[-0.08862552 -0.14736339]
+Q216 translation overlap=0.999928876; predictions={'t0_h0': None, 't0_h0.2': None, 't0_h0.1': None, 't0_h0.05': None, 't32_h0': None, 't32_h0.2': None, 't32_h0.1': None, 't32_h0.05': None}
+Q216 extended h=0.2: 60/240
+Q216 extended h=0.2: 120/240
+Q216 extended h=0.2: 180/240
+Q216 extended h=0.2: 240/240
+Q216 extended h=0.1: 120/480
+Q216 extended h=0.1: 240/480
+Q216 extended h=0.1: 360/480
+Q216 extended h=0.1: 480/480
+Q216 extended h=0.05: 240/960
+Q216 extended h=0.05: 480/960
+Q216 extended h=0.05: 720/960
+Q216 extended h=0.05: 960/960
+Q216 double h=0.05: 240/960
+Q216 double h=0.05: 480/960
+Q216 double h=0.05: 720/960
+Q216 double h=0.05: 960/960
+Q216 even_extended h=0.05: 240/960
+Q216 even_extended h=0.05: 480/960
+Q216 even_extended h=0.05: 720/960
+Q216 even_extended h=0.05: 960/960
+V56 COMPLETE Q216 FINITE_HORIZON_MODAL_HANDOVER_AND_LOCAL_TRANSLATION_QUOTIENT_DIAGNOSTIC_ONLY diagnostics_only=False

@@ -1,0 +1,16 @@
+Q216 tangent JVP parity 1.48e-16
+Q216 spectrum shift 0.02
+Q216 spectrum shift -0.227
+Q216 extended h=0.05: 1/2
+Q216 extended h=0.05: 2/2
+Q216 double h=0.05: 1/2
+Q216 double h=0.05: 2/2
+Q216 even_extended h=0.05: 1/2
+Q216 even_extended h=0.05: 2/2
+V56 SELF TEST PASS: modal crossing, local quotient, precision branches, charge, translation perturbations
+Q1269 authenticated parent; pair=(5, 6), eigenvalues=[-0.23983541 -0.2088111 ]
+Q1269 translation overlap=0.999999903; predictions={'t0_h0': 63.28701996063313, 't0_h0.2': 66.12617566019013, 't0_h0.1': 64.7066453269496, 't0_h0.05': 63.99684491816928, 't32_h0': 63.64189020786402, 't32_h0.2': 65.0613953920913, 't32_h0.1': 64.35166655703051, 't32_h0.05': 63.99678451932207}
+V56 COMPLETE Q1269 FINITE_HORIZON_MODAL_HANDOVER_AND_LOCAL_TRANSLATION_QUOTIENT_DIAGNOSTIC_ONLY diagnostics_only=True
+Q216 authenticated parent; pair=(5, 3), eigenvalues=[-0.08862552 -0.14736339]
+Q216 translation overlap=0.999928876; predictions={'t0_h0': None, 't0_h0.2': None, 't0_h0.1': None, 't0_h0.05': None, 't32_h0': None, 't32_h0.2': None, 't32_h0.1': None, 't32_h0.05': None}
+V56 COMPLETE Q216 FINITE_HORIZON_MODAL_HANDOVER_AND_LOCAL_TRANSLATION_QUOTIENT_DIAGNOSTIC_ONLY diagnostics_only=True

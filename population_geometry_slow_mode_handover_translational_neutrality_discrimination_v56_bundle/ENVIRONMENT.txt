@@ -1,0 +1,4 @@
+Python executable: override with PYTHON_BIN (server command uses python3.13).
+Requires NumPy longdouble with mantissa wider than float64 (x86 extended precision recommended).
+All sparse linear algebra is float64; field evolution and differential probes use mixed precision as documented.
+Preflight environment: 3.13.5 numpy 2.3.5 scipy 1.17.0 pandas 2.2.3 longdouble mantissa 64

@@ -1,0 +1,29 @@
+Q216 tangent JVP parity 1.48e-16
+Q216 spectrum shift 0.02
+Q216 spectrum shift -0.227
+Q216 extended h=0.05: 1/2
+Q216 extended h=0.05: 2/2
+Q216 double h=0.05: 1/2
+Q216 double h=0.05: 2/2
+Q216 even_extended h=0.05: 1/2
+Q216 even_extended h=0.05: 2/2
+V56 SELF TEST PASS: modal crossing, local quotient, precision branches, charge, translation perturbations
+Q1269 authenticated parent; pair=(5, 6), eigenvalues=[-0.23983541 -0.2088111 ]
+Q1269 translation overlap=0.999999903; predictions={'t0_h0': 63.28701996063313, 't0_h0.2': 66.12617566019013, 't0_h0.1': 64.7066453269496, 't0_h0.05': 63.99684491816928, 't32_h0': 63.64189020786402, 't32_h0.2': 65.0613953920913, 't32_h0.1': 64.35166655703051, 't32_h0.05': 63.99678451932207}
+Q1269 extended h=0.1: 1/2
+Q1269 extended h=0.1: 2/2
+Q1269 extended h=0.05: 1/4
+Q1269 extended h=0.05: 2/4
+Q1269 extended h=0.05: 3/4
+Q1269 extended h=0.05: 4/4
+Q1269 double h=0.05: 1/4
+Q1269 double h=0.05: 2/4
+Q1269 double h=0.05: 3/4
+Q1269 double h=0.05: 4/4
+Q1269 even_extended h=0.05: 1/4
+Q1269 even_extended h=0.05: 2/4
+Q1269 even_extended h=0.05: 3/4
+Q1269 even_extended h=0.05: 4/4
+/mnt/data/population_geometry_slow_mode_handover_translational_neutrality_discrimination_v56_bundle/scripts/inspect_population_geometry_v56.py:163: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  df=pd.concat(hist,ignore_index=True);am=pd.concat(amp,ignore_index=True);df.to_csv(out/'field_history.csv',index=False);am.to_csv(out/'field_mode_amplitudes.csv',index=False);np.savez_compressed(out/'terminal_fields.npz',**ends)
+V56 COMPLETE Q1269 FINITE_HORIZON_MODAL_HANDOVER_AND_LOCAL_TRANSLATION_QUOTIENT_DIAGNOSTIC_ONLY diagnostics_only=False

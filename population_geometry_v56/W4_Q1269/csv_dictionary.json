@@ -1,0 +1,551 @@
+{
+  "version": "v56",
+  "conventions": {
+    "generator": "scripts/inspect_population_geometry_v56.py",
+    "parent": "authenticated v55 sendback",
+    "time": "numerical relaxation, not physical time",
+    "normalization": "weighted L2 norm with 2*pi*R*dR*dZ/Q; eigenvector signs inherited",
+    "missing": "Blank means not applicable or no observed crossing, never interpreted as zero. State probe norm blank for double branch; modal state probe zero by explicit convention."
+  },
+  "tables": {
+    "parent_modal_fit.csv": {
+      "keys": [
+        "Q",
+        "mode_index"
+      ],
+      "description": "Fit frozen scalar implicit recurrence to measured v55 amplitudes.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "Q": {
+          "units": "identifier",
+          "meaning": "Target charge of Winding 4 case."
+        },
+        "mode_index": {
+          "units": "identifier",
+          "meaning": "Zero-based column index in authenticated v55 basis."
+        },
+        "eigenvalue": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Archived signed tangent Ritz eigenvalue."
+        },
+        "a0": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed mode coefficient at parent t=0."
+        },
+        "a32": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed mode coefficient at parent t=32."
+        },
+        "max_abs_parent_prediction_error": {
+          "units": "charge-normalized force norm",
+          "meaning": "Largest absolute signed-coefficient error over archived parent records versus frozen h=.05 recurrence."
+        },
+        "endpoint_relative_error": {
+          "units": "dimensionless",
+          "meaning": "Absolute endpoint prediction error divided by absolute observed coefficient, guarded at 1e-300; may be large near zero."
+        }
+      }
+    },
+    "modal_replay.csv": {
+      "keys": [
+        "Q",
+        "anchor",
+        "dt",
+        "elapsed",
+        "mode_index"
+      ],
+      "description": "Conditional frozen sampled modal evolution; t32 anchor not evaluated before 32.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "Q": {
+          "units": "identifier",
+          "meaning": "Target charge of Winding 4 case."
+        },
+        "anchor": {
+          "units": "identifier",
+          "meaning": "Conditional replay anchor: v55_t0 or v55_t32."
+        },
+        "dt": {
+          "units": "numerical relaxation time",
+          "meaning": "Integration step; 0 only for continuous modal prediction."
+        },
+        "elapsed": {
+          "units": "numerical relaxation time",
+          "meaning": "Time since start of v55 continuation; v56 starts at 32."
+        },
+        "mode_index": {
+          "units": "identifier",
+          "meaning": "Zero-based column index in authenticated v55 basis."
+        },
+        "eigenvalue": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Archived signed tangent Ritz eigenvalue."
+        },
+        "signed_amplitude": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed coefficient in archived eigenvector orientation."
+        },
+        "fraction": {
+          "units": "dimensionless",
+          "meaning": "Squared modal amplitude divided by total squared sampled modal amplitudes in replay."
+        }
+      }
+    },
+    "field_history.csv": {
+      "keys": [
+        "Q",
+        "branch",
+        "dt",
+        "elapsed"
+      ],
+      "description": "Actual numerical-flow continuation; recorded rows, paths accumulated on all steps.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "Q": {
+          "units": "identifier",
+          "meaning": "Target charge of Winding 4 case."
+        },
+        "branch": {
+          "units": "identifier",
+          "meaning": "Integration policy: extended, double, or even_extended."
+        },
+        "dt": {
+          "units": "numerical relaxation time",
+          "meaning": "Integration step; 0 only for continuous modal prediction."
+        },
+        "elapsed": {
+          "units": "numerical relaxation time",
+          "meaning": "Time since start of v55 continuation; v56 starts at 32."
+        },
+        "extension_time": {
+          "units": "numerical relaxation time",
+          "meaning": "Time since v56 start at t=32."
+        },
+        "path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated norm of actual normalized step increments."
+        },
+        "shape_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated norm after local midpoint axial projection removal."
+        },
+        "translation_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated absolute local axial displacement coefficient."
+        },
+        "shift_path": {
+          "units": "spatial grid units",
+          "meaning": "Sum of absolute infinitesimal axial coordinate shifts."
+        },
+        "shift_net": {
+          "units": "spatial grid units",
+          "meaning": "Sum of signed infinitesimal axial coordinate shifts; positive toward +z."
+        },
+        "centroid_change": {
+          "units": "spatial grid units",
+          "meaning": "Charge centroid minus branch start centroid."
+        },
+        "net_displacement": {
+          "units": "charge-normalized field norm",
+          "meaning": "Norm of actual branch endpoint minus its branch start."
+        },
+        "floor_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated norm of floor correction."
+        },
+        "renorm_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated norm of retraction correction, including even projection for even branch."
+        },
+        "pair_ratio": {
+          "units": "dimensionless",
+          "meaning": "Absolute secondary amplitude / absolute primary amplitude, guarded denominator."
+        },
+        "force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Current charge-tangent force norm."
+        },
+        "gamma": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Actual Rayleigh log-force rate using current projected J."
+        },
+        "transverse_abs": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Norm of PJF - gamma F."
+        },
+        "transverse_rate": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Absolute transverse action divided by actual force norm."
+        },
+        "pair_transverse_abs": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Norm of frozen two-mode (lambda_i-pair_gamma)*a_i."
+        },
+        "unsampled_force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Force norm outside archived basis after reprojecting sampled force onto current tangent."
+        },
+        "transverse_unsampled_action": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Norm of PJ R - gamma R for force R outside sampled basis."
+        },
+        "transverse_sampled_action": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Norm of total transverse vector minus unsampled contribution; same gamma."
+        },
+        "pair_gamma": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Frozen two-mode Rayleigh rate."
+        },
+        "pair_coverage": {
+          "units": "dimensionless",
+          "meaning": "Sum of pair squared amplitudes divided by squared actual force norm."
+        },
+        "sampled_coverage": {
+          "units": "dimensionless",
+          "meaning": "Sum of all sampled squared amplitudes divided by squared actual force norm."
+        },
+        "force_arithmetic_probe": {
+          "units": "charge-normalized force norm",
+          "meaning": "Force norm difference on same rounded field, double vs extended."
+        },
+        "force_state_probe": {
+          "units": "charge-normalized force norm",
+          "meaning": "Force norm difference actual extended vs rounded extended; blank for double branch."
+        },
+        "transverse_arithmetic_probe": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Norm of transverse-vector discrepancy from double vs extended evaluation of same rounded field."
+        },
+        "translation_force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed force component along normalized positive axial translation tangent."
+        },
+        "shape_force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Force norm after axial tangent removal."
+        },
+        "odd_force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Norm of z-odd force."
+        },
+        "centroid": {
+          "units": "spatial grid units",
+          "meaning": "Charge-weighted axial coordinate."
+        },
+        "charge_relative_error": {
+          "units": "dimensionless",
+          "meaning": "Absolute relative charge error of actual state."
+        },
+        "min_rho": {
+          "units": "field amplitude",
+          "meaning": "Minimum field value (for paired perturbations, minimum over both)."
+        }
+      }
+    },
+    "field_mode_amplitudes.csv": {
+      "keys": [
+        "Q",
+        "branch",
+        "dt",
+        "elapsed",
+        "mode_index"
+      ],
+      "description": "Actual force modal coefficients and precision probes.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "Q": {
+          "units": "identifier",
+          "meaning": "Target charge of Winding 4 case."
+        },
+        "branch": {
+          "units": "identifier",
+          "meaning": "Integration policy: extended, double, or even_extended."
+        },
+        "dt": {
+          "units": "numerical relaxation time",
+          "meaning": "Integration step; 0 only for continuous modal prediction."
+        },
+        "elapsed": {
+          "units": "numerical relaxation time",
+          "meaning": "Time since start of v55 continuation; v56 starts at 32."
+        },
+        "mode_index": {
+          "units": "identifier",
+          "meaning": "Zero-based column index in authenticated v55 basis."
+        },
+        "eigenvalue": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Archived signed tangent Ritz eigenvalue."
+        },
+        "signed_amplitude": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed coefficient in archived eigenvector orientation."
+        },
+        "arithmetic_probe": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed modal coefficient of F_double minus F_extended, same rounded field."
+        },
+        "state_probe": {
+          "units": "charge-normalized force norm",
+          "meaning": "Signed modal coefficient of F_actual_extended minus F_rounded_extended; zero by convention in double branch."
+        },
+        "force_fraction": {
+          "units": "dimensionless",
+          "meaning": "Squared signed mode amplitude divided by squared actual tangent force norm."
+        }
+      }
+    },
+    "handover_summary.csv": {
+      "keys": [
+        "branch",
+        "dt"
+      ],
+      "description": "Pair crossing and diagnostic robustness condition; Q specified by output directory.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "branch": {
+          "units": "identifier",
+          "meaning": "Integration policy: extended, double, or even_extended."
+        },
+        "dt": {
+          "units": "numerical relaxation time",
+          "meaning": "Integration step; 0 only for continuous modal prediction."
+        },
+        "crossing_interpolated": {
+          "units": "numerical relaxation time",
+          "meaning": "First interpolated positive crossing of secondary minus primary absolute amplitude; blank if absent."
+        },
+        "first_three_probe_separated": {
+          "units": "numerical relaxation time",
+          "meaning": "First of three consecutive samples satisfying positive gap >10x two-mode probe sum and pair coverage >.95; blank if absent."
+        },
+        "initial_ratio": {
+          "units": "dimensionless",
+          "meaning": "Initial pair amplitude ratio."
+        },
+        "final_ratio": {
+          "units": "dimensionless",
+          "meaning": "Final pair amplitude ratio."
+        },
+        "final_pair_amplitude": {
+          "units": "charge-normalized force norm",
+          "meaning": "Euclidean norm of final two signed amplitudes."
+        }
+      }
+    },
+    "continuation_summary.csv": {
+      "keys": [
+        "branch",
+        "dt"
+      ],
+      "description": "Actual terminal and path summaries; Q specified by output directory.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "branch": {
+          "units": "identifier",
+          "meaning": "Integration policy: extended, double, or even_extended."
+        },
+        "dt": {
+          "units": "numerical relaxation time",
+          "meaning": "Integration step; 0 only for continuous modal prediction."
+        },
+        "initial_force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Initial recorded force norm."
+        },
+        "final_force": {
+          "units": "charge-normalized force norm",
+          "meaning": "Final recorded force norm."
+        },
+        "path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated norm of actual normalized step increments."
+        },
+        "shape_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated norm after local midpoint axial projection removal."
+        },
+        "translation_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Accumulated absolute local axial displacement coefficient."
+        },
+        "last_half_shape_path": {
+          "units": "charge-normalized field norm",
+          "meaning": "Final shape path minus shape path at half_sample_elapsed."
+        },
+        "half_sample_elapsed": {
+          "units": "numerical relaxation time",
+          "meaning": "Absolute time of sample nearest extension midpoint."
+        },
+        "shift_net": {
+          "units": "spatial grid units",
+          "meaning": "Sum of signed infinitesimal axial coordinate shifts; positive toward +z."
+        },
+        "centroid_change": {
+          "units": "spatial grid units",
+          "meaning": "Charge centroid minus branch start centroid."
+        },
+        "final_pair_ratio": {
+          "units": "dimensionless",
+          "meaning": "Final pair amplitude ratio."
+        },
+        "final_pair_coverage": {
+          "units": "dimensionless",
+          "meaning": "Final pair fraction of actual force norm squared."
+        },
+        "final_transverse_abs": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Final actual absolute transverse norm."
+        },
+        "final_pair_transverse_abs": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Final frozen pair transverse norm."
+        },
+        "final_transverse_arithmetic_probe": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Final same-rounded-state arithmetic discrepancy norm."
+        },
+        "final_transverse_unsampled_action": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Final complementary transverse action norm."
+        },
+        "final_transverse_sampled_action": {
+          "units": "charge-normalized force norm / numerical relaxation time",
+          "meaning": "Final sampled transverse action norm."
+        },
+        "max_charge_relative_error": {
+          "units": "dimensionless",
+          "meaning": "Maximum recorded relative charge error."
+        }
+      }
+    },
+    "endpoint_comparison.csv": {
+      "keys": [
+        "branch_a",
+        "branch_b"
+      ],
+      "description": "Equal-time pairwise endpoint differences; Q specified by output directory.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "branch_a": {
+          "units": "identifier",
+          "meaning": "First branch endpoint key."
+        },
+        "branch_b": {
+          "units": "identifier",
+          "meaning": "Second branch endpoint key."
+        },
+        "endpoint_distance": {
+          "units": "charge-normalized field norm",
+          "meaning": "Norm of endpoint A minus endpoint B."
+        },
+        "shape_distance": {
+          "units": "charge-normalized field norm",
+          "meaning": "Norm of endpoint difference after local axial projection removal."
+        },
+        "translation_component": {
+          "units": "charge-normalized field norm",
+          "meaning": "Signed axial coefficient of endpoint A minus B."
+        },
+        "linearized_shift": {
+          "units": "spatial grid units",
+          "meaning": "Signed axial displacement coefficient divided by local translation derivative norm."
+        }
+      }
+    },
+    "translation_boundary.csv": {
+      "keys": [
+        "Q",
+        "edge_cells"
+      ],
+      "description": "Edge localization at t32; strips at both axial boundaries.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "Q": {
+          "units": "identifier",
+          "meaning": "Target charge of Winding 4 case."
+        },
+        "edge_cells": {
+          "units": "cells",
+          "meaning": "Number of axial edge cells included on each side."
+        },
+        "edge_width": {
+          "units": "spatial grid units",
+          "meaning": "Width of edge strip on each axial side."
+        },
+        "charge_fraction": {
+          "units": "dimensionless",
+          "meaning": "Normalized charge in indicated axial edge cells."
+        },
+        "translation_norm_fraction": {
+          "units": "dimensionless",
+          "meaning": "Squared norm fraction of axial tangent in indicated edge cells."
+        },
+        "J_translation_norm_fraction": {
+          "units": "dimensionless",
+          "meaning": "Squared norm fraction of tangent action on axial tangent in indicated edge cells."
+        }
+      }
+    },
+    "translation_perturbations.csv": {
+      "keys": [
+        "Q",
+        "method",
+        "shift"
+      ],
+      "description": "Centered finite translation response at t32, two methods.",
+      "source_generator": "inspect_population_geometry_v56.py",
+      "columns": {
+        "Q": {
+          "units": "identifier",
+          "meaning": "Target charge of Winding 4 case."
+        },
+        "method": {
+          "units": "identifier",
+          "meaning": "Translation construction: tangent_retraction or cubic_shift_clamped."
+        },
+        "shift": {
+          "units": "spatial grid units",
+          "meaning": "Positive magnitude of paired spatial shift; plus translates toward +z."
+        },
+        "tangent_norm": {
+          "units": "charge-normalized field norm / spatial grid unit",
+          "meaning": "Norm of centered field difference per unit shift."
+        },
+        "tangent_translation_overlap": {
+          "units": "dimensionless",
+          "meaning": "Squared normalized overlap of centered perturbation tangent with derivative-based axial tangent."
+        },
+        "neutral_overlap": {
+          "units": "dimensionless",
+          "meaning": "Squared normalized overlap of centered perturbation tangent with archived neutral vector."
+        },
+        "response_rayleigh": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Rayleigh rate of centered force difference along centered field difference."
+        },
+        "response_residual": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Norm of centered response minus Rayleigh times displacement divided by displacement norm."
+        },
+        "response_neutral_rate": {
+          "units": "inverse numerical relaxation time",
+          "meaning": "Signed centered response coefficient divided by signed centered displacement coefficient on archived neutral vector."
+        },
+        "centroid_gain": {
+          "units": "dimensionless",
+          "meaning": "Centered charge-centroid difference divided by signed spatial shift difference."
+        },
+        "charge_error": {
+          "units": "dimensionless",
+          "meaning": "Largest absolute relative charge error in plus/minus pair."
+        },
+        "min_rho": {
+          "units": "field amplitude",
+          "meaning": "Minimum field value (for paired perturbations, minimum over both)."
+        }
+      }
+    }
+  }
+}

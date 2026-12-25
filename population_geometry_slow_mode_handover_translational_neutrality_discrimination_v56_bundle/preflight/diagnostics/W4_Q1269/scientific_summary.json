@@ -1,0 +1,103 @@
+{
+  "Q": 1269,
+  "classification": "FINITE_HORIZON_MODAL_HANDOVER_AND_LOCAL_TRANSLATION_QUOTIENT_DIAGNOSTIC_ONLY",
+  "parent_manifest_sha256": "748818c4a93aaad2f2e296b56d5d279412309b5b4048658b01ff4ec0f77a836c",
+  "parent_entries": 15,
+  "parent_field_sha256": "75adb0147ae1e4c5513251646e82808e8114f0164d89610c0bb8d2ce75b3aedf",
+  "historical_field_distance": 4.474869815526923e-16,
+  "pair": [
+    5,
+    6
+  ],
+  "pair_eigenvalues": [
+    -0.2398354059638075,
+    -0.2088110986034322
+  ],
+  "mode_ids": [
+    "w1_0",
+    "w0_0",
+    "w0_1",
+    "w0_2",
+    "w0_3",
+    "w0_4",
+    "w0_5",
+    "w0_7"
+  ],
+  "t32_ritz_residuals": [
+    2.3948279250560323e-08,
+    9.180397852152019e-08,
+    2.709485068213454e-08,
+    1.252018311447496e-08,
+    2.3184132857625276e-08,
+    1.3737633862904887e-07,
+    4.1759698576303484e-08,
+    4.140105050543917e-08
+  ],
+  "modal_crossing_predictions": {
+    "t0_h0": 63.28701996063313,
+    "t0_h0.2": 66.12617566019013,
+    "t0_h0.1": 64.7066453269496,
+    "t0_h0.05": 63.99684491816928,
+    "t32_h0": 63.64189020786402,
+    "t32_h0.2": 65.0613953920913,
+    "t32_h0.1": 64.35166655703051,
+    "t32_h0.05": 63.99678451932207
+  },
+  "translation": {
+    "neutral_index": 7,
+    "neutral_eigenvalue": 3.8919745298099384e-08,
+    "translation_overlap_squared": 0.9999999034353967,
+    "translation_rayleigh": -2.3434050724906254e-08,
+    "translation_residual": 0.00040401799797367695,
+    "translation_tangent_norm": 0.22189557842948032,
+    "initial_centroid": -3.035798986849722e-08,
+    "translation_force": -1.7803198124369921e-16,
+    "neutral_odd_fraction": 1.0,
+    "neutral_t32_rayleigh": 2.643591367102499e-08,
+    "neutral_t32_ritz_residual": 3.9474053894435294e-08
+  },
+  "initial_extended_diagnostics": {
+    "force": 2.5691329831595836e-11,
+    "gamma": -0.24304910356828957,
+    "transverse_abs": 8.660240969633711e-11,
+    "transverse_rate": 3.3708807704391894,
+    "pair_transverse_abs": 2.618795892917971e-13,
+    "unsampled_force": 5.528956758576287e-14,
+    "transverse_unsampled_action": 8.660182525362675e-11,
+    "transverse_sampled_action": 3.181634055275053e-13,
+    "pair_gamma": -0.23601611083571233,
+    "pair_coverage": 0.9999953681297807,
+    "sampled_coverage": 0.9999953685900839,
+    "force_arithmetic_probe": 4.3945677384113635e-16,
+    "force_state_probe": 0.0,
+    "transverse_arithmetic_probe": 6.352519597271443e-13,
+    "translation_force": -1.7803198124369924e-16,
+    "shape_force": 2.569132983097899e-11,
+    "odd_force": 3.8654441734278256e-14,
+    "centroid": -3.035798986849722e-08,
+    "charge_relative_error": 4.016426947972551e-16,
+    "min_rho": 3.640354406045768e-12
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "longdouble_mantissa_bits": 64
+  },
+  "limitations": [
+    "Frozen sampled v55 modes are local; no global stability certificate.",
+    "Modal extrapolation is conditional on frozen eigenvalues and does not constitute nonlinear observation.",
+    "Translation quotient is infinitesimal and path dependent, not exact global registration. Finite-domain symmetry breaking is not separated from discretization without new domains/grids.",
+    "Extended precision uses double sparse factors and solves; discrepancy probes are not certified error bounds.",
+    "Even branch suppresses every odd direction, not only translation.",
+    "Finite numerical relaxation time is not physical time or proof of infinite-time exhaustion."
+  ],
+  "diagnostics_only": true,
+  "horizon": 48.0,
+  "dt": [
+    0.2,
+    0.1,
+    0.05
+  ],
+  "record_every": 0.4
+}
