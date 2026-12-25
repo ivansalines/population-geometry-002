@@ -1,0 +1,81 @@
+V100 CONTROLS PASS  known C4 zero at 0.6, C5=-0.7 and C5=0, coordinate invariance, root guards
+V100 SPHERICAL SIXTH-ORDER GUARD PASS
+V84 AUTHENTICATED 17 db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116
+V100 BANK Q216  z=10  delta=0.006
+V100 ROOT 1  alpha=0.6398174054  C5=-5850.172  C6=-102909  drift=-3.0689041  windows=5/6  dominant=5/6  small-h power=5.00189  fifth_resolved
+V100 BANK Q216  z=14  delta=0.006
+V100 ROOT 1  alpha=0.6412808115  C5=-4231.764  C6=-92283.98  drift=-2.6124053  windows=4/6  dominant=4/6  small-h power=5.00234  fifth_resolved
+V100 BANK Q1269  z=14  delta=0.006
+V100 ROOT 1  alpha=0.2542460336  C5=+1339.625  C6=+3294.616  drift=+1.0479519  windows=4/6  dominant=4/6  small-h power=5.00026  fifth_resolved
+V100 ROOT 2  alpha=0.9102359264  C5=-20.7704  C6=-5233.227  drift=+0.0162481  windows=3/6  dominant=0/6  small-h power=5.02620  fifth_resolved
+V100 BANK Q1269  z=14  delta=0.009
+V100 ROOT 1  alpha=0.2548275436  C5=+1325.061  C6=+3129.903  drift=+1.0506976  windows=4/6  dominant=4/6  small-h power=5.00025  fifth_resolved
+V100 ROOT 2  alpha=0.9107742734  C5=-28.95313  C6=-5050.624  drift=+0.0229582  windows=3/6  dominant=0/6  small-h power=5.01830  fifth_resolved
+V100 REPORT {'banks': 4, 'branch_checks': 8, 'jets': 48, 'weights': 1604, 'coefficient_zeros': 12, 'roots': 6, 'profiles': 180, 'quadrature': 2880, 'moving_zeros': 270, 'finite': 270, 'windows': 36, 'decimal_samples': 72, 'zero_fits': 72, 'vectors': 32}
+V100 MATRIX PASS 4 banks 6 roots
+V59 PARENT AUTHENTICATED: 213 output files
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 10.0 1 0.0621983069181442 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 nominal
+V93 INDEPENDENT {'Q': 216, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0592649167776107 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.006 14.0 1 0.0758403080701828 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 nominal
+V93 INDEPENDENT {'Q': 1269, 'group': 'base', 'experiment': 'frozen_trace'} 0.009 14.0 1 0.0759002202749252 adversarial
+V100 INDEPENDENT PASS {'rows': 64, 'signed_channels': 384, 'sign_agreement': 384, 'max_physical_error': 1.1189174805406367e-10, 'max_absolute_leakage_error': 8.024880759904818e-11, 'max_signed_slice_scaled_error': 1.9902935281916963e-09, 'radii': [0.0592649167776107, 0.0621983069181442, 0.0758403080701828, 0.0759002202749252], 'scope': 'nominal and perturbed fields for hard aligned and regular witnesses at +.00125, +.0025, +.00425 and +.006 with all six signed slices'}

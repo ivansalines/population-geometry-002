@@ -1,0 +1,10 @@
+{
+"stiffness.csv":"One row per fixed bank. Slopes and second derivatives use fractional gain. K_theta and K_quadratic use the moving hard aligned reference in radians. K_fixed uses the common threshold direction. K_cross_full is the complete quadratic form on the sum of the tangent differences, including diagonal terms. Conditions refer to the unscaled variable choices in the code.",
+"tangents.csv":"24 Cartesian derivatives per gain fraction for the two sources, the two perturbations and the relative perturbation (regular minus hard).",
+"continuation.csv":"Positive gain offsets. Angle in radians via unit chords. Raw gap subtracts ratios. Stable gap evaluates the exact-constraint quadratic identity on numerical roots. Norm and gain residuals diagnose its limitations. The admissible_side flag uses excess >5e-10 and nonzero angular displacement.",
+"stencils.csv":"One-sided five-point checks from separately solved roots. The common zero-offset difference is set to zero analytically. Step in fractional gain.",
+"vectors.csv":"Physical verification candidates. c0..23 are source coordinates and d0..23 adversarial perturbations. Six signed slice channels archived.",
+"parent_replay.csv":"Absolute discrepancies on overlapping v95 gain offsets relative to the re-solved base point. The v95 arccos angle can lose precision near zero.",
+"failed_points.csv":"Offset failures. A singular base, failed authentication or missing mandatory verification vector stops the run.",
+"independent_checks.csv":"Reconstructed nominal and perturbed fields for each selected witness using the frozen v58 parent."
+}

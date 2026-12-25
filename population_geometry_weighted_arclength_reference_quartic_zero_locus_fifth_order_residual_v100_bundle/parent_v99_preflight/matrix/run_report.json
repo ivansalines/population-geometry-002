@@ -1,0 +1,36 @@
+{
+  "classification": "LOCAL_POSITIVE_GAIN_QUARTIC_TRANSPORT",
+  "arguments": {
+    "parent_v84": null,
+    "parent_v98": null,
+    "out_dir": "preflight/matrix",
+    "self_test": false
+  },
+  "parent_v84": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "subset_manifest": "92348f5e1f20dc75a5ce705a1004fed6716be88ea80233f27beb54653ac4ccdc",
+  "parent_v96": "40daac1356c0e63e18fd066de7b8677cf0167a3ed7543cf7f06459a08559267e",
+  "parent_v98": "3776a8a1abe88ce393ab1a11844e1f6f7d5e27d13f5de8175bfab33609a67829",
+  "versions": {
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "rows": {
+    "analytic": 4,
+    "branch_checks": 8,
+    "jets": 32,
+    "parameter_control": 20,
+    "finite": 120,
+    "windows": 16,
+    "stencil_checks": 24,
+    "vectors": 24
+  },
+  "consistent": 4,
+  "limitations": [
+    "One-sided gain expansion on two smooth local branches at a simple release.",
+    "Short geodesic sides and the projected hard velocity on a Euclidean unit sphere.",
+    "No global continuation or dynamical stability claim. The shares depend on the gain coordinate.",
+    "Matrix and field checks have distinct scopes. Field checks sample finite witnesses only."
+  ]
+}

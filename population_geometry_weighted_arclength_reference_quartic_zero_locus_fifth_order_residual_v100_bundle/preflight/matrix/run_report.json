@@ -1,0 +1,46 @@
+{
+  "classification": "WEIGHTED_ARCLENGTH_QUARTIC_ZERO_LOCUS_V100",
+  "arguments": {
+    "parent_v84": null,
+    "parent_v99": null,
+    "self_test": false,
+    "out_dir": "preflight/matrix"
+  },
+  "parent_v84": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "subset_manifest": "92348f5e1f20dc75a5ce705a1004fed6716be88ea80233f27beb54653ac4ccdc",
+  "parent_v96": "40daac1356c0e63e18fd066de7b8677cf0167a3ed7543cf7f06459a08559267e",
+  "parent_v98": "3776a8a1abe88ce393ab1a11844e1f6f7d5e27d13f5de8175bfab33609a67829",
+  "parent_v99": "7f9e6e9616de400cf1bcd8440700cb9f8d9df73221918ce20721afc02b8b14eb",
+  "versions": {
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "longdouble_epsilon": 1.0842021724855044e-19,
+    "decimal_digits": 44
+  },
+  "rows": {
+    "banks": 4,
+    "branch_checks": 8,
+    "jets": 48,
+    "weights": 1604,
+    "coefficient_zeros": 12,
+    "roots": 6,
+    "profiles": 180,
+    "quadrature": 2880,
+    "moving_zeros": 270,
+    "finite": 270,
+    "windows": 36,
+    "decimal_samples": 72,
+    "zero_fits": 72,
+    "vectors": 32
+  },
+  "consistent": 4,
+  "fifth_resolved": 6,
+  "limitations": [
+    "Positive gain at fixed radius on the aligned and regular local branches.",
+    "Alpha weights normalized squared speeds. A root cancels one coefficient in this coordinate.",
+    "Small-offset replay uses decimal arithmetic on the same input matrices. Windows overlap.",
+    "Field verification samples the two endpoint responses, separately from transport derivatives."
+  ]
+}

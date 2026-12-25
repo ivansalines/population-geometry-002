@@ -1,0 +1,59 @@
+{
+  "classification": "WEIGHTED_ARCLENGTH_QUARTIC_ZERO_LOCUS_V100",
+  "arguments": {
+    "parent_v84": null,
+    "parent_v99": null,
+    "self_test": true,
+    "out_dir": "preflight/synthetic"
+  },
+  "parent_v84": "13e0e51df48f832d7eba12cbfc094895ab85ea28557258035663055c1e1a4420",
+  "subset_manifest": null,
+  "parent_v96": "f44a957f9aed7620453e7138c69331f4174a901150a494eb2bba4293a9da387a",
+  "parent_v98": "f53f628fa6af228993596b640e2d633ad154bc2670df3388604a68c6dc03d920",
+  "parent_v99": "fbad01ad6f0e6417be1a44004f2bd76f2176330a71b57d27791c8dd5bfa0df1c",
+  "versions": {
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "longdouble_epsilon": 1.0842021724855044e-19,
+    "decimal_digits": 44
+  },
+  "rows": {
+    "banks": 1,
+    "branch_checks": 2,
+    "jets": 12,
+    "weights": 401,
+    "coefficient_zeros": 3,
+    "roots": 2,
+    "profiles": 45,
+    "quadrature": 720,
+    "moving_zeros": 90,
+    "finite": 90,
+    "windows": 12,
+    "decimal_samples": 24,
+    "zero_fits": 18,
+    "vectors": 8,
+    "independent_checks": 16
+  },
+  "consistent": 1,
+  "fifth_resolved": 2,
+  "limitations": [
+    "Positive gain at fixed radius on the aligned and regular local branches.",
+    "Alpha weights normalized squared speeds. A root cancels one coefficient in this coordinate.",
+    "Small-offset replay uses decimal arithmetic on the same input matrices. Windows overlap.",
+    "Field verification samples the two endpoint responses, separately from transport derivatives."
+  ],
+  "independent_checks": {
+    "rows": 16,
+    "signed_channels": 96,
+    "sign_agreement": 96,
+    "max_physical_error": 2.0822796838904155e-10,
+    "max_absolute_leakage_error": 1.0307768527617611e-11,
+    "max_signed_slice_scaled_error": 1.3990875676994084e-11,
+    "radii": [
+      0.0946905320882797
+    ],
+    "scope": "nominal and perturbed fields for hard aligned and regular witnesses at +.00125, +.0025, +.00425 and +.006 with all six signed slices"
+  }
+}

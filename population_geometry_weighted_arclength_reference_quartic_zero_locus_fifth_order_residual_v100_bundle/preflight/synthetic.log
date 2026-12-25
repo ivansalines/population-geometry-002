@@ -1,0 +1,25 @@
+V100 CONTROLS PASS  known C4 zero at 0.6, C5=-0.7 and C5=0, coordinate invariance, root guards
+V100 SPHERICAL SIXTH-ORDER GUARD PASS
+V84 AUTHENTICATED 17 13e0e51df48f832d7eba12cbfc094895ab85ea28557258035663055c1e1a4420
+V100 BANK Q0  z=10  delta=0.036
+V100 ROOT 1  alpha=0.1536303001  C5=+7199516  C6=+1.386465e+08  drift=+25.0376187  windows=6/6  dominant=6/6  small-h power=5.00206  fifth_resolved
+V100 ROOT 2  alpha=0.8419302119  C5=+676317.6  C6=-7.512413e+07  drift=-2.3520170  windows=4/6  dominant=2/6  small-h power=4.98802  fifth_resolved
+V100 REPORT {'banks': 1, 'branch_checks': 2, 'jets': 12, 'weights': 401, 'coefficient_zeros': 3, 'roots': 2, 'profiles': 45, 'quadrature': 720, 'moving_zeros': 90, 'finite': 90, 'windows': 12, 'decimal_samples': 24, 'zero_fits': 18, 'vectors': 8}
+V100 MATRIX PASS 1 banks 2 roots
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 nominal
+V93 INDEPENDENT {'Q': 0, 'group': 'synthetic', 'experiment': 'frozen_trace'} 0.036 10.0 0 0.0946905320882797 adversarial
+V100 INDEPENDENT PASS {'rows': 16, 'signed_channels': 96, 'sign_agreement': 96, 'max_physical_error': 2.0822796838904155e-10, 'max_absolute_leakage_error': 1.0307768527617611e-11, 'max_signed_slice_scaled_error': 1.3990875676994084e-11, 'radii': [0.0946905320882797], 'scope': 'nominal and perturbed fields for hard aligned and regular witnesses at +.00125, +.0025, +.00425 and +.006 with all six signed slices'}

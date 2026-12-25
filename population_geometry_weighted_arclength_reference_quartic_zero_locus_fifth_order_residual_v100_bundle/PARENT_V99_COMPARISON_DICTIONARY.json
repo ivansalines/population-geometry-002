@@ -1,0 +1,263 @@
+{
+  "filename": "population_geometry_v99_quartic_comparison.csv",
+  "generator": "population_geometry_v99_quartic_measured_generator.py",
+  "source": "Original v99 measured sendback. Analytic coefficients, forward steps, field checks, window fits, preflight matrix, unit endpoint jets and v97 finite_transport.",
+  "key": [
+    "Q",
+    "group",
+    "experiment",
+    "geometry",
+    "target_delta",
+    "z",
+    "target_channel"
+  ],
+  "filters": "All four measured banks. One passing hard-arc window per bank. ref_* comes from a supplementary calculation with four overlapping ranges.",
+  "signs": "All quartics are signed. Positive alpha increments give greater hard weight. A positive gap can have a negative quartic. Relative errors are fractions.",
+  "missing": "Empty changed_steps means identical decisions. Second-root fields are empty for cases with only one zero. Zero is observed.",
+  "columns": {
+    "Q": {
+      "unit": "index or label",
+      "meaning": "Charge identifier, 0 marks synthetic"
+    },
+    "group": {
+      "unit": "index or label",
+      "meaning": "Parent data group"
+    },
+    "experiment": {
+      "unit": "index or label",
+      "meaning": "Trace convention"
+    },
+    "geometry": {
+      "unit": "index or label",
+      "meaning": "Parent bank geometry"
+    },
+    "target_delta": {
+      "unit": "model parameter offset from fold",
+      "meaning": "Positive distance below fold"
+    },
+    "z": {
+      "unit": "model length",
+      "meaning": "Target slice position"
+    },
+    "target_channel": {
+      "unit": "index or label",
+      "meaning": "Zero-based target mode"
+    },
+    "error": {
+      "unit": "dimensionless",
+      "meaning": "Fixed Euclidean perturbation radius e"
+    },
+    "eta0": {
+      "meaning": "Release efficiency",
+      "unit": "gain fraction"
+    },
+    "C2": {
+      "unit": "rad/gain^3",
+      "meaning": "Quadratic path difference coefficient"
+    },
+    "C3": {
+      "unit": "rad/gain^4",
+      "meaning": "Total cubic path difference coefficient"
+    },
+    "C4": {
+      "meaning": "Total fourth transport coefficient in the specified coordinate",
+      "unit": "rad/gain^5"
+    },
+    "area_term": {
+      "meaning": "A4 times initial hard speed",
+      "unit": "rad/gain^5"
+    },
+    "mixed_term": {
+      "meaning": "A3 times first projected speed derivative",
+      "unit": "rad/gain^5"
+    },
+    "projected_speed_term": {
+      "meaning": "A2 times S2",
+      "unit": "rad/gain^5"
+    },
+    "area_pct": {
+      "meaning": "Area term as a share of C4",
+      "unit": "signed percent"
+    },
+    "mixed_pct": {
+      "meaning": "Mixed term as a share of C4",
+      "unit": "signed percent"
+    },
+    "projected_speed_pct": {
+      "meaning": "Projected speed term as a share of C4",
+      "unit": "signed percent"
+    },
+    "direct_C4_error": {
+      "meaning": "Relative C4 discrepancy of the two analytic routes",
+      "unit": "relative error"
+    },
+    "stencil_pass": {
+      "meaning": "Number of accepted forward steps",
+      "unit": "count"
+    },
+    "window_pass": {
+      "meaning": "Number of accepted gain windows",
+      "unit": "count"
+    },
+    "arc_C3": {
+      "meaning": "Third transport coefficient per normalized hard arclength",
+      "unit": "rad/gain^4"
+    },
+    "arc_C4": {
+      "meaning": "Fourth transport coefficient per normalized hard arclength",
+      "unit": "rad/gain^5"
+    },
+    "arc_area_term": {
+      "meaning": "Area term in arc coordinate",
+      "unit": "rad/gain^5"
+    },
+    "arc_mixed_term": {
+      "meaning": "Mixed term in arc coordinate, zero to roundoff",
+      "unit": "rad/gain^5"
+    },
+    "arc_speed_term": {
+      "meaning": "Projected speed term in arc coordinate",
+      "unit": "rad/gain^5"
+    },
+    "arc_window_pass": {
+      "meaning": "Number of accepted normalized arclength windows",
+      "unit": "count"
+    },
+    "matrix_C4": {
+      "unit": "rad/gain^5",
+      "meaning": "Preflight C4 in gain"
+    },
+    "C4_replay_rel": {
+      "unit": "dimensionless",
+      "meaning": "Absolute preflight-to-server change in gain C4 divided by preflight magnitude"
+    },
+    "matrix_arc_C4": {
+      "unit": "rad/gain^5",
+      "meaning": "Preflight hard-arc C4"
+    },
+    "arc_replay_rel": {
+      "unit": "dimensionless",
+      "meaning": "Absolute preflight-to-server change in hard-arc C4 divided by preflight magnitude"
+    },
+    "matrix_stencil_pass": {
+      "unit": "index or count",
+      "meaning": "Number of accepted forward steps in matrix preflight"
+    },
+    "changed_steps": {
+      "unit": "gain fraction",
+      "meaning": "Space-separated spacings with a changed pass flag in the server run"
+    },
+    "arc_h_min": {
+      "unit": "gain fraction",
+      "meaning": "Lower h limit of accepted hard-arc window"
+    },
+    "arc_h_max": {
+      "unit": "gain fraction",
+      "meaning": "Upper h limit of accepted hard-arc window"
+    },
+    "arc_fit": {
+      "meaning": "Arc C4 from degree-three fit of scaled speed increment",
+      "unit": "rad/gain^5"
+    },
+    "arc_fit_error": {
+      "meaning": "Relative difference between primary arc fit and arc prediction",
+      "unit": "relative error"
+    },
+    "arc_min_signal": {
+      "meaning": "Smallest arc signal ratio with speed integral drift included",
+      "unit": "dimensionless"
+    },
+    "arc_denominator": {
+      "unit": "rad/gain^5",
+      "meaning": "Hard-arc C4 contribution from the spherical area denominator"
+    },
+    "arc_wedge": {
+      "unit": "rad/gain^5",
+      "meaning": "Hard-arc C4 contribution from the tangent chord wedge"
+    },
+    "field_checks": {
+      "unit": "index or count",
+      "meaning": "Reconstructed fields for this bank"
+    },
+    "channel_sign_matches": {
+      "unit": "index or count",
+      "meaning": "Predictions with matching nonzero sign out of 72"
+    },
+    "max_physical_error": {
+      "unit": "dimensionless",
+      "meaning": "Maximum across 12 fields. Largest physical solver check residual"
+    },
+    "absolute_leakage_error": {
+      "unit": "dimensionless",
+      "meaning": "Maximum across 12 fields. Absolute reconstructed minus predicted discrepancy"
+    },
+    "signed_slice_scaled_error": {
+      "unit": "dimensionless",
+      "meaning": "Maximum across 12 fields. Six-mode error norm scaled by max of row norm and prediction norm"
+    },
+    "ref_regular": {
+      "unit": "rad/gain^5",
+      "meaning": "C4 using normalized regular arclength"
+    },
+    "ref_balanced": {
+      "unit": "rad/gain^5",
+      "meaning": "C4 using equal weights on normalized squared rates"
+    },
+    "ref_hard": {
+      "unit": "rad/gain^5",
+      "meaning": "C4 using normalized hard arclength, echo of arc_C4"
+    },
+    "ref_poly_0": {
+      "unit": "rad/gain^5",
+      "meaning": "Coefficient of alpha to power 0 in the C4 reference polynomial"
+    },
+    "ref_poly_1": {
+      "unit": "rad/gain^5",
+      "meaning": "Coefficient of alpha to power 1 in the C4 reference polynomial"
+    },
+    "ref_poly_2": {
+      "unit": "rad/gain^5",
+      "meaning": "Coefficient of alpha to power 2 in the C4 reference polynomial"
+    },
+    "ref_root_count": {
+      "unit": "index or count",
+      "meaning": "Number of analytic zeros with 0 < alpha < 1"
+    },
+    "ref_max_anchor_relative_error": {
+      "unit": "dimensionless",
+      "meaning": "Largest absolute relative finite estimate discrepancy at weights 0, 0.5 and 1"
+    },
+    "ref_max_root_shift": {
+      "unit": "dimensionless",
+      "meaning": "Largest absolute difference between finite and analytic root weights"
+    },
+    "ref_split_error": {
+      "unit": "rad/gain^5",
+      "meaning": "Maximum absolute coefficient discrepancy between the rate transform polynomial and the area-speed expansion"
+    },
+    "ref_alpha_1": {
+      "unit": "dimensionless",
+      "meaning": "Ascending analytic zero 1"
+    },
+    "ref_alpha_1_finite_min": {
+      "unit": "dimensionless",
+      "meaning": "Minimum matched finite zero 1 across four windows"
+    },
+    "ref_alpha_1_finite_max": {
+      "unit": "dimensionless",
+      "meaning": "Maximum matched finite zero 1 across four windows"
+    },
+    "ref_alpha_2": {
+      "unit": "dimensionless",
+      "meaning": "Ascending analytic zero 2"
+    },
+    "ref_alpha_2_finite_min": {
+      "unit": "dimensionless",
+      "meaning": "Minimum matched finite zero 2 across four windows"
+    },
+    "ref_alpha_2_finite_max": {
+      "unit": "dimensionless",
+      "meaning": "Maximum matched finite zero 2 across four windows"
+    }
+  }
+}

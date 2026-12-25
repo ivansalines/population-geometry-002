@@ -1,0 +1,1603 @@
+{
+  "version": 99,
+  "filters": "Frozen positive v98 cases at fixed radius. Regular excess above 5e-10. Finite and window data include unresolved samples. Consult pass flags.",
+  "signs": "Positive h is increasing gain fraction. Area is unsigned, derivatives and contributions are signed. Arc coordinate has unit initial slope. Rates and angles use radians.",
+  "missing": "Empty share denotes near-zero total. Zero is observed. Independent checks are present only after verification. A required solver failure stops the run.",
+  "tables": {
+    "analytic.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "A2": {
+          "unit": "sr/gain^2",
+          "meaning": "Quadratic spherical area coefficient"
+        },
+        "A3": {
+          "unit": "sr/gain^3",
+          "meaning": "Cubic spherical area coefficient"
+        },
+        "A4": {
+          "meaning": "Area coefficient of degree four",
+          "unit": "sr/gain^4"
+        },
+        "A4_wedge": {
+          "meaning": "Half the second norm coefficient of the scaled wedge",
+          "unit": "sr/gain^4"
+        },
+        "A4_den": {
+          "meaning": "Spherical denominator correction to A4",
+          "unit": "sr/gain^4"
+        },
+        "S0": {
+          "meaning": "Initial hard speed",
+          "unit": "rad/gain"
+        },
+        "S1": {
+          "meaning": "Derivative of projected speed at release",
+          "unit": "rad/gain^2"
+        },
+        "full_speed_2": {
+          "meaning": "Quadratic coefficient of full hard speed",
+          "unit": "rad/gain^3"
+        },
+        "S2_loss": {
+          "meaning": "Nonnegative reduction due to projection onto moving plane",
+          "unit": "rad/gain^3"
+        },
+        "S2": {
+          "meaning": "Quadratic coefficient of projected speed",
+          "unit": "rad/gain^3"
+        },
+        "speed_second": {
+          "meaning": "Second derivative of projected speed, twice S2",
+          "unit": "rad/gain^3"
+        },
+        "C2": {
+          "unit": "rad/gain^3",
+          "meaning": "Quadratic path difference coefficient"
+        },
+        "C3": {
+          "unit": "rad/gain^4",
+          "meaning": "Total cubic path difference coefficient"
+        },
+        "C4": {
+          "meaning": "Total fourth transport coefficient in the specified coordinate",
+          "unit": "rad/gain^5"
+        },
+        "area_term": {
+          "meaning": "A4 times initial hard speed",
+          "unit": "rad/gain^5"
+        },
+        "mixed_term": {
+          "meaning": "A3 times first projected speed derivative",
+          "unit": "rad/gain^5"
+        },
+        "projected_speed_term": {
+          "meaning": "A2 times S2",
+          "unit": "rad/gain^5"
+        },
+        "area_pct": {
+          "meaning": "Area term as a share of C4",
+          "unit": "signed percent"
+        },
+        "mixed_pct": {
+          "meaning": "Mixed term as a share of C4",
+          "unit": "signed percent"
+        },
+        "projected_speed_pct": {
+          "meaning": "Projected speed term as a share of C4",
+          "unit": "signed percent"
+        },
+        "projection_loss": {
+          "meaning": "A2 times quadratic projection loss",
+          "unit": "rad/gain^5"
+        },
+        "C4_unprojected": {
+          "meaning": "Counterfactual fourth coefficient using full speed",
+          "unit": "rad/gain^5"
+        },
+        "constant_control": {
+          "meaning": "Tangent great circles with constant speeds",
+          "unit": "rad/gain^5"
+        },
+        "matched_control": {
+          "meaning": "Tangent great circles with matched initial speed derivatives and quadratic clocks",
+          "unit": "rad/gain^5"
+        },
+        "above_matched": {
+          "meaning": "C4 minus matched control",
+          "unit": "rad/gain^5"
+        },
+        "arc_k": {
+          "meaning": "Quadratic inverse coefficient for normalized hard arclength",
+          "unit": "1/gain"
+        },
+        "arc_m": {
+          "meaning": "Cubic inverse coefficient for normalized hard arclength",
+          "unit": "1/gain^2"
+        },
+        "arc_C3": {
+          "meaning": "Third transport coefficient per normalized hard arclength",
+          "unit": "rad/gain^4"
+        },
+        "arc_C4": {
+          "meaning": "Fourth transport coefficient per normalized hard arclength",
+          "unit": "rad/gain^5"
+        },
+        "arc_area_term": {
+          "meaning": "Area term in arc coordinate",
+          "unit": "rad/gain^5"
+        },
+        "arc_mixed_term": {
+          "meaning": "Mixed term in arc coordinate, zero to roundoff",
+          "unit": "rad/gain^5"
+        },
+        "arc_speed_term": {
+          "meaning": "Projected speed term in arc coordinate",
+          "unit": "rad/gain^5"
+        },
+        "arc_error": {
+          "meaning": "Largest chain rule, direct transport and arc speed check residual",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "direct_C4_error": {
+          "meaning": "Relative C4 discrepancy of the two analytic routes",
+          "unit": "relative error"
+        },
+        "direct_C2": {
+          "meaning": "Second transport coefficient from vector series",
+          "unit": "rad/gain^3"
+        },
+        "direct_C3": {
+          "meaning": "Third transport coefficient from vector series",
+          "unit": "rad/gain^4"
+        },
+        "direct_C4": {
+          "meaning": "Fourth coefficient from vector transport series",
+          "unit": "rad/gain^5"
+        },
+        "low_order_error": {
+          "meaning": "Norm of the constant and linear vector gap",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "direct_error": {
+          "meaning": "Largest relative discrepancy for C2, C3 and C4 between analytic routes",
+          "unit": "relative error"
+        },
+        "rotation_error": {
+          "meaning": "Largest rotated coefficient difference divided by max of one and reference magnitude",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "replay_error": {
+          "meaning": "Maximum angular jet, gain, lower coefficient and v98 equation discrepancy",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "kkt_error": {
+          "meaning": "Maximum of residual, constraint and unit_error over branches",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "parameter_error": {
+          "meaning": "Largest change-of-coordinate identity or restored arclength discrepancy",
+          "unit": "relative error"
+        },
+        "stencil_pass": {
+          "meaning": "Number of accepted forward steps",
+          "unit": "count"
+        },
+        "window_pass": {
+          "meaning": "Number of accepted gain windows",
+          "unit": "count"
+        },
+        "arc_window_pass": {
+          "meaning": "Number of accepted normalized arclength windows",
+          "unit": "count"
+        },
+        "arc_status": {
+          "meaning": "Separate normalized hard arclength result",
+          "unit": "flag or label"
+        },
+        "status": {
+          "meaning": "Gain criteria specified in README",
+          "unit": "flag or label"
+        }
+      }
+    },
+    "branch_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "branch"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "branch": {
+          "unit": "index or label",
+          "meaning": "Aligned hard endpoint or regular branch"
+        },
+        "cond": {
+          "meaning": "Unscaled 2-norm condition of differentiated system in normalized variables",
+          "unit": "dimensionless"
+        },
+        "residual": {
+          "meaning": "Maximum coefficient residual with positive orders scaled by max of unity and RHS norm",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "constraint": {
+          "meaning": "Largest undivided leakage-form or hard orthogonality coefficient residual",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "unit_error": {
+          "meaning": "Largest absolute coefficient in squared unit norm minus one",
+          "unit": "diagnostic norm in numerical units"
+        },
+        "r0": {
+          "meaning": "Leakage ratio at release",
+          "unit": "dimensionless"
+        },
+        "r1": {
+          "meaning": "Linear coefficient of leakage ratio",
+          "unit": "1/gain"
+        },
+        "r2": {
+          "meaning": "Quadratic coefficient of leakage ratio",
+          "unit": "1/gain^2"
+        },
+        "r3": {
+          "meaning": "Cubic coefficient of leakage ratio",
+          "unit": "1/gain^3"
+        },
+        "top1": {
+          "meaning": "Derivative of scaled multiplier tau with fixed release normalization",
+          "unit": "1/gain"
+        }
+      }
+    },
+    "jets.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "branch",
+        "order"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "branch": {
+          "unit": "index or label",
+          "meaning": "Aligned hard endpoint or regular branch"
+        },
+        "order": {
+          "meaning": "Ordinary Taylor order, including inverse factorial",
+          "unit": "count"
+        },
+        "v0": {
+          "meaning": "Cartesian component 0 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v1": {
+          "meaning": "Cartesian component 1 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v2": {
+          "meaning": "Cartesian component 2 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v3": {
+          "meaning": "Cartesian component 3 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v4": {
+          "meaning": "Cartesian component 4 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v5": {
+          "meaning": "Cartesian component 5 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v6": {
+          "meaning": "Cartesian component 6 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v7": {
+          "meaning": "Cartesian component 7 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v8": {
+          "meaning": "Cartesian component 8 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v9": {
+          "meaning": "Cartesian component 9 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v10": {
+          "meaning": "Cartesian component 10 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v11": {
+          "meaning": "Cartesian component 11 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v12": {
+          "meaning": "Cartesian component 12 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v13": {
+          "meaning": "Cartesian component 13 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v14": {
+          "meaning": "Cartesian component 14 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v15": {
+          "meaning": "Cartesian component 15 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v16": {
+          "meaning": "Cartesian component 16 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v17": {
+          "meaning": "Cartesian component 17 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v18": {
+          "meaning": "Cartesian component 18 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v19": {
+          "meaning": "Cartesian component 19 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v20": {
+          "meaning": "Cartesian component 20 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v21": {
+          "meaning": "Cartesian component 21 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v22": {
+          "meaning": "Cartesian component 22 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        },
+        "v23": {
+          "meaning": "Cartesian component 23 of the unit endpoint Taylor coefficient in ambient coordinates",
+          "unit": "gain^(-order)"
+        }
+      }
+    },
+    "parameter_control.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "k"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "k": {
+          "meaning": "Quadratic inverse coordinate coefficient in h=t+k t²",
+          "unit": "1/gain"
+        },
+        "C4_law": {
+          "meaning": "Coordinate transformation prediction",
+          "unit": "rad/gain^5"
+        },
+        "law_error": {
+          "meaning": "Largest area or gap transformation discrepancy at this k",
+          "unit": "relative error"
+        },
+        "restored_arc_C4": {
+          "meaning": "Normalized arc coefficient recovered after a quadratic coordinate control",
+          "unit": "rad/gain^5"
+        },
+        "arc_invariance_error": {
+          "meaning": "Relative discrepancy from returning the controlled coordinate to normalized arclength",
+          "unit": "relative error"
+        },
+        "C4": {
+          "meaning": "Total fourth transport coefficient in the specified coordinate",
+          "unit": "rad/gain^5"
+        },
+        "area_term": {
+          "meaning": "A4 times initial hard speed",
+          "unit": "rad/gain^5"
+        },
+        "mixed_term": {
+          "meaning": "A3 times first projected speed derivative",
+          "unit": "rad/gain^5"
+        },
+        "projected_speed_term": {
+          "meaning": "A2 times S2",
+          "unit": "rad/gain^5"
+        },
+        "area_pct": {
+          "meaning": "Area term as a share of C4",
+          "unit": "signed percent"
+        },
+        "mixed_pct": {
+          "meaning": "Mixed term as a share of C4",
+          "unit": "signed percent"
+        },
+        "projected_speed_pct": {
+          "meaning": "Projected speed term as a share of C4",
+          "unit": "signed percent"
+        }
+      }
+    },
+    "finite.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release, v98 holonomy",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "gain_offset"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "gain_offset": {
+          "meaning": "Positive gain increment h above the release",
+          "unit": "gain fraction"
+        },
+        "area": {
+          "unit": "rad",
+          "meaning": "Spherical excess of the short triangle, numerically equal to rotation angle"
+        },
+        "projected_speed": {
+          "unit": "rad/gain",
+          "meaning": "Norm in the transported triangle plane"
+        },
+        "full_speed": {
+          "meaning": "Full hard speed from both projected and orthogonal components",
+          "unit": "rad/gain"
+        },
+        "direct_gap": {
+          "unit": "rad/gain",
+          "meaning": "Norm of route discrepancy computed by parallel transport"
+        },
+        "exact_gap": {
+          "unit": "rad/gain",
+          "meaning": "Chord using area and projected numerical velocity"
+        },
+        "floor": {
+          "meaning": "Heuristic resolution scale from the chord, step, rotation and fixed floor",
+          "unit": "rad/gain"
+        },
+        "signal": {
+          "meaning": "Absolute archived post-cubic residual over the resolution scale",
+          "unit": "dimensionless"
+        },
+        "resolved": {
+          "meaning": "All included points exceed the gain signal threshold",
+          "unit": "flag or label"
+        },
+        "after_cubic": {
+          "unit": "rad/gain",
+          "meaning": "Path residual minus C3 h cubed"
+        },
+        "after_quartic": {
+          "meaning": "Signed discrepancy after C2, C3 and C4 subtraction",
+          "unit": "rad/gain"
+        },
+        "C4_effective": {
+          "meaning": "Residual after analytic C2 and C3 divided by h^4",
+          "unit": "rad/gain^5"
+        },
+        "C4_archived": {
+          "meaning": "Archived v98 residual divided by h^4",
+          "unit": "rad/gain^5"
+        },
+        "C4_direct_effective": {
+          "meaning": "Direct finite gap residual divided by h^4",
+          "unit": "rad/gain^5"
+        },
+        "A4_effective": {
+          "meaning": "Area after A2 and A3 subtraction divided by h^4",
+          "unit": "sr/gain^4"
+        },
+        "S2_effective": {
+          "meaning": "Projected speed after S0 and S1 subtraction divided by h^2",
+          "unit": "rad/gain^3"
+        },
+        "loss_effective": {
+          "meaning": "Projection bias divided by h^4",
+          "unit": "rad/gain^5"
+        },
+        "quartic_gap": {
+          "meaning": "Predicted velocity gap through degree four",
+          "unit": "rad/gain"
+        },
+        "constant_effective": {
+          "meaning": "Constant control residual after quadratic subtraction divided by h^4",
+          "unit": "rad/gain^5"
+        },
+        "matched_effective": {
+          "meaning": "Matched control residual after cubic subtraction divided by h^4",
+          "unit": "rad/gain^5"
+        }
+      }
+    },
+    "windows.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release, v98 holonomy",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "h_min"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "h_min": {
+          "unit": "gain fraction",
+          "meaning": "First offset in window"
+        },
+        "h_max": {
+          "unit": "gain fraction",
+          "meaning": "Last offset in window"
+        },
+        "count": {
+          "meaning": "Number of offsets in this window",
+          "unit": "count"
+        },
+        "min_signal": {
+          "meaning": "Smallest signal ratio in window",
+          "unit": "dimensionless"
+        },
+        "resolved": {
+          "meaning": "All included points exceed the gain signal threshold",
+          "unit": "flag or label"
+        },
+        "C4_fit": {
+          "meaning": "Quadratic intercept of scaled residual",
+          "unit": "rad/gain^5"
+        },
+        "C4_v98_fit": {
+          "meaning": "Quadratic intercept using archived lower orders",
+          "unit": "rad/gain^5"
+        },
+        "C4_direct_fit": {
+          "meaning": "Intercept from direct finite transport",
+          "unit": "rad/gain^5"
+        },
+        "A4_fit": {
+          "meaning": "Area intercept from window",
+          "unit": "sr/gain^4"
+        },
+        "S2_fit": {
+          "meaning": "Projected speed extrapolation",
+          "unit": "rad/gain^3"
+        },
+        "C4_error": {
+          "meaning": "Absolute relative discrepancy in C4 using analytic value as reference",
+          "unit": "relative error"
+        },
+        "C4_direct_error": {
+          "meaning": "Relative error of direct finite window intercept",
+          "unit": "relative error"
+        },
+        "A4_error": {
+          "meaning": "Absolute relative discrepancy in A4 using analytic value as reference",
+          "unit": "relative error"
+        },
+        "S2_error": {
+          "meaning": "Absolute relative discrepancy in S2 using analytic value as reference",
+          "unit": "relative error"
+        },
+        "loss_fit": {
+          "meaning": "Intercept of finite projection bias divided by h^4",
+          "unit": "rad/gain^5"
+        },
+        "constant_fit": {
+          "meaning": "Constant control fourth-order intercept",
+          "unit": "rad/gain^5"
+        },
+        "matched_fit": {
+          "meaning": "Matched control fourth-order intercept",
+          "unit": "rad/gain^5"
+        },
+        "arc_fit": {
+          "meaning": "Arc C4 from degree-three fit of scaled speed increment",
+          "unit": "rad/gain^5"
+        },
+        "arc_alternate": {
+          "meaning": "Arc C4 from degree-two fit of scaled speed increment",
+          "unit": "rad/gain^5"
+        },
+        "arc_min_signal": {
+          "meaning": "Smallest arc signal ratio with speed integral drift included",
+          "unit": "dimensionless"
+        },
+        "arc_fit_error": {
+          "meaning": "Relative difference between primary arc fit and arc prediction",
+          "unit": "relative error"
+        },
+        "arc_resolved": {
+          "meaning": "Arc signal ratio above ten",
+          "unit": "flag or label"
+        },
+        "arc_passed": {
+          "meaning": "Arc signal and both extrapolation checks pass",
+          "unit": "flag or label"
+        },
+        "passed": {
+          "meaning": "All applicable tolerance checks on this row pass",
+          "unit": "flag or label"
+        }
+      }
+    },
+    "stencil_checks.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices, v96 seed, v98 release",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "step"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "eta0": {
+          "meaning": "Release efficiency",
+          "unit": "gain fraction"
+        },
+        "step": {
+          "meaning": "Spacing of the seven-node forward difference",
+          "unit": "gain fraction"
+        },
+        "first_error": {
+          "meaning": "Largest relative first endpoint coefficient discrepancy",
+          "unit": "relative error"
+        },
+        "second_error": {
+          "meaning": "Largest relative second endpoint coefficient discrepancy",
+          "unit": "relative error"
+        },
+        "third_error": {
+          "meaning": "Largest relative third endpoint coefficient discrepancy",
+          "unit": "relative error"
+        },
+        "A4_fd": {
+          "meaning": "Forward stencil estimate of A4",
+          "unit": "sr/gain^4"
+        },
+        "S2_fd": {
+          "meaning": "Forward stencil estimate of S2",
+          "unit": "rad/gain^3"
+        },
+        "C4_fd": {
+          "meaning": "Forward stencil estimate of C4",
+          "unit": "rad/gain^5"
+        },
+        "area_term_fd": {
+          "meaning": "Forward stencil estimate of area_term",
+          "unit": "rad/gain^5"
+        },
+        "mixed_term_fd": {
+          "meaning": "Forward stencil estimate of mixed_term",
+          "unit": "rad/gain^5"
+        },
+        "projected_speed_term_fd": {
+          "meaning": "Forward stencil estimate of projected_speed_term",
+          "unit": "rad/gain^5"
+        },
+        "A4_error": {
+          "meaning": "Absolute relative discrepancy in A4 using analytic value as reference",
+          "unit": "relative error"
+        },
+        "S2_error": {
+          "meaning": "Absolute relative discrepancy in S2 using analytic value as reference",
+          "unit": "relative error"
+        },
+        "C4_error": {
+          "meaning": "Absolute relative discrepancy in C4 using analytic value as reference",
+          "unit": "relative error"
+        },
+        "area_term_error": {
+          "meaning": "Absolute relative discrepancy in area_term using analytic value as reference",
+          "unit": "relative error"
+        },
+        "mixed_term_error": {
+          "meaning": "Absolute relative discrepancy in mixed_term using analytic value as reference",
+          "unit": "relative error"
+        },
+        "projected_speed_term_error": {
+          "meaning": "Absolute relative discrepancy in projected_speed_term using analytic value as reference",
+          "unit": "relative error"
+        },
+        "passed": {
+          "meaning": "All applicable tolerance checks on this row pass",
+          "unit": "flag or label"
+        }
+      }
+    },
+    "vectors.csv": {
+      "generator": "scripts/inspect_population_geometry_v99.py",
+      "source": "v84 matrices with v96 seed and v98 release",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "observable",
+        "z",
+        "target_channel",
+        "gain_offset",
+        "branch"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "observable": {
+          "unit": "index or label",
+          "meaning": "Slice observable"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "min_efficiency": {
+          "unit": "normalized gain fraction",
+          "meaning": "Gain floor eta0+h"
+        },
+        "gain_offset": {
+          "unit": "normalized gain fraction",
+          "meaning": "Positive gain increment h, or attempted stencil step in failed_points"
+        },
+        "branch": {
+          "unit": "index or label",
+          "meaning": "Aligned hard endpoint or regular branch"
+        },
+        "admissible": {
+          "unit": "index or label",
+          "meaning": "Candidate retained by branch filter"
+        },
+        "max_slice_gain": {
+          "unit": "field response",
+          "meaning": "Euclidean norm of target response row"
+        },
+        "nominal_leakage": {
+          "unit": "dimensionless",
+          "meaning": "Model leakage at source"
+        },
+        "witness_leakage": {
+          "unit": "dimensionless",
+          "meaning": "Model leakage after perturbation"
+        },
+        "witness_norm": {
+          "unit": "dimensionless",
+          "meaning": "Perturbation norm"
+        },
+        "source_gain": {
+          "unit": "normalized gain fraction",
+          "meaning": "Normalized projected source minus radius"
+        },
+        "c0": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c1": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c2": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c3": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c4": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c5": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c6": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c7": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c8": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c9": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c10": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c11": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c12": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c13": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c14": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c15": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c16": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c17": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c18": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c19": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c20": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c21": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c22": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c23": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "d0": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d1": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d2": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d3": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d4": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d5": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d6": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d7": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d8": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d9": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d10": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d11": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d12": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d13": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d14": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d15": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d16": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d17": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d18": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d19": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d20": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d21": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d22": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "d23": {
+          "unit": "dimensionless",
+          "meaning": "Signed perturbation coordinate"
+        },
+        "slice_raw_0": {
+          "unit": "field response",
+          "meaning": "Nominal signed slice response in mode 0"
+        },
+        "slice_raw_1": {
+          "unit": "field response",
+          "meaning": "Nominal signed slice response in mode 1"
+        },
+        "slice_raw_2": {
+          "unit": "field response",
+          "meaning": "Nominal signed slice response in mode 2"
+        },
+        "slice_raw_3": {
+          "unit": "field response",
+          "meaning": "Nominal signed slice response in mode 3"
+        },
+        "slice_raw_4": {
+          "unit": "field response",
+          "meaning": "Nominal signed slice response in mode 4"
+        },
+        "slice_raw_5": {
+          "unit": "field response",
+          "meaning": "Nominal signed slice response in mode 5"
+        },
+        "witness_slice_raw_0": {
+          "unit": "field response",
+          "meaning": "Perturbed signed slice response in mode 0"
+        },
+        "witness_slice_raw_1": {
+          "unit": "field response",
+          "meaning": "Perturbed signed slice response in mode 1"
+        },
+        "witness_slice_raw_2": {
+          "unit": "field response",
+          "meaning": "Perturbed signed slice response in mode 2"
+        },
+        "witness_slice_raw_3": {
+          "unit": "field response",
+          "meaning": "Perturbed signed slice response in mode 3"
+        },
+        "witness_slice_raw_4": {
+          "unit": "field response",
+          "meaning": "Perturbed signed slice response in mode 4"
+        },
+        "witness_slice_raw_5": {
+          "unit": "field response",
+          "meaning": "Perturbed signed slice response in mode 5"
+        }
+      }
+    },
+    "independent_checks.csv": {
+      "generator": "scripts/verify_population_geometry_v99.py",
+      "source": "v99 verification probes with v58 fields or synthetic fixture",
+      "key": [
+        "Q",
+        "group",
+        "experiment",
+        "geometry",
+        "target_delta",
+        "z",
+        "target_channel",
+        "min_efficiency",
+        "branch",
+        "mode"
+      ],
+      "columns": {
+        "Q": {
+          "unit": "index or label",
+          "meaning": "Charge identifier, 0 marks synthetic"
+        },
+        "group": {
+          "unit": "index or label",
+          "meaning": "Parent data group"
+        },
+        "experiment": {
+          "unit": "index or label",
+          "meaning": "Trace convention"
+        },
+        "geometry": {
+          "unit": "index or label",
+          "meaning": "Parent bank geometry"
+        },
+        "target_delta": {
+          "unit": "model parameter offset from fold",
+          "meaning": "Positive distance below fold"
+        },
+        "z": {
+          "unit": "model length",
+          "meaning": "Target slice position"
+        },
+        "target_channel": {
+          "unit": "index or label",
+          "meaning": "Zero-based target mode"
+        },
+        "min_efficiency": {
+          "unit": "normalized gain fraction",
+          "meaning": "Gain floor eta0+h"
+        },
+        "branch": {
+          "unit": "index or label",
+          "meaning": "Aligned hard endpoint or regular branch"
+        },
+        "error": {
+          "unit": "dimensionless",
+          "meaning": "Fixed Euclidean perturbation radius e"
+        },
+        "mode": {
+          "unit": "index or label",
+          "meaning": "Nominal source or source plus perturbation"
+        },
+        "source_norm": {
+          "unit": "dimensionless",
+          "meaning": "Physical source norm for tested mode"
+        },
+        "source_metric_error": {
+          "unit": "dimensionless",
+          "meaning": "Source bank orthogonality residual"
+        },
+        "perturbation_norm": {
+          "unit": "dimensionless",
+          "meaning": "Applied perturbation norm, zero in nominal mode"
+        },
+        "actual_leakage": {
+          "unit": "dimensionless",
+          "meaning": "Reconstructed complement to target ratio"
+        },
+        "predicted_leakage": {
+          "unit": "dimensionless",
+          "meaning": "Gram prediction"
+        },
+        "absolute_leakage_error": {
+          "unit": "dimensionless",
+          "meaning": "Absolute reconstructed minus predicted discrepancy"
+        },
+        "signed_slice_scaled_error": {
+          "unit": "dimensionless",
+          "meaning": "Six-mode error norm scaled by max of row norm and prediction norm"
+        },
+        "max_physical_error": {
+          "unit": "dimensionless",
+          "meaning": "Largest physical solver check residual"
+        },
+        "actual_slice_0": {
+          "unit": "field response",
+          "meaning": "Reconstructed signed slice response in mode 0"
+        },
+        "actual_slice_1": {
+          "unit": "field response",
+          "meaning": "Reconstructed signed slice response in mode 1"
+        },
+        "actual_slice_2": {
+          "unit": "field response",
+          "meaning": "Reconstructed signed slice response in mode 2"
+        },
+        "actual_slice_3": {
+          "unit": "field response",
+          "meaning": "Reconstructed signed slice response in mode 3"
+        },
+        "actual_slice_4": {
+          "unit": "field response",
+          "meaning": "Reconstructed signed slice response in mode 4"
+        },
+        "actual_slice_5": {
+          "unit": "field response",
+          "meaning": "Reconstructed signed slice response in mode 5"
+        },
+        "predicted_slice_0": {
+          "unit": "field response",
+          "meaning": "Predicted signed slice response in mode 0"
+        },
+        "predicted_slice_1": {
+          "unit": "field response",
+          "meaning": "Predicted signed slice response in mode 1"
+        },
+        "predicted_slice_2": {
+          "unit": "field response",
+          "meaning": "Predicted signed slice response in mode 2"
+        },
+        "predicted_slice_3": {
+          "unit": "field response",
+          "meaning": "Predicted signed slice response in mode 3"
+        },
+        "predicted_slice_4": {
+          "unit": "field response",
+          "meaning": "Predicted signed slice response in mode 4"
+        },
+        "predicted_slice_5": {
+          "unit": "field response",
+          "meaning": "Predicted signed slice response in mode 5"
+        },
+        "c0": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c1": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c2": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c3": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c4": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c5": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c6": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c7": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c8": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c9": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c10": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c11": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c12": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c13": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c14": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c15": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c16": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c17": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c18": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c19": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c20": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c21": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c22": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        },
+        "c23": {
+          "unit": "dimensionless",
+          "meaning": "Source coordinate, includes perturbation for adversarial independent checks"
+        }
+      }
+    }
+  }
+}
