@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Population Geometry 103 · Ordering and focus</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163347;background:#eff3f5;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}header{background:#102e43;color:white;border-top:5px solid #21b7a3}header div,main{max-width:1220px;margin:auto;padding:20px}h1{font-size:clamp(23px,3vw,34px);line-height:1.16;margin:9px 0}header b{letter-spacing:2px;color:#81e7d4}section,article,select,button{background:white;border:1px solid #d6e0e5;border-radius:8px;padding:12px}select,button{font:inherit;color:#123048;max-width:100%;padding:8px;cursor:pointer}section{margin-bottom:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}label{font-weight:600}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(465px,100%),1fr));gap:14px}article{min-width:0}h3{margin:4px 8px}article div.chart{height:345px}small{display:block;color:#465e70;font-size:13px;padding:5px}input{flex:1;min-width:110px;accent-color:#147d76}button{color:#fff;background:#126962}#summary{padding:0 6px 12px;font-weight:600;color:#136a60}#rank{letter-spacing:2px}footer{margin-top:15px}#state{min-width:210px}
+</style>
+<header><div><b>POPULATION GEOMETRY　/　103</b><h1>Four curves, six exchanges</h1>Curvature Ordering Inversion, Pairwise Crossing Law &amp; Collective Focusing Audit<br>MODE103 · Q 1269 · z 14 · Upper root</div></header>
+<main><section><label for="view">Compare</label><select id="view"><option value="hh">Gain remainder vs h</option><option value="th">Gain remainder vs t</option><option value="ht">Clock remainder vs h</option><option value="tt">Clock remainder vs t</option><option value="halpha">Root position vs h</option><option value="kappa">Graph curvature vs h</option><option value="half_second">Half second derivative vs h</option></select>
+<label><input id="center" type="checkbox" checked> Subtract group mean</label>
+<button id="focus">Minimum width</button></section>
+<div id="summary"></div>
+<section><label for="cursor">Offset</label><input id="cursor" type="range" min="0" max="400" value="86"><span id="state"></span><strong id="rank"></strong></section>
+<aside>
+<article><h3>01　Order from low to high</h3><div class="chart" id="fan"></div><small>Hover to compare the four banks. Subtracting the same mean preserves every gap. The dashed line follows the slider.</small></article>
+<article><h3>02　How narrow is the group?</h3><div class="chart" id="spread"></div><small>Width is the largest pair separation. The population standard deviation weights all four banks. The dots mark the two minima.</small></article>
+<article><h3>03　Pair crossings in the selected view</h3><div class="chart" id="ladder"></div><small>Each dot represents a sign change. Derivative controls use the interior of the v102 grid from 0.0015 to 0.030.</small></article>
+<article><h3>04　Pair-sum rule · gain remainder only</h3><div class="chart" id="law"></div><small>Each open dot predicts an exchange after withholding one of the two banks. The three remaining banks supply the fit. Four banks give six distinct sums.</small></article>
+</aside><footer>h is the gain offset. t is weighted arclength along each moving root. Each remainder subtracts the release value and the linear term in its own coordinate, then divides by the square of that coordinate. A crossing of remainders need not place the two roots at the same position.</footer></main>
+<script>PLOTLY103</script><script>
+const D=DATA103,el=id=>document.getElementById(id),keys=['A','B','C','D'],colors=['#087f78','#ca5520','#4256b6','#a13877'],fmt=x=>x.toPrecision(6);
+function plot(id,data,x,y,extra={}){
+ Plotly.react(id,data,{colorway:colors,margin:{l:78,r:20,t:15,b:88},font:{color:'#233d53'},xaxis:{title:x,automargin:true},yaxis:{title:y,automargin:true},legend:{orientation:'h',y:-.25,font:{size:11}},...extra},{responsive:true,displaylogo:false})
+}
+let list,f,axis;
+function line(x){return [{type:'line',x0:x,x1:x,y0:0,y1:1,yref:'paper',line:{color:'#536975',dash:'dot',width:1.5}}]}
+function move(exact=false){
+ const u=exact?f:list[+el('cursor').value],rank=keys.slice().sort((a,b)=>u[a]-u[b]).join(' < ');
+ el('state').textContent=axis+' = '+fmt(u.x)+' · width '+fmt(u.width);
+ el('rank').textContent=rank;
+ if(exact)el('rank').textContent='At minimum width';
+ for(const id of ['fan','spread'])Plotly.relayout(id,{shapes:line(u.x)})
+}
+function draw(){
+ const view=el('view').value,match=a=>a.view===view&&a.route==='main',center=el('center').checked;
+ f=D.focus.find(match);list=D.profiles.filter(match);axis=view[0]==='t'?'t':'h';
+ const ev=D.events.filter(a=>match(a)&&a.cross),x=list.map(a=>a.x),mu=list.map(a=>center?keys.reduce((s,k)=>s+a[k],0)/4:0)
+ el('summary').textContent=f.first+' → '+f.last+'　·　'+f.crossings+' crossings　·　minimum width '+fmt(f.width)+' at '+axis+' = '+fmt(f.x)+'　·　'+(100*(1-f.ratio)).toFixed(2)+'% contraction from left boundary';
+ plot('fan',keys.map((k,i)=>({x,y:list.map((a,j)=>a[k]-mu[j]),name:k+' · '+D.banks[i].delta,mode:'lines',line:{width:2.4}})),axis,center?'Deviation from mean':'Value',{hovermode:'x unified'});
+ plot('spread',[{x,y:list.map(a=>a.width),name:'Width',mode:'lines'},{x,y:list.map(a=>a.sigma),name:'Std. dev.',mode:'lines'},{x:[f.x,f.rms_x],y:[f.width,f.sigma],mode:'markers',name:'Minima',marker:{size:9}}],axis,'Spread',{yaxis:{rangemode:'tozero',title:'Spread'}});
+ plot('ladder',[{x:ev.map(a=>a.x),y:ev.map(a=>a.pair),text:ev.map(a=>a.before+' → '+a.after),mode:'markers',marker:{size:11},hovertemplate:'%{y} · %{x:.8f}<br>%{text}<extra></extra>'}],axis,'Pair',{xaxis:{range:[f.left,f.right],title:axis},yaxis:{type:'category',categoryorder:'array',categoryarray:['AB','AC','AD','BC','BD','CD']},annotations:ev.length?[]:[{text:'No sign change on this interval',xref:'paper',yref:'paper',x:.5,y:.5,showarrow:false}]});
+ el('cursor').value=Math.round((f.x-f.left)/(f.right-f.left)*400);move(true)
+}
+const g=D.sum_rule,one=g.filter((a,i)=>g.findIndex(b=>a.pair===b.pair)===i).sort((a,b)=>a.delta_sum-b.delta_sum)
+plot('law',[{x:one.map(a=>a.delta_sum),y:one.map(a=>a.observed),text:one.map(a=>a.pair),mode:'lines+markers',name:'Observed',marker:{size:8}},{x:g.map(a=>a.delta_sum),y:g.map(a=>a.predicted),text:g.map(a=>a.pair+' · held '+a.held),mode:'markers',name:'Withheld',marker:{symbol:'circle-open',size:10,line:{width:2}}}],'δᵢ + δⱼ','Crossing h')
+el('view').onchange=draw;el('center').onchange=draw;el('cursor').oninput=()=>move();el('focus').onclick=draw;draw()
+</script></html>

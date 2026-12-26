@@ -1,0 +1,9 @@
+{
+  "mode": "field",
+  "python": "3.13.18",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "scipy": "1.17.1",
+  "observations": 1494,
+  "status": "complete"
+}

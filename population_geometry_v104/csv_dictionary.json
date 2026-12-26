@@ -1,0 +1,287 @@
+{
+  "targets.csv": {
+    "key": [
+      "view",
+      "model",
+      "first",
+      "second"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "model": "Frozen basis in README",
+      "first": "Bank labels per README. First minus second for contrasts",
+      "second": "Bank labels per README. First minus second for contrasts",
+      "primary": "Primary contrast flag or training-edge flag",
+      "delta_sum": "Target deficit and pair sum respectively",
+      "predicted": "Predicted crossing or signed contrast"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "predictions.csv": {
+    "key": [
+      "view",
+      "model",
+      "pair"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "model": "Frozen basis in README",
+      "pair": "Bank labels per README. First minus second for contrasts",
+      "train": "Primary contrast flag or training-edge flag",
+      "predicted": "Predicted crossing or signed contrast"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "coefficients.csv": {
+    "key": [
+      "view",
+      "model"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "model": "Frozen basis in README",
+      "intercept": "OLS coefficients in model order",
+      "linear": "OLS coefficients in model order",
+      "quadratic": "OLS coefficients in model order"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "field_checks.csv": {
+    "key": [
+      "bank"
+    ],
+    "columns": {
+      "bank": "Bank labels per README. First minus second for contrasts",
+      "delta": "Target deficit and pair sum respectively",
+      "h_mesh": "Axial spacing and free fold parameter",
+      "fold_p": "Axial spacing and free fold parameter",
+      "metric_error": "Source orthonormality defect",
+      "delta_error": "Worst absolute deficit mismatch",
+      "physical_error": "Maximum physical residual and relative combined-source mismatch",
+      "superposition": "Maximum physical residual and relative combined-source mismatch"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "banks.csv": {
+    "key": [
+      "bank"
+    ],
+    "columns": {
+      "alpha": "Upper release weight in banks, finite upper weight in endpoints",
+      "v": "Initial gain drift",
+      "bh": "Quadratic b and cubic c coefficients in h or t",
+      "ch": "Quadratic b and cubic c coefficients in h or t",
+      "bt": "Quadratic b and cubic c coefficients in h or t",
+      "ct": "Quadratic b and cubic c coefficients in h or t",
+      "eta": "Release gain, radius, first and second gain derivatives in radius",
+      "radius": "Release gain, radius, first and second gain derivatives in radius",
+      "eta_prime": "Release gain, radius, first and second gain derivatives in radius",
+      "eta_second": "Release gain, radius, first and second gain derivatives in radius",
+      "delta": "Target deficit and pair sum respectively",
+      "bank": "Bank labels per README. First minus second for contrasts",
+      "min_gap": "Minimum relative spectral gap, regular excess and maximum endpoint residual",
+      "min_excess": "Minimum relative spectral gap, regular excess and maximum endpoint residual",
+      "max_residual": "Minimum relative spectral gap, regular excess and maximum endpoint residual",
+      "route_error": "Maximum absolute alpha change across routes or versus v103",
+      "replay": "Maximum absolute alpha change across routes or versus v103",
+      "A_error": "Relative Frobenius discrepancies from v84 slice, complement Gram and target Gram",
+      "G_error": "Relative Frobenius discrepancies from v84 slice, complement Gram and target Gram",
+      "H_error": "Relative Frobenius discrepancies from v84 slice, complement Gram and target Gram"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "endpoints.csv": {
+    "key": [
+      "bank",
+      "h"
+    ],
+    "columns": {
+      "bank": "Bank labels per README. First minus second for contrasts",
+      "delta": "Target deficit and pair sum respectively",
+      "h": "Gain offset and weighted length",
+      "alpha": "Upper release weight in banks, finite upper weight in endpoints",
+      "t": "Gain offset and weighted length",
+      "alpha_alt": "Alternate transport route results",
+      "t_alt": "Alternate transport route results"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "crossings.csv": {
+    "key": [
+      "view_id",
+      "route",
+      "pair"
+    ],
+    "columns": {
+      "view_id": "hh gain or th weighted length, same gain remainder",
+      "route": "main spline, alt direct, shape PCHIP, coarse doubled spacing",
+      "pair": "Bank labels per README. First minus second for contrasts",
+      "count": "Number of sign exchanges or scored edges",
+      "x": "Coordinate on stated axis, gain for refined",
+      "slope": "First letter minus second gap derivative"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "curves.csv": {
+    "key": [
+      "view_id",
+      "x"
+    ],
+    "columns": {
+      "view_id": "hh gain or th weighted length, same gain remainder",
+      "x": "Coordinate on stated axis, gain for refined",
+      "A": "Bank gain remainder at plotting coordinate",
+      "B": "Bank gain remainder at plotting coordinate",
+      "C": "Bank gain remainder at plotting coordinate",
+      "D": "Bank gain remainder at plotting coordinate",
+      "E": "Bank gain remainder at plotting coordinate",
+      "F": "Bank gain remainder at plotting coordinate"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "refined.csv": {
+    "key": [
+      "pair"
+    ],
+    "columns": {
+      "pair": "Bank labels per README. First minus second for contrasts",
+      "x": "Coordinate on stated axis, gain for refined",
+      "shift": "Refined minus spline location"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "contrasts.csv": {
+    "key": [
+      "view",
+      "first",
+      "second"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "first": "Bank labels per README. First minus second for contrasts",
+      "second": "Bank labels per README. First minus second for contrasts",
+      "primary": "Primary contrast flag or training-edge flag",
+      "observed": "Observed contrast, frozen additive prediction, observed minus predicted",
+      "additive": "Observed contrast, frozen additive prediction, observed minus predicted",
+      "additive_residual": "Observed contrast, frozen additive prediction, observed minus predicted",
+      "variation": "Largest shift over checks, decision tolerance and sensitivity classification in README",
+      "tolerance": "Largest shift over checks, decision tolerance and sensitivity classification in README",
+      "status": "Largest shift over checks, decision tolerance and sensitivity classification in README"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "shifts.csv": {
+    "key": [
+      "view",
+      "bank"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "bank": "Bank labels per README. First minus second for contrasts",
+      "delta": "Target deficit and pair sum respectively",
+      "half_shift": "Fitted u, u minus mean, frozen additive contribution, u minus frozen",
+      "centered": "Fitted u, u minus mean, frozen additive contribution, u minus frozen",
+      "frozen": "Fitted u, u minus mean, frozen additive contribution, u minus frozen",
+      "difference": "Fitted u, u minus mean, frozen additive contribution, u minus frozen"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "residuals.csv": {
+    "key": [
+      "view",
+      "pair"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "pair": "Bank labels per README. First minus second for contrasts",
+      "residual": "Observed minus fitted and observed minus held-pair prediction",
+      "leave_pair_out": "Observed minus fitted and observed minus held-pair prediction"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "closure.csv": {
+    "key": [
+      "view",
+      "quartet"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "quartet": "Bank labels per README. First minus second for contrasts",
+      "sum1": "AB+CD, AC+BD, AD+BC using quartet order and range over sums",
+      "sum2": "AB+CD, AC+BD, AD+BC using quartet order and range over sums",
+      "sum3": "AB+CD, AC+BD, AD+BC using quartet order and range over sums",
+      "spread": "AB+CD, AC+BD, AD+BC using quartet order and range over sums"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  },
+  "scores.csv": {
+    "key": [
+      "view",
+      "model"
+    ],
+    "columns": {
+      "view": "hh gain or th weighted length, same gain remainder",
+      "model": "Frozen basis in README",
+      "count": "Number of sign exchanges or scored edges",
+      "rmse": "Root mean square and largest absolute error on new edges",
+      "worst": "Root mean square and largest absolute error on new edges"
+    },
+    "units": "Normalized dimensionless quantities or counts",
+    "filters": "Upper Q1269 z14 channel 1 except isolated synthetic fixture. See README.",
+    "missing": "Not applicable, no unique crossing or failed refinement. Field-only tables absent in preflight.",
+    "generator": "scripts/inspect_population_geometry_v104.py and imported modules",
+    "sources": "v58 reference subset, archived v84 matrices and v103 full return"
+  }
+}

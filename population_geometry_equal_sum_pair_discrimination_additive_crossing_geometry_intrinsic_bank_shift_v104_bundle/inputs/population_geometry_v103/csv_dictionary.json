@@ -1,0 +1,249 @@
+{
+  "focus.csv": {
+    "key": [
+      "view",
+      "route"
+    ],
+    "columns": {
+      "view": "Axis then remainder, or indicated control as defined in README",
+      "route": "main spline, alt direct, pchip shape preserving, wide doubled stencil",
+      "left": "Inclusive axis limits",
+      "right": "Inclusive axis limits",
+      "first": "Bank labels by increasing value, endpoints, sample or local event sides",
+      "last": "Bank labels by increasing value, endpoints, sample or local event sides",
+      "crossings": "Number of transverse sign exchanges",
+      "start_width": "Width at left, right or analytic release respectively",
+      "end_width": "Width at left, right or analytic release respectively",
+      "x": "View coordinate at sample, event or width minimum according to table",
+      "width": "Maximum minus minimum across included banks",
+      "ratio": "Minimum width divided by starting width",
+      "rms_x": "Position of minimum standard deviation",
+      "sigma": "Population standard deviation, minimized in focus",
+      "release_width": "Width at left, right or analytic release respectively",
+      "A": "Bank value at x, delta order .006 .009 .018 .036",
+      "B": "Bank value at x, delta order .006 .009 .018 .036",
+      "C": "Bank value at x, delta order .006 .009 .018 .036",
+      "D": "Bank value at x, delta order .006 .009 .018 .036"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "subsets.csv": {
+    "key": [
+      "view",
+      "route",
+      "omitted"
+    ],
+    "columns": {
+      "view": "Axis then remainder, or indicated control as defined in README",
+      "route": "main spline, alt direct, pchip shape preserving, wide doubled stencil",
+      "omitted": "Bank excluded from width calculation",
+      "x": "View coordinate at sample, event or width minimum according to table",
+      "width": "Maximum minus minimum across included banks"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "events.csv": {
+    "key": [
+      "view",
+      "route",
+      "pair",
+      "x"
+    ],
+    "columns": {
+      "view": "Axis then remainder, or indicated control as defined in README",
+      "route": "main spline, alt direct, pchip shape preserving, wide doubled stencil",
+      "pair": "Alphabetically ordered bank pair",
+      "x": "View coordinate at sample, event or width minimum according to table",
+      "slope": "Derivative of second minus first at event, regression slope in sum_rule",
+      "cross": "Sign exchange screen",
+      "before": "Bank labels by increasing value, endpoints, sample or local event sides",
+      "after": "Bank labels by increasing value, endpoints, sample or local event sides"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "mirrors.csv": {
+    "key": [
+      "pair1",
+      "pair2"
+    ],
+    "columns": {
+      "pair1": "Alphabetically ordered bank pair",
+      "pair2": "Alphabetically ordered bank pair",
+      "x1": "Complementary crossing offsets and arithmetic mean",
+      "x2": "Complementary crossing offsets and arithmetic mean",
+      "midpoint": "Complementary crossing offsets and arithmetic mean"
+    },
+    "generator": "scripts/export_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "scores.csv": {
+    "key": [
+      "model"
+    ],
+    "columns": {
+      "model": "Prediction method per README",
+      "n": "Total and finite prediction counts",
+      "valid": "Total and finite prediction counts",
+      "rmse": "Root mean square and largest absolute error in h",
+      "worst": "Root mean square and largest absolute error in h"
+    },
+    "generator": "scripts/export_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "pairs.csv": {
+    "key": [
+      "view",
+      "route",
+      "pair"
+    ],
+    "columns": {
+      "view": "Axis then remainder, or indicated control as defined in README",
+      "route": "main spline, alt direct, pchip shape preserving, wide doubled stencil",
+      "pair": "Alphabetically ordered bank pair",
+      "start_gap": "Second minus first at support boundaries",
+      "end_gap": "Second minus first at support boundaries",
+      "roots": "Number of pair root candidates",
+      "min_abs": "Smallest absolute interpolated pair difference"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "endpoints.csv": {
+    "key": [
+      "delta",
+      "h"
+    ],
+    "columns": {
+      "delta": "Frozen target delta",
+      "h": "Gain offset",
+      "alpha": "Root weight at release in banks, finite in endpoints",
+      "t": "Weighted length on primary or alternate route",
+      "alpha_alt": "Direct transport root",
+      "t_alt": "Weighted length on primary or alternate route",
+      "route_error": "Absolute alpha difference vs alternate or v102 respectively",
+      "replay_error": "Absolute alpha difference vs alternate or v102 respectively"
+    },
+    "generator": "scripts/inspect_population_geometry_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "laws.csv": {
+    "key": [
+      "pair",
+      "held"
+    ],
+    "columns": {
+      "pair": "Alphabetically ordered bank pair",
+      "held": "Bank withheld for prediction",
+      "leverage": "Sum of absolute Lagrange weights",
+      "observed": "Primary hh finite spline crossing",
+      "v102": "V102 crossing and current minus v102 respectively",
+      "shift": "V102 crossing and current minus v102 respectively",
+      "cubic": "Release jet prediction and signed prediction error",
+      "cubic_error": "Release jet prediction and signed prediction error",
+      "predicted": "Predicted h and predicted minus observed h",
+      "count": "Number of roots from quadratic reconstruction",
+      "error": "Predicted h and predicted minus observed h"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "banks.csv": {
+    "key": [
+      "delta"
+    ],
+    "columns": {
+      "delta": "Frozen target delta",
+      "radius": "Local release gain and perturbation radius respectively",
+      "eta": "Local release gain and perturbation radius respectively",
+      "min_gap": "Minimum relative top spectral gap",
+      "min_excess": "Minimum regular multiplier excess",
+      "max_residual": "Maximum solver residual",
+      "alpha": "Root weight at release in banks, finite in endpoints",
+      "v": "Initial weight drift",
+      "bh": "Quadratic coefficient in gain or weighted time",
+      "ch": "Cubic coefficient in gain or weighted time",
+      "bt": "Quadratic coefficient in gain or weighted time",
+      "ct": "Cubic coefficient in gain or weighted time"
+    },
+    "generator": "scripts/inspect_population_geometry_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "profiles.csv": {
+    "key": [
+      "view",
+      "route",
+      "x"
+    ],
+    "columns": {
+      "view": "Axis then remainder, or indicated control as defined in README",
+      "route": "main spline, alt direct, pchip shape preserving, wide doubled stencil",
+      "x": "View coordinate at sample, event or width minimum according to table",
+      "A": "Bank value at x, delta order .006 .009 .018 .036",
+      "B": "Bank value at x, delta order .006 .009 .018 .036",
+      "C": "Bank value at x, delta order .006 .009 .018 .036",
+      "D": "Bank value at x, delta order .006 .009 .018 .036",
+      "width": "Maximum minus minimum across included banks",
+      "sigma": "Population standard deviation, minimized in focus",
+      "order": "Bank labels by increasing value, endpoints, sample or local event sides",
+      "inversions": "Pair order reversals relative to ABCD"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  },
+  "sum_rule.csv": {
+    "key": [
+      "pair",
+      "held"
+    ],
+    "columns": {
+      "pair": "Alphabetically ordered bank pair",
+      "held": "Bank withheld for prediction",
+      "delta_sum": "Sum of bank delta values",
+      "observed": "Primary hh finite spline crossing",
+      "common": "Training mean h and signed error",
+      "intercept": "Training affine intercept",
+      "slope": "Derivative of second minus first at event, regression slope in sum_rule",
+      "predicted": "Predicted h and predicted minus observed h",
+      "error": "Predicted h and predicted minus observed h",
+      "common_error": "Training mean h and signed error"
+    },
+    "generator": "scripts/analyze_v103.py",
+    "units": "Normalized dimensionless quantities, counts in integers, bank labels A through D",
+    "source": "Frozen matrix solves, v102 parent server and v103 derived tables",
+    "filter": "Q 1269 z 14 upper root. View support and scoring per README",
+    "missing": "Blank for unmatched parent offsets, unavailable analytic limits, non-primary variance or unresolved predictions"
+  }
+}
