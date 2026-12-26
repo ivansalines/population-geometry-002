@@ -1,0 +1,459 @@
+{
+  "checks.csv": {
+    "primary_key": [
+      "route"
+    ],
+    "meaning": "Numerical checks at measured collective events",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "minimum": {
+        "definition": "blend minimizing the RMS",
+        "units": "dimensionless"
+      },
+      "stationary_100": {
+        "definition": "stationary point with symmetric difference step 0.0001",
+        "units": "dimensionless"
+      },
+      "stationary_50": {
+        "definition": "stationary point with symmetric difference step 0.00005",
+        "units": "dimensionless"
+      },
+      "turn": {
+        "definition": "blend orthogonal to the initial vector",
+        "units": "dimensionless"
+      },
+      "gap": {
+        "definition": "turn minus minimum",
+        "units": "dimensionless"
+      },
+      "min_rms": {
+        "definition": "RMS at minimum",
+        "units": "blend coordinate"
+      },
+      "turn_rms": {
+        "definition": "RMS at orthogonality",
+        "units": "blend coordinate"
+      },
+      "initial_rms": {
+        "definition": "RMS at zero blend",
+        "units": "gain"
+      },
+      "relative": {
+        "definition": "turn RMS divided by initial RMS",
+        "units": "dimensionless"
+      },
+      "before": {
+        "definition": "measured count before turn in checks, measured indicator in events, forecast count in scores",
+        "units": "dimensionless"
+      },
+      "slope_rel": {
+        "definition": "relative RMS difference of implicit slopes from forward stencil",
+        "units": "dimensionless"
+      },
+      "curvature_rel": {
+        "definition": "relative RMS difference of quadratic coefficients from forward stencil",
+        "units": "dimensionless"
+      },
+      "gap_proxy": {
+        "definition": "measured minimum times measured squared amplitude ratio",
+        "units": "dimensionless"
+      },
+      "derivative_at_min": {
+        "definition": "cosine of vector with centered finite difference at norm minimum",
+        "units": "dimensionless"
+      },
+      "cos_turn": {
+        "definition": "cosine with initial vector at collective orthogonality",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  },
+  "events.csv": {
+    "primary_key": [
+      "route",
+      "model",
+      "pair"
+    ],
+    "meaning": "Individual measured versus forecast zeros",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "model": {
+        "definition": "linear tangent or quadratic local forecast",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "alphabetical unordered edge",
+        "units": "label"
+      },
+      "observed": {
+        "definition": "measured zero blend",
+        "units": "dimensionless"
+      },
+      "predicted": {
+        "definition": "forecast zero blend",
+        "units": "dimensionless"
+      },
+      "error": {
+        "definition": "predicted minus observed",
+        "units": "dimensionless"
+      },
+      "rank": {
+        "definition": "measured position starting at 1",
+        "units": "dimensionless"
+      },
+      "forecast_rank": {
+        "definition": "forecast position starting at 1",
+        "units": "dimensionless"
+      },
+      "at_turn": {
+        "definition": "component at own turn, measured in events, predicted in forecast",
+        "units": "blend coordinate"
+      },
+      "forecast_turn_component": {
+        "definition": "predicted component at predicted turn",
+        "units": "blend coordinate"
+      },
+      "share": {
+        "definition": "component squared divided by squared norm at measured turn",
+        "units": "dimensionless"
+      },
+      "forecast_share": {
+        "definition": "predicted squared fraction at predicted turn",
+        "units": "dimensionless"
+      },
+      "before": {
+        "definition": "measured count before turn in checks, measured indicator in events, forecast count in scores",
+        "units": "dimensionless"
+      },
+      "forecast_before": {
+        "definition": "forecast zero precedes forecast turn",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  },
+  "forecast.csv": {
+    "primary_key": [
+      "route",
+      "model",
+      "pair"
+    ],
+    "meaning": "Fixed predictions from v105 including repeated collective quantities",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "model": {
+        "definition": "linear tangent or quadratic local forecast",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "alphabetical unordered edge",
+        "units": "label"
+      },
+      "u": {
+        "definition": "initial projected crossing component",
+        "units": "gain"
+      },
+      "v": {
+        "definition": "initial projected velocity, release weight derivative for solver",
+        "units": "blend coordinate coefficient"
+      },
+      "c": {
+        "definition": "coefficient of squared blend including factor one half, zero for linear",
+        "units": "blend coordinate coefficient"
+      },
+      "weight": {
+        "definition": "squared slope fraction, affine law only",
+        "units": "dimensionless"
+      },
+      "zero": {
+        "definition": "predicted blend of sign change",
+        "units": "dimensionless"
+      },
+      "minimum": {
+        "definition": "blend minimizing the RMS",
+        "units": "dimensionless"
+      },
+      "turn": {
+        "definition": "blend orthogonal to the initial vector",
+        "units": "dimensionless"
+      },
+      "gap": {
+        "definition": "turn minus minimum",
+        "units": "dimensionless"
+      },
+      "at_turn": {
+        "definition": "component at own turn, measured in events, predicted in forecast",
+        "units": "blend coordinate"
+      },
+      "min_rms": {
+        "definition": "RMS at minimum",
+        "units": "blend coordinate"
+      },
+      "turn_rms": {
+        "definition": "RMS at orthogonality",
+        "units": "blend coordinate"
+      },
+      "variance": {
+        "definition": "weighted variance of linear zeros, repeated for both models",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  },
+  "fresh.csv": {
+    "primary_key": [
+      "bank",
+      "h"
+    ],
+    "meaning": "New endpoint evaluations on archived matrices",
+    "columns": {
+      "bank": {
+        "definition": "bank A through F",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "h": {
+        "definition": "gain",
+        "units": "gain"
+      },
+      "alpha": {
+        "definition": "upper root weight at gain, release value in solver",
+        "units": "dimensionless"
+      },
+      "t": {
+        "definition": "weighted length",
+        "units": "weighted length"
+      },
+      "alpha_alt": {
+        "definition": "alternate upper weight",
+        "units": "dimensionless"
+      },
+      "t_alt": {
+        "definition": "alternate length",
+        "units": "weighted length"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  },
+  "solver.csv": {
+    "primary_key": [
+      "bank"
+    ],
+    "meaning": "Release, matrix and endpoint diagnostics",
+    "columns": {
+      "bank": {
+        "definition": "bank A through F",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "alpha": {
+        "definition": "upper root weight at gain, release value in solver",
+        "units": "dimensionless"
+      },
+      "v": {
+        "definition": "initial projected velocity, release weight derivative for solver",
+        "units": "weight per gain"
+      },
+      "shared": {
+        "definition": "replayed v105 nodes",
+        "units": "dimensionless"
+      },
+      "replay_max": {
+        "definition": "max absolute endpoint difference across shared knots",
+        "units": "dimensionless"
+      },
+      "route_max": {
+        "definition": "max absolute difference between endpoint routes",
+        "units": "dimensionless"
+      },
+      "min_gap": {
+        "definition": "minimum top spectral gap",
+        "units": "dimensionless"
+      },
+      "min_excess": {
+        "definition": "minimum regular branch excess",
+        "units": "dimensionless"
+      },
+      "max_residual": {
+        "definition": "largest branch solve residual",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  },
+  "scores.csv": {
+    "primary_key": [
+      "route",
+      "model"
+    ],
+    "meaning": "Model comparison across all 15 pairs",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "model": {
+        "definition": "linear tangent or quadratic local forecast",
+        "units": "label"
+      },
+      "correct_ranks": {
+        "definition": "exact positions recovered out of 15",
+        "units": "dimensionless"
+      },
+      "inversions": {
+        "definition": "discordant pair comparisons out of 105",
+        "units": "dimensionless"
+      },
+      "rmse": {
+        "definition": "root mean squared timing error",
+        "units": "dimensionless"
+      },
+      "max_error": {
+        "definition": "largest absolute timing error",
+        "units": "dimensionless"
+      },
+      "min_spacing": {
+        "definition": "smallest adjacent observed spacing",
+        "units": "dimensionless"
+      },
+      "turn_error": {
+        "definition": "predicted minus measured turn",
+        "units": "dimensionless"
+      },
+      "minimum_error": {
+        "definition": "predicted minus measured minimum",
+        "units": "dimensionless"
+      },
+      "gap_error": {
+        "definition": "predicted minus measured gap",
+        "units": "dimensionless"
+      },
+      "gap_rel": {
+        "definition": "gap error divided by measured gap",
+        "units": "dimensionless"
+      },
+      "forecast_gap": {
+        "definition": "predicted turn minus predicted minimum",
+        "units": "dimensionless"
+      },
+      "forecast_turn": {
+        "definition": "predicted collective orthogonality",
+        "units": "dimensionless"
+      },
+      "forecast_minimum": {
+        "definition": "predicted minimum location",
+        "units": "dimensionless"
+      },
+      "turn_rms_rel": {
+        "definition": "predicted turn RMS divided by measured turn RMS minus one",
+        "units": "dimensionless"
+      },
+      "min_rms_rel": {
+        "definition": "predicted minimum RMS divided by measured minimum RMS minus one",
+        "units": "dimensionless"
+      },
+      "transverse_cos": {
+        "definition": "cosine of predicted and measured vectors at respective turns",
+        "units": "dimensionless"
+      },
+      "before": {
+        "definition": "measured count before turn in checks, measured indicator in events, forecast count in scores",
+        "units": "dimensionless"
+      },
+      "max_share_error": {
+        "definition": "largest absolute difference of squared component fractions",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  },
+  "profile.csv": {
+    "primary_key": [
+      "lam"
+    ],
+    "meaning": "Main route blend profile with local refinement",
+    "columns": {
+      "lam": {
+        "definition": "clock blend",
+        "units": "dimensionless"
+      },
+      "raw": {
+        "definition": "measured RMS",
+        "units": "blend coordinate"
+      },
+      "linear": {
+        "definition": "tangent model RMS",
+        "units": "blend coordinate"
+      },
+      "quadratic": {
+        "definition": "second order model RMS",
+        "units": "blend coordinate"
+      },
+      "parallel": {
+        "definition": "signed projection on initial unit direction divided by square root of 15",
+        "units": "blend coordinate"
+      },
+      "transverse": {
+        "definition": "RMS perpendicular to initial vector",
+        "units": "blend coordinate"
+      },
+      "switched": {
+        "definition": "number of measured zeros earlier than the current sample",
+        "units": "dimensionless"
+      },
+      "linear_error": {
+        "definition": "RMS vector error of tangent",
+        "units": "blend coordinate"
+      },
+      "quadratic_error": {
+        "definition": "RMS vector error of quadratic model",
+        "units": "blend coordinate"
+      }
+    },
+    "missing": "No missing values permitted",
+    "filters": "All cases in stated scope",
+    "sign": "Errors forecast minus observed unless absolute or RMS. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrices and v105 knots. Preflight uses v105 event references. See run_report.json for mode.",
+    "generator": "scripts/inspect_population_geometry_v106.py"
+  }
+}
