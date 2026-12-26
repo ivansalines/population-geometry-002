@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "python": "3.12.16",
+  "design": "3868e250dd0d41f7fd23f4f298ae8c15d50788b08b17c464e2a396245de0c2e7",
+  "parent": null,
+  "rows": {
+    "barriers": 25,
+    "frontier": 20,
+    "components": 75,
+    "thresholds": 16,
+    "endpoints": 20,
+    "escape": 20,
+    "witness": 134,
+    "routes": 36
+  }
+}

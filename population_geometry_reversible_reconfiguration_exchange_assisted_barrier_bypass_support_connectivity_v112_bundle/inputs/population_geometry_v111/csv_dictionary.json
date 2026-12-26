@@ -1,0 +1,381 @@
+{
+  "nodes.csv": {
+    "primary_key": [
+      "case",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "mask": {
+        "unit": "bit mask",
+        "meaning": "subset in v110 alphabetical target order, least significant bit first"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error among both roots and three checks"
+      },
+      "reachable": {
+        "unit": "count",
+        "meaning": "reachable subsets at size, binary indicator in nodes"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum achievable maximum error to the indicated destination"
+      },
+      "excess": {
+        "unit": "diagnostic p",
+        "meaning": "peak minus error at this same destination"
+      },
+      "predecessor": {
+        "unit": "bit mask",
+        "meaning": "prior superset on selected path, 0 at top or −1 unreachable"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "limiting v110 check, last in lexical tie"
+      },
+      "root": {
+        "unit": "count",
+        "meaning": "limiting zero index, 1 or 2"
+      },
+      "signed_error": {
+        "unit": "diagnostic p",
+        "meaning": "subset minus original root coordinate for limiting check"
+      },
+      "terminal": {
+        "unit": "binary",
+        "meaning": "reachable with no stable child, ignoring precision"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "all stable subsets",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  },
+  "criteria.csv": {
+    "primary_key": [
+      "case",
+      "tolerance"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "tolerance": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive error limit, 1 means signs only"
+      },
+      "any_size": {
+        "unit": "count",
+        "meaning": "minimum stable size meeting bound at destination"
+      },
+      "end_size": {
+        "unit": "count",
+        "meaning": "minimum reachable size meeting bound at destination"
+      },
+      "path_size": {
+        "unit": "count",
+        "meaning": "minimum size meeting bound at every step"
+      },
+      "endpoints": {
+        "unit": "count",
+        "meaning": "distinct smallest admissible endpoints"
+      },
+      "paths": {
+        "unit": "count",
+        "meaning": "admissible deletion orders to minimum size, for row destination only in endpoints"
+      },
+      "core": {
+        "unit": "label",
+        "meaning": "intersection of smallest admissible endpoints"
+      },
+      "core_size": {
+        "unit": "count",
+        "meaning": "number of shared terms"
+      },
+      "chosen": {
+        "unit": "bit mask",
+        "meaning": "lowest peak minimum-size endpoint"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum achievable maximum error to the indicated destination"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error among both roots and three checks"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "all bounds",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  },
+  "endpoints.csv": {
+    "primary_key": [
+      "case",
+      "tolerance",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "tolerance": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive error limit, 1 means signs only"
+      },
+      "mask": {
+        "unit": "bit mask",
+        "meaning": "subset in v110 alphabetical target order, least significant bit first"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "paths": {
+        "unit": "count",
+        "meaning": "admissible deletion orders to minimum size, for row destination only in endpoints"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error among both roots and three checks"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum achievable maximum error to the indicated destination"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "all minimum size admissible destinations",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  },
+  "core.csv": {
+    "primary_key": [
+      "case",
+      "tolerance",
+      "term"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "tolerance": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive error limit, 1 means signs only"
+      },
+      "term": {
+        "unit": "label",
+        "meaning": "target under test"
+      },
+      "required": {
+        "unit": "binary",
+        "meaning": "present in every minimum-size endpoint"
+      },
+      "endpoint_hits": {
+        "unit": "count",
+        "meaning": "number of minimum-size endpoints retaining term"
+      },
+      "path_hits": {
+        "unit": "count",
+        "meaning": "number of admissible orders ending with term"
+      },
+      "escape_peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum peak to omit this term anywhere, −1 absent"
+      },
+      "escape_mask": {
+        "unit": "bit mask",
+        "meaning": "lowest peak reachable subset lacking this term, 0 absent"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "all terms at all bounds",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  },
+  "corridor.csv": {
+    "primary_key": [
+      "case",
+      "tolerance",
+      "size"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "tolerance": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive error limit, 1 means signs only"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "states": {
+        "unit": "count",
+        "meaning": "distinct subsets on paths to smallest endpoints at this layer"
+      },
+      "common": {
+        "unit": "label",
+        "meaning": "intersection at this level of paths ending at minimum size"
+      },
+      "mandatory_mask": {
+        "unit": "bit mask",
+        "meaning": "only subset at this layer, 0 for multiple choices"
+      },
+      "paths": {
+        "unit": "count",
+        "meaning": "admissible deletion orders to minimum size, for row destination only in endpoints"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "layers reaching minimum size",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  },
+  "frontier.csv": {
+    "primary_key": [
+      "case",
+      "size"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "stable": {
+        "unit": "count",
+        "meaning": "eligible subsets at size"
+      },
+      "reachable": {
+        "unit": "count",
+        "meaning": "reachable subsets at size, binary indicator in nodes"
+      },
+      "any_mask": {
+        "unit": "bit mask",
+        "meaning": "minimum error stable subset at size"
+      },
+      "any_error": {
+        "unit": "diagnostic p",
+        "meaning": "best stable endpoint error ignoring reachability"
+      },
+      "end_mask": {
+        "unit": "bit mask",
+        "meaning": "best reachable endpoint by final error or 0"
+      },
+      "end_error": {
+        "unit": "diagnostic p",
+        "meaning": "lowest error at reachable endpoint"
+      },
+      "end_peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum peak to selected end_mask"
+      },
+      "optimal_mask": {
+        "unit": "bit mask",
+        "meaning": "minimum peak subset or 0"
+      },
+      "min_peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum peak across reachable endpoints at size"
+      },
+      "optimal_error": {
+        "unit": "diagnostic p",
+        "meaning": "endpoint error for optimal_mask"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "min_peak minus end_error, optima may differ"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "sizes with stable subsets",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  },
+  "witness.csv": {
+    "primary_key": [
+      "case",
+      "target",
+      "step"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 = PCHIP k4, alt23 = direct k23, synthetic = artificial fixture"
+      },
+      "target": {
+        "unit": "bit mask",
+        "meaning": "destination of witness path"
+      },
+      "step": {
+        "unit": "count",
+        "meaning": "deletions already applied"
+      },
+      "removed": {
+        "unit": "label",
+        "meaning": "deleted target, start for first row"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "mask": {
+        "unit": "bit mask",
+        "meaning": "subset in v110 alphabetical target order, least significant bit first"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error among both roots and three checks"
+      },
+      "running_peak": {
+        "unit": "diagnostic p",
+        "meaning": "largest error so far on witness"
+      },
+      "bottleneck": {
+        "unit": "binary",
+        "meaning": "node error attains path maximum"
+      }
+    },
+    "source": "population_geometry_v110 stable, supports, events and criteria, or artificial self-test",
+    "generator": "scripts/inspect_population_geometry_v111.py",
+    "filter": "best reachable endpoint and best minimax destination per reachable size",
+    "sign": "absolute errors except signed_error",
+    "missing": "no blanks, −1 unavailable nonnegative metric, 0 absent mask, none empty intersection"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "synthetic": false,
+  "python": "3.13.18",
+  "design": "d26887f7a2b0325739fee49ba605f1f047744d976e7ba82d03dd07591c821fa1",
+  "parent": "a55a71aad02a725ca89c11724494291b50189781af47851075fe5aa2d2d6e854",
+  "rows": {
+    "nodes": 3279,
+    "frontier": 26,
+    "corridor": 36,
+    "endpoints": 16,
+    "core": 120,
+    "criteria": 8,
+    "witness": 207
+  }
+}

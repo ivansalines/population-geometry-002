@@ -1,0 +1,21 @@
+V112 synthetic delete 25 reachable
+V112 synthetic return 25 reachable
+V112 synthetic swap 25 reachable
+V112 synthetic combined 25 reachable
+{"case": "synthetic", "arm": "delete", "bound": 1, "eligible": 25, "reachable": 25, "components": 25, "root_component": 1, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.08, "error": 0.045, "first_moves": 5, "without_DE": -1}
+{"case": "synthetic", "arm": "delete", "bound": 0.05, "eligible": 18, "reachable": 10, "components": 18, "root_component": 1, "minimum": 2, "endpoints": 5, "core": "none", "chosen": 17, "peak": 0.02, "error": 0.009, "first_moves": 1, "without_DE": -1}
+{"case": "synthetic", "arm": "delete", "bound": 0.01, "eligible": 7, "reachable": 1, "components": 7, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "delete", "bound": 0.001, "eligible": 1, "reachable": 1, "components": 1, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "return", "bound": 1, "eligible": 25, "reachable": 25, "components": 1, "root_component": 25, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.045, "error": 0.045, "first_moves": 5, "without_DE": -1}
+{"case": "synthetic", "arm": "return", "bound": 0.05, "eligible": 18, "reachable": 18, "components": 1, "root_component": 18, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.045, "error": 0.045, "first_moves": 1, "without_DE": -1}
+{"case": "synthetic", "arm": "return", "bound": 0.01, "eligible": 7, "reachable": 1, "components": 2, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "return", "bound": 0.001, "eligible": 1, "reachable": 1, "components": 1, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "swap", "bound": 1, "eligible": 25, "reachable": 25, "components": 5, "root_component": 1, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.045, "error": 0.045, "first_moves": 5, "without_DE": -1}
+{"case": "synthetic", "arm": "swap", "bound": 0.05, "eligible": 18, "reachable": 18, "components": 5, "root_component": 1, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.045, "error": 0.045, "first_moves": 1, "without_DE": -1}
+{"case": "synthetic", "arm": "swap", "bound": 0.01, "eligible": 7, "reachable": 1, "components": 3, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "swap", "bound": 0.001, "eligible": 1, "reachable": 1, "components": 1, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "combined", "bound": 1, "eligible": 25, "reachable": 25, "components": 1, "root_component": 25, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.045, "error": 0.045, "first_moves": 5, "without_DE": -1}
+{"case": "synthetic", "arm": "combined", "bound": 0.05, "eligible": 18, "reachable": 18, "components": 1, "root_component": 18, "minimum": 1, "endpoints": 1, "core": "C", "chosen": 4, "peak": 0.045, "error": 0.045, "first_moves": 1, "without_DE": -1}
+{"case": "synthetic", "arm": "combined", "bound": 0.01, "eligible": 7, "reachable": 1, "components": 2, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+{"case": "synthetic", "arm": "combined", "bound": 0.001, "eligible": 1, "reachable": 1, "components": 1, "root_component": 1, "minimum": 5, "endpoints": 1, "core": "A+B+C+D+E", "chosen": 31, "peak": 0.0, "error": 0.0, "first_moves": 0, "without_DE": -1}
+V112 COMPLETE preview/synthetic

@@ -1,0 +1,472 @@
+{
+  "barriers.csv": {
+    "primary_key": [
+      "case",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "mask": {
+        "unit": "mask",
+        "meaning": "retained subset or escape witness, 0 if no escape"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error over models and events"
+      },
+      "delete": {
+        "unit": "diagnostic p",
+        "meaning": "deletion peak"
+      },
+      "return": {
+        "unit": "diagnostic p",
+        "meaning": "deletion and reinsertion peak"
+      },
+      "swap": {
+        "unit": "diagnostic p",
+        "meaning": "deletion and atomic exchange peak"
+      },
+      "combined": {
+        "unit": "diagnostic p",
+        "meaning": "all moves peak"
+      },
+      "gain": {
+        "unit": "diagnostic p",
+        "meaning": "delete minus combined peak for same reachable destination"
+      },
+      "exchange_gain": {
+        "unit": "diagnostic p",
+        "meaning": "return minus combined peak for same reachable destination"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "all stable masks",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "components.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "bound",
+      "component"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "bound": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive path limit, 1 means signs only"
+      },
+      "component": {
+        "unit": "mask",
+        "meaning": "smallest mask in strongly connected component"
+      },
+      "states": {
+        "unit": "count",
+        "meaning": "states in component"
+      },
+      "contains_full": {
+        "unit": "binary",
+        "meaning": "component contains full set"
+      },
+      "from_full": {
+        "unit": "binary",
+        "meaning": "component accessible from full set"
+      },
+      "smallest": {
+        "unit": "count",
+        "meaning": "fewest terms in component"
+      },
+      "largest": {
+        "unit": "count",
+        "meaning": "most terms in component"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "all eligible strong components",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "endpoints.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "bound",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "bound": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive path limit, 1 means signs only"
+      },
+      "mask": {
+        "unit": "mask",
+        "meaning": "retained subset or escape witness, 0 if no escape"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error over models and events"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "lowest attainable maximum error to specified destination"
+      },
+      "moves": {
+        "unit": "count",
+        "meaning": "length of shortest order at indicated bound or minimum peak"
+      },
+      "shortest": {
+        "unit": "count",
+        "meaning": "number of shortest orders, exact integer as decimal text"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "smallest reachable states at bound",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "escape.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "term"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "term": {
+        "unit": "label",
+        "meaning": "target under test"
+      },
+      "mask": {
+        "unit": "mask",
+        "meaning": "retained subset or escape witness, 0 if no escape"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "lowest attainable maximum error to specified destination"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "each target at any size",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "frontier.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "size"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "stable": {
+        "unit": "count",
+        "meaning": "eligible under original v110 sign tests"
+      },
+      "reachable": {
+        "unit": "count",
+        "meaning": "from full set at indicated bound or unrestricted within size"
+      },
+      "best_final": {
+        "unit": "mask",
+        "meaning": "minimum error subset ignoring accessibility"
+      },
+      "final_error": {
+        "unit": "diagnostic p",
+        "meaning": "cost of best_final"
+      },
+      "final_peak": {
+        "unit": "diagnostic p",
+        "meaning": "barrier to best_final"
+      },
+      "best_path": {
+        "unit": "mask",
+        "meaning": "minimum barrier subset at size or 0"
+      },
+      "min_peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum peak to this size"
+      },
+      "path_error": {
+        "unit": "diagnostic p",
+        "meaning": "error at best_path"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "sizes with stable subsets",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "routes.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "target"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "target": {
+        "unit": "mask",
+        "meaning": "witness destination"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "anchor": {
+        "unit": "binary",
+        "meaning": "prespecified destination"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "lowest attainable maximum error to specified destination"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error over models and events"
+      },
+      "moves": {
+        "unit": "count",
+        "meaning": "length of shortest order at indicated bound or minimum peak"
+      },
+      "shortest": {
+        "unit": "count",
+        "meaning": "number of shortest orders, exact integer as decimal text"
+      },
+      "insertions": {
+        "unit": "count",
+        "meaning": "single returns in this witness"
+      },
+      "exchanges": {
+        "unit": "count",
+        "meaning": "atomic exchanges in witness"
+      },
+      "blocked": {
+        "unit": "count",
+        "meaning": "nonserializable exchanges at witness peak"
+      },
+      "below": {
+        "unit": "count",
+        "meaning": "reachable states at strict sublevel of target peak"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "selected reachable targets",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "thresholds.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "bound"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "bound": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive path limit, 1 means signs only"
+      },
+      "eligible": {
+        "unit": "count",
+        "meaning": "states passing bound"
+      },
+      "reachable": {
+        "unit": "count",
+        "meaning": "from full set at indicated bound or unrestricted within size"
+      },
+      "components": {
+        "unit": "count",
+        "meaning": "strong components including singletons"
+      },
+      "root_component": {
+        "unit": "count",
+        "meaning": "states mutually reachable with full set"
+      },
+      "minimum": {
+        "unit": "count",
+        "meaning": "smallest reachable size"
+      },
+      "endpoints": {
+        "unit": "count",
+        "meaning": "reachable subsets at minimum size"
+      },
+      "core": {
+        "unit": "label",
+        "meaning": "intersection of smallest reachable endpoints or none"
+      },
+      "chosen": {
+        "unit": "mask",
+        "meaning": "lowest peak among smallest reachable subsets"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "lowest attainable maximum error to specified destination"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error over models and events"
+      },
+      "first_moves": {
+        "unit": "count",
+        "meaning": "allowed moves from full set"
+      },
+      "without_DE": {
+        "unit": "binary",
+        "meaning": "any reachable state omits DE, −1 if synthetic"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "every policy and bound",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  },
+  "witness.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "target",
+      "step"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "delete, return, swap or combined"
+      },
+      "target": {
+        "unit": "mask",
+        "meaning": "witness destination"
+      },
+      "step": {
+        "unit": "count",
+        "meaning": "index starting at zero"
+      },
+      "op": {
+        "unit": "label",
+        "meaning": "start, delete, insert or exchange"
+      },
+      "removed": {
+        "unit": "label",
+        "meaning": "outgoing term or none"
+      },
+      "added": {
+        "unit": "label",
+        "meaning": "incoming term or none"
+      },
+      "mask": {
+        "unit": "mask",
+        "meaning": "retained subset or escape witness, 0 if no escape"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained term count"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root error over models and events"
+      },
+      "at_peak": {
+        "unit": "binary",
+        "meaning": "row cost equals whole route peak"
+      },
+      "intersection_error": {
+        "unit": "diagnostic p",
+        "meaning": "cost if deleting first, −1 absent or inapplicable"
+      },
+      "union_error": {
+        "unit": "diagnostic p",
+        "meaning": "cost if adding first, −1 absent or inapplicable"
+      },
+      "serial": {
+        "unit": "label",
+        "meaning": "allowed two-step orders at selected peak, blocked if neither, none for other moves"
+      }
+    },
+    "source": "v111 nodes and criteria cross-checked against v110 stable, or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v112.py",
+    "filter": "one optimal order per route",
+    "sign": "errors and peak reductions nonnegative",
+    "missing": "no blank values, −1 unreachable or inapplicable numeric value, 0 missing mask"
+  }
+}

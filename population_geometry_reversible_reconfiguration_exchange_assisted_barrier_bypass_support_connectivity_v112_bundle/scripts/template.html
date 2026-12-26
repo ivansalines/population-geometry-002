@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 112 · Reversible paths</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　112　 ·　 __MODE__</small>
+<h1>Reversible Reconfiguration, Exchange-Assisted Barrier Bypass &amp; Support Connectivity Audit</h1>
+<p>Keep the destination fixed. Compare single deletions, temporary returns and simultaneous exchanges.</p></main></header>
+<main><div class="controls"><label>Case　<select id="case"></select></label>
+<label>Maximum error in p　<select id="tol"></select></label>
+<label>Policy　<select id="arm"></select></label></div>
+<p>All policies allow deletion. Return allows reinsertion, Swap allows one-for-one exchange and Combined allows both. A simultaneous exchange checks only its endpoints.</p>
+<div class="stats"><article><small>Reachable states</small><b id="a"></b><span id="eligible"></span></article>
+<article><small>Smallest size</small><b id="b"></b><span id="ends"></span></article>
+<article><small>Strong components</small><b id="c"></b><span id="root"></span></article></div>
+<p class="note" id="core"></p>
+<div class="row"><section><small>01　/　Resolution</small><h2>Best peak at each size</h2><div class="chart" id="frontier"></div><p>Each policy may choose a different endpoint. Overlapping markers indicate equal peak values. Missing sizes are unreachable.</p></section>
+<section><small>02　/　Connectivity</small><h2>Which states can we reach?</h2><div class="chart" id="reach"></div><p>The full set and its strongly connected component allow round trips. Other reachable states can be one-way destinations.</p></section></div>
+<div class="controls"><label>Trace a destination　<select style="max-width:min(360px,75vw)" id="target"></select></label>
+<button id="best">Smallest within bound</button><button id="cheapest">Best available policy</button></div>
+<p class="note" id="dest"></p>
+<div class="row"><section><small>03　/　Same endpoint</small><h2>Does a new move lower the peak?</h2><div class="chart" id="compare"></div><p id="unreach"></p></section>
+<section><small>04　/　Selected witness</small><h2>Where is the bottleneck?</h2><div class="chart" id="path"></div><p id="stats"></p></section></div>
+<section><small>05　/　Move ledger</small><h2>Can the exchange be split?</h2>
+<p>For a swap, compare the cost of dropping first (intersection) with adding first (union). Blocked means both alternatives exceed this path’s peak or fail a stability check.</p>
+<div style="overflow:auto"><table style="white-space:nowrap;border-spacing:12px 6px;text-align:left"><thead><tr><th>Step</th><th>Move</th><th>Out</th><th>In</th><th>Size</th><th>Error</th><th>Drop first</th><th>Add first</th><th>Feasible order</th><th>Members</th></tr></thead><tbody id="ledger"></tbody></table></div></section>
+<p>Witness paths minimize the peak, then the number of moves at that peak. The threshold cards above refer to all eligible states. A selected witness may exceed that threshold. The core is the intersection of smallest reachable endpoints.</p></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id),txt=(id,v)=>el(id).textContent=v
+const colors=['#536d86','#007d76','#c45027','#674eac'],arms=['delete','return','swap','combined'],names=['Delete','Return','Swap','Combined']
+const fmt=v=>v<0?'unavailable':v===0?'0':v.toPrecision(6)
+function opts(id,list){el(id).innerHTML=list.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('');el(id).value=String(list[0][0])}
+opts('case',[...new Set(data.thresholds.map(r=>r.case))].map(k=>[k,({shape4:'PCHIP · k = 4',alt23:'Direct · k = 23',synthetic:'Synthetic example'})[k]]))
+opts('tol',[1,.05,.01,.001].map(t=>[t,t===1?'Signs only':t]))
+opts('arm',arms.map((a,i)=>[a,names[i]]));el('tol').value='0.05';el('arm').value='combined'
+const rows=k=>data[k].filter(r=>r.case===el('case').value)
+const line=(name,x,y,c,type='line')=>({name,x,y,...(type==='bar'?{type,marker:{color:c}}:{type:'scatter',mode:'lines+markers',line:{color:c,dash:type==='bound'?'dot':'solid'},marker:{size:6}})})
+function draw(id,d,title,axis={type:'category'}){
+ Plotly.react(id,d,{autosize:true,margin:{l:65,t:12,r:14,b:70},font:{family:'system-ui',color:'#143654',size:11},
+ legend:{orientation:'h',y:-.28},showlegend:d.length>1,hovermode:'x unified',xaxis:{automargin:true,...axis},
+ yaxis:{title:{text:title},gridcolor:'#e4eef0',zerolinecolor:'#91acae',automargin:true,rangemode:'tozero'}},
+ {responsive:true,displaylogo:false,displayModeBar:false})
+}
+let crit,targets,bar
+function trace(){
+ const k=Number(el('target').value),r=bar.get(k),arm=crit.arm
+ const ids=arms.filter(a=>r[a]>=0),miss=arms.filter(a=>r[a]<0)
+ txt('dest','Mask '+k+'　·　'+r.members+'　·　final error '+fmt(r.error))
+ draw('compare',[line('Peak',ids.map(a=>names[arms.indexOf(a)]),ids.map(a=>r[a]),ids.map(a=>colors[arms.indexOf(a)]),'bar')],'Minimum peak')
+ txt('unreach',miss.length?'Unreachable under '+miss.join(', '):'All policies reach this endpoint with some bound.')
+ const h=rows('witness').filter(a=>a.arm===arm&&a.target===k)
+ const x=h.map(a=>a.step),v=targets.find(a=>a.arm===arm&&a.target===k)
+ const d=h.length?[line('Error',x,h.map(a=>a.error),colors[arms.indexOf(arm)])]:[]
+ if(h.length&&crit.bound<1)d.push(line('Limit',x,x.map(()=>crit.bound),colors[2],'bound'))
+ draw('path',d,'Absolute error in p',{title:{text:'Move number'},dtick:1})
+ txt('stats',v?'Peak '+fmt(v.peak)+' · '+v.moves+' moves · '+v.shortest+' shortest orders · '+v.blocked+' blocked exchanges · '+(v.peak<=crit.bound?'within bound':'above bound'):'Unreachable. Choose another policy.')
+ el('ledger').innerHTML=h.map(a=>'<tr style="background:'+(a.at_peak?'#ffe9dc':a.op==='exchange'?'#dcf2ef':'white')+'">'+[a.step,a.op,a.removed,a.added,a.size,fmt(a.error),a.op==='exchange'?fmt(a.intersection_error):'—',a.op==='exchange'?fmt(a.union_error):'—',a.serial,a.members].map(z=>'<td>'+z+'</td>').join('')+'</tr>').join('')
+}
+function change(){
+ const t=Number(el('tol').value),q=rows('thresholds').filter(r=>r.bound===t)
+ crit=q.find(r=>r.arm===el('arm').value)
+ txt('a',crit.reachable);txt('eligible','of '+crit.eligible+' eligible · '+crit.first_moves+' possible first moves')
+ txt('b',crit.minimum);txt('ends',crit.endpoints+' smallest endpoints')
+ txt('c',crit.components);txt('root',crit.root_component+' states in the full-set component')
+ txt('core','Common to all smallest endpoints　·　'+crit.core)
+ draw('reach',[line('Reachable',names,q.map(a=>a.reachable),colors[1],'bar'),line('Round trip',names,q.map(a=>a.root_component),colors[0],'bar')],'States')
+ trace()
+}
+function reset(){
+ targets=rows('routes');bar=new Map(rows('barriers').map(a=>[a.mask,a]))
+ const ids=[...new Set(targets.map(a=>a.target))].sort((a,b)=>a-b)
+ const anchors=new Set(targets.filter(a=>a.anchor).map(a=>a.target))
+ opts('target',ids.map(k=>[k,(anchors.has(k)?'★ ':'')+k+' · '+bar.get(k).members]))
+ const preferred=({shape4:15221,alt23:25342,synthetic:3})[el('case').value]
+ if(ids.includes(preferred))el('target').value=String(preferred)
+ draw('frontier',arms.map((a,i)=>{const g=rows('frontier').filter(r=>r.arm===a&&r.reachable);return line(names[i],g.map(r=>r.size),g.map(r=>r.min_peak),colors[i])}),'Minimum peak',{title:{text:'Terms retained'},autorange:'reversed',dtick:1})
+ change()
+}
+el('case').onchange=reset;el('arm').onchange=change;el('tol').onchange=change;el('target').onchange=trace
+el('best').onclick=()=>{el('target').value=String(crit.chosen);trace()}
+el('cheapest').onclick=()=>{const r=bar.get(Number(el('target').value));el('arm').value=arms.filter(a=>r[a]>=0).sort((a,b)=>r[a]-r[b])[0];change()}
+reset()
+</script></html>
