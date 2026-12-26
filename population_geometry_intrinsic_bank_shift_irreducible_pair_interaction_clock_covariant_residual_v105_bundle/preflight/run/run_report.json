@@ -1,0 +1,140 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "parent_sha256": "78c71555ee9f997b39967aa808fa50ae5d69fc23d01ad99d30b17645ee22eba7",
+  "preflight": true,
+  "n_used": 1494,
+  "n_fresh": 18,
+  "rows": {
+    "edges": 45,
+    "metrics": 3,
+    "shifts": 18,
+    "quartets": 45,
+    "deletions": 18,
+    "transport": 15,
+    "sweep": 164,
+    "path": 615,
+    "references": 7,
+    "sensitivity": 12,
+    "replay": 120,
+    "quadratic": 3,
+    "held_clock": 45,
+    "turns": 4,
+    "solver": 6,
+    "fresh": 18
+  },
+  "metrics": [
+    {
+      "view": "h",
+      "rms": 9.223476786e-06,
+      "peak": 2.0470442065e-05,
+      "fraction": 0.002251269716467,
+      "cos_h": 1.0,
+      "opposite_h": 0,
+      "beta": -0.175964172788353,
+      "cos_product": -0.998229620941188,
+      "loo_add": 1.537246131e-05,
+      "loo_product": 1.150992662e-06
+    },
+    {
+      "view": "t",
+      "rms": 3.7713473901e-05,
+      "peak": 8.1025197087e-05,
+      "fraction": 0.008493870871557,
+      "cos_h": -0.998114171061269,
+      "opposite_h": 15,
+      "beta": 0.720766840863148,
+      "cos_product": 0.999997973081648,
+      "loo_add": 6.2855789835e-05,
+      "loo_product": 1.49079657e-07
+    },
+    {
+      "view": "pull",
+      "rms": 9.54531562e-06,
+      "peak": 2.1158046098e-05,
+      "fraction": 0.002331140101033,
+      "cos_h": 0.999995144359086,
+      "opposite_h": 0,
+      "beta": -0.182136719216665,
+      "cos_product": -0.998408054526172,
+      "loo_add": 1.5908859366e-05,
+      "loo_product": 1.131591657e-06
+    }
+  ],
+  "turns": [
+    {
+      "route": "alt",
+      "left": 0.175,
+      "right": 0.2,
+      "lam": 0.196817573593481,
+      "raw_rms": 4.55460668e-07,
+      "pull_rms": 9.299914189e-06,
+      "cos_raw": -1.74086e-10,
+      "cos_pull": 0.999999621681855
+    },
+    {
+      "route": "coarse",
+      "left": 0.175,
+      "right": 0.2,
+      "lam": 0.196814874999184,
+      "raw_rms": 4.55445227e-07,
+      "pull_rms": 9.299788005e-06,
+      "cos_raw": 6.744e-11,
+      "cos_pull": 0.999999621684736
+    },
+    {
+      "route": "main",
+      "left": 0.175,
+      "right": 0.2,
+      "lam": 0.196815935797556,
+      "raw_rms": 4.55475167e-07,
+      "pull_rms": 9.299836457e-06,
+      "cos_raw": 1.75481e-10,
+      "cos_pull": 0.999999621668763
+    },
+    {
+      "route": "shape",
+      "left": 0.175,
+      "right": 0.2,
+      "lam": 0.196802933888779,
+      "raw_rms": 4.56387786e-07,
+      "pull_rms": 9.299188878e-06,
+      "cos_raw": -6.15011e-10,
+      "cos_pull": 0.999999622722284
+    }
+  ],
+  "quadratic": [
+    {
+      "view": "h",
+      "k": 0.855841495888572,
+      "min_derivative": 1.0,
+      "cos_templates": 0.999764424165081,
+      "reclocked_rms": 3.48643108e-07,
+      "loo_clock": 7.15744964e-07,
+      "k_min": 0.836315479169476,
+      "k_max": 0.869745972834946
+    },
+    {
+      "view": "t",
+      "k": -2.76494925735932,
+      "min_derivative": 0.823043247529004,
+      "cos_templates": 0.999999561975326,
+      "reclocked_rms": 7.8794129e-08,
+      "loo_clock": 1.8170893e-07,
+      "k_min": -2.768970579334462,
+      "k_max": -2.762598177261344
+    },
+    {
+      "view": "pull",
+      "k": 0.88734814140009,
+      "min_derivative": 1.0,
+      "cos_templates": 0.999759985178366,
+      "reclocked_rms": 3.29503334e-07,
+      "loo_clock": 6.78289621e-07,
+      "k_min": 0.868580015258187,
+      "k_max": 0.900418378680036
+    }
+  ]
+}

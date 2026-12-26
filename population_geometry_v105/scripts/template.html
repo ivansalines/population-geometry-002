@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry · 105 | Clock transport</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d39;background:#f2f4f3;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1320px;padding:24px 4%;margin:auto}header{color:#f5fbfb;background:#102e3c;border-bottom:4px solid #23aa93}
+h1{font:500 clamp(31px,4vw,53px)/1.07 Georgia,serif;margin:16px 0 12px;max-width:1000px}header p{color:#d2e3e5;max-width:850px}
+small,.tag{font:600 12px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px;color:#08776c}header small{color:#83ddd1}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,1fr)}
+section,article,.controls{background:white;border:1px solid #dfe5e6;border-radius:12px;padding:18px}article b{display:block;font:500 32px Georgia;margin:5px 0}
+h2{font:500 23px Georgia;margin:0 0 7px}p{margin:6px 0;color:#4f6570}section p{font-size:14px} .chart{height:310px} .controls{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+input{flex:1;min-width:120px;accent-color:#007d72}select,button{padding:7px 12px;border:1px solid #b2c7cb;border-radius:6px;color:#143546;background:#fff;font:inherit;cursor:pointer}button{background:#e8f7f4}
+output{font:bold 17px monospace} .readout{font:14px/1.5 monospace;background:#eef5f3;color:#0b524e;padding:10px;border-radius:5px}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}.stats{gap:7px}article{padding:10px 16px}article b{font-size:25px}main{padding:15px 3%}section{padding:12px}}
+</style>
+<header><main><small>Population Geometry　/　105　 ·　 __MODE__</small>
+<h1>Intrinsic Bank Shift, Irreducible Pair Interaction &amp; Clock-Covariant Residual Audit</h1>
+<p>Six banks · Q = 1269 · z = 14 · channel 1. Follow the same gain remainder from equal gain to equal weighted length. Each step locates all 15 crossings again.</p></main></header>
+<main><div class="stats">
+<article><small>Opposite signs vs gain</small><b id="signs"></b>At λ = 1, raw → pulled back</article>
+<article><small>Projection through zero</small><b id="turn"></b>Raw residual orthogonal to its start</article>
+<article><small>Direction after pullback</small><b id="cos"></b>Cosine with the gain residual at λ = 1</article></div>
+<div class="controls"><label for="slider">Clock blend</label><output id="lambda"></output><input type="range" min="0" value="__LAST__" max="__LAST__" id="slider" aria-label="Clock blend index">
+<button id="start">Gain</button><button id="near">Nearest turn sample</button><button id="end">Weighted length</button>
+<label>Pair　<select id="pair">__PAIRS__</select></label></div>
+<div class="row"><section><h2>01　Orientation through the blend</h2><p>Each line tracks a cosine with the initial residual. The dotted marker locates the refined zero of the raw projection.</p><div id="orient" class="chart"></div><div class="readout" id="orientation"></div></section>
+<section><h2>02　Residual by pair</h2><p>Each bar subtracts the best additive bank fit. The gain markers stay fixed. Move the slider to compare signs.</p><div id="bars" class="chart"></div><div class="readout" id="read"></div></section></div>
+<div class="row"><section><h2>03　What survives the turn?</h2><p>RMS over all pairs. A zero in the projection can leave a transverse component. Select a point to move the slider.</p><div id="norm" class="chart"></div></section>
+<section><h2>04　One pair through both clocks</h2><p>Change the pair above. A common inverse clock maps each crossing back before the bank fit is repeated.</p><div id="single" class="chart"></div></section></div>
+<div class="controls"><strong>Endpoint diagnostics</strong><label>Coordinate　<select id="view"><option value="h">Gain h</option><option value="t">Weighted length t</option><option value="pull">Pullback T⁻¹(t)</option></select></label><span id="rank"></span></div>
+<div class="row"><section><h2>05　Individual bank shifts</h2><p>Half-shifts centered across banks, sorted by δ. Zero marks the mean contribution in this coordinate.</p><div id="banks" class="chart"></div></section>
+<section><h2>06　One pair held out at a time</h2><p>RMS prediction error on the selected scale. The quadratic clock is fitted on 14 pairs and inverted for the omitted pair.</p><div id="score" class="chart"></div></section></div>
+<section><h2>07　Where the raw residual comes from</h2><p>Fixed endpoint λ = 1. The three signed contributions sum to the dark markers. Even a perfectly additive graph in h can acquire a residual under a curved common clock.</p><div id="split" class="chart"></div></section>
+<p><strong>Reading the units.</strong> Here µ denotes 10⁻⁶ of the indicated coordinate. Raw and pulled values live on different scales. Compare directions directly and compare predictive errors within a coordinate. The interpolation parameter λ is dimensionless.</p>
+<p>__EXPLAIN__ The quadratic clock and the bank product are exploratory alternatives. Neither identifies a physical mechanism on its own. See SCIENTIFIC_REPORT.md for checks and limitations.</p></main>
+<script>__PLOTLY__</script>
+<script>
+const D=__DATA__, el=id=>document.getElementById(id), txt=(id,v)=>{el(id).textContent=v}
+const s=D.sweep.filter(v=>v.route==='main'), l=s.map(v=>v.lam), p=D.transport.map(v=>v.pair), turn=D.turns.find(v=>v.route==='main')
+const green='#007e71',red='#cb5035',ink='#14384c',gold='#d69826',violet='#6c62ac', last=s.length-1
+const get=(a,k,m=1)=>a.map(v=>v[k]*m), trace=(name,x,y,color,type='scatter',mode='lines')=>({name,x,y,type,mode,marker:{color,size:7},line:{color,width:2.6},hovertemplate:'%{x} · %{y:.5g}<extra>'+name+'</extra>'})
+function plot(id,data,y,x='',shapes=[],more={}){
+ Plotly.react(id,data,{font:{family:'system-ui',size:12,color:ink},margin:{t:8,b:80,l:62,r:14},legend:{orientation:'h',y:-.25,x:0,font:{size:11}},showlegend:data.length>1,hovermode:'closest',xaxis:{title:x,automargin:true,gridcolor:'#edf1f3'},yaxis:{title:y,automargin:true,gridcolor:'#e4ebed',zerolinecolor:'#8398a4'},shapes,...more},{responsive:true,displayModeBar:false})
+}
+const mark=(x,color,dash='solid')=>({type:'line',x0:x,x1:x,y0:0,y1:1,yref:'paper',line:{color,dash,width:1.5}})
+const comp=(a,b)=>[trace('Raw',l,a,red),trace('Pullback',l,b,green)]
+txt('signs',D.metrics[1].opposite_h+'/15 → '+D.metrics[2].opposite_h+'/15')
+txt('turn',turn?'λ ≈ '+turn.lam.toFixed(6):'No crossing')
+txt('cos',D.metrics[2].cos_h.toFixed(7))
+function draw(){
+ const i=+el('slider').value, pair=el('pair').value, v=s[i], a=D.path.filter(w=>w.lam===l[i]), b=D.path.filter(w=>w.pair===pair)
+ const shapes=[mark(l[i],ink)];if(turn)shapes.push(mark(turn.lam,gold,'dot'))
+ txt('lambda','λ '+l[i].toFixed(3))
+ plot('orient',comp(get(s,'cos_raw'),get(s,'cos_pull')),'Cosine','λ',shapes)
+ plot('norm',comp(get(s,'raw_rms',1e6),get(s,'pull_rms',1e6)),'RMS · µ','λ',shapes)
+ plot('single',comp(get(b,'raw',1e6),get(b,'pull',1e6)),pair+' · µ','λ',shapes)
+ plot('bars',[trace('Raw',p,get(a,'raw',1e6),red,'bar'),trace('Pullback',p,get(a,'pull',1e6),green,'bar'),trace('Gain',p,get(D.transport,'gain',1e6),ink,'scatter','markers')],'Residual · µ')
+ txt('orientation','cos    raw '+v.cos_raw.toFixed(6)+'  /  pullback '+v.cos_pull.toFixed(6))
+ txt('read',pair+'    raw '+(b[i].raw*1e6).toFixed(3)+'  /  pullback '+(b[i].pull*1e6).toFixed(3)+' µ')
+}
+function endpoint(){
+ const v=el('view').value, a=D.shifts.filter(w=>w.view===v).sort((a,b)=>a.delta-b.delta),m=D.metrics.find(w=>w.view===v),q=D.quadratic.find(w=>w.view===v)
+ txt('rank','Bank order stable after '+D.deletions.filter(w=>w.view===v&&w.order_stable).length+' of 6 deletions')
+ plot('banks',[trace('Centered shift',a.map(w=>w.bank+' · '+w.delta.toFixed(3)),get(a,'centered',1e3),ink,'bar')],'Shift · 10⁻³')
+ plot('score',[{...trace('Error',['Additive','+ δᵢδⱼ','Quadratic clock'],[m.loo_add,m.loo_product,q.loo_clock].map(x=>x*1e6),green,'bar'),marker:{color:[ink,violet,green]},text:[m.loo_add,m.loo_product,q.loo_clock].map(x=>(x*1e6).toFixed(3)),textposition:'outside',cliponaxis:false}],'Held-out RMS · µ','',[], {margin:{t:30,b:45,l:62,r:14}})
+}
+function move(i){el('slider').value=i;draw()}
+el('slider').oninput=draw;el('pair').onchange=draw;el('view').onchange=endpoint;el('start').onclick=()=>move(0);el('end').onclick=()=>move(last)
+el('near').disabled=!turn;el('near').onclick=()=>{if(turn)move(Math.round(turn.lam*last))}
+draw();endpoint()
+plot('split',[trace('Common warp',p,get(D.transport,'warp',1e6),gold,'bar'),trace('Carried residual',p,get(D.transport,'carried',1e6),violet,'bar'),trace('Realignment',p,get(D.transport,'alignment',1e6),green,'bar'),trace('Raw sum',p,get(D.transport,'raw',1e6),ink,'scatter','markers')],'Residual · µ','',[],{barmode:'group'})
+for(let id of ['norm','orient','single'])el(id).on('plotly_click',e=>move(e.points[0].pointNumber))
+</script></html>
