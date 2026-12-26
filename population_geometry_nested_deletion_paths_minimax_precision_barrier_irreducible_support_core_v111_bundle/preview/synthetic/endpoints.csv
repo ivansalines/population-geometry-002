@@ -1,0 +1,5 @@
+case,tolerance,mask,members,size,paths,error,peak
+synthetic,1,1,A,1,5,0.008,0.04
+synthetic,0.05,1,A,1,2,0.008,0.04
+synthetic,0.01,31,A+B+C+D+E,5,1,0.0,0.0
+synthetic,0.001,31,A+B+C+D+E,5,1,0.0,0.0

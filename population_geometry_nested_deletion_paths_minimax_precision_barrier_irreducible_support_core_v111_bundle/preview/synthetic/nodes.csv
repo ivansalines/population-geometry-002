@@ -1,0 +1,12 @@
+case,mask,members,size,error,reachable,peak,excess,predecessor,model,root,signed_error,terminal
+synthetic,31,A+B+C+D+E,5,0.0,1,0.0,0.0,0,toy,1,0.0,0
+synthetic,24,D+E,2,0.0005,0,-1,-1,-1,toy,1,0.0005,0
+synthetic,23,A+B+C+E,4,0.04,1,0.04,0.0,31,toy,1,0.04,0
+synthetic,19,A+B+E,3,0.03,1,0.04,0.010000000000000002,23,toy,1,0.03,0
+synthetic,15,A+B+C+D,4,0.12,1,0.12,0.0,31,toy,1,0.12,0
+synthetic,12,C+D,2,0.0001,0,-1,-1,-1,toy,1,0.0001,0
+synthetic,11,A+B+D,3,0.08,1,0.12,0.039999999999999994,15,toy,1,0.08,0
+synthetic,9,A+D,2,0.009,1,0.12,0.111,11,toy,1,0.009,0
+synthetic,7,A+B+C,3,0.02,1,0.04,0.02,23,toy,1,0.02,0
+synthetic,3,A+B,2,0.006,1,0.04,0.034,7,toy,1,0.006,0
+synthetic,1,A,1,0.008,1,0.04,0.032,3,toy,1,0.008,1

@@ -1,0 +1,9 @@
+{
+"title":"Population Geometry v110 — Double-Crossing Geometry, Signed Exponential Moment Balance & Compensation Support Discrimination Audit",
+"cases":[["shape","fixed",4],["alt","fixed",23]],
+"models":["reference","half_slope","back"],
+"tolerances":[0.05,0.01,0.001],
+"preflight_sizes":[1,2,3,4,5,14,15],
+"p_window":[0,1],
+"parent_manifest":"4d059ef51edd05bb671197819b8accded87d383b26f249bbb153309abaae5095"
+}

@@ -1,0 +1,10 @@
+{
+"title":"Population Geometry v111 — Nested Deletion Paths, Minimax Precision Barrier & Irreducible Support Core Audit",
+"parent_manifest":"a55a71aad02a725ca89c11724494291b50189781af47851075fe5aa2d2d6e854",
+"cases":["shape4","alt23"],
+"models":["reference","half_slope","back"],
+"tolerances":[1,0.05,0.01,0.001],
+"tie_break":"minimum peak, then endpoint error, then mask. Witness parent by lowest peak then mask.",
+"transition":"delete exactly one term, no reinsertion",
+"core":"intersection of all smallest reachable endpoints at the stated tolerance"
+}

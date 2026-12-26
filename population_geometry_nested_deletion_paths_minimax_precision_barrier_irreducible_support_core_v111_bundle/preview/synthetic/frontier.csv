@@ -1,0 +1,6 @@
+case,size,stable,reachable,any_mask,any_error,end_mask,end_error,end_peak,optimal_mask,min_peak,optimal_error,gap
+synthetic,5,1,1,31,0.0,31,0.0,0.0,31,0.0,0.0,0.0
+synthetic,4,2,2,23,0.04,23,0.04,0.04,23,0.04,0.04,0.0
+synthetic,3,3,3,7,0.02,7,0.02,0.04,7,0.04,0.02,0.02
+synthetic,2,4,2,12,0.0001,3,0.006,0.04,3,0.04,0.006,0.034
+synthetic,1,1,1,1,0.008,1,0.008,0.04,1,0.04,0.008,0.032

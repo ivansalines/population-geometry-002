@@ -1,0 +1,5 @@
+case,tolerance,any_size,end_size,path_size,endpoints,paths,core,core_size,chosen,peak,error
+synthetic,1,1,1,1,1,5,A,1,1,0.04,0.008
+synthetic,0.05,1,1,1,1,2,A,1,1,0.04,0.008
+synthetic,0.01,1,1,5,1,1,A+B+C+D+E,5,31,0.0,0.0
+synthetic,0.001,2,5,5,1,1,A+B+C+D+E,5,31,0.0,0.0

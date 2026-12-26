@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 111 · Precision barriers</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　111　 ·　 __MODE__</small>
+<h1>Nested Deletion Paths, Minimax Precision Barrier &amp; Irreducible Support Core Audit</h1>
+<p>How many terms must remain if every step has to preserve both sign changes and the prescribed precision?</p></main></header>
+<main><div class="controls"><label>Case　<select id="case"></select></label>
+<label>Maximum error in p　<select id="tol"></select></label></div>
+<div class="stats"><article><small>Any stable endpoint</small><b id="a"></b><span>Terms, ignoring the path</span></article>
+<article><small>Final precision</small><b id="b"></b><span>Sign sequence preserved at each step</span></article>
+<article><small>Precision throughout</small><b id="c"></b><span id="orders"></span></article></div>
+<p class="note" id="shared"></p>
+<div class="row"><section><small>01　/　Barrier</small><h2>Best final error and best peak</h2><div class="chart" id="frontier"></div><p>Each curve optimizes a different objective. Click a size to inspect its minimax path. The dotted line marks the selected tolerance.</p></section>
+<section><small>02　/　Deletion choices</small><h2>How many options survive?</h2><div class="chart" id="corridor"></div><p>Only states on paths to a smallest admissible endpoint are counted. A single option makes that exact subset mandatory at its size.</p></section></div>
+<div class="controls"><label>Destination size　<select id="size"></select></label>
+<label>Reachable endpoint　<select id="target" style="max-width:320px"></select></label><button id="best">Best at this bound</button></div>
+<p class="note" id="sequence"></p>
+<div class="row"><section><small>03　/　One optimal order</small><h2>When is precision most strained?</h2><div class="chart" id="path"></div><p id="peak"></p></section>
+<section><small>04　/　Common terms</small><h2>Which targets persist?</h2><div class="chart" id="core"></div><p>Percentage of smallest endpoints and percentage of admissible paths retaining each term at the end. Both refer to the selected tolerance, independent of the path above.</p></section></div>
+<section><small>05　/　Witness ledger</small><h2>One deletion at a time</h2><div style="overflow:auto"><table style="width:100%;text-align:left;white-space:nowrap;border-spacing:12px 5px"><thead><tr><th>Step</th><th>Removed</th><th>Remaining</th><th>Error</th><th>Peak so far</th><th>Limiting check</th><th>Members</th></tr></thead><tbody id="ledger"></tbody></table></div></section>
+<p>All paths start at the full set. Reinsertions are excluded. Sign-only mode accepts every stable node. The common terms need not form a stable set on their own.</p></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id),txt=(id,v)=>el(id).textContent=v
+const teal='#007b75',orange='#c04e28',blue='#538bc8',ink='#153653'
+function opts(id,list){el(id).innerHTML=list.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('');el(id).value=String(list[0][0])}
+const names={shape4:'PCHIP · k = 4',alt23:'Direct · k = 23',synthetic:'Synthetic example'}
+opts('case',[...new Set(data.criteria.map(r=>r.case))].map(k=>[k,names[k]]))
+opts('tol',[...new Set(data.criteria.map(r=>r.tolerance))].map(t=>[t,t===1?'Signs only':t]))
+el('tol').value='0.01'
+const series=(name,x,y,c,type='line')=>({name,x,y,...(type==='bar'?{type,marker:{color:c}}:{type:'scatter',mode:'lines+markers',line:{color:c,dash:type==='bound'?'dot':'solid'},marker:{size:6}})})
+function draw(id,d,title,axis={title:{text:'Terms retained'},autorange:'reversed',dtick:1}){
+ Plotly.react(id,d,{autosize:true,margin:{l:65,t:12,r:14,b:70},font:{family:'system-ui',color:ink,size:11},
+ legend:{orientation:'h',y:-.28},showlegend:d.length>1,hovermode:'x unified',xaxis:{automargin:true,...axis},
+ yaxis:{title:{text:title},gridcolor:'#e4eef0',zerolinecolor:'#91acae',automargin:true}},{responsive:true,displaylogo:false,displayModeBar:false})
+}
+const rows=k=>data[k].filter(r=>r.case===el('case').value),bound=k=>rows(k).filter(r=>r.tolerance===Number(el('tol').value))
+const fmt=x=>x===0?'0':x.toPrecision(5)
+let nodes,crit,f
+function path(){
+ let s=[],k=Number(el('target').value)
+ while(k>0){s.unshift(nodes.get(k));k=nodes.get(k).predecessor}
+ let last=s[s.length-1],x=s.map(a=>a.size)
+ const removed=s.map((r,j)=>j?s[j-1].members.split('+').find(v=>!r.members.split('+').includes(v)):'Start')
+ txt('sequence',removed.join(' → ')+'　|　Retain '+last.members)
+ const d=[series('Error',x,s.map(a=>a.error),teal),series('Running peak',x,s.map(a=>a.peak),orange)]
+ if(crit.tolerance<1)d.push(series('Limit',x,x.map(()=>crit.tolerance),blue,'bound'))
+ draw('path',d,'Absolute error in p')
+ txt('peak','Peak '+fmt(last.peak)+' · final '+fmt(last.error)+' · '+(last.peak<=crit.tolerance?'within bound throughout':'exceeds the selected bound'))
+ el('ledger').innerHTML=s.map((a,i)=>'<tr style="background:'+(a.error>crit.tolerance?'#ffede3':a.error===last.peak?'#ddf4f0':'white')+'">'+[i,removed[i],a.size,fmt(a.error),fmt(a.peak),a.error?a.model+' / '+a.root:'—',a.members].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')
+}
+function size(){
+ const a=[...nodes.values()].filter(r=>r.reachable&&r.size===Number(el('size').value)).sort((a,b)=>a.peak-b.peak||a.error-b.error||a.mask-b.mask)
+ opts('target',a.map(r=>[r.mask,r.members+' · '+fmt(r.peak)]));path()
+}
+function best(){el('size').value=String(crit.path_size);size()}
+function refresh(){
+ crit=bound('criteria')[0];nodes=new Map(rows('nodes').map(a=>[a.mask,a]));f=rows('frontier').filter(r=>r.reachable)
+ txt('a',crit.any_size);txt('b',crit.end_size);txt('c',crit.path_size);txt('orders',crit.endpoints+' endpoints · '+crit.paths.toLocaleString('en-US')+' deletion orders')
+ txt('shared','Common to every smallest admissible endpoint　·　'+crit.core)
+ const x=f.map(a=>a.size),d=[series('Final only',x,f.map(r=>r.end_error),teal),series('Minimax peak',x,f.map(r=>r.min_peak),orange)]
+ if(crit.tolerance<1)d.push(series('Limit',x,x.map(()=>crit.tolerance),blue,'bound'))
+ draw('frontier',d,'Absolute error in p')
+ const g=bound('corridor'),h=bound('core'),l=h.map(r=>r.term)
+ draw('corridor',[series('Options',g.map(a=>a.size),g.map(a=>a.states),blue,'bar')],'Distinct subsets')
+ draw('core',[series('Endpoints',l,h.map(r=>100*r.endpoint_hits/crit.endpoints),teal,'bar'),series('Orders',l,h.map(r=>100*r.path_hits/crit.paths),blue,'bar')],'Retention (%)',{type:'category'})
+ opts('size',f.map(r=>[r.size,r.size]));best()
+}
+el('case').onchange=refresh;el('tol').onchange=refresh;el('size').onchange=size;el('target').onchange=path;el('best').onclick=best
+refresh()
+el('frontier').on('plotly_click',e=>{el('size').value=String(e.points[0].x);size()})
+</script></html>
