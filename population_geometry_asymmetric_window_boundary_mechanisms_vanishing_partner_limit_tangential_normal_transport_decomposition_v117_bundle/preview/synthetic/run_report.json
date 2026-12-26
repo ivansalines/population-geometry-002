@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "python": "3.12.16",
+  "design": "15258f3e6ec11c6fc2aabe6c0580647b5124f46d6af74d2172cea8d5d7fa7ac3",
+  "parent": null,
+  "workers": 1,
+  "rows": {
+    "transport": 18,
+    "profiles": 390,
+    "events": 2,
+    "boundaries": 2,
+    "limit": 6,
+    "probes": 105
+  }
+}

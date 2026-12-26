@@ -1,0 +1,356 @@
+{
+  "boundaries.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray",
+      "side"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "v116 signed direction"
+      },
+      "side": {
+        "unit": "label",
+        "meaning": "opening or closing"
+      },
+      "inside": {
+        "unit": "dimensionless",
+        "meaning": "passing archived radius"
+      },
+      "outside": {
+        "unit": "dimensionless",
+        "meaning": "failed archived radius"
+      },
+      "kind": {
+        "unit": "label",
+        "meaning": "event candidate or classification per README"
+      },
+      "active": {
+        "unit": "count",
+        "meaning": "models without exterior coverage"
+      }
+    },
+    "filter": "all archived window edges",
+    "source": "v116 windows and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v117.py",
+    "missing": "-1 marks unavailable nonnegative metrics, no finite cap, or no event when count=-1. Signed values can legitimately be negative. Blank projections indicate undefined tangents."
+  },
+  "events.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray",
+      "side",
+      "model"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "v116 signed direction"
+      },
+      "side": {
+        "unit": "label",
+        "meaning": "opening or closing"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model"
+      },
+      "kind": {
+        "unit": "label",
+        "meaning": "event candidate or classification per README"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress of event, smallest gap or encountered failure"
+      },
+      "p": {
+        "unit": "diagnostic p",
+        "meaning": "candidate event location"
+      },
+      "count": {
+        "unit": "count",
+        "meaning": "roots at the failed sample"
+      },
+      "residual": {
+        "unit": "dimensionless",
+        "meaning": "normalized signed sum"
+      },
+      "slope": {
+        "unit": "dimensionless",
+        "meaning": "normalized first p derivative"
+      },
+      "curvature": {
+        "unit": "dimensionless",
+        "meaning": "normalized second p derivative"
+      },
+      "transverse": {
+        "unit": "dimensionless",
+        "meaning": "progress derivative divided by absolute term sum"
+      }
+    },
+    "filter": "every edge and reconstruction",
+    "source": "v116 windows and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v117.py",
+    "missing": "-1 marks unavailable nonnegative metrics, no finite cap, or no event when count=-1. Signed values can legitimately be negative. Blank projections indicate undefined tangents."
+  },
+  "transport.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "n",
+      "frame"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "tangent to midpoint, CF or EF"
+      },
+      "normal_share": {
+        "unit": "fraction",
+        "meaning": "integrated squared normal component over integrated squared distance"
+      },
+      "t_peak": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute tangent projection"
+      },
+      "t_at": {
+        "unit": "fraction",
+        "meaning": "position of tangent peak"
+      },
+      "n_peak": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute normal projection"
+      },
+      "n_at": {
+        "unit": "fraction",
+        "meaning": "position of normal peak"
+      },
+      "skipped": {
+        "unit": "count",
+        "meaning": "undefined tangent samples"
+      }
+    },
+    "filter": "three cooperative bridges at full strength",
+    "source": "v116 windows and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v117.py",
+    "missing": "-1 marks unavailable nonnegative metrics, no finite cap, or no event when count=-1. Signed values can legitimately be negative. Blank projections indicate undefined tangents."
+  },
+  "profiles.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "frame",
+      "position"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "tangent to midpoint, CF or EF"
+      },
+      "position": {
+        "unit": "fraction",
+        "meaning": "progress or arc fraction"
+      },
+      "distance": {
+        "unit": "diagnostic p",
+        "meaning": "Euclidean separation"
+      },
+      "tangent": {
+        "unit": "diagnostic p",
+        "meaning": "signed tangent projection"
+      },
+      "normal": {
+        "unit": "diagnostic p",
+        "meaning": "signed left-normal projection"
+      }
+    },
+    "filter": "finest grid only",
+    "source": "v116 windows and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v117.py",
+    "missing": "-1 marks unavailable nonnegative metrics, no finite cap, or no event when count=-1. Signed values can legitimately be negative. Blank projections indicate undefined tangents."
+  },
+  "limit.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "partner",
+      "ratio"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "partner": {
+        "unit": "label",
+        "meaning": "CF or EF delayed"
+      },
+      "ratio": {
+        "unit": "dimensionless",
+        "meaning": "delay magnitude divided by advance"
+      },
+      "cap": {
+        "unit": "dimensionless",
+        "meaning": "strict analytic endpoint upper bound before clipping"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model"
+      },
+      "boundary": {
+        "unit": "binary",
+        "meaning": "cap boundary p=0 or p=1"
+      },
+      "first": {
+        "unit": "dimensionless",
+        "meaning": "first confirmed DE strength"
+      },
+      "last": {
+        "unit": "dimensionless",
+        "meaning": "last confirmed DE strength"
+      },
+      "spread": {
+        "unit": "fraction",
+        "meaning": "max pairwise clock difference at first confirmed advance"
+      },
+      "uncertain": {
+        "unit": "count",
+        "meaning": "unresolved points on this scan"
+      },
+      "tested": {
+        "unit": "count",
+        "meaning": "unique advances tested"
+      }
+    },
+    "filter": "specified ratios including zero",
+    "source": "v116 windows and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v117.py",
+    "missing": "-1 marks unavailable nonnegative metrics, no finite cap, or no event when count=-1. Signed values can legitimately be negative. Blank projections indicate undefined tangents."
+  },
+  "probes.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "partner",
+      "ratio",
+      "advance"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "partner": {
+        "unit": "label",
+        "meaning": "CF or EF delayed"
+      },
+      "ratio": {
+        "unit": "dimensionless",
+        "meaning": "delay magnitude divided by advance"
+      },
+      "advance": {
+        "unit": "dimensionless",
+        "meaning": "DE advance strength"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, unresolved or failed"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress of event, smallest gap or encountered failure"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation"
+      },
+      "margin": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled distance to either boundary"
+      },
+      "dense": {
+        "unit": "binary",
+        "meaning": "dense timing replay"
+      }
+    },
+    "filter": "all tested advances",
+    "source": "v116 windows and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v117.py",
+    "missing": "-1 marks unavailable nonnegative metrics, no finite cap, or no event when count=-1. Signed values can legitimately be negative. Blank projections indicate undefined tangents."
+  }
+}
