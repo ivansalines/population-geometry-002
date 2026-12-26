@@ -1,0 +1,14 @@
+{
+  "synthetic": false,
+  "python": "3.13.18",
+  "design": "c213d76e31a5cefdd41eaee4b2f1a8fba7e1d88027fa98a01a78fa53490d6a96",
+  "parent": "2d1b017a9add2304060affee8becef2758b4564e9a0a2cf71cf70d96a5aeafa4",
+  "rows": {
+    "pairs": 210,
+    "links": 321,
+    "samples": 124227,
+    "limits": 48,
+    "states": 19674,
+    "paths": 69
+  }
+}

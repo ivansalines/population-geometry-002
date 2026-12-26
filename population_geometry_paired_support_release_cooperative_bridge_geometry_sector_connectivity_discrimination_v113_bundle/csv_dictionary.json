@@ -1,0 +1,328 @@
+{
+  "limits.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "bound"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "move policy per README"
+      },
+      "bound": {
+        "unit": "diagnostic p",
+        "meaning": "inclusive discrete limit, 1 means signs only"
+      },
+      "components": {
+        "unit": "count",
+        "meaning": "connected components of eligible graph"
+      },
+      "reached": {
+        "unit": "count",
+        "meaning": "states accessible from full"
+      },
+      "opposite": {
+        "unit": "count",
+        "meaning": "accessible states lacking CD and DF"
+      },
+      "minimum": {
+        "unit": "count",
+        "meaning": "smallest accessible cardinality"
+      }
+    },
+    "filter": "all policies and bounds",
+    "source": "v112 barriers and v110 stable, terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v113.py",
+    "sign": "absolute errors, nonnegative valid fields",
+    "missing": "-1 unreachable, rejected or not applicable. none means empty set."
+  },
+  "links.csv": {
+    "primary_key": [
+      "case",
+      "x",
+      "y"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "x": {
+        "unit": "bitmask",
+        "meaning": "source in full sector"
+      },
+      "y": {
+        "unit": "bitmask",
+        "meaning": "endpoint in opposite sector"
+      },
+      "component": {
+        "unit": "bitmask",
+        "meaning": "least mask in original v112 component of state or y"
+      },
+      "extra": {
+        "unit": "count",
+        "meaning": "Hamming distance minus two"
+      },
+      "removed": {
+        "unit": "label",
+        "meaning": "outgoing terms"
+      },
+      "added": {
+        "unit": "label",
+        "meaning": "incoming terms or none"
+      },
+      "entry": {
+        "unit": "diagnostic p",
+        "meaning": "max of baseline barrier to x and cost of y"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, failed or unresolved across all models"
+      },
+      "sampled_peak": {
+        "unit": "diagnostic p",
+        "meaning": "worst sampled error across models if all samples pass"
+      },
+      "invalid": {
+        "unit": "count",
+        "meaning": "rejected model-sample combinations"
+      }
+    },
+    "filter": "nearest per opposite component including ties",
+    "source": "v112 barriers and v110 stable, terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v113.py",
+    "sign": "absolute errors, nonnegative valid fields",
+    "missing": "-1 unreachable, rejected or not applicable. none means empty set."
+  },
+  "samples.csv": {
+    "primary_key": [
+      "case",
+      "x",
+      "y",
+      "model",
+      "step"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "x": {
+        "unit": "bitmask",
+        "meaning": "source in full sector"
+      },
+      "y": {
+        "unit": "bitmask",
+        "meaning": "endpoint in opposite sector"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "v110 reconstruction or toy"
+      },
+      "step": {
+        "unit": "count",
+        "meaning": "zero-based index"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "linear progress from x to y"
+      },
+      "roots": {
+        "unit": "count",
+        "meaning": "simple interior crossings detected"
+      },
+      "near": {
+        "unit": "binary",
+        "meaning": "near-boundary or critical ambiguity"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root shift, model-specific in samples and worst across models elsewhere"
+      },
+      "p1": {
+        "unit": "diagnostic p",
+        "meaning": "earlier root"
+      },
+      "p2": {
+        "unit": "diagnostic p",
+        "meaning": "later root"
+      },
+      "covered": {
+        "unit": "binary",
+        "meaning": "preceding interval passes sufficient test, zero at start"
+      }
+    },
+    "filter": "all nearest links and models",
+    "source": "v112 barriers and v110 stable, terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v113.py",
+    "sign": "absolute errors, nonnegative valid fields",
+    "missing": "-1 unreachable, rejected or not applicable. none means empty set."
+  },
+  "states.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "move policy per README"
+      },
+      "mask": {
+        "unit": "bitmask",
+        "meaning": "retained terms"
+      },
+      "component": {
+        "unit": "bitmask",
+        "meaning": "least mask in original v112 component of state or y"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "mask terms in bit order"
+      },
+      "sector": {
+        "unit": "binary",
+        "meaning": "1 if both CD and DF present"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root shift, model-specific in samples and worst across models elsewhere"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum discrete peak to mask, target or any opposite state in pairs"
+      }
+    },
+    "filter": "all stable states",
+    "source": "v112 barriers and v110 stable, terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v113.py",
+    "sign": "absolute errors, nonnegative valid fields",
+    "missing": "-1 unreachable, rejected or not applicable. none means empty set."
+  },
+  "paths.csv": {
+    "primary_key": [
+      "case",
+      "arm",
+      "target",
+      "step"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "arm": {
+        "unit": "label",
+        "meaning": "move policy per README"
+      },
+      "target": {
+        "unit": "bitmask",
+        "meaning": "witness endpoint"
+      },
+      "step": {
+        "unit": "count",
+        "meaning": "zero-based index"
+      },
+      "mask": {
+        "unit": "bitmask",
+        "meaning": "retained terms"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "mask terms in bit order"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root shift, model-specific in samples and worst across models elsewhere"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum discrete peak to mask, target or any opposite state in pairs"
+      }
+    },
+    "filter": "one shortest minimax witness per reachable anchor and best opposite target",
+    "source": "v112 barriers and v110 stable, terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v113.py",
+    "sign": "absolute errors, nonnegative valid fields",
+    "missing": "-1 unreachable, rejected or not applicable. none means empty set."
+  },
+  "pairs.csv": {
+    "primary_key": [
+      "case",
+      "pair"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k4, alt23 direct k23 or synthetic"
+      },
+      "pair": {
+        "unit": "label",
+        "meaning": "two terms toggled jointly"
+      },
+      "both": {
+        "unit": "count",
+        "meaning": "states with both tested terms"
+      },
+      "neither": {
+        "unit": "count",
+        "meaning": "states with neither tested term"
+      },
+      "mixed": {
+        "unit": "count",
+        "meaning": "states with exactly one tested term"
+      },
+      "edges": {
+        "unit": "count",
+        "meaning": "distinct paired deletions"
+      },
+      "cross": {
+        "unit": "count",
+        "meaning": "edges joining separate baseline components"
+      },
+      "blocked": {
+        "unit": "count",
+        "meaning": "edges with both single intermediates absent"
+      },
+      "components": {
+        "unit": "count",
+        "meaning": "connected components of eligible graph"
+      },
+      "reached": {
+        "unit": "count",
+        "meaning": "states accessible from full"
+      },
+      "opposite": {
+        "unit": "count",
+        "meaning": "accessible states lacking CD and DF"
+      },
+      "minimum": {
+        "unit": "count",
+        "meaning": "smallest accessible cardinality"
+      },
+      "improved": {
+        "unit": "count",
+        "meaning": "strictly lowered finite baseline barriers"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "minimum discrete peak to mask, target or any opposite state in pairs"
+      }
+    },
+    "filter": "every unordered term pair, signs only",
+    "source": "v112 barriers and v110 stable, terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v113.py",
+    "sign": "absolute errors, nonnegative valid fields",
+    "missing": "-1 unreachable, rejected or not applicable. none means empty set."
+  }
+}

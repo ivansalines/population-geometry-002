@@ -1,0 +1,9 @@
+{
+"title":"Population Geometry v112 — Reversible Reconfiguration, Exchange-Assisted Barrier Bypass & Support Connectivity Audit",
+"parent":"480722a0034202c48f2dfb9b3987f528952d81ed6924d400ace9a7ec5bb8f600",
+"cases":["shape4","alt23"],
+"arms":["delete","return","swap","combined"],
+"bounds":[1,0.05,0.01,0.001],
+"anchors":{"shape4":[14932,15221,16520,16513,16516],"alt23":[25342,32596,10772,8720]},
+"tie":"minimum peak, then shortest path within that peak for selected destinations, then ascending neighbour masks"
+}

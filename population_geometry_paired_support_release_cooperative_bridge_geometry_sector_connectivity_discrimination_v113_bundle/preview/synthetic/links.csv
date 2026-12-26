@@ -1,0 +1,4 @@
+case,x,y,component,extra,removed,added,entry,status,sampled_peak,invalid
+demo,31,7,7,0,CD+DF,none,0.004290292430424336,covered,0.004290292430424336,0
+demo,63,39,7,0,CD+DF,none,0.0005593581734623654,covered,0.0005593581734623654,0
+offset,63,7,7,1,CD+DF+EF,none,0.004290292430424336,covered,0.004290292430424336,0

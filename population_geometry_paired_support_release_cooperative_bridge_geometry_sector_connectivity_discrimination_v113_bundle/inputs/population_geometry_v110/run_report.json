@@ -1,0 +1,20 @@
+{
+  "preflight": false,
+  "design_sha256": "fec40e8d468f0573bd2d5aa98cf0dddfce89eadbcbf00885c1df8485a3fb241c",
+  "parent_sha256": "4d059ef51edd05bb671197819b8accded87d383b26f249bbb153309abaae5095",
+  "python": "3.13.18",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "scipy": "1.17.1",
+  "rows": {
+    "terms": 90,
+    "events": 12,
+    "leaders": 18,
+    "paths": 3006,
+    "supports": 196602,
+    "stable": 3279,
+    "frontier": 30,
+    "criteria": 8,
+    "omissions": 30
+  }
+}

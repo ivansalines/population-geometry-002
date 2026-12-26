@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 113 · Paired release</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><small>POPULATION GEOMETRY &nbsp; / &nbsp; 113</small><h1>Can CD and DF leave together?</h1><p>__MODE__</p></header>
+<main><div class="controls"><label>Bank <select id="bank"></select></label><label>Endpoint limit <select id="bound"></select></label></div>
+<div class="stats" id="stats"></div>
+<div class="row"><section><h2>Sector access</h2><p>Reachable supports from the full set. Nearest allows extra changes.</p><div class="chart" id="reach"></div></section>
+<section><h2>All pair controls</h2><p>One pair at a time, signs only. Hover to identify ties.</p><div class="chart" id="control"></div></section></div>
+<section><h2>Between the endpoints</h2><div class="controls"><label>Nearest link <select id="link"></select></label><label>Model <select id="model"></select></label></div><div class="note" id="note"></div>
+<div class="row"><div class="chart" id="roots"></div><div class="chart" id="cost"></div></div>
+<p>Gaps indicate rejected samples. Checked policies test the new links only. The interval screen uses floating-point bounds. All graph limits refer to endpoint errors in p.</p></section></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__, el=k=>document.getElementById(k), unique=a=>[...new Set(a)]
+function opts(k,a){el(k).innerHTML=a.map(([v,l])=>'<option value="'+v+'">'+l+'</option>').join('');el(k).value=a.length?String(a[0][0]):''}
+function plot(k,traces,x,y,extra={}){
+ Plotly.react(k,traces,{margin:{l:65,t:14,r:12,b:86},font:{family:'system-ui',color:'#17384b'},colorway:['#00766d','#dc7147','#386cb0'],xaxis:{title:x},yaxis:{title:y},legend:{orientation:'h',y:1.16},...extra},{responsive:true,displaylogo:false})}
+const rows=k=>data[k].filter(r=>r.case===el('bank').value)
+function draw(){
+ const a=rows('limits').filter(r=>r.bound===Number(el('bound').value)),b=rows('pairs'),p=b.find(r=>r.pair==='CD+DF')
+ el('stats').innerHTML=[[p.both,'CD and DF present'],[p.neither,'Both absent'],[p.edges,'Exact pair links']].map(([n,s])=>'<article><b>'+n+'</b><span>'+s+'</span></article>').join('')
+ plot('reach',['Original sector','Opposite sector'].map((name,i)=>({name,type:'bar',x:a.map(r=>r.arm),y:a.map(r=>i?r.opposite:r.reached-r.opposite)})),'','Supports',{barmode:'stack'})
+ plot('control',[{type:'bar',x:b.map(r=>r.pair),y:b.map(r=>r.edges),marker:{color:b.map(r=>r===p?'#dc7147':'#00766d')}}],'','Paired edges')
+}
+function detail(){
+ const l=rows('links')[Number(el('link').value)]
+ if(!l){el('note').textContent='No opposite support exists in this bank.';for(const k of ['roots','cost']){Plotly.purge(k);el(k).style.display='none'}return}
+ for(const k of ['roots','cost'])el(k).style.display='block'
+ const a=rows('samples').filter(r=>r.x===l.x&&r.y===l.y&&r.model===el('model').value)
+ el('note').textContent='Remove '+l.removed+' · Add '+l.added+' · '+l.status+' across models · '+a.filter(r=>r.covered).length+' / '+(a.length-1)+' intervals covered in this model'
+ const trace=k=>({x:a.map(r=>r.t),y:a.map(r=>r[k]<0?null:r[k]),mode:'lines',name:k})
+ plot('roots',[trace('p1'),trace('p2')],'Release fraction','Root location p')
+ plot('cost',[trace('error')],'Release fraction','Maximum root shift')
+}
+function refresh(){
+ opts('link',rows('links').map((r,i)=>[i,r.x+' → '+r.y+' · '+r.extra+' extra · '+r.status]))
+ opts('model',unique(rows('samples').map(r=>r.model)).map(v=>[v,v]));draw();detail()
+}
+opts('bank',unique(data.limits.map(r=>r.case)).map(v=>[v,v]))
+opts('bound',unique(data.limits.map(r=>r.bound)).map(v=>[v,v===1?'Signs only':v]))
+el('bank').onchange=refresh;el('bound').onchange=draw;el('link').onchange=el('model').onchange=detail;refresh()
+</script></html>

@@ -1,0 +1,4 @@
+{"title":"Population Geometry v113 — Paired Support Release, Cooperative Bridge Geometry & Sector Connectivity Discrimination Audit",
+"v110":"a55a71aad02a725ca89c11724494291b50189781af47851075fe5aa2d2d6e854",
+"v112":"2d1b017a9add2304060affee8becef2758b4564e9a0a2cf71cf70d96a5aeafa4",
+"bounds":[1,0.05,0.01,0.001],"intervals":128,"models":["reference","half_slope","back"],"pair":["CD","DF"],"anchors":[16520,16513,16516]}
