@@ -1,0 +1,468 @@
+{
+  "terms.csv": {
+    "primary_key": [
+      "case",
+      "model",
+      "pair"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reference, half_slope or back"
+      },
+      "pair": {
+        "unit": "label",
+        "meaning": "target edge"
+      },
+      "q": {
+        "unit": "dimensionless",
+        "meaning": "twice log of median absolute slope over absolute slope"
+      },
+      "u": {
+        "unit": "clock",
+        "meaning": "D increment at original target zero"
+      },
+      "v": {
+        "unit": "clock",
+        "meaning": "complement increment at original target zero"
+      },
+      "product": {
+        "unit": "clock squared",
+        "meaning": "u times v"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "full set of 15",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "events.csv": {
+    "primary_key": [
+      "case",
+      "model",
+      "event"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reference, half_slope or back"
+      },
+      "event": {
+        "unit": "count",
+        "meaning": "crossing index from 1"
+      },
+      "p": {
+        "unit": "dimensionless",
+        "meaning": "diagnostic exponent"
+      },
+      "positive": {
+        "unit": "clock squared",
+        "meaning": "sum of positive weighted products"
+      },
+      "negative": {
+        "unit": "clock squared",
+        "meaning": "absolute sum of negative weighted products"
+      },
+      "log_ratio": {
+        "unit": "dimensionless",
+        "meaning": "log positive minus log negative"
+      },
+      "mean_pos": {
+        "unit": "dimensionless",
+        "meaning": "positive weighted mean q"
+      },
+      "mean_neg": {
+        "unit": "dimensionless",
+        "meaning": "negative weighted mean q"
+      },
+      "velocity": {
+        "unit": "dimensionless",
+        "meaning": "log ratio derivative"
+      },
+      "curvature": {
+        "unit": "dimensionless",
+        "meaning": "log ratio second derivative"
+      },
+      "balance": {
+        "unit": "dimensionless",
+        "meaning": "signed sum over absolute sum"
+      },
+      "moment1": {
+        "unit": "dimensionless",
+        "meaning": "signed first raw q moment normalized by absolute sum"
+      },
+      "moment2": {
+        "unit": "dimensionless",
+        "meaning": "signed second raw q moment normalized by absolute sum"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "full set of 15",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "leaders.csv": {
+    "primary_key": [
+      "case",
+      "model",
+      "start"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reference, half_slope or back"
+      },
+      "start": {
+        "unit": "dimensionless",
+        "meaning": "interval left endpoint"
+      },
+      "end": {
+        "unit": "dimensionless",
+        "meaning": "interval right endpoint"
+      },
+      "leader": {
+        "unit": "label",
+        "meaning": "largest absolute exponential term"
+      },
+      "sign": {
+        "unit": "dimensionless",
+        "meaning": "leader product sign"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "full set of 15",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "paths.csv": {
+    "primary_key": [
+      "case",
+      "model",
+      "p"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reference, half_slope or back"
+      },
+      "p": {
+        "unit": "dimensionless",
+        "meaning": "diagnostic exponent"
+      },
+      "cosine": {
+        "unit": "dimensionless",
+        "meaning": "weighted cosine"
+      },
+      "leader": {
+        "unit": "label",
+        "meaning": "largest absolute exponential term"
+      },
+      "positive": {
+        "unit": "clock squared",
+        "meaning": "sum of positive weighted products"
+      },
+      "negative": {
+        "unit": "clock squared",
+        "meaning": "absolute sum of negative weighted products"
+      },
+      "log_ratio": {
+        "unit": "dimensionless",
+        "meaning": "log positive minus log negative"
+      },
+      "mean_pos": {
+        "unit": "dimensionless",
+        "meaning": "positive weighted mean q"
+      },
+      "mean_neg": {
+        "unit": "dimensionless",
+        "meaning": "negative weighted mean q"
+      },
+      "velocity": {
+        "unit": "dimensionless",
+        "meaning": "log ratio derivative"
+      },
+      "curvature": {
+        "unit": "dimensionless",
+        "meaning": "log ratio second derivative"
+      },
+      "balance": {
+        "unit": "dimensionless",
+        "meaning": "signed sum over absolute sum"
+      },
+      "moment1": {
+        "unit": "dimensionless",
+        "meaning": "signed first raw q moment normalized by absolute sum"
+      },
+      "moment2": {
+        "unit": "dimensionless",
+        "meaning": "signed second raw q moment normalized by absolute sum"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "full set of 15",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "supports.csv": {
+    "primary_key": [
+      "case",
+      "model",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reference, half_slope or back"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained terms"
+      },
+      "mask": {
+        "unit": "dimensionless",
+        "meaning": "integer subset code, bit 0 AB through bit 14 EF alphabetically"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "count": {
+        "unit": "count",
+        "meaning": "simple interior zeros"
+      },
+      "initial": {
+        "unit": "dimensionless",
+        "meaning": "sign at p=0"
+      },
+      "near": {
+        "unit": "dimensionless",
+        "meaning": "1 for numerically ambiguous boundary or stationary value"
+      },
+      "matches": {
+        "unit": "dimensionless",
+        "meaning": "1 for accepted oriented double crossing"
+      },
+      "p1": {
+        "unit": "dimensionless",
+        "meaning": "first interior root or −1"
+      },
+      "p_last": {
+        "unit": "dimensionless",
+        "meaning": "last interior root or −1"
+      },
+      "error": {
+        "unit": "dimensionless",
+        "meaning": "maximum absolute error in p, −1 if rejected"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "all tested masks",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "stable.csv": {
+    "primary_key": [
+      "case",
+      "mask"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained terms"
+      },
+      "mask": {
+        "unit": "dimensionless",
+        "meaning": "integer subset code, bit 0 AB through bit 14 EF alphabetically"
+      },
+      "members": {
+        "unit": "label",
+        "meaning": "retained targets"
+      },
+      "passes": {
+        "unit": "count",
+        "meaning": "number of passing models"
+      },
+      "worst": {
+        "unit": "dimensionless",
+        "meaning": "maximum error over the three models, −1 if no stable match"
+      },
+      "flags": {
+        "unit": "count",
+        "meaning": "number of flagged checks"
+      },
+      "nested": {
+        "unit": "dimensionless",
+        "meaning": "stable set reachable by deletions (binary) or count in frontier, −1 if untested"
+      },
+      "has_DE": {
+        "unit": "dimensionless",
+        "meaning": "1 for DE retained"
+      },
+      "mass0": {
+        "unit": "dimensionless",
+        "meaning": "fraction of full absolute product sum at p=0"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "all three checks passed",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "criteria.csv": {
+    "primary_key": [
+      "case",
+      "tolerance"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "tolerance": {
+        "unit": "dimensionless",
+        "meaning": "maximum permitted error, 1 for sign only"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained terms"
+      },
+      "best": {
+        "unit": "label",
+        "meaning": "smallest worst error at this size, tie by mask, none if absent"
+      },
+      "worst": {
+        "unit": "dimensionless",
+        "meaning": "maximum error over the three models, −1 if no stable match"
+      },
+      "minimum_known": {
+        "unit": "dimensionless",
+        "meaning": "1 when all smaller sizes tested"
+      },
+      "nested_size": {
+        "unit": "count",
+        "meaning": "minimum reached by single deletions, −1 if untested"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "best across tested sizes",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "frontier.csv": {
+    "primary_key": [
+      "case",
+      "size"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "size": {
+        "unit": "count",
+        "meaning": "retained terms"
+      },
+      "tested": {
+        "unit": "count",
+        "meaning": "subsets tested"
+      },
+      "stable": {
+        "unit": "count",
+        "meaning": "subsets passing all checks"
+      },
+      "with_DE": {
+        "unit": "count",
+        "meaning": "stable sets containing DE"
+      },
+      "nested": {
+        "unit": "dimensionless",
+        "meaning": "stable set reachable by deletions (binary) or count in frontier, −1 if untested"
+      },
+      "best": {
+        "unit": "label",
+        "meaning": "smallest worst error at this size, tie by mask, none if absent"
+      },
+      "worst": {
+        "unit": "dimensionless",
+        "meaning": "maximum error over the three models, −1 if no stable match"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "tested sizes only",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  },
+  "omissions.csv": {
+    "primary_key": [
+      "case",
+      "omitted"
+    ],
+    "columns": {
+      "case": {
+        "unit": "label",
+        "meaning": "shape4 PCHIP k=4 or alt23 direct k=23, fixed gain offset"
+      },
+      "omitted": {
+        "unit": "label",
+        "meaning": "target dropped"
+      },
+      "count": {
+        "unit": "count",
+        "meaning": "simple interior zeros"
+      },
+      "passes": {
+        "unit": "count",
+        "meaning": "number of passing models"
+      },
+      "worst": {
+        "unit": "dimensionless",
+        "meaning": "maximum error over the three models, −1 if no stable match"
+      },
+      "p1": {
+        "unit": "dimensionless",
+        "meaning": "first interior root or −1"
+      },
+      "p_last": {
+        "unit": "dimensionless",
+        "meaning": "last interior root or −1"
+      }
+    },
+    "source": "v109 targets.csv and summary.csv",
+    "generator": "scripts/inspect_population_geometry_v110.py",
+    "filter": "14 terms, roots from reference",
+    "sign": "positive product reinforces, negative opposes",
+    "missing": "no blank values, explicit sentinels in column descriptions"
+  }
+}

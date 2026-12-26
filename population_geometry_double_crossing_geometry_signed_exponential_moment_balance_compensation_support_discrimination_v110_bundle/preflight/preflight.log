@@ -1,0 +1,52 @@
+V110 SUPPORT shape4 reference 1
+V110 SUPPORT shape4 reference 2
+V110 SUPPORT shape4 reference 3
+V110 SUPPORT shape4 reference 4
+V110 SUPPORT shape4 reference 5
+V110 SUPPORT shape4 reference 14
+V110 SUPPORT shape4 reference 15
+V110 SUPPORT shape4 half_slope 1
+V110 SUPPORT shape4 half_slope 2
+V110 SUPPORT shape4 half_slope 3
+V110 SUPPORT shape4 half_slope 4
+V110 SUPPORT shape4 half_slope 5
+V110 SUPPORT shape4 half_slope 14
+V110 SUPPORT shape4 half_slope 15
+V110 SUPPORT shape4 back 1
+V110 SUPPORT shape4 back 2
+V110 SUPPORT shape4 back 3
+V110 SUPPORT shape4 back 4
+V110 SUPPORT shape4 back 5
+V110 SUPPORT shape4 back 14
+V110 SUPPORT shape4 back 15
+V110 SUPPORT alt23 reference 1
+V110 SUPPORT alt23 reference 2
+V110 SUPPORT alt23 reference 3
+V110 SUPPORT alt23 reference 4
+V110 SUPPORT alt23 reference 5
+V110 SUPPORT alt23 reference 14
+V110 SUPPORT alt23 reference 15
+V110 SUPPORT alt23 half_slope 1
+V110 SUPPORT alt23 half_slope 2
+V110 SUPPORT alt23 half_slope 3
+V110 SUPPORT alt23 half_slope 4
+V110 SUPPORT alt23 half_slope 5
+V110 SUPPORT alt23 half_slope 14
+V110 SUPPORT alt23 half_slope 15
+V110 SUPPORT alt23 back 1
+V110 SUPPORT alt23 back 2
+V110 SUPPORT alt23 back 3
+V110 SUPPORT alt23 back 4
+V110 SUPPORT alt23 back 5
+V110 SUPPORT alt23 back 14
+V110 SUPPORT alt23 back 15
+  case  tolerance  size                                         best    worst  minimum_known  nested_size
+shape4      1.000     3                                     AE+BE+EF 0.231608              1           -1
+shape4      0.050    14    AB+AC+AD+AE+AF+BC+BD+BE+BF+CD+CF+DE+DF+EF 0.002554              0           -1
+shape4      0.010    14    AB+AC+AD+AE+AF+BC+BD+BE+BF+CD+CF+DE+DF+EF 0.002554              0           -1
+shape4      0.001    15 AB+AC+AD+AE+AF+BC+BD+BE+BF+CD+CE+CF+DE+DF+EF 0.000000              0           -1
+ alt23      1.000     3                                     AF+CD+DF 0.248744              1           -1
+ alt23      0.050     5                               AD+AF+CD+CF+DF 0.005888              1           -1
+ alt23      0.010     5                               AD+AF+CD+CF+DF 0.005888              1           -1
+ alt23      0.001    15 AB+AC+AD+AE+AF+BC+BD+BE+BF+CD+CE+CF+DE+DF+EF 0.000000              0           -1
+V110 COMPLETE preflight/run
