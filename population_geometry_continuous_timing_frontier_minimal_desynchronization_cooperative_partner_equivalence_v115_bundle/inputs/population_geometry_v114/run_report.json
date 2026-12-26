@@ -1,0 +1,12 @@
+{
+  "synthetic": false,
+  "python": "3.13.18",
+  "design": "b62b4139eeeae59b954270c33b4c715f31fb98edd1bb3c1d4bf9e26db46480f6",
+  "parent": "633741627ccefcb314bde4c6e22506366e5ab9b576608d60dd717dbe76f7b41c",
+  "rows": {
+    "events": 132,
+    "trials": 3106,
+    "bridges": 26,
+    "profiles": 18944
+  }
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 110 · Double crossings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　110　 ·　 __MODE__</small>
+<h1>Double-Crossing Geometry, Signed Exponential Moment Balance &amp; Compensation Support Discrimination Audit</h1>
+<p>Archived v109 residuals　·　D versus its complement　·　fixed gain offset 1 / 512,000</p></main></header>
+<main><div class="controls"><label>Case　<select id="case"><option value="shape4">PCHIP · k = 4</option><option value="alt23">Direct · k = 23</option></select></label>
+<label>Check　<select id="model"><option value="reference">Reference</option><option value="half_slope">Half derivative step</option><option value="back">From shifts</option></select></label>
+<label>Terms　<select id="size"></select></label><label>Subset　<select style="max-width:320px" id="subset"></select></label>
+<button id="triple">Best triple</button><button id="tight">Within 0.01</button></div>
+<div class="stats"><article><small>Full zeros</small><b id="full"></b><span>15 original terms</span></article>
+<article><small>Subset zeros</small><b id="sub"></b><span id="names"></span></article>
+<article><small>Worst root displacement</small><b id="err"></b><span id="tested"></span></article></div>
+<p>Only subsets with the same two sign changes in all three checks appear in the menu. They are ordered by worst root displacement. No coefficients are refitted.</p>
+<div class="row"><section><small>01　/　Geometry</small><h2>Full curve and selected subset</h2><div class="chart" id="curves"></div><p>The exponent p changes the weights. The endpoints and underlying solutions remain fixed.</p></section>
+<section><small>02　/　Moment balance</small><h2>Which sign outweighs the other?</h2><div class="chart" id="balance"></div><p>The full log ratio is zero when the two unsigned sums are equal. Its derivative gives the direction of each crossing.</p></section></div>
+<div class="controls"><label>Exponent p　<input type="range" min="0" max="1000" value="500" id="power">　<strong id="pv"></strong></label><button id="one">First full zero</button><button id="two">Second full zero</button><span id="state"></span></div>
+<div class="row"><section><small>03　/　Signed terms</small><h2>How much does each target carry?</h2><div class="chart" id="terms"></div><p>Each signed product is divided by the full sum of absolute products. The highlighted bars belong to the selected subset.</p></section>
+<section><small>04　/　Largest absolute term</small><h2>Who leads as p increases?</h2><div class="chart" id="leaders"></div><div class="note" id="seq"></div><p>Leadership changes at intersections of the largest term magnitudes. These can occur away from the balance zeros.</p></section>
+<section><small>05　/　Size and accuracy</small><h2>Best match at each tested size</h2><div class="chart" id="accuracy"></div><div class="note" id="limit"></div><p>Missing sizes were skipped or yielded no stable subset. Size 15 has zero error by construction.</p></section>
+<section><small>06　/　Single omissions</small><h2>Remove one term from the full sum</h2><div class="chart" id="omit"></div><p>Each bar counts the checks retaining both original changes of sign. The residuals and the projector are held fixed.</p></section></div>
+<p>Shape and direct cases were selected from v109. Numerical near-tangencies are excluded. The diagnostic coordinate p is dimensionless. The three reconstructions share their source data.</p></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), txt=(id,x)=>el(id).textContent=x
+const ink='#193953',teal='#008577',coral='#cb5633',blue='#538bc8'
+function opts(id,list){el(id).innerHTML=list.map(([v,n])=>'<option value="'+v+'">'+n+'</option>').join('');el(id).value=String(list[0][0])}
+function tr(name,x,y,c,type='line'){
+ return {name,x,y,...(type==='bar'?{type,marker:{color:c}}:{type:'scatter',mode:type==='dot'?'markers':'lines',line:{color:c,width:2.5},marker:{size:9,color:c}})}
+}
+function draw(id,d,title,axis={title:{text:'Exponent p'}}){
+ Plotly.react(id,d,{autosize:true,margin:{l:65,t:12,r:14,b:70},font:{family:'system-ui',color:ink,size:11},
+ legend:{orientation:'h',y:-.28},showlegend:d.length>1,hovermode:'x unified',
+ xaxis:{automargin:true,...axis},yaxis:{title:{text:title},gridcolor:'#e4eef0',zerolinecolor:'#91acae',automargin:true}},
+ {responsive:true,displaylogo:false,displayModeBar:false})
+}
+const cat={type:'category'},grid=Array.from({length:501},(_,i)=>i/500)
+const rows=k=>data[k].filter(t=>t.case===el('case').value&&(!t.model||t.model===el('model').value))
+function calc(t,p){
+ let a=0,b=0,pos=0,neg=0,ap=0,bp=0
+ const v=t.map(r=>{let w=Math.exp(p*r.q),c=w*r.u*r.v;a+=w*r.u*r.u;b+=w*r.v*r.v;if(c>0){pos+=c;ap+=r.q*c}else{neg-=c;bp-=r.q*c}return c})
+ return {c:(pos-neg)/Math.sqrt(a*b),l:Math.log(pos/neg),vel:ap/pos-bp/neg,terms:v.map(x=>100*x/(pos+neg))}
+}
+let t,g,f,ev
+function move(p){
+ el('power').value=Math.round(p*1000);txt('pv',p.toFixed(6))
+ const z=calc(t,p)
+ txt('state','Full cosine '+z.c.toFixed(5)+'　·　log ratio slope '+z.vel.toFixed(5))
+ draw('terms',[tr('Contribution',t.map(r=>r.pair),z.terms,t.map(r=>g.includes(r)?coral:blue),'bar')],'Signed share (%)',cat)
+}
+function update(){
+ t=rows('terms');ev=rows('events');f=rows('stable').find(r=>r.mask===Number(el('subset').value))
+ g=t.filter(r=>f.members.split('+').includes(r.pair))
+ const y=grid.map(x=>calc(t,x)),z=grid.map(x=>calc(g,x)),roots=[]
+ const pair=rows('zeros').find(r=>r.mask===f.mask)
+ roots.push(pair.p1,pair.p_last)
+ const show=x=>x.map(p=>p.toFixed(5)).join(' · ')
+ txt('full',show(ev.map(r=>r.p)));txt('sub',roots.length===2?show(roots):'See CSV');txt('names',f.members)
+ txt('err',f.worst.toFixed(6));txt('tested','Maximum over both zeros and three checks')
+ draw('curves',[tr('Full',grid,y.map(r=>r.c),teal),tr('Subset',grid,z.map(r=>r.c),coral)],'Cosine')
+ draw('balance',[tr('Log ratio',grid,y.map(r=>r.l),teal),tr('Derivative',grid,y.map(r=>r.vel),ink)],'Full sum')
+ let a=rows('leaders')
+ draw('leaders',a.map((r,i)=>tr(r.leader,[r.start,r.end],[r.leader,r.leader],r.sign===1?teal:coral)),'Leader')
+ txt('seq',a.map(r=>r.leader+' from '+r.start.toFixed(4)).join(' · '))
+ const h=rows('frontier').filter(r=>r.stable>0),k=rows('criteria').find(r=>r.tolerance===.01)
+ draw('accuracy',[tr('Worst error',h.map(r=>r.size),h.map(r=>r.worst),teal,'dot')],'Max |Δp|',{title:{text:'Terms retained'},dtick:1})
+ txt('limit','Within 0.01 · '+k.size+' terms '+(k.minimum_known?'(minimum)':'(upper bound only)'))
+ const w=rows('omissions')
+ draw('omit',[tr('Passing checks',w.map(r=>r.omitted),w.map(r=>r.passes),blue,'bar')],'Checks out of three',cat)
+ move(Number(el('power').value)/1000)
+}
+function list(){
+ const all=rows('stable').filter(a=>a.size===Number(el('size').value))
+ opts('subset',all.map(r=>[r.mask,r.members+' · '+r.worst.toFixed(5)]));update()
+}
+function reset(n){
+ opts('size',rows('frontier').filter(r=>r.stable>0).map(r=>[r.size,r.size+' ('+r.stable+')']))
+ el('size').value=String(n);list()
+}
+el('case').onchange=()=>reset(3);el('model').onchange=update;el('size').onchange=list;el('subset').onchange=update
+el('power').oninput=()=>move(Number(el('power').value)/1000)
+el('one').onclick=()=>move(ev[0].p);el('two').onclick=()=>move(ev[1].p)
+el('triple').onclick=()=>reset(3);el('tight').onclick=()=>reset(rows('criteria').find(r=>r.tolerance===.01).size)
+reset(3)
+</script></html>

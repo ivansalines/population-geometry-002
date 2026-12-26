@@ -1,0 +1,5 @@
+V115 START 7 56
+V115 DONE 7 56 {'x': 7, 'y': 56, 'prior': 'failed', 'linear': 'failed', 'rays': 14, 'schedule': 'CD+0.15625', 'spread': 0.0390625, 'gap': 0.05637671922754245, 'peak': 0.6466271649250511}
+V115 START 31 54
+V115 DONE 31 54 {'x': 31, 'y': 54, 'prior': 'covered', 'linear': 'covered', 'rays': 8, 'schedule': 'linear', 'spread': 0.0, 'gap': 0.34035402271574144, 'peak': 0.008968692488251495}
+V115 COMPLETE preview/synthetic

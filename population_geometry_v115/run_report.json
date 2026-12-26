@@ -1,0 +1,15 @@
+{
+  "synthetic": false,
+  "python": "3.13.18",
+  "design": "504872674bf464167f7c6ae7a29ad378dc1aa68909fb4e1311b31e2f1701652e",
+  "parent": "285a0f0361841424eb9241b6449df0190c5235606b3585f81f39d24a40f9f136",
+  "workers": 4,
+  "rows": {
+    "replay": 3106,
+    "scan": 10794,
+    "frontier": 452,
+    "profiles": 44718,
+    "summary": 26,
+    "partners": 54
+  }
+}

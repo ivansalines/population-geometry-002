@@ -1,0 +1,300 @@
+{
+  "summary.csv": {
+    "primary_key": [
+      "x",
+      "y"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "prior": {
+        "unit": "label",
+        "meaning": "v114 linear status"
+      },
+      "linear": {
+        "unit": "label",
+        "meaning": "dense straight decision"
+      },
+      "rays": {
+        "unit": "count",
+        "meaning": "directions tested"
+      },
+      "schedule": {
+        "unit": "label",
+        "meaning": "signed clock strengths, positive earlier, negative later"
+      },
+      "spread": {
+        "unit": "fraction",
+        "meaning": "max pairwise clock difference at t=0.5"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "largest sampled absolute root shift"
+      }
+    },
+    "filter": "all selected bridges",
+    "source": "v114 trials and bridges with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v115.py",
+    "missing": "-1 marks invalid, unavailable or absent numeric results. Signed timing in strings may legitimately be negative. none marks missing label."
+  },
+  "replay.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "trial"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "trial": {
+        "unit": "count",
+        "meaning": "parent trial ID"
+      },
+      "schedule": {
+        "unit": "label",
+        "meaning": "signed clock strengths, positive earlier, negative later"
+      },
+      "previous": {
+        "unit": "label",
+        "meaning": "v114 trial decision"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, unresolved or failed"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or first failing or unresolved model in scan and replay, none if passing"
+      }
+    },
+    "filter": "all archived v114 trials or synthetic control",
+    "source": "v114 trials and bridges with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v115.py",
+    "missing": "-1 marks invalid, unavailable or absent numeric results. Signed timing in strings may legitimately be negative. none marks missing label."
+  },
+  "frontier.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "signed direction normalized to max absolute coefficient one"
+      },
+      "first": {
+        "unit": "dimensionless",
+        "meaning": "lowest confirmed radius on this direction"
+      },
+      "previous_fail": {
+        "unit": "dimensionless",
+        "meaning": "last observed failure below first"
+      },
+      "spread": {
+        "unit": "fraction",
+        "meaning": "max pairwise clock difference at t=0.5"
+      },
+      "runs": {
+        "unit": "count",
+        "meaning": "disjoint observed passing runs"
+      },
+      "uncertain": {
+        "unit": "count",
+        "meaning": "radii unresolved"
+      },
+      "tested": {
+        "unit": "count",
+        "meaning": "radii evaluated"
+      }
+    },
+    "filter": "all directions per bridge",
+    "source": "v114 trials and bridges with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v115.py",
+    "missing": "-1 marks invalid, unavailable or absent numeric results. Signed timing in strings may legitimately be negative. none marks missing label."
+  },
+  "scan.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray",
+      "radius"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "signed direction normalized to max absolute coefficient one"
+      },
+      "radius": {
+        "unit": "dimensionless",
+        "meaning": "scale multiplying direction"
+      },
+      "spread": {
+        "unit": "fraction",
+        "meaning": "max pairwise clock difference at t=0.5"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, unresolved or failed"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "largest sampled absolute root shift"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or first failing or unresolved model in scan and replay, none if passing"
+      }
+    },
+    "filter": "all sampled radii after refinement",
+    "source": "v114 trials and bridges with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v115.py",
+    "missing": "-1 marks invalid, unavailable or absent numeric results. Signed timing in strings may legitimately be negative. none marks missing label."
+  },
+  "profiles.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "role",
+      "t"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "role": {
+        "unit": "label",
+        "meaning": "linear, best or full-strength CF or EF profile"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or first failing or unresolved model in scan and replay, none if passing"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress coordinate"
+      },
+      "p1": {
+        "unit": "diagnostic p",
+        "meaning": "earlier root"
+      },
+      "p2": {
+        "unit": "diagnostic p",
+        "meaning": "later root"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root shift relative to full reference for this model"
+      }
+    },
+    "filter": "straight and selected plus full partner profiles where applicable",
+    "source": "v114 trials and bridges with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v115.py",
+    "missing": "-1 marks invalid, unavailable or absent numeric results. Signed timing in strings may legitimately be negative. none marks missing label."
+  },
+  "partners.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "advance",
+      "delay"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "advance": {
+        "unit": "dimensionless",
+        "meaning": "DE positive strength"
+      },
+      "delay": {
+        "unit": "dimensionless",
+        "meaning": "magnitude of negative partner strength"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or first failing or unresolved model in scan and replay, none if passing"
+      },
+      "CF": {
+        "unit": "label",
+        "meaning": "CF decision"
+      },
+      "EF": {
+        "unit": "label",
+        "meaning": "EF decision"
+      },
+      "max_delta": {
+        "unit": "diagnostic p",
+        "meaning": "largest absolute matched root difference"
+      },
+      "rms": {
+        "unit": "diagnostic p",
+        "meaning": "RMS over both roots and all common progress samples"
+      },
+      "gap_delta": {
+        "unit": "diagnostic p",
+        "meaning": "largest absolute difference between root separations"
+      },
+      "t_max": {
+        "unit": "fraction",
+        "meaning": "first progress at largest difference"
+      },
+      "verdict": {
+        "unit": "label",
+        "meaning": "matched progress root comparison using design tolerance"
+      }
+    },
+    "filter": "three cooperative bridges or synthetic fixtures",
+    "source": "v114 trials and bridges with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v115.py",
+    "missing": "-1 marks invalid, unavailable or absent numeric results. Signed timing in strings may legitimately be negative. none marks missing label."
+  }
+}

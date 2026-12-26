@@ -1,0 +1,13 @@
+x,y,advance,delay,model,CF,EF,max_delta,rms,gap_delta,t_max,verdict
+7,56,1,1,toy,failed,failed,-1,-1,-1,-1,not_compared
+7,56,0.875,1,toy,failed,failed,-1,-1,-1,-1,not_compared
+7,56,1,0.875,toy,failed,failed,-1,-1,-1,-1,not_compared
+7,56,0.875,0.875,toy,failed,failed,-1,-1,-1,-1,not_compared
+7,56,0.75,1,toy,failed,failed,-1,-1,-1,-1,not_compared
+7,56,1,0.75,toy,failed,failed,-1,-1,-1,-1,not_compared
+31,54,1,1,toy,covered,covered,0.00013934598246045926,7.9599306132428e-05,6.803222160789435e-05,0.5,distinct
+31,54,0.875,1,toy,covered,covered,0.00013934339007914964,8.067479292869707e-05,6.803105172670243e-05,0.5,distinct
+31,54,1,0.875,toy,covered,covered,0.0001219240806471511,7.059173290941601e-05,5.951667830683682e-05,0.5,distinct
+31,54,0.875,0.875,toy,covered,covered,0.00012192179857517527,7.059058764650526e-05,5.95156272785724e-05,0.5,distinct
+31,54,0.75,1,toy,covered,covered,0.00013934080254901504,8.067348760959583e-05,6.80298914246813e-05,0.5,distinct
+31,54,1,0.75,toy,covered,covered,0.00010450326053623726,6.05073315732855e-05,5.100450055817163e-05,0.5,distinct

@@ -1,0 +1,3107 @@
+x,y,trial,schedule,previous,status,model
+14977,16513,0,linear,failed,failed,reference
+14977,16513,1,CD-0.25,failed,failed,reference
+14977,16513,2,CD+0.25,failed,failed,reference
+14977,16513,3,CD-0.5,failed,failed,reference
+14977,16513,4,CD+0.5,failed,failed,reference
+14977,16513,5,CD-0.75,failed,failed,reference
+14977,16513,6,CD+0.75,failed,failed,reference
+14977,16513,7,CD-1,failed,failed,reference
+14977,16513,8,CD+1,failed,failed,reference
+14977,16513,9,CF-0.25,failed,failed,reference
+14977,16513,10,CF+0.25,failed,failed,reference
+14977,16513,11,CF-0.5,failed,failed,reference
+14977,16513,12,CF+0.5,failed,failed,reference
+14977,16513,13,CF-0.75,failed,failed,reference
+14977,16513,14,CF+0.75,failed,failed,reference
+14977,16513,15,CF-1,failed,failed,reference
+14977,16513,16,CF+1,failed,failed,reference
+14977,16513,17,DE-0.25,failed,failed,reference
+14977,16513,18,DE+0.25,failed,failed,reference
+14977,16513,19,DE-0.5,failed,failed,reference
+14977,16513,20,DE+0.5,failed,failed,reference
+14977,16513,21,DE-0.75,failed,failed,reference
+14977,16513,22,DE+0.75,failed,failed,reference
+14977,16513,23,DE-1,failed,failed,reference
+14977,16513,24,DE+1,failed,failed,reference
+14977,16513,25,DF-0.25,failed,failed,reference
+14977,16513,26,DF+0.25,failed,failed,reference
+14977,16513,27,DF-0.5,failed,failed,reference
+14977,16513,28,DF+0.5,failed,failed,reference
+14977,16513,29,DF-0.75,failed,failed,reference
+14977,16513,30,DF+0.75,failed,failed,reference
+14977,16513,31,DF-1,failed,failed,reference
+14977,16513,32,DF+1,failed,failed,reference
+14977,16513,33,EF-0.25,failed,failed,reference
+14977,16513,34,EF+0.25,failed,failed,reference
+14977,16513,35,EF-0.5,failed,failed,reference
+14977,16513,36,EF+0.5,failed,failed,reference
+14977,16513,37,EF-0.75,failed,failed,reference
+14977,16513,38,EF+0.75,failed,failed,reference
+14977,16513,39,EF-1,failed,failed,reference
+14977,16513,40,EF+1,failed,failed,reference
+14977,16513,41,CD-0.5 CF-0.5,failed,failed,reference
+14977,16513,42,CD-0.5 CF+0.5,failed,failed,reference
+14977,16513,43,CD+0.5 CF-0.5,failed,failed,reference
+14977,16513,44,CD+0.5 CF+0.5,failed,failed,reference
+14977,16513,45,CD-1 CF-1,failed,failed,reference
+14977,16513,46,CD-1 CF+1,failed,failed,reference
+14977,16513,47,CD+1 CF-1,failed,failed,reference
+14977,16513,48,CD+1 CF+1,failed,failed,reference
+14977,16513,49,CD-0.5 DE-0.5,failed,failed,reference
+14977,16513,50,CD-0.5 DE+0.5,failed,failed,reference
+14977,16513,51,CD+0.5 DE-0.5,failed,failed,reference
+14977,16513,52,CD+0.5 DE+0.5,failed,failed,reference
+14977,16513,53,CD-1 DE-1,failed,failed,reference
+14977,16513,54,CD-1 DE+1,failed,failed,reference
+14977,16513,55,CD+1 DE-1,failed,failed,reference
+14977,16513,56,CD+1 DE+1,failed,failed,reference
+14977,16513,57,CD-0.5 DF-0.5,failed,failed,reference
+14977,16513,58,CD-0.5 DF+0.5,failed,failed,reference
+14977,16513,59,CD+0.5 DF-0.5,failed,failed,reference
+14977,16513,60,CD+0.5 DF+0.5,failed,failed,reference
+14977,16513,61,CD-1 DF-1,failed,failed,reference
+14977,16513,62,CD-1 DF+1,failed,failed,reference
+14977,16513,63,CD+1 DF-1,failed,failed,reference
+14977,16513,64,CD+1 DF+1,failed,failed,reference
+14977,16513,65,CD-0.5 EF-0.5,failed,failed,reference
+14977,16513,66,CD-0.5 EF+0.5,failed,failed,reference
+14977,16513,67,CD+0.5 EF-0.5,failed,failed,reference
+14977,16513,68,CD+0.5 EF+0.5,failed,failed,reference
+14977,16513,69,CD-1 EF-1,failed,failed,reference
+14977,16513,70,CD-1 EF+1,failed,failed,reference
+14977,16513,71,CD+1 EF-1,failed,failed,reference
+14977,16513,72,CD+1 EF+1,failed,failed,reference
+14977,16513,73,CF-0.5 DE-0.5,failed,failed,reference
+14977,16513,74,CF-0.5 DE+0.5,failed,failed,reference
+14977,16513,75,CF+0.5 DE-0.5,failed,failed,reference
+14977,16513,76,CF+0.5 DE+0.5,failed,failed,reference
+14977,16513,77,CF-1 DE-1,failed,failed,reference
+14977,16513,78,CF-1 DE+1,covered,covered,none
+14977,16513,79,CF+1 DE-1,failed,failed,reference
+14977,16513,80,CF+1 DE+1,failed,failed,reference
+14977,16513,81,CF-0.5 DF-0.5,failed,failed,reference
+14977,16513,82,CF-0.5 DF+0.5,failed,failed,reference
+14977,16513,83,CF+0.5 DF-0.5,failed,failed,reference
+14977,16513,84,CF+0.5 DF+0.5,failed,failed,reference
+14977,16513,85,CF-1 DF-1,failed,failed,reference
+14977,16513,86,CF-1 DF+1,failed,failed,reference
+14977,16513,87,CF+1 DF-1,failed,failed,reference
+14977,16513,88,CF+1 DF+1,failed,failed,reference
+14977,16513,89,CF-0.5 EF-0.5,failed,failed,reference
+14977,16513,90,CF-0.5 EF+0.5,failed,failed,reference
+14977,16513,91,CF+0.5 EF-0.5,failed,failed,reference
+14977,16513,92,CF+0.5 EF+0.5,failed,failed,reference
+14977,16513,93,CF-1 EF-1,failed,failed,reference
+14977,16513,94,CF-1 EF+1,failed,failed,reference
+14977,16513,95,CF+1 EF-1,failed,failed,reference
+14977,16513,96,CF+1 EF+1,failed,failed,reference
+14977,16513,97,DE-0.5 DF-0.5,failed,failed,reference
+14977,16513,98,DE-0.5 DF+0.5,failed,failed,reference
+14977,16513,99,DE+0.5 DF-0.5,failed,failed,reference
+14977,16513,100,DE+0.5 DF+0.5,failed,failed,reference
+14977,16513,101,DE-1 DF-1,failed,failed,reference
+14977,16513,102,DE-1 DF+1,failed,failed,reference
+14977,16513,103,DE+1 DF-1,failed,failed,reference
+14977,16513,104,DE+1 DF+1,failed,failed,reference
+14977,16513,105,DE-0.5 EF-0.5,failed,failed,reference
+14977,16513,106,DE-0.5 EF+0.5,failed,failed,reference
+14977,16513,107,DE+0.5 EF-0.5,unresolved,covered,none
+14977,16513,108,DE+0.5 EF+0.5,failed,failed,reference
+14977,16513,109,DE-1 EF-1,failed,failed,reference
+14977,16513,110,DE-1 EF+1,failed,failed,reference
+14977,16513,111,DE+1 EF-1,covered,covered,none
+14977,16513,112,DE+1 EF+1,failed,failed,reference
+14977,16513,113,DF-0.5 EF-0.5,failed,failed,reference
+14977,16513,114,DF-0.5 EF+0.5,failed,failed,reference
+14977,16513,115,DF+0.5 EF-0.5,failed,failed,reference
+14977,16513,116,DF+0.5 EF+0.5,failed,failed,reference
+14977,16513,117,DF-1 EF-1,failed,failed,reference
+14977,16513,118,DF-1 EF+1,failed,failed,reference
+14977,16513,119,DF+1 EF-1,failed,failed,reference
+14977,16513,120,DF+1 EF+1,failed,failed,reference
+29381,16513,0,linear,failed,failed,reference
+29381,16513,1,AD-0.25,failed,failed,reference
+29381,16513,2,AD+0.25,failed,failed,reference
+29381,16513,3,AD-0.5,failed,failed,reference
+29381,16513,4,AD+0.5,covered,covered,none
+29381,16513,5,AD-0.75,failed,failed,reference
+29381,16513,6,AD+0.75,covered,covered,none
+29381,16513,7,AD-1,failed,failed,reference
+29381,16513,8,AD+1,covered,covered,none
+29381,16513,9,BD-0.25,failed,failed,reference
+29381,16513,10,BD+0.25,covered,covered,none
+29381,16513,11,BD-0.5,failed,failed,reference
+29381,16513,12,BD+0.5,covered,covered,none
+29381,16513,13,BD-0.75,failed,failed,reference
+29381,16513,14,BD+0.75,failed,failed,reference
+29381,16513,15,BD-1,failed,failed,reference
+29381,16513,16,BD+1,failed,failed,reference
+29381,16513,17,CD-0.25,failed,failed,reference
+29381,16513,18,CD+0.25,failed,failed,reference
+29381,16513,19,CD-0.5,failed,failed,reference
+29381,16513,20,CD+0.5,failed,failed,reference
+29381,16513,21,CD-0.75,failed,failed,reference
+29381,16513,22,CD+0.75,failed,failed,reference
+29381,16513,23,CD-1,failed,failed,reference
+29381,16513,24,CD+1,failed,failed,reference
+29381,16513,25,DE-0.25,failed,failed,reference
+29381,16513,26,DE+0.25,covered,covered,none
+29381,16513,27,DE-0.5,failed,failed,reference
+29381,16513,28,DE+0.5,covered,covered,none
+29381,16513,29,DE-0.75,failed,failed,reference
+29381,16513,30,DE+0.75,covered,covered,none
+29381,16513,31,DE-1,failed,failed,reference
+29381,16513,32,DE+1,covered,covered,none
+29381,16513,33,DF-0.25,failed,failed,reference
+29381,16513,34,DF+0.25,failed,failed,reference
+29381,16513,35,DF-0.5,failed,failed,reference
+29381,16513,36,DF+0.5,failed,failed,reference
+29381,16513,37,DF-0.75,failed,failed,reference
+29381,16513,38,DF+0.75,failed,failed,reference
+29381,16513,39,DF-1,failed,failed,reference
+29381,16513,40,DF+1,failed,failed,reference
+29381,16513,41,AD-0.5 BD-0.5,failed,failed,reference
+29381,16513,42,AD-0.5 BD+0.5,covered,covered,none
+29381,16513,43,AD+0.5 BD-0.5,failed,failed,reference
+29381,16513,44,AD+0.5 BD+0.5,failed,failed,reference
+29381,16513,45,AD-1 BD-1,failed,failed,reference
+29381,16513,46,AD-1 BD+1,failed,failed,reference
+29381,16513,47,AD+1 BD-1,failed,failed,reference
+29381,16513,48,AD+1 BD+1,failed,failed,reference
+29381,16513,49,AD-0.5 CD-0.5,failed,failed,reference
+29381,16513,50,AD-0.5 CD+0.5,failed,failed,reference
+29381,16513,51,AD+0.5 CD-0.5,failed,failed,reference
+29381,16513,52,AD+0.5 CD+0.5,failed,failed,reference
+29381,16513,53,AD-1 CD-1,failed,failed,reference
+29381,16513,54,AD-1 CD+1,failed,failed,reference
+29381,16513,55,AD+1 CD-1,failed,failed,reference
+29381,16513,56,AD+1 CD+1,failed,failed,reference
+29381,16513,57,AD-0.5 DE-0.5,failed,failed,reference
+29381,16513,58,AD-0.5 DE+0.5,covered,covered,none
+29381,16513,59,AD+0.5 DE-0.5,failed,failed,reference
+29381,16513,60,AD+0.5 DE+0.5,covered,covered,none
+29381,16513,61,AD-1 DE-1,failed,failed,reference
+29381,16513,62,AD-1 DE+1,covered,covered,none
+29381,16513,63,AD+1 DE-1,failed,failed,reference
+29381,16513,64,AD+1 DE+1,failed,failed,reference
+29381,16513,65,AD-0.5 DF-0.5,failed,failed,reference
+29381,16513,66,AD-0.5 DF+0.5,failed,failed,reference
+29381,16513,67,AD+0.5 DF-0.5,failed,failed,reference
+29381,16513,68,AD+0.5 DF+0.5,failed,failed,reference
+29381,16513,69,AD-1 DF-1,failed,failed,reference
+29381,16513,70,AD-1 DF+1,failed,failed,reference
+29381,16513,71,AD+1 DF-1,failed,failed,reference
+29381,16513,72,AD+1 DF+1,failed,failed,reference
+29381,16513,73,BD-0.5 CD-0.5,failed,failed,reference
+29381,16513,74,BD-0.5 CD+0.5,failed,failed,reference
+29381,16513,75,BD+0.5 CD-0.5,failed,failed,reference
+29381,16513,76,BD+0.5 CD+0.5,failed,failed,reference
+29381,16513,77,BD-1 CD-1,failed,failed,reference
+29381,16513,78,BD-1 CD+1,failed,failed,reference
+29381,16513,79,BD+1 CD-1,failed,failed,reference
+29381,16513,80,BD+1 CD+1,failed,failed,reference
+29381,16513,81,BD-0.5 DE-0.5,failed,failed,reference
+29381,16513,82,BD-0.5 DE+0.5,covered,covered,none
+29381,16513,83,BD+0.5 DE-0.5,failed,failed,reference
+29381,16513,84,BD+0.5 DE+0.5,failed,failed,reference
+29381,16513,85,BD-1 DE-1,failed,failed,reference
+29381,16513,86,BD-1 DE+1,covered,covered,none
+29381,16513,87,BD+1 DE-1,failed,failed,reference
+29381,16513,88,BD+1 DE+1,failed,failed,reference
+29381,16513,89,BD-0.5 DF-0.5,failed,failed,reference
+29381,16513,90,BD-0.5 DF+0.5,failed,failed,reference
+29381,16513,91,BD+0.5 DF-0.5,failed,failed,reference
+29381,16513,92,BD+0.5 DF+0.5,failed,failed,reference
+29381,16513,93,BD-1 DF-1,failed,failed,reference
+29381,16513,94,BD-1 DF+1,failed,failed,reference
+29381,16513,95,BD+1 DF-1,failed,failed,reference
+29381,16513,96,BD+1 DF+1,failed,failed,reference
+29381,16513,97,CD-0.5 DE-0.5,failed,failed,reference
+29381,16513,98,CD-0.5 DE+0.5,failed,failed,reference
+29381,16513,99,CD+0.5 DE-0.5,failed,failed,reference
+29381,16513,100,CD+0.5 DE+0.5,failed,failed,reference
+29381,16513,101,CD-1 DE-1,failed,failed,reference
+29381,16513,102,CD-1 DE+1,failed,failed,reference
+29381,16513,103,CD+1 DE-1,failed,failed,reference
+29381,16513,104,CD+1 DE+1,failed,failed,reference
+29381,16513,105,CD-0.5 DF-0.5,failed,failed,reference
+29381,16513,106,CD-0.5 DF+0.5,failed,failed,reference
+29381,16513,107,CD+0.5 DF-0.5,failed,failed,reference
+29381,16513,108,CD+0.5 DF+0.5,failed,failed,reference
+29381,16513,109,CD-1 DF-1,failed,failed,reference
+29381,16513,110,CD-1 DF+1,failed,failed,reference
+29381,16513,111,CD+1 DF-1,failed,failed,reference
+29381,16513,112,CD+1 DF+1,failed,failed,reference
+29381,16513,113,DE-0.5 DF-0.5,failed,failed,reference
+29381,16513,114,DE-0.5 DF+0.5,failed,failed,reference
+29381,16513,115,DE+0.5 DF-0.5,failed,failed,reference
+29381,16513,116,DE+0.5 DF+0.5,failed,failed,reference
+29381,16513,117,DE-1 DF-1,failed,failed,reference
+29381,16513,118,DE-1 DF+1,failed,failed,reference
+29381,16513,119,DE+1 DF-1,failed,failed,reference
+29381,16513,120,DE+1 DF+1,failed,failed,reference
+29385,16513,0,linear,failed,failed,reference
+29385,16513,1,AE-0.25,failed,failed,reference
+29385,16513,2,AE+0.25,failed,failed,reference
+29385,16513,3,AE-0.5,failed,failed,reference
+29385,16513,4,AE+0.5,covered,covered,none
+29385,16513,5,AE-0.75,failed,failed,reference
+29385,16513,6,AE+0.75,covered,covered,none
+29385,16513,7,AE-1,failed,failed,reference
+29385,16513,8,AE+1,covered,covered,none
+29385,16513,9,BD-0.25,failed,failed,reference
+29385,16513,10,BD+0.25,covered,covered,none
+29385,16513,11,BD-0.5,failed,failed,reference
+29385,16513,12,BD+0.5,failed,failed,reference
+29385,16513,13,BD-0.75,failed,failed,reference
+29385,16513,14,BD+0.75,failed,failed,reference
+29385,16513,15,BD-1,failed,failed,reference
+29385,16513,16,BD+1,failed,failed,reference
+29385,16513,17,CD-0.25,failed,failed,reference
+29385,16513,18,CD+0.25,failed,failed,reference
+29385,16513,19,CD-0.5,failed,failed,reference
+29385,16513,20,CD+0.5,failed,failed,reference
+29385,16513,21,CD-0.75,failed,failed,reference
+29385,16513,22,CD+0.75,failed,failed,reference
+29385,16513,23,CD-1,failed,failed,reference
+29385,16513,24,CD+1,failed,failed,reference
+29385,16513,25,DE-0.25,failed,failed,reference
+29385,16513,26,DE+0.25,covered,covered,none
+29385,16513,27,DE-0.5,failed,failed,reference
+29385,16513,28,DE+0.5,covered,covered,none
+29385,16513,29,DE-0.75,failed,failed,reference
+29385,16513,30,DE+0.75,failed,failed,reference
+29385,16513,31,DE-1,failed,failed,reference
+29385,16513,32,DE+1,failed,failed,reference
+29385,16513,33,DF-0.25,failed,failed,reference
+29385,16513,34,DF+0.25,failed,failed,reference
+29385,16513,35,DF-0.5,failed,failed,reference
+29385,16513,36,DF+0.5,failed,failed,reference
+29385,16513,37,DF-0.75,failed,failed,reference
+29385,16513,38,DF+0.75,failed,failed,reference
+29385,16513,39,DF-1,failed,failed,reference
+29385,16513,40,DF+1,failed,failed,reference
+29385,16513,41,AE-0.5 BD-0.5,failed,failed,reference
+29385,16513,42,AE-0.5 BD+0.5,failed,failed,reference
+29385,16513,43,AE+0.5 BD-0.5,failed,failed,reference
+29385,16513,44,AE+0.5 BD+0.5,failed,failed,reference
+29385,16513,45,AE-1 BD-1,failed,failed,reference
+29385,16513,46,AE-1 BD+1,failed,failed,reference
+29385,16513,47,AE+1 BD-1,failed,failed,reference
+29385,16513,48,AE+1 BD+1,failed,failed,reference
+29385,16513,49,AE-0.5 CD-0.5,failed,failed,reference
+29385,16513,50,AE-0.5 CD+0.5,failed,failed,reference
+29385,16513,51,AE+0.5 CD-0.5,failed,failed,reference
+29385,16513,52,AE+0.5 CD+0.5,failed,failed,reference
+29385,16513,53,AE-1 CD-1,failed,failed,reference
+29385,16513,54,AE-1 CD+1,failed,failed,reference
+29385,16513,55,AE+1 CD-1,failed,failed,reference
+29385,16513,56,AE+1 CD+1,failed,failed,reference
+29385,16513,57,AE-0.5 DE-0.5,failed,failed,reference
+29385,16513,58,AE-0.5 DE+0.5,covered,covered,none
+29385,16513,59,AE+0.5 DE-0.5,failed,failed,reference
+29385,16513,60,AE+0.5 DE+0.5,covered,covered,none
+29385,16513,61,AE-1 DE-1,failed,failed,reference
+29385,16513,62,AE-1 DE+1,covered,covered,none
+29385,16513,63,AE+1 DE-1,failed,failed,reference
+29385,16513,64,AE+1 DE+1,failed,failed,reference
+29385,16513,65,AE-0.5 DF-0.5,failed,failed,reference
+29385,16513,66,AE-0.5 DF+0.5,failed,failed,reference
+29385,16513,67,AE+0.5 DF-0.5,failed,failed,reference
+29385,16513,68,AE+0.5 DF+0.5,failed,failed,reference
+29385,16513,69,AE-1 DF-1,failed,failed,reference
+29385,16513,70,AE-1 DF+1,failed,failed,reference
+29385,16513,71,AE+1 DF-1,failed,failed,reference
+29385,16513,72,AE+1 DF+1,failed,failed,reference
+29385,16513,73,BD-0.5 CD-0.5,failed,failed,reference
+29385,16513,74,BD-0.5 CD+0.5,failed,failed,reference
+29385,16513,75,BD+0.5 CD-0.5,failed,failed,reference
+29385,16513,76,BD+0.5 CD+0.5,failed,failed,reference
+29385,16513,77,BD-1 CD-1,failed,failed,reference
+29385,16513,78,BD-1 CD+1,failed,failed,reference
+29385,16513,79,BD+1 CD-1,failed,failed,reference
+29385,16513,80,BD+1 CD+1,failed,failed,reference
+29385,16513,81,BD-0.5 DE-0.5,failed,failed,reference
+29385,16513,82,BD-0.5 DE+0.5,covered,covered,none
+29385,16513,83,BD+0.5 DE-0.5,failed,failed,reference
+29385,16513,84,BD+0.5 DE+0.5,failed,failed,reference
+29385,16513,85,BD-1 DE-1,failed,failed,reference
+29385,16513,86,BD-1 DE+1,covered,covered,none
+29385,16513,87,BD+1 DE-1,failed,failed,reference
+29385,16513,88,BD+1 DE+1,failed,failed,reference
+29385,16513,89,BD-0.5 DF-0.5,failed,failed,reference
+29385,16513,90,BD-0.5 DF+0.5,failed,failed,reference
+29385,16513,91,BD+0.5 DF-0.5,failed,failed,reference
+29385,16513,92,BD+0.5 DF+0.5,failed,failed,reference
+29385,16513,93,BD-1 DF-1,failed,failed,reference
+29385,16513,94,BD-1 DF+1,failed,failed,reference
+29385,16513,95,BD+1 DF-1,failed,failed,reference
+29385,16513,96,BD+1 DF+1,failed,failed,reference
+29385,16513,97,CD-0.5 DE-0.5,failed,failed,reference
+29385,16513,98,CD-0.5 DE+0.5,failed,failed,reference
+29385,16513,99,CD+0.5 DE-0.5,failed,failed,reference
+29385,16513,100,CD+0.5 DE+0.5,failed,failed,reference
+29385,16513,101,CD-1 DE-1,failed,failed,reference
+29385,16513,102,CD-1 DE+1,failed,failed,reference
+29385,16513,103,CD+1 DE-1,failed,failed,reference
+29385,16513,104,CD+1 DE+1,failed,failed,reference
+29385,16513,105,CD-0.5 DF-0.5,failed,failed,reference
+29385,16513,106,CD-0.5 DF+0.5,failed,failed,reference
+29385,16513,107,CD+0.5 DF-0.5,failed,failed,reference
+29385,16513,108,CD+0.5 DF+0.5,failed,failed,reference
+29385,16513,109,CD-1 DF-1,failed,failed,reference
+29385,16513,110,CD-1 DF+1,failed,failed,reference
+29385,16513,111,CD+1 DF-1,failed,failed,reference
+29385,16513,112,CD+1 DF+1,failed,failed,reference
+29385,16513,113,DE-0.5 DF-0.5,failed,failed,reference
+29385,16513,114,DE-0.5 DF+0.5,failed,failed,reference
+29385,16513,115,DE+0.5 DF-0.5,failed,failed,reference
+29385,16513,116,DE+0.5 DF+0.5,failed,failed,reference
+29385,16513,117,DE-1 DF-1,failed,failed,reference
+29385,16513,118,DE-1 DF+1,failed,failed,reference
+29385,16513,119,DE+1 DF-1,failed,failed,reference
+29385,16513,120,DE+1 DF+1,failed,failed,reference
+14979,16515,0,linear,failed,failed,reference
+14979,16515,1,CD-0.25,failed,failed,reference
+14979,16515,2,CD+0.25,failed,failed,reference
+14979,16515,3,CD-0.5,failed,failed,reference
+14979,16515,4,CD+0.5,failed,failed,reference
+14979,16515,5,CD-0.75,failed,failed,reference
+14979,16515,6,CD+0.75,failed,failed,reference
+14979,16515,7,CD-1,failed,failed,reference
+14979,16515,8,CD+1,failed,failed,reference
+14979,16515,9,CF-0.25,failed,failed,reference
+14979,16515,10,CF+0.25,failed,failed,reference
+14979,16515,11,CF-0.5,failed,failed,reference
+14979,16515,12,CF+0.5,failed,failed,reference
+14979,16515,13,CF-0.75,failed,failed,reference
+14979,16515,14,CF+0.75,failed,failed,reference
+14979,16515,15,CF-1,failed,failed,reference
+14979,16515,16,CF+1,failed,failed,reference
+14979,16515,17,DE-0.25,failed,failed,reference
+14979,16515,18,DE+0.25,failed,failed,reference
+14979,16515,19,DE-0.5,failed,failed,reference
+14979,16515,20,DE+0.5,failed,failed,reference
+14979,16515,21,DE-0.75,failed,failed,reference
+14979,16515,22,DE+0.75,failed,failed,reference
+14979,16515,23,DE-1,failed,failed,reference
+14979,16515,24,DE+1,failed,failed,reference
+14979,16515,25,DF-0.25,failed,failed,reference
+14979,16515,26,DF+0.25,failed,failed,reference
+14979,16515,27,DF-0.5,failed,failed,reference
+14979,16515,28,DF+0.5,failed,failed,reference
+14979,16515,29,DF-0.75,failed,failed,reference
+14979,16515,30,DF+0.75,failed,failed,reference
+14979,16515,31,DF-1,failed,failed,reference
+14979,16515,32,DF+1,failed,failed,reference
+14979,16515,33,EF-0.25,failed,failed,reference
+14979,16515,34,EF+0.25,failed,failed,reference
+14979,16515,35,EF-0.5,failed,failed,reference
+14979,16515,36,EF+0.5,failed,failed,reference
+14979,16515,37,EF-0.75,failed,failed,reference
+14979,16515,38,EF+0.75,failed,failed,reference
+14979,16515,39,EF-1,failed,failed,reference
+14979,16515,40,EF+1,failed,failed,reference
+14979,16515,41,CD-0.5 CF-0.5,failed,failed,reference
+14979,16515,42,CD-0.5 CF+0.5,failed,failed,reference
+14979,16515,43,CD+0.5 CF-0.5,failed,failed,reference
+14979,16515,44,CD+0.5 CF+0.5,failed,failed,reference
+14979,16515,45,CD-1 CF-1,failed,failed,reference
+14979,16515,46,CD-1 CF+1,failed,failed,reference
+14979,16515,47,CD+1 CF-1,failed,failed,reference
+14979,16515,48,CD+1 CF+1,failed,failed,reference
+14979,16515,49,CD-0.5 DE-0.5,failed,failed,reference
+14979,16515,50,CD-0.5 DE+0.5,failed,failed,reference
+14979,16515,51,CD+0.5 DE-0.5,failed,failed,reference
+14979,16515,52,CD+0.5 DE+0.5,failed,failed,reference
+14979,16515,53,CD-1 DE-1,failed,failed,reference
+14979,16515,54,CD-1 DE+1,failed,failed,reference
+14979,16515,55,CD+1 DE-1,failed,failed,reference
+14979,16515,56,CD+1 DE+1,failed,failed,reference
+14979,16515,57,CD-0.5 DF-0.5,failed,failed,reference
+14979,16515,58,CD-0.5 DF+0.5,failed,failed,reference
+14979,16515,59,CD+0.5 DF-0.5,failed,failed,reference
+14979,16515,60,CD+0.5 DF+0.5,failed,failed,reference
+14979,16515,61,CD-1 DF-1,failed,failed,reference
+14979,16515,62,CD-1 DF+1,failed,failed,reference
+14979,16515,63,CD+1 DF-1,failed,failed,reference
+14979,16515,64,CD+1 DF+1,failed,failed,reference
+14979,16515,65,CD-0.5 EF-0.5,failed,failed,reference
+14979,16515,66,CD-0.5 EF+0.5,failed,failed,reference
+14979,16515,67,CD+0.5 EF-0.5,failed,failed,reference
+14979,16515,68,CD+0.5 EF+0.5,failed,failed,reference
+14979,16515,69,CD-1 EF-1,failed,failed,reference
+14979,16515,70,CD-1 EF+1,failed,failed,reference
+14979,16515,71,CD+1 EF-1,failed,failed,reference
+14979,16515,72,CD+1 EF+1,failed,failed,reference
+14979,16515,73,CF-0.5 DE-0.5,failed,failed,reference
+14979,16515,74,CF-0.5 DE+0.5,failed,failed,reference
+14979,16515,75,CF+0.5 DE-0.5,failed,failed,reference
+14979,16515,76,CF+0.5 DE+0.5,failed,failed,reference
+14979,16515,77,CF-1 DE-1,failed,failed,reference
+14979,16515,78,CF-1 DE+1,covered,covered,none
+14979,16515,79,CF+1 DE-1,failed,failed,reference
+14979,16515,80,CF+1 DE+1,failed,failed,reference
+14979,16515,81,CF-0.5 DF-0.5,failed,failed,reference
+14979,16515,82,CF-0.5 DF+0.5,failed,failed,reference
+14979,16515,83,CF+0.5 DF-0.5,failed,failed,reference
+14979,16515,84,CF+0.5 DF+0.5,failed,failed,reference
+14979,16515,85,CF-1 DF-1,failed,failed,reference
+14979,16515,86,CF-1 DF+1,failed,failed,reference
+14979,16515,87,CF+1 DF-1,failed,failed,reference
+14979,16515,88,CF+1 DF+1,failed,failed,reference
+14979,16515,89,CF-0.5 EF-0.5,failed,failed,reference
+14979,16515,90,CF-0.5 EF+0.5,failed,failed,reference
+14979,16515,91,CF+0.5 EF-0.5,failed,failed,reference
+14979,16515,92,CF+0.5 EF+0.5,failed,failed,reference
+14979,16515,93,CF-1 EF-1,failed,failed,reference
+14979,16515,94,CF-1 EF+1,failed,failed,reference
+14979,16515,95,CF+1 EF-1,failed,failed,reference
+14979,16515,96,CF+1 EF+1,failed,failed,reference
+14979,16515,97,DE-0.5 DF-0.5,failed,failed,reference
+14979,16515,98,DE-0.5 DF+0.5,failed,failed,reference
+14979,16515,99,DE+0.5 DF-0.5,failed,failed,reference
+14979,16515,100,DE+0.5 DF+0.5,failed,failed,reference
+14979,16515,101,DE-1 DF-1,failed,failed,reference
+14979,16515,102,DE-1 DF+1,failed,failed,reference
+14979,16515,103,DE+1 DF-1,failed,failed,reference
+14979,16515,104,DE+1 DF+1,failed,failed,reference
+14979,16515,105,DE-0.5 EF-0.5,failed,failed,reference
+14979,16515,106,DE-0.5 EF+0.5,failed,failed,reference
+14979,16515,107,DE+0.5 EF-0.5,failed,failed,reference
+14979,16515,108,DE+0.5 EF+0.5,failed,failed,reference
+14979,16515,109,DE-1 EF-1,failed,failed,reference
+14979,16515,110,DE-1 EF+1,failed,failed,reference
+14979,16515,111,DE+1 EF-1,covered,covered,none
+14979,16515,112,DE+1 EF+1,failed,failed,reference
+14979,16515,113,DF-0.5 EF-0.5,failed,failed,reference
+14979,16515,114,DF-0.5 EF+0.5,failed,failed,reference
+14979,16515,115,DF+0.5 EF-0.5,failed,failed,reference
+14979,16515,116,DF+0.5 EF+0.5,failed,failed,reference
+14979,16515,117,DF-1 EF-1,failed,failed,reference
+14979,16515,118,DF-1 EF+1,failed,failed,reference
+14979,16515,119,DF+1 EF-1,failed,failed,reference
+14979,16515,120,DF+1 EF+1,failed,failed,reference
+29383,16515,0,linear,failed,failed,reference
+29383,16515,1,AD-0.25,failed,failed,reference
+29383,16515,2,AD+0.25,failed,failed,reference
+29383,16515,3,AD-0.5,failed,failed,reference
+29383,16515,4,AD+0.5,failed,failed,reference
+29383,16515,5,AD-0.75,failed,failed,reference
+29383,16515,6,AD+0.75,failed,failed,reference
+29383,16515,7,AD-1,failed,failed,reference
+29383,16515,8,AD+1,failed,failed,reference
+29383,16515,9,BD-0.25,failed,failed,reference
+29383,16515,10,BD+0.25,failed,failed,reference
+29383,16515,11,BD-0.5,failed,failed,reference
+29383,16515,12,BD+0.5,failed,failed,reference
+29383,16515,13,BD-0.75,failed,failed,reference
+29383,16515,14,BD+0.75,failed,failed,reference
+29383,16515,15,BD-1,failed,failed,reference
+29383,16515,16,BD+1,failed,failed,reference
+29383,16515,17,CD-0.25,failed,failed,reference
+29383,16515,18,CD+0.25,failed,failed,reference
+29383,16515,19,CD-0.5,failed,failed,reference
+29383,16515,20,CD+0.5,failed,failed,reference
+29383,16515,21,CD-0.75,failed,failed,reference
+29383,16515,22,CD+0.75,failed,failed,reference
+29383,16515,23,CD-1,failed,failed,reference
+29383,16515,24,CD+1,failed,failed,reference
+29383,16515,25,DE-0.25,failed,failed,reference
+29383,16515,26,DE+0.25,failed,failed,reference
+29383,16515,27,DE-0.5,failed,failed,reference
+29383,16515,28,DE+0.5,covered,covered,none
+29383,16515,29,DE-0.75,failed,failed,reference
+29383,16515,30,DE+0.75,covered,covered,none
+29383,16515,31,DE-1,failed,failed,reference
+29383,16515,32,DE+1,covered,covered,none
+29383,16515,33,DF-0.25,failed,failed,reference
+29383,16515,34,DF+0.25,failed,failed,reference
+29383,16515,35,DF-0.5,failed,failed,reference
+29383,16515,36,DF+0.5,failed,failed,reference
+29383,16515,37,DF-0.75,failed,failed,reference
+29383,16515,38,DF+0.75,failed,failed,reference
+29383,16515,39,DF-1,failed,failed,reference
+29383,16515,40,DF+1,failed,failed,reference
+29383,16515,41,AD-0.5 BD-0.5,failed,failed,reference
+29383,16515,42,AD-0.5 BD+0.5,failed,failed,reference
+29383,16515,43,AD+0.5 BD-0.5,failed,failed,reference
+29383,16515,44,AD+0.5 BD+0.5,failed,failed,reference
+29383,16515,45,AD-1 BD-1,failed,failed,reference
+29383,16515,46,AD-1 BD+1,failed,failed,reference
+29383,16515,47,AD+1 BD-1,failed,failed,reference
+29383,16515,48,AD+1 BD+1,failed,failed,reference
+29383,16515,49,AD-0.5 CD-0.5,failed,failed,reference
+29383,16515,50,AD-0.5 CD+0.5,failed,failed,reference
+29383,16515,51,AD+0.5 CD-0.5,failed,failed,reference
+29383,16515,52,AD+0.5 CD+0.5,failed,failed,reference
+29383,16515,53,AD-1 CD-1,failed,failed,reference
+29383,16515,54,AD-1 CD+1,failed,failed,reference
+29383,16515,55,AD+1 CD-1,failed,failed,reference
+29383,16515,56,AD+1 CD+1,failed,failed,reference
+29383,16515,57,AD-0.5 DE-0.5,failed,failed,reference
+29383,16515,58,AD-0.5 DE+0.5,covered,covered,none
+29383,16515,59,AD+0.5 DE-0.5,failed,failed,reference
+29383,16515,60,AD+0.5 DE+0.5,covered,covered,none
+29383,16515,61,AD-1 DE-1,failed,failed,reference
+29383,16515,62,AD-1 DE+1,covered,covered,none
+29383,16515,63,AD+1 DE-1,failed,failed,reference
+29383,16515,64,AD+1 DE+1,failed,failed,reference
+29383,16515,65,AD-0.5 DF-0.5,failed,failed,reference
+29383,16515,66,AD-0.5 DF+0.5,failed,failed,reference
+29383,16515,67,AD+0.5 DF-0.5,failed,failed,reference
+29383,16515,68,AD+0.5 DF+0.5,failed,failed,reference
+29383,16515,69,AD-1 DF-1,failed,failed,reference
+29383,16515,70,AD-1 DF+1,failed,failed,reference
+29383,16515,71,AD+1 DF-1,failed,failed,reference
+29383,16515,72,AD+1 DF+1,failed,failed,reference
+29383,16515,73,BD-0.5 CD-0.5,failed,failed,reference
+29383,16515,74,BD-0.5 CD+0.5,failed,failed,reference
+29383,16515,75,BD+0.5 CD-0.5,failed,failed,reference
+29383,16515,76,BD+0.5 CD+0.5,failed,failed,reference
+29383,16515,77,BD-1 CD-1,failed,failed,reference
+29383,16515,78,BD-1 CD+1,failed,failed,reference
+29383,16515,79,BD+1 CD-1,failed,failed,reference
+29383,16515,80,BD+1 CD+1,failed,failed,reference
+29383,16515,81,BD-0.5 DE-0.5,failed,failed,reference
+29383,16515,82,BD-0.5 DE+0.5,covered,covered,none
+29383,16515,83,BD+0.5 DE-0.5,failed,failed,reference
+29383,16515,84,BD+0.5 DE+0.5,failed,failed,reference
+29383,16515,85,BD-1 DE-1,failed,failed,reference
+29383,16515,86,BD-1 DE+1,covered,covered,none
+29383,16515,87,BD+1 DE-1,failed,failed,reference
+29383,16515,88,BD+1 DE+1,failed,failed,reference
+29383,16515,89,BD-0.5 DF-0.5,failed,failed,reference
+29383,16515,90,BD-0.5 DF+0.5,failed,failed,reference
+29383,16515,91,BD+0.5 DF-0.5,failed,failed,reference
+29383,16515,92,BD+0.5 DF+0.5,failed,failed,reference
+29383,16515,93,BD-1 DF-1,failed,failed,reference
+29383,16515,94,BD-1 DF+1,failed,failed,reference
+29383,16515,95,BD+1 DF-1,failed,failed,reference
+29383,16515,96,BD+1 DF+1,failed,failed,reference
+29383,16515,97,CD-0.5 DE-0.5,failed,failed,reference
+29383,16515,98,CD-0.5 DE+0.5,failed,failed,reference
+29383,16515,99,CD+0.5 DE-0.5,failed,failed,reference
+29383,16515,100,CD+0.5 DE+0.5,failed,failed,reference
+29383,16515,101,CD-1 DE-1,failed,failed,reference
+29383,16515,102,CD-1 DE+1,failed,failed,reference
+29383,16515,103,CD+1 DE-1,failed,failed,reference
+29383,16515,104,CD+1 DE+1,failed,failed,reference
+29383,16515,105,CD-0.5 DF-0.5,failed,failed,reference
+29383,16515,106,CD-0.5 DF+0.5,failed,failed,reference
+29383,16515,107,CD+0.5 DF-0.5,failed,failed,reference
+29383,16515,108,CD+0.5 DF+0.5,failed,failed,reference
+29383,16515,109,CD-1 DF-1,failed,failed,reference
+29383,16515,110,CD-1 DF+1,failed,failed,reference
+29383,16515,111,CD+1 DF-1,failed,failed,reference
+29383,16515,112,CD+1 DF+1,failed,failed,reference
+29383,16515,113,DE-0.5 DF-0.5,failed,failed,reference
+29383,16515,114,DE-0.5 DF+0.5,failed,failed,reference
+29383,16515,115,DE+0.5 DF-0.5,failed,failed,reference
+29383,16515,116,DE+0.5 DF+0.5,failed,failed,reference
+29383,16515,117,DE-1 DF-1,failed,failed,reference
+29383,16515,118,DE-1 DF+1,failed,failed,reference
+29383,16515,119,DE+1 DF-1,failed,failed,reference
+29383,16515,120,DE+1 DF+1,failed,failed,reference
+29387,16515,0,linear,failed,failed,reference
+29387,16515,1,AE-0.25,failed,failed,reference
+29387,16515,2,AE+0.25,failed,failed,reference
+29387,16515,3,AE-0.5,failed,failed,reference
+29387,16515,4,AE+0.5,failed,failed,reference
+29387,16515,5,AE-0.75,failed,failed,reference
+29387,16515,6,AE+0.75,failed,failed,reference
+29387,16515,7,AE-1,failed,failed,reference
+29387,16515,8,AE+1,failed,failed,reference
+29387,16515,9,BD-0.25,failed,failed,reference
+29387,16515,10,BD+0.25,failed,failed,reference
+29387,16515,11,BD-0.5,failed,failed,reference
+29387,16515,12,BD+0.5,failed,failed,reference
+29387,16515,13,BD-0.75,failed,failed,reference
+29387,16515,14,BD+0.75,failed,failed,reference
+29387,16515,15,BD-1,failed,failed,reference
+29387,16515,16,BD+1,failed,failed,reference
+29387,16515,17,CD-0.25,failed,failed,reference
+29387,16515,18,CD+0.25,failed,failed,reference
+29387,16515,19,CD-0.5,failed,failed,reference
+29387,16515,20,CD+0.5,failed,failed,reference
+29387,16515,21,CD-0.75,failed,failed,reference
+29387,16515,22,CD+0.75,failed,failed,reference
+29387,16515,23,CD-1,failed,failed,reference
+29387,16515,24,CD+1,failed,failed,reference
+29387,16515,25,DE-0.25,failed,failed,reference
+29387,16515,26,DE+0.25,failed,failed,reference
+29387,16515,27,DE-0.5,failed,failed,reference
+29387,16515,28,DE+0.5,covered,covered,none
+29387,16515,29,DE-0.75,failed,failed,reference
+29387,16515,30,DE+0.75,covered,covered,none
+29387,16515,31,DE-1,failed,failed,reference
+29387,16515,32,DE+1,failed,failed,reference
+29387,16515,33,DF-0.25,failed,failed,reference
+29387,16515,34,DF+0.25,failed,failed,reference
+29387,16515,35,DF-0.5,failed,failed,reference
+29387,16515,36,DF+0.5,failed,failed,reference
+29387,16515,37,DF-0.75,failed,failed,reference
+29387,16515,38,DF+0.75,failed,failed,reference
+29387,16515,39,DF-1,failed,failed,reference
+29387,16515,40,DF+1,failed,failed,reference
+29387,16515,41,AE-0.5 BD-0.5,failed,failed,reference
+29387,16515,42,AE-0.5 BD+0.5,failed,failed,reference
+29387,16515,43,AE+0.5 BD-0.5,failed,failed,reference
+29387,16515,44,AE+0.5 BD+0.5,failed,failed,reference
+29387,16515,45,AE-1 BD-1,failed,failed,reference
+29387,16515,46,AE-1 BD+1,failed,failed,reference
+29387,16515,47,AE+1 BD-1,failed,failed,reference
+29387,16515,48,AE+1 BD+1,failed,failed,reference
+29387,16515,49,AE-0.5 CD-0.5,failed,failed,reference
+29387,16515,50,AE-0.5 CD+0.5,failed,failed,reference
+29387,16515,51,AE+0.5 CD-0.5,failed,failed,reference
+29387,16515,52,AE+0.5 CD+0.5,failed,failed,reference
+29387,16515,53,AE-1 CD-1,failed,failed,reference
+29387,16515,54,AE-1 CD+1,failed,failed,reference
+29387,16515,55,AE+1 CD-1,failed,failed,reference
+29387,16515,56,AE+1 CD+1,failed,failed,reference
+29387,16515,57,AE-0.5 DE-0.5,failed,failed,reference
+29387,16515,58,AE-0.5 DE+0.5,covered,covered,none
+29387,16515,59,AE+0.5 DE-0.5,failed,failed,reference
+29387,16515,60,AE+0.5 DE+0.5,covered,covered,none
+29387,16515,61,AE-1 DE-1,failed,failed,reference
+29387,16515,62,AE-1 DE+1,covered,covered,none
+29387,16515,63,AE+1 DE-1,failed,failed,reference
+29387,16515,64,AE+1 DE+1,failed,failed,reference
+29387,16515,65,AE-0.5 DF-0.5,failed,failed,reference
+29387,16515,66,AE-0.5 DF+0.5,failed,failed,reference
+29387,16515,67,AE+0.5 DF-0.5,failed,failed,reference
+29387,16515,68,AE+0.5 DF+0.5,failed,failed,reference
+29387,16515,69,AE-1 DF-1,failed,failed,reference
+29387,16515,70,AE-1 DF+1,failed,failed,reference
+29387,16515,71,AE+1 DF-1,failed,failed,reference
+29387,16515,72,AE+1 DF+1,failed,failed,reference
+29387,16515,73,BD-0.5 CD-0.5,failed,failed,reference
+29387,16515,74,BD-0.5 CD+0.5,failed,failed,reference
+29387,16515,75,BD+0.5 CD-0.5,failed,failed,reference
+29387,16515,76,BD+0.5 CD+0.5,failed,failed,reference
+29387,16515,77,BD-1 CD-1,failed,failed,reference
+29387,16515,78,BD-1 CD+1,failed,failed,reference
+29387,16515,79,BD+1 CD-1,failed,failed,reference
+29387,16515,80,BD+1 CD+1,failed,failed,reference
+29387,16515,81,BD-0.5 DE-0.5,failed,failed,reference
+29387,16515,82,BD-0.5 DE+0.5,covered,covered,none
+29387,16515,83,BD+0.5 DE-0.5,failed,failed,reference
+29387,16515,84,BD+0.5 DE+0.5,failed,failed,reference
+29387,16515,85,BD-1 DE-1,failed,failed,reference
+29387,16515,86,BD-1 DE+1,covered,covered,none
+29387,16515,87,BD+1 DE-1,failed,failed,reference
+29387,16515,88,BD+1 DE+1,failed,failed,reference
+29387,16515,89,BD-0.5 DF-0.5,failed,failed,reference
+29387,16515,90,BD-0.5 DF+0.5,failed,failed,reference
+29387,16515,91,BD+0.5 DF-0.5,failed,failed,reference
+29387,16515,92,BD+0.5 DF+0.5,failed,failed,reference
+29387,16515,93,BD-1 DF-1,failed,failed,reference
+29387,16515,94,BD-1 DF+1,failed,failed,reference
+29387,16515,95,BD+1 DF-1,failed,failed,reference
+29387,16515,96,BD+1 DF+1,failed,failed,reference
+29387,16515,97,CD-0.5 DE-0.5,failed,failed,reference
+29387,16515,98,CD-0.5 DE+0.5,failed,failed,reference
+29387,16515,99,CD+0.5 DE-0.5,failed,failed,reference
+29387,16515,100,CD+0.5 DE+0.5,failed,failed,reference
+29387,16515,101,CD-1 DE-1,failed,failed,reference
+29387,16515,102,CD-1 DE+1,failed,failed,reference
+29387,16515,103,CD+1 DE-1,failed,failed,reference
+29387,16515,104,CD+1 DE+1,failed,failed,reference
+29387,16515,105,CD-0.5 DF-0.5,failed,failed,reference
+29387,16515,106,CD-0.5 DF+0.5,failed,failed,reference
+29387,16515,107,CD+0.5 DF-0.5,failed,failed,reference
+29387,16515,108,CD+0.5 DF+0.5,failed,failed,reference
+29387,16515,109,CD-1 DF-1,failed,failed,reference
+29387,16515,110,CD-1 DF+1,failed,failed,reference
+29387,16515,111,CD+1 DF-1,failed,failed,reference
+29387,16515,112,CD+1 DF+1,failed,failed,reference
+29387,16515,113,DE-0.5 DF-0.5,failed,failed,reference
+29387,16515,114,DE-0.5 DF+0.5,failed,failed,reference
+29387,16515,115,DE+0.5 DF-0.5,failed,failed,reference
+29387,16515,116,DE+0.5 DF+0.5,failed,failed,reference
+29387,16515,117,DE-1 DF-1,failed,failed,reference
+29387,16515,118,DE-1 DF+1,failed,failed,reference
+29387,16515,119,DE+1 DF-1,failed,failed,reference
+29387,16515,120,DE+1 DF+1,failed,failed,reference
+14980,16516,0,linear,failed,failed,reference
+14980,16516,1,CD-0.25,failed,failed,reference
+14980,16516,2,CD+0.25,failed,failed,reference
+14980,16516,3,CD-0.5,failed,failed,reference
+14980,16516,4,CD+0.5,failed,failed,reference
+14980,16516,5,CD-0.75,failed,failed,reference
+14980,16516,6,CD+0.75,failed,failed,reference
+14980,16516,7,CD-1,failed,failed,reference
+14980,16516,8,CD+1,failed,failed,reference
+14980,16516,9,CF-0.25,failed,failed,reference
+14980,16516,10,CF+0.25,failed,failed,reference
+14980,16516,11,CF-0.5,failed,failed,reference
+14980,16516,12,CF+0.5,failed,failed,reference
+14980,16516,13,CF-0.75,failed,failed,reference
+14980,16516,14,CF+0.75,failed,failed,reference
+14980,16516,15,CF-1,failed,failed,reference
+14980,16516,16,CF+1,failed,failed,reference
+14980,16516,17,DE-0.25,failed,failed,reference
+14980,16516,18,DE+0.25,covered,covered,none
+14980,16516,19,DE-0.5,failed,failed,reference
+14980,16516,20,DE+0.5,covered,covered,none
+14980,16516,21,DE-0.75,failed,failed,reference
+14980,16516,22,DE+0.75,failed,failed,reference
+14980,16516,23,DE-1,failed,failed,reference
+14980,16516,24,DE+1,failed,failed,reference
+14980,16516,25,DF-0.25,failed,failed,reference
+14980,16516,26,DF+0.25,failed,failed,reference
+14980,16516,27,DF-0.5,failed,failed,reference
+14980,16516,28,DF+0.5,failed,failed,reference
+14980,16516,29,DF-0.75,failed,failed,reference
+14980,16516,30,DF+0.75,failed,failed,reference
+14980,16516,31,DF-1,failed,failed,reference
+14980,16516,32,DF+1,failed,failed,reference
+14980,16516,33,EF-0.25,failed,failed,reference
+14980,16516,34,EF+0.25,failed,failed,reference
+14980,16516,35,EF-0.5,failed,failed,reference
+14980,16516,36,EF+0.5,failed,failed,reference
+14980,16516,37,EF-0.75,failed,failed,reference
+14980,16516,38,EF+0.75,covered,covered,none
+14980,16516,39,EF-1,failed,failed,reference
+14980,16516,40,EF+1,failed,failed,reference
+14980,16516,41,CD-0.5 CF-0.5,failed,failed,reference
+14980,16516,42,CD-0.5 CF+0.5,failed,failed,reference
+14980,16516,43,CD+0.5 CF-0.5,failed,failed,reference
+14980,16516,44,CD+0.5 CF+0.5,failed,failed,reference
+14980,16516,45,CD-1 CF-1,failed,failed,reference
+14980,16516,46,CD-1 CF+1,failed,failed,reference
+14980,16516,47,CD+1 CF-1,failed,failed,reference
+14980,16516,48,CD+1 CF+1,failed,failed,reference
+14980,16516,49,CD-0.5 DE-0.5,failed,failed,reference
+14980,16516,50,CD-0.5 DE+0.5,failed,failed,reference
+14980,16516,51,CD+0.5 DE-0.5,failed,failed,reference
+14980,16516,52,CD+0.5 DE+0.5,failed,failed,reference
+14980,16516,53,CD-1 DE-1,failed,failed,reference
+14980,16516,54,CD-1 DE+1,failed,failed,reference
+14980,16516,55,CD+1 DE-1,failed,failed,reference
+14980,16516,56,CD+1 DE+1,failed,failed,reference
+14980,16516,57,CD-0.5 DF-0.5,failed,failed,reference
+14980,16516,58,CD-0.5 DF+0.5,failed,failed,reference
+14980,16516,59,CD+0.5 DF-0.5,failed,failed,reference
+14980,16516,60,CD+0.5 DF+0.5,failed,failed,reference
+14980,16516,61,CD-1 DF-1,failed,failed,reference
+14980,16516,62,CD-1 DF+1,failed,failed,reference
+14980,16516,63,CD+1 DF-1,failed,failed,reference
+14980,16516,64,CD+1 DF+1,failed,failed,reference
+14980,16516,65,CD-0.5 EF-0.5,failed,failed,reference
+14980,16516,66,CD-0.5 EF+0.5,failed,failed,reference
+14980,16516,67,CD+0.5 EF-0.5,failed,failed,reference
+14980,16516,68,CD+0.5 EF+0.5,failed,failed,reference
+14980,16516,69,CD-1 EF-1,failed,failed,reference
+14980,16516,70,CD-1 EF+1,failed,failed,reference
+14980,16516,71,CD+1 EF-1,failed,failed,reference
+14980,16516,72,CD+1 EF+1,failed,failed,reference
+14980,16516,73,CF-0.5 DE-0.5,failed,failed,reference
+14980,16516,74,CF-0.5 DE+0.5,covered,covered,none
+14980,16516,75,CF+0.5 DE-0.5,failed,failed,reference
+14980,16516,76,CF+0.5 DE+0.5,failed,failed,reference
+14980,16516,77,CF-1 DE-1,failed,failed,reference
+14980,16516,78,CF-1 DE+1,covered,covered,none
+14980,16516,79,CF+1 DE-1,failed,failed,reference
+14980,16516,80,CF+1 DE+1,failed,failed,reference
+14980,16516,81,CF-0.5 DF-0.5,failed,failed,reference
+14980,16516,82,CF-0.5 DF+0.5,failed,failed,reference
+14980,16516,83,CF+0.5 DF-0.5,failed,failed,reference
+14980,16516,84,CF+0.5 DF+0.5,failed,failed,reference
+14980,16516,85,CF-1 DF-1,failed,failed,reference
+14980,16516,86,CF-1 DF+1,failed,failed,reference
+14980,16516,87,CF+1 DF-1,failed,failed,reference
+14980,16516,88,CF+1 DF+1,failed,failed,reference
+14980,16516,89,CF-0.5 EF-0.5,failed,failed,reference
+14980,16516,90,CF-0.5 EF+0.5,failed,failed,reference
+14980,16516,91,CF+0.5 EF-0.5,failed,failed,reference
+14980,16516,92,CF+0.5 EF+0.5,failed,failed,reference
+14980,16516,93,CF-1 EF-1,failed,failed,reference
+14980,16516,94,CF-1 EF+1,failed,failed,reference
+14980,16516,95,CF+1 EF-1,failed,failed,reference
+14980,16516,96,CF+1 EF+1,failed,failed,reference
+14980,16516,97,DE-0.5 DF-0.5,failed,failed,reference
+14980,16516,98,DE-0.5 DF+0.5,failed,failed,reference
+14980,16516,99,DE+0.5 DF-0.5,failed,failed,reference
+14980,16516,100,DE+0.5 DF+0.5,failed,failed,reference
+14980,16516,101,DE-1 DF-1,failed,failed,reference
+14980,16516,102,DE-1 DF+1,failed,failed,reference
+14980,16516,103,DE+1 DF-1,failed,failed,reference
+14980,16516,104,DE+1 DF+1,failed,failed,reference
+14980,16516,105,DE-0.5 EF-0.5,failed,failed,reference
+14980,16516,106,DE-0.5 EF+0.5,failed,failed,reference
+14980,16516,107,DE+0.5 EF-0.5,covered,covered,none
+14980,16516,108,DE+0.5 EF+0.5,failed,failed,reference
+14980,16516,109,DE-1 EF-1,failed,failed,reference
+14980,16516,110,DE-1 EF+1,failed,failed,reference
+14980,16516,111,DE+1 EF-1,covered,covered,none
+14980,16516,112,DE+1 EF+1,failed,failed,reference
+14980,16516,113,DF-0.5 EF-0.5,failed,failed,reference
+14980,16516,114,DF-0.5 EF+0.5,failed,failed,reference
+14980,16516,115,DF+0.5 EF-0.5,failed,failed,reference
+14980,16516,116,DF+0.5 EF+0.5,failed,failed,reference
+14980,16516,117,DF-1 EF-1,failed,failed,reference
+14980,16516,118,DF-1 EF+1,failed,failed,reference
+14980,16516,119,DF+1 EF-1,failed,failed,reference
+14980,16516,120,DF+1 EF+1,failed,failed,reference
+29388,16516,0,linear,covered,covered,none
+29388,16516,1,AE-0.25,covered,covered,none
+29388,16516,2,AE+0.25,covered,covered,none
+29388,16516,3,AE-0.5,failed,failed,reference
+29388,16516,4,AE+0.5,covered,covered,none
+29388,16516,5,AE-0.75,failed,failed,reference
+29388,16516,6,AE+0.75,covered,covered,none
+29388,16516,7,AE-1,failed,failed,reference
+29388,16516,8,AE+1,covered,covered,none
+29388,16516,9,BD-0.25,failed,failed,reference
+29388,16516,10,BD+0.25,covered,covered,none
+29388,16516,11,BD-0.5,failed,failed,reference
+29388,16516,12,BD+0.5,covered,covered,none
+29388,16516,13,BD-0.75,failed,failed,reference
+29388,16516,14,BD+0.75,failed,failed,reference
+29388,16516,15,BD-1,failed,failed,reference
+29388,16516,16,BD+1,failed,failed,reference
+29388,16516,17,CD-0.25,failed,failed,reference
+29388,16516,18,CD+0.25,failed,failed,reference
+29388,16516,19,CD-0.5,failed,failed,reference
+29388,16516,20,CD+0.5,failed,failed,reference
+29388,16516,21,CD-0.75,failed,failed,reference
+29388,16516,22,CD+0.75,failed,failed,reference
+29388,16516,23,CD-1,failed,failed,reference
+29388,16516,24,CD+1,failed,failed,reference
+29388,16516,25,DE-0.25,failed,failed,reference
+29388,16516,26,DE+0.25,covered,covered,none
+29388,16516,27,DE-0.5,failed,failed,reference
+29388,16516,28,DE+0.5,covered,covered,none
+29388,16516,29,DE-0.75,failed,failed,reference
+29388,16516,30,DE+0.75,covered,covered,none
+29388,16516,31,DE-1,failed,failed,reference
+29388,16516,32,DE+1,failed,failed,reference
+29388,16516,33,DF-0.25,failed,failed,reference
+29388,16516,34,DF+0.25,failed,failed,reference
+29388,16516,35,DF-0.5,failed,failed,reference
+29388,16516,36,DF+0.5,failed,failed,reference
+29388,16516,37,DF-0.75,failed,failed,reference
+29388,16516,38,DF+0.75,failed,failed,reference
+29388,16516,39,DF-1,failed,failed,reference
+29388,16516,40,DF+1,failed,failed,reference
+29388,16516,41,AE-0.5 BD-0.5,failed,failed,reference
+29388,16516,42,AE-0.5 BD+0.5,covered,covered,none
+29388,16516,43,AE+0.5 BD-0.5,failed,failed,reference
+29388,16516,44,AE+0.5 BD+0.5,failed,failed,reference
+29388,16516,45,AE-1 BD-1,failed,failed,reference
+29388,16516,46,AE-1 BD+1,failed,failed,reference
+29388,16516,47,AE+1 BD-1,failed,failed,reference
+29388,16516,48,AE+1 BD+1,failed,failed,reference
+29388,16516,49,AE-0.5 CD-0.5,failed,failed,reference
+29388,16516,50,AE-0.5 CD+0.5,failed,failed,reference
+29388,16516,51,AE+0.5 CD-0.5,failed,failed,reference
+29388,16516,52,AE+0.5 CD+0.5,failed,failed,reference
+29388,16516,53,AE-1 CD-1,failed,failed,reference
+29388,16516,54,AE-1 CD+1,failed,failed,reference
+29388,16516,55,AE+1 CD-1,failed,failed,reference
+29388,16516,56,AE+1 CD+1,failed,failed,reference
+29388,16516,57,AE-0.5 DE-0.5,failed,failed,reference
+29388,16516,58,AE-0.5 DE+0.5,covered,covered,none
+29388,16516,59,AE+0.5 DE-0.5,failed,failed,reference
+29388,16516,60,AE+0.5 DE+0.5,covered,covered,none
+29388,16516,61,AE-1 DE-1,failed,failed,reference
+29388,16516,62,AE-1 DE+1,failed,failed,reference
+29388,16516,63,AE+1 DE-1,failed,failed,reference
+29388,16516,64,AE+1 DE+1,failed,failed,reference
+29388,16516,65,AE-0.5 DF-0.5,failed,failed,reference
+29388,16516,66,AE-0.5 DF+0.5,failed,failed,reference
+29388,16516,67,AE+0.5 DF-0.5,failed,failed,reference
+29388,16516,68,AE+0.5 DF+0.5,failed,failed,reference
+29388,16516,69,AE-1 DF-1,failed,failed,reference
+29388,16516,70,AE-1 DF+1,failed,failed,reference
+29388,16516,71,AE+1 DF-1,failed,failed,reference
+29388,16516,72,AE+1 DF+1,failed,failed,reference
+29388,16516,73,BD-0.5 CD-0.5,failed,failed,reference
+29388,16516,74,BD-0.5 CD+0.5,failed,failed,reference
+29388,16516,75,BD+0.5 CD-0.5,failed,failed,reference
+29388,16516,76,BD+0.5 CD+0.5,failed,failed,reference
+29388,16516,77,BD-1 CD-1,failed,failed,reference
+29388,16516,78,BD-1 CD+1,failed,failed,reference
+29388,16516,79,BD+1 CD-1,failed,failed,reference
+29388,16516,80,BD+1 CD+1,failed,failed,reference
+29388,16516,81,BD-0.5 DE-0.5,failed,failed,reference
+29388,16516,82,BD-0.5 DE+0.5,covered,covered,none
+29388,16516,83,BD+0.5 DE-0.5,failed,failed,reference
+29388,16516,84,BD+0.5 DE+0.5,failed,failed,reference
+29388,16516,85,BD-1 DE-1,failed,failed,reference
+29388,16516,86,BD-1 DE+1,covered,covered,none
+29388,16516,87,BD+1 DE-1,failed,failed,reference
+29388,16516,88,BD+1 DE+1,failed,failed,reference
+29388,16516,89,BD-0.5 DF-0.5,failed,failed,reference
+29388,16516,90,BD-0.5 DF+0.5,failed,failed,reference
+29388,16516,91,BD+0.5 DF-0.5,failed,failed,reference
+29388,16516,92,BD+0.5 DF+0.5,failed,failed,reference
+29388,16516,93,BD-1 DF-1,failed,failed,reference
+29388,16516,94,BD-1 DF+1,failed,failed,reference
+29388,16516,95,BD+1 DF-1,failed,failed,reference
+29388,16516,96,BD+1 DF+1,failed,failed,reference
+29388,16516,97,CD-0.5 DE-0.5,failed,failed,reference
+29388,16516,98,CD-0.5 DE+0.5,failed,failed,reference
+29388,16516,99,CD+0.5 DE-0.5,failed,failed,reference
+29388,16516,100,CD+0.5 DE+0.5,failed,failed,reference
+29388,16516,101,CD-1 DE-1,failed,failed,reference
+29388,16516,102,CD-1 DE+1,failed,failed,reference
+29388,16516,103,CD+1 DE-1,failed,failed,reference
+29388,16516,104,CD+1 DE+1,failed,failed,reference
+29388,16516,105,CD-0.5 DF-0.5,failed,failed,reference
+29388,16516,106,CD-0.5 DF+0.5,failed,failed,reference
+29388,16516,107,CD+0.5 DF-0.5,failed,failed,reference
+29388,16516,108,CD+0.5 DF+0.5,failed,failed,reference
+29388,16516,109,CD-1 DF-1,failed,failed,reference
+29388,16516,110,CD-1 DF+1,failed,failed,reference
+29388,16516,111,CD+1 DF-1,failed,failed,reference
+29388,16516,112,CD+1 DF+1,failed,failed,reference
+29388,16516,113,DE-0.5 DF-0.5,failed,failed,reference
+29388,16516,114,DE-0.5 DF+0.5,failed,failed,reference
+29388,16516,115,DE+0.5 DF-0.5,failed,failed,reference
+29388,16516,116,DE+0.5 DF+0.5,failed,failed,reference
+29388,16516,117,DE-1 DF-1,failed,failed,reference
+29388,16516,118,DE-1 DF+1,failed,failed,reference
+29388,16516,119,DE+1 DF-1,failed,failed,reference
+29388,16516,120,DE+1 DF+1,failed,failed,reference
+14982,16518,0,linear,failed,failed,reference
+14982,16518,1,CD-0.25,failed,failed,reference
+14982,16518,2,CD+0.25,failed,failed,reference
+14982,16518,3,CD-0.5,failed,failed,reference
+14982,16518,4,CD+0.5,failed,failed,reference
+14982,16518,5,CD-0.75,failed,failed,reference
+14982,16518,6,CD+0.75,failed,failed,reference
+14982,16518,7,CD-1,failed,failed,reference
+14982,16518,8,CD+1,failed,failed,reference
+14982,16518,9,CF-0.25,failed,failed,reference
+14982,16518,10,CF+0.25,failed,failed,reference
+14982,16518,11,CF-0.5,failed,failed,reference
+14982,16518,12,CF+0.5,failed,failed,reference
+14982,16518,13,CF-0.75,failed,failed,reference
+14982,16518,14,CF+0.75,failed,failed,reference
+14982,16518,15,CF-1,failed,failed,reference
+14982,16518,16,CF+1,failed,failed,reference
+14982,16518,17,DE-0.25,failed,failed,reference
+14982,16518,18,DE+0.25,failed,failed,reference
+14982,16518,19,DE-0.5,failed,failed,reference
+14982,16518,20,DE+0.5,covered,covered,none
+14982,16518,21,DE-0.75,failed,failed,reference
+14982,16518,22,DE+0.75,covered,covered,none
+14982,16518,23,DE-1,failed,failed,reference
+14982,16518,24,DE+1,failed,failed,reference
+14982,16518,25,DF-0.25,failed,failed,reference
+14982,16518,26,DF+0.25,failed,failed,reference
+14982,16518,27,DF-0.5,failed,failed,reference
+14982,16518,28,DF+0.5,failed,failed,reference
+14982,16518,29,DF-0.75,failed,failed,reference
+14982,16518,30,DF+0.75,failed,failed,reference
+14982,16518,31,DF-1,failed,failed,reference
+14982,16518,32,DF+1,failed,failed,reference
+14982,16518,33,EF-0.25,failed,failed,reference
+14982,16518,34,EF+0.25,failed,failed,reference
+14982,16518,35,EF-0.5,failed,failed,reference
+14982,16518,36,EF+0.5,failed,failed,reference
+14982,16518,37,EF-0.75,failed,failed,reference
+14982,16518,38,EF+0.75,failed,failed,reference
+14982,16518,39,EF-1,failed,failed,reference
+14982,16518,40,EF+1,failed,failed,reference
+14982,16518,41,CD-0.5 CF-0.5,failed,failed,reference
+14982,16518,42,CD-0.5 CF+0.5,failed,failed,reference
+14982,16518,43,CD+0.5 CF-0.5,failed,failed,reference
+14982,16518,44,CD+0.5 CF+0.5,failed,failed,reference
+14982,16518,45,CD-1 CF-1,failed,failed,reference
+14982,16518,46,CD-1 CF+1,failed,failed,reference
+14982,16518,47,CD+1 CF-1,failed,failed,reference
+14982,16518,48,CD+1 CF+1,failed,failed,reference
+14982,16518,49,CD-0.5 DE-0.5,failed,failed,reference
+14982,16518,50,CD-0.5 DE+0.5,failed,failed,reference
+14982,16518,51,CD+0.5 DE-0.5,failed,failed,reference
+14982,16518,52,CD+0.5 DE+0.5,failed,failed,reference
+14982,16518,53,CD-1 DE-1,failed,failed,reference
+14982,16518,54,CD-1 DE+1,failed,failed,reference
+14982,16518,55,CD+1 DE-1,failed,failed,reference
+14982,16518,56,CD+1 DE+1,failed,failed,reference
+14982,16518,57,CD-0.5 DF-0.5,failed,failed,reference
+14982,16518,58,CD-0.5 DF+0.5,failed,failed,reference
+14982,16518,59,CD+0.5 DF-0.5,failed,failed,reference
+14982,16518,60,CD+0.5 DF+0.5,failed,failed,reference
+14982,16518,61,CD-1 DF-1,failed,failed,reference
+14982,16518,62,CD-1 DF+1,failed,failed,reference
+14982,16518,63,CD+1 DF-1,failed,failed,reference
+14982,16518,64,CD+1 DF+1,failed,failed,reference
+14982,16518,65,CD-0.5 EF-0.5,failed,failed,reference
+14982,16518,66,CD-0.5 EF+0.5,failed,failed,reference
+14982,16518,67,CD+0.5 EF-0.5,failed,failed,reference
+14982,16518,68,CD+0.5 EF+0.5,failed,failed,reference
+14982,16518,69,CD-1 EF-1,failed,failed,reference
+14982,16518,70,CD-1 EF+1,failed,failed,reference
+14982,16518,71,CD+1 EF-1,failed,failed,reference
+14982,16518,72,CD+1 EF+1,failed,failed,reference
+14982,16518,73,CF-0.5 DE-0.5,failed,failed,reference
+14982,16518,74,CF-0.5 DE+0.5,failed,failed,reference
+14982,16518,75,CF+0.5 DE-0.5,failed,failed,reference
+14982,16518,76,CF+0.5 DE+0.5,failed,failed,reference
+14982,16518,77,CF-1 DE-1,failed,failed,reference
+14982,16518,78,CF-1 DE+1,covered,covered,none
+14982,16518,79,CF+1 DE-1,failed,failed,reference
+14982,16518,80,CF+1 DE+1,failed,failed,reference
+14982,16518,81,CF-0.5 DF-0.5,failed,failed,reference
+14982,16518,82,CF-0.5 DF+0.5,failed,failed,reference
+14982,16518,83,CF+0.5 DF-0.5,failed,failed,reference
+14982,16518,84,CF+0.5 DF+0.5,failed,failed,reference
+14982,16518,85,CF-1 DF-1,failed,failed,reference
+14982,16518,86,CF-1 DF+1,failed,failed,reference
+14982,16518,87,CF+1 DF-1,failed,failed,reference
+14982,16518,88,CF+1 DF+1,failed,failed,reference
+14982,16518,89,CF-0.5 EF-0.5,failed,failed,reference
+14982,16518,90,CF-0.5 EF+0.5,failed,failed,reference
+14982,16518,91,CF+0.5 EF-0.5,failed,failed,reference
+14982,16518,92,CF+0.5 EF+0.5,failed,failed,reference
+14982,16518,93,CF-1 EF-1,failed,failed,reference
+14982,16518,94,CF-1 EF+1,failed,failed,reference
+14982,16518,95,CF+1 EF-1,failed,failed,reference
+14982,16518,96,CF+1 EF+1,failed,failed,reference
+14982,16518,97,DE-0.5 DF-0.5,failed,failed,reference
+14982,16518,98,DE-0.5 DF+0.5,failed,failed,reference
+14982,16518,99,DE+0.5 DF-0.5,failed,failed,reference
+14982,16518,100,DE+0.5 DF+0.5,failed,failed,reference
+14982,16518,101,DE-1 DF-1,failed,failed,reference
+14982,16518,102,DE-1 DF+1,failed,failed,reference
+14982,16518,103,DE+1 DF-1,failed,failed,reference
+14982,16518,104,DE+1 DF+1,failed,failed,reference
+14982,16518,105,DE-0.5 EF-0.5,failed,failed,reference
+14982,16518,106,DE-0.5 EF+0.5,failed,failed,reference
+14982,16518,107,DE+0.5 EF-0.5,failed,failed,reference
+14982,16518,108,DE+0.5 EF+0.5,failed,failed,reference
+14982,16518,109,DE-1 EF-1,failed,failed,reference
+14982,16518,110,DE-1 EF+1,failed,failed,reference
+14982,16518,111,DE+1 EF-1,covered,covered,none
+14982,16518,112,DE+1 EF+1,failed,failed,reference
+14982,16518,113,DF-0.5 EF-0.5,failed,failed,reference
+14982,16518,114,DF-0.5 EF+0.5,failed,failed,reference
+14982,16518,115,DF+0.5 EF-0.5,failed,failed,reference
+14982,16518,116,DF+0.5 EF+0.5,failed,failed,reference
+14982,16518,117,DF-1 EF-1,failed,failed,reference
+14982,16518,118,DF-1 EF+1,failed,failed,reference
+14982,16518,119,DF+1 EF-1,failed,failed,reference
+14982,16518,120,DF+1 EF+1,failed,failed,reference
+29383,16518,0,linear,failed,failed,reference
+29383,16518,1,AB-0.25,failed,failed,reference
+29383,16518,2,AB+0.25,failed,failed,reference
+29383,16518,3,AB-0.5,failed,failed,reference
+29383,16518,4,AB+0.5,failed,failed,reference
+29383,16518,5,AB-0.75,failed,failed,reference
+29383,16518,6,AB+0.75,failed,failed,reference
+29383,16518,7,AB-1,failed,failed,reference
+29383,16518,8,AB+1,failed,failed,reference
+29383,16518,9,BD-0.25,failed,failed,reference
+29383,16518,10,BD+0.25,failed,failed,reference
+29383,16518,11,BD-0.5,failed,failed,reference
+29383,16518,12,BD+0.5,covered,covered,none
+29383,16518,13,BD-0.75,failed,failed,reference
+29383,16518,14,BD+0.75,covered,covered,none
+29383,16518,15,BD-1,failed,failed,reference
+29383,16518,16,BD+1,failed,failed,reference
+29383,16518,17,CD-0.25,failed,failed,reference
+29383,16518,18,CD+0.25,failed,failed,reference
+29383,16518,19,CD-0.5,failed,failed,reference
+29383,16518,20,CD+0.5,failed,failed,reference
+29383,16518,21,CD-0.75,failed,failed,reference
+29383,16518,22,CD+0.75,failed,failed,reference
+29383,16518,23,CD-1,failed,failed,reference
+29383,16518,24,CD+1,failed,failed,reference
+29383,16518,25,DE-0.25,failed,failed,reference
+29383,16518,26,DE+0.25,covered,covered,none
+29383,16518,27,DE-0.5,failed,failed,reference
+29383,16518,28,DE+0.5,covered,covered,none
+29383,16518,29,DE-0.75,failed,failed,reference
+29383,16518,30,DE+0.75,covered,covered,none
+29383,16518,31,DE-1,failed,failed,reference
+29383,16518,32,DE+1,covered,covered,none
+29383,16518,33,DF-0.25,failed,failed,reference
+29383,16518,34,DF+0.25,failed,failed,reference
+29383,16518,35,DF-0.5,failed,failed,reference
+29383,16518,36,DF+0.5,failed,failed,reference
+29383,16518,37,DF-0.75,failed,failed,reference
+29383,16518,38,DF+0.75,failed,failed,reference
+29383,16518,39,DF-1,failed,failed,reference
+29383,16518,40,DF+1,failed,failed,reference
+29383,16518,41,AB-0.5 BD-0.5,failed,failed,reference
+29383,16518,42,AB-0.5 BD+0.5,failed,failed,reference
+29383,16518,43,AB+0.5 BD-0.5,failed,failed,reference
+29383,16518,44,AB+0.5 BD+0.5,covered,covered,none
+29383,16518,45,AB-1 BD-1,failed,failed,reference
+29383,16518,46,AB-1 BD+1,covered,covered,none
+29383,16518,47,AB+1 BD-1,failed,failed,reference
+29383,16518,48,AB+1 BD+1,failed,failed,reference
+29383,16518,49,AB-0.5 CD-0.5,failed,failed,reference
+29383,16518,50,AB-0.5 CD+0.5,failed,failed,reference
+29383,16518,51,AB+0.5 CD-0.5,failed,failed,reference
+29383,16518,52,AB+0.5 CD+0.5,failed,failed,reference
+29383,16518,53,AB-1 CD-1,failed,failed,reference
+29383,16518,54,AB-1 CD+1,failed,failed,reference
+29383,16518,55,AB+1 CD-1,failed,failed,reference
+29383,16518,56,AB+1 CD+1,failed,failed,reference
+29383,16518,57,AB-0.5 DE-0.5,failed,failed,reference
+29383,16518,58,AB-0.5 DE+0.5,covered,covered,none
+29383,16518,59,AB+0.5 DE-0.5,failed,failed,reference
+29383,16518,60,AB+0.5 DE+0.5,covered,covered,none
+29383,16518,61,AB-1 DE-1,failed,failed,reference
+29383,16518,62,AB-1 DE+1,covered,covered,none
+29383,16518,63,AB+1 DE-1,failed,failed,reference
+29383,16518,64,AB+1 DE+1,failed,failed,reference
+29383,16518,65,AB-0.5 DF-0.5,failed,failed,reference
+29383,16518,66,AB-0.5 DF+0.5,failed,failed,reference
+29383,16518,67,AB+0.5 DF-0.5,failed,failed,reference
+29383,16518,68,AB+0.5 DF+0.5,failed,failed,reference
+29383,16518,69,AB-1 DF-1,failed,failed,reference
+29383,16518,70,AB-1 DF+1,failed,failed,reference
+29383,16518,71,AB+1 DF-1,failed,failed,reference
+29383,16518,72,AB+1 DF+1,failed,failed,reference
+29383,16518,73,BD-0.5 CD-0.5,failed,failed,reference
+29383,16518,74,BD-0.5 CD+0.5,failed,failed,reference
+29383,16518,75,BD+0.5 CD-0.5,failed,failed,reference
+29383,16518,76,BD+0.5 CD+0.5,failed,failed,reference
+29383,16518,77,BD-1 CD-1,failed,failed,reference
+29383,16518,78,BD-1 CD+1,failed,failed,reference
+29383,16518,79,BD+1 CD-1,failed,failed,reference
+29383,16518,80,BD+1 CD+1,failed,failed,reference
+29383,16518,81,BD-0.5 DE-0.5,failed,failed,reference
+29383,16518,82,BD-0.5 DE+0.5,covered,covered,none
+29383,16518,83,BD+0.5 DE-0.5,failed,failed,reference
+29383,16518,84,BD+0.5 DE+0.5,failed,failed,reference
+29383,16518,85,BD-1 DE-1,failed,failed,reference
+29383,16518,86,BD-1 DE+1,covered,covered,none
+29383,16518,87,BD+1 DE-1,failed,failed,reference
+29383,16518,88,BD+1 DE+1,failed,failed,reference
+29383,16518,89,BD-0.5 DF-0.5,failed,failed,reference
+29383,16518,90,BD-0.5 DF+0.5,failed,failed,reference
+29383,16518,91,BD+0.5 DF-0.5,failed,failed,reference
+29383,16518,92,BD+0.5 DF+0.5,failed,failed,reference
+29383,16518,93,BD-1 DF-1,failed,failed,reference
+29383,16518,94,BD-1 DF+1,failed,failed,reference
+29383,16518,95,BD+1 DF-1,failed,failed,reference
+29383,16518,96,BD+1 DF+1,failed,failed,reference
+29383,16518,97,CD-0.5 DE-0.5,failed,failed,reference
+29383,16518,98,CD-0.5 DE+0.5,failed,failed,reference
+29383,16518,99,CD+0.5 DE-0.5,failed,failed,reference
+29383,16518,100,CD+0.5 DE+0.5,failed,failed,reference
+29383,16518,101,CD-1 DE-1,failed,failed,reference
+29383,16518,102,CD-1 DE+1,failed,failed,reference
+29383,16518,103,CD+1 DE-1,failed,failed,reference
+29383,16518,104,CD+1 DE+1,failed,failed,reference
+29383,16518,105,CD-0.5 DF-0.5,failed,failed,reference
+29383,16518,106,CD-0.5 DF+0.5,failed,failed,reference
+29383,16518,107,CD+0.5 DF-0.5,failed,failed,reference
+29383,16518,108,CD+0.5 DF+0.5,failed,failed,reference
+29383,16518,109,CD-1 DF-1,failed,failed,reference
+29383,16518,110,CD-1 DF+1,failed,failed,reference
+29383,16518,111,CD+1 DF-1,failed,failed,reference
+29383,16518,112,CD+1 DF+1,failed,failed,reference
+29383,16518,113,DE-0.5 DF-0.5,failed,failed,reference
+29383,16518,114,DE-0.5 DF+0.5,failed,failed,reference
+29383,16518,115,DE+0.5 DF-0.5,failed,failed,reference
+29383,16518,116,DE+0.5 DF+0.5,failed,failed,reference
+29383,16518,117,DE-1 DF-1,failed,failed,reference
+29383,16518,118,DE-1 DF+1,failed,failed,reference
+29383,16518,119,DE+1 DF-1,failed,failed,reference
+29383,16518,120,DE+1 DF+1,failed,failed,reference
+29390,16518,0,linear,failed,failed,reference
+29390,16518,1,AE-0.25,failed,failed,reference
+29390,16518,2,AE+0.25,failed,failed,reference
+29390,16518,3,AE-0.5,failed,failed,reference
+29390,16518,4,AE+0.5,failed,failed,reference
+29390,16518,5,AE-0.75,failed,failed,reference
+29390,16518,6,AE+0.75,failed,failed,reference
+29390,16518,7,AE-1,failed,failed,reference
+29390,16518,8,AE+1,failed,failed,reference
+29390,16518,9,BD-0.25,failed,failed,reference
+29390,16518,10,BD+0.25,failed,failed,reference
+29390,16518,11,BD-0.5,failed,failed,reference
+29390,16518,12,BD+0.5,covered,covered,none
+29390,16518,13,BD-0.75,failed,failed,reference
+29390,16518,14,BD+0.75,failed,failed,reference
+29390,16518,15,BD-1,failed,failed,reference
+29390,16518,16,BD+1,failed,failed,reference
+29390,16518,17,CD-0.25,failed,failed,reference
+29390,16518,18,CD+0.25,failed,failed,reference
+29390,16518,19,CD-0.5,failed,failed,reference
+29390,16518,20,CD+0.5,failed,failed,reference
+29390,16518,21,CD-0.75,failed,failed,reference
+29390,16518,22,CD+0.75,failed,failed,reference
+29390,16518,23,CD-1,failed,failed,reference
+29390,16518,24,CD+1,failed,failed,reference
+29390,16518,25,DE-0.25,failed,failed,reference
+29390,16518,26,DE+0.25,covered,covered,none
+29390,16518,27,DE-0.5,failed,failed,reference
+29390,16518,28,DE+0.5,covered,covered,none
+29390,16518,29,DE-0.75,failed,failed,reference
+29390,16518,30,DE+0.75,covered,covered,none
+29390,16518,31,DE-1,failed,failed,reference
+29390,16518,32,DE+1,covered,covered,none
+29390,16518,33,DF-0.25,failed,failed,reference
+29390,16518,34,DF+0.25,failed,failed,reference
+29390,16518,35,DF-0.5,failed,failed,reference
+29390,16518,36,DF+0.5,failed,failed,reference
+29390,16518,37,DF-0.75,failed,failed,reference
+29390,16518,38,DF+0.75,failed,failed,reference
+29390,16518,39,DF-1,failed,failed,reference
+29390,16518,40,DF+1,failed,failed,reference
+29390,16518,41,AE-0.5 BD-0.5,failed,failed,reference
+29390,16518,42,AE-0.5 BD+0.5,failed,failed,reference
+29390,16518,43,AE+0.5 BD-0.5,failed,failed,reference
+29390,16518,44,AE+0.5 BD+0.5,covered,covered,none
+29390,16518,45,AE-1 BD-1,failed,failed,reference
+29390,16518,46,AE-1 BD+1,failed,failed,reference
+29390,16518,47,AE+1 BD-1,failed,failed,reference
+29390,16518,48,AE+1 BD+1,failed,failed,reference
+29390,16518,49,AE-0.5 CD-0.5,failed,failed,reference
+29390,16518,50,AE-0.5 CD+0.5,failed,failed,reference
+29390,16518,51,AE+0.5 CD-0.5,failed,failed,reference
+29390,16518,52,AE+0.5 CD+0.5,failed,failed,reference
+29390,16518,53,AE-1 CD-1,failed,failed,reference
+29390,16518,54,AE-1 CD+1,failed,failed,reference
+29390,16518,55,AE+1 CD-1,failed,failed,reference
+29390,16518,56,AE+1 CD+1,failed,failed,reference
+29390,16518,57,AE-0.5 DE-0.5,failed,failed,reference
+29390,16518,58,AE-0.5 DE+0.5,covered,covered,none
+29390,16518,59,AE+0.5 DE-0.5,failed,failed,reference
+29390,16518,60,AE+0.5 DE+0.5,covered,covered,none
+29390,16518,61,AE-1 DE-1,failed,failed,reference
+29390,16518,62,AE-1 DE+1,covered,covered,none
+29390,16518,63,AE+1 DE-1,failed,failed,reference
+29390,16518,64,AE+1 DE+1,failed,failed,reference
+29390,16518,65,AE-0.5 DF-0.5,failed,failed,reference
+29390,16518,66,AE-0.5 DF+0.5,failed,failed,reference
+29390,16518,67,AE+0.5 DF-0.5,failed,failed,reference
+29390,16518,68,AE+0.5 DF+0.5,failed,failed,reference
+29390,16518,69,AE-1 DF-1,failed,failed,reference
+29390,16518,70,AE-1 DF+1,failed,failed,reference
+29390,16518,71,AE+1 DF-1,failed,failed,reference
+29390,16518,72,AE+1 DF+1,failed,failed,reference
+29390,16518,73,BD-0.5 CD-0.5,failed,failed,reference
+29390,16518,74,BD-0.5 CD+0.5,failed,failed,reference
+29390,16518,75,BD+0.5 CD-0.5,failed,failed,reference
+29390,16518,76,BD+0.5 CD+0.5,failed,failed,reference
+29390,16518,77,BD-1 CD-1,failed,failed,reference
+29390,16518,78,BD-1 CD+1,failed,failed,reference
+29390,16518,79,BD+1 CD-1,failed,failed,reference
+29390,16518,80,BD+1 CD+1,failed,failed,reference
+29390,16518,81,BD-0.5 DE-0.5,failed,failed,reference
+29390,16518,82,BD-0.5 DE+0.5,covered,covered,none
+29390,16518,83,BD+0.5 DE-0.5,failed,failed,reference
+29390,16518,84,BD+0.5 DE+0.5,failed,failed,reference
+29390,16518,85,BD-1 DE-1,failed,failed,reference
+29390,16518,86,BD-1 DE+1,covered,covered,none
+29390,16518,87,BD+1 DE-1,failed,failed,reference
+29390,16518,88,BD+1 DE+1,failed,failed,reference
+29390,16518,89,BD-0.5 DF-0.5,failed,failed,reference
+29390,16518,90,BD-0.5 DF+0.5,failed,failed,reference
+29390,16518,91,BD+0.5 DF-0.5,failed,failed,reference
+29390,16518,92,BD+0.5 DF+0.5,failed,failed,reference
+29390,16518,93,BD-1 DF-1,failed,failed,reference
+29390,16518,94,BD-1 DF+1,failed,failed,reference
+29390,16518,95,BD+1 DF-1,failed,failed,reference
+29390,16518,96,BD+1 DF+1,failed,failed,reference
+29390,16518,97,CD-0.5 DE-0.5,failed,failed,reference
+29390,16518,98,CD-0.5 DE+0.5,failed,failed,reference
+29390,16518,99,CD+0.5 DE-0.5,failed,failed,reference
+29390,16518,100,CD+0.5 DE+0.5,failed,failed,reference
+29390,16518,101,CD-1 DE-1,failed,failed,reference
+29390,16518,102,CD-1 DE+1,failed,failed,reference
+29390,16518,103,CD+1 DE-1,failed,failed,reference
+29390,16518,104,CD+1 DE+1,failed,failed,reference
+29390,16518,105,CD-0.5 DF-0.5,failed,failed,reference
+29390,16518,106,CD-0.5 DF+0.5,failed,failed,reference
+29390,16518,107,CD+0.5 DF-0.5,failed,failed,reference
+29390,16518,108,CD+0.5 DF+0.5,failed,failed,reference
+29390,16518,109,CD-1 DF-1,failed,failed,reference
+29390,16518,110,CD-1 DF+1,failed,failed,reference
+29390,16518,111,CD+1 DF-1,failed,failed,reference
+29390,16518,112,CD+1 DF+1,failed,failed,reference
+29390,16518,113,DE-0.5 DF-0.5,failed,failed,reference
+29390,16518,114,DE-0.5 DF+0.5,failed,failed,reference
+29390,16518,115,DE+0.5 DF-0.5,failed,failed,reference
+29390,16518,116,DE+0.5 DF+0.5,failed,failed,reference
+29390,16518,117,DE-1 DF-1,failed,failed,reference
+29390,16518,118,DE-1 DF+1,failed,failed,reference
+29390,16518,119,DE+1 DF-1,failed,failed,reference
+29390,16518,120,DE+1 DF+1,failed,failed,reference
+29385,16520,0,linear,covered,covered,none
+29385,16520,1,AB-0.25,covered,covered,none
+29385,16520,2,AB+0.25,covered,covered,none
+29385,16520,3,AB-0.5,covered,covered,none
+29385,16520,4,AB+0.5,covered,covered,none
+29385,16520,5,AB-0.75,failed,failed,reference
+29385,16520,6,AB+0.75,failed,failed,reference
+29385,16520,7,AB-1,failed,failed,reference
+29385,16520,8,AB+1,failed,failed,reference
+29385,16520,9,BD-0.25,failed,failed,reference
+29385,16520,10,BD+0.25,failed,failed,reference
+29385,16520,11,BD-0.5,failed,failed,reference
+29385,16520,12,BD+0.5,failed,failed,reference
+29385,16520,13,BD-0.75,failed,failed,reference
+29385,16520,14,BD+0.75,failed,failed,reference
+29385,16520,15,BD-1,failed,failed,reference
+29385,16520,16,BD+1,failed,failed,reference
+29385,16520,17,CD-0.25,failed,failed,reference
+29385,16520,18,CD+0.25,failed,failed,reference
+29385,16520,19,CD-0.5,failed,failed,reference
+29385,16520,20,CD+0.5,failed,failed,reference
+29385,16520,21,CD-0.75,failed,failed,reference
+29385,16520,22,CD+0.75,failed,failed,reference
+29385,16520,23,CD-1,failed,failed,reference
+29385,16520,24,CD+1,failed,failed,reference
+29385,16520,25,DE-0.25,failed,failed,reference
+29385,16520,26,DE+0.25,covered,covered,none
+29385,16520,27,DE-0.5,failed,failed,reference
+29385,16520,28,DE+0.5,failed,failed,reference
+29385,16520,29,DE-0.75,failed,failed,reference
+29385,16520,30,DE+0.75,failed,failed,reference
+29385,16520,31,DE-1,failed,failed,reference
+29385,16520,32,DE+1,failed,failed,reference
+29385,16520,33,DF-0.25,failed,failed,reference
+29385,16520,34,DF+0.25,failed,failed,reference
+29385,16520,35,DF-0.5,failed,failed,reference
+29385,16520,36,DF+0.5,failed,failed,reference
+29385,16520,37,DF-0.75,failed,failed,reference
+29385,16520,38,DF+0.75,failed,failed,reference
+29385,16520,39,DF-1,failed,failed,reference
+29385,16520,40,DF+1,failed,failed,reference
+29385,16520,41,AB-0.5 BD-0.5,failed,failed,reference
+29385,16520,42,AB-0.5 BD+0.5,failed,failed,reference
+29385,16520,43,AB+0.5 BD-0.5,failed,failed,reference
+29385,16520,44,AB+0.5 BD+0.5,failed,failed,reference
+29385,16520,45,AB-1 BD-1,failed,failed,reference
+29385,16520,46,AB-1 BD+1,failed,failed,reference
+29385,16520,47,AB+1 BD-1,failed,failed,reference
+29385,16520,48,AB+1 BD+1,failed,failed,reference
+29385,16520,49,AB-0.5 CD-0.5,failed,failed,reference
+29385,16520,50,AB-0.5 CD+0.5,failed,failed,reference
+29385,16520,51,AB+0.5 CD-0.5,failed,failed,reference
+29385,16520,52,AB+0.5 CD+0.5,failed,failed,reference
+29385,16520,53,AB-1 CD-1,failed,failed,reference
+29385,16520,54,AB-1 CD+1,failed,failed,reference
+29385,16520,55,AB+1 CD-1,failed,failed,reference
+29385,16520,56,AB+1 CD+1,failed,failed,reference
+29385,16520,57,AB-0.5 DE-0.5,failed,failed,reference
+29385,16520,58,AB-0.5 DE+0.5,covered,covered,none
+29385,16520,59,AB+0.5 DE-0.5,failed,failed,reference
+29385,16520,60,AB+0.5 DE+0.5,failed,failed,reference
+29385,16520,61,AB-1 DE-1,failed,failed,reference
+29385,16520,62,AB-1 DE+1,failed,failed,reference
+29385,16520,63,AB+1 DE-1,failed,failed,reference
+29385,16520,64,AB+1 DE+1,failed,failed,reference
+29385,16520,65,AB-0.5 DF-0.5,failed,failed,reference
+29385,16520,66,AB-0.5 DF+0.5,failed,failed,reference
+29385,16520,67,AB+0.5 DF-0.5,failed,failed,reference
+29385,16520,68,AB+0.5 DF+0.5,failed,failed,reference
+29385,16520,69,AB-1 DF-1,failed,failed,reference
+29385,16520,70,AB-1 DF+1,failed,failed,reference
+29385,16520,71,AB+1 DF-1,failed,failed,reference
+29385,16520,72,AB+1 DF+1,failed,failed,reference
+29385,16520,73,BD-0.5 CD-0.5,failed,failed,reference
+29385,16520,74,BD-0.5 CD+0.5,failed,failed,reference
+29385,16520,75,BD+0.5 CD-0.5,failed,failed,reference
+29385,16520,76,BD+0.5 CD+0.5,failed,failed,reference
+29385,16520,77,BD-1 CD-1,failed,failed,reference
+29385,16520,78,BD-1 CD+1,failed,failed,reference
+29385,16520,79,BD+1 CD-1,failed,failed,reference
+29385,16520,80,BD+1 CD+1,failed,failed,reference
+29385,16520,81,BD-0.5 DE-0.5,failed,failed,reference
+29385,16520,82,BD-0.5 DE+0.5,covered,covered,none
+29385,16520,83,BD+0.5 DE-0.5,failed,failed,reference
+29385,16520,84,BD+0.5 DE+0.5,failed,failed,reference
+29385,16520,85,BD-1 DE-1,failed,failed,reference
+29385,16520,86,BD-1 DE+1,covered,covered,none
+29385,16520,87,BD+1 DE-1,failed,failed,reference
+29385,16520,88,BD+1 DE+1,failed,failed,reference
+29385,16520,89,BD-0.5 DF-0.5,failed,failed,reference
+29385,16520,90,BD-0.5 DF+0.5,failed,failed,reference
+29385,16520,91,BD+0.5 DF-0.5,failed,failed,reference
+29385,16520,92,BD+0.5 DF+0.5,failed,failed,reference
+29385,16520,93,BD-1 DF-1,failed,failed,reference
+29385,16520,94,BD-1 DF+1,failed,failed,reference
+29385,16520,95,BD+1 DF-1,failed,failed,reference
+29385,16520,96,BD+1 DF+1,failed,failed,reference
+29385,16520,97,CD-0.5 DE-0.5,failed,failed,reference
+29385,16520,98,CD-0.5 DE+0.5,failed,failed,reference
+29385,16520,99,CD+0.5 DE-0.5,failed,failed,reference
+29385,16520,100,CD+0.5 DE+0.5,failed,failed,reference
+29385,16520,101,CD-1 DE-1,failed,failed,reference
+29385,16520,102,CD-1 DE+1,failed,failed,reference
+29385,16520,103,CD+1 DE-1,failed,failed,reference
+29385,16520,104,CD+1 DE+1,failed,failed,reference
+29385,16520,105,CD-0.5 DF-0.5,failed,failed,reference
+29385,16520,106,CD-0.5 DF+0.5,failed,failed,reference
+29385,16520,107,CD+0.5 DF-0.5,failed,failed,reference
+29385,16520,108,CD+0.5 DF+0.5,failed,failed,reference
+29385,16520,109,CD-1 DF-1,failed,failed,reference
+29385,16520,110,CD-1 DF+1,failed,failed,reference
+29385,16520,111,CD+1 DF-1,failed,failed,reference
+29385,16520,112,CD+1 DF+1,failed,failed,reference
+29385,16520,113,DE-0.5 DF-0.5,failed,failed,reference
+29385,16520,114,DE-0.5 DF+0.5,failed,failed,reference
+29385,16520,115,DE+0.5 DF-0.5,failed,failed,reference
+29385,16520,116,DE+0.5 DF+0.5,failed,failed,reference
+29385,16520,117,DE-1 DF-1,failed,failed,reference
+29385,16520,118,DE-1 DF+1,failed,failed,reference
+29385,16520,119,DE+1 DF-1,failed,failed,reference
+29385,16520,120,DE+1 DF+1,failed,failed,reference
+29388,16520,0,linear,covered,covered,none
+29388,16520,1,AD-0.25,covered,covered,none
+29388,16520,2,AD+0.25,covered,covered,none
+29388,16520,3,AD-0.5,covered,covered,none
+29388,16520,4,AD+0.5,covered,covered,none
+29388,16520,5,AD-0.75,failed,failed,reference
+29388,16520,6,AD+0.75,covered,covered,none
+29388,16520,7,AD-1,failed,failed,reference
+29388,16520,8,AD+1,failed,failed,reference
+29388,16520,9,BD-0.25,failed,failed,reference
+29388,16520,10,BD+0.25,failed,failed,reference
+29388,16520,11,BD-0.5,failed,failed,reference
+29388,16520,12,BD+0.5,failed,failed,reference
+29388,16520,13,BD-0.75,failed,failed,reference
+29388,16520,14,BD+0.75,failed,failed,reference
+29388,16520,15,BD-1,failed,failed,reference
+29388,16520,16,BD+1,failed,failed,reference
+29388,16520,17,CD-0.25,failed,failed,reference
+29388,16520,18,CD+0.25,failed,failed,reference
+29388,16520,19,CD-0.5,failed,failed,reference
+29388,16520,20,CD+0.5,failed,failed,reference
+29388,16520,21,CD-0.75,failed,failed,reference
+29388,16520,22,CD+0.75,failed,failed,reference
+29388,16520,23,CD-1,failed,failed,reference
+29388,16520,24,CD+1,failed,failed,reference
+29388,16520,25,DE-0.25,failed,failed,reference
+29388,16520,26,DE+0.25,covered,covered,none
+29388,16520,27,DE-0.5,failed,failed,reference
+29388,16520,28,DE+0.5,failed,failed,reference
+29388,16520,29,DE-0.75,failed,failed,reference
+29388,16520,30,DE+0.75,failed,failed,reference
+29388,16520,31,DE-1,failed,failed,reference
+29388,16520,32,DE+1,failed,failed,reference
+29388,16520,33,DF-0.25,failed,failed,reference
+29388,16520,34,DF+0.25,failed,failed,reference
+29388,16520,35,DF-0.5,failed,failed,reference
+29388,16520,36,DF+0.5,failed,failed,reference
+29388,16520,37,DF-0.75,failed,failed,reference
+29388,16520,38,DF+0.75,failed,failed,reference
+29388,16520,39,DF-1,failed,failed,reference
+29388,16520,40,DF+1,failed,failed,reference
+29388,16520,41,AD-0.5 BD-0.5,failed,failed,reference
+29388,16520,42,AD-0.5 BD+0.5,failed,failed,reference
+29388,16520,43,AD+0.5 BD-0.5,failed,failed,reference
+29388,16520,44,AD+0.5 BD+0.5,failed,failed,reference
+29388,16520,45,AD-1 BD-1,failed,failed,reference
+29388,16520,46,AD-1 BD+1,failed,failed,reference
+29388,16520,47,AD+1 BD-1,failed,failed,reference
+29388,16520,48,AD+1 BD+1,failed,failed,reference
+29388,16520,49,AD-0.5 CD-0.5,failed,failed,reference
+29388,16520,50,AD-0.5 CD+0.5,failed,failed,reference
+29388,16520,51,AD+0.5 CD-0.5,failed,failed,reference
+29388,16520,52,AD+0.5 CD+0.5,failed,failed,reference
+29388,16520,53,AD-1 CD-1,failed,failed,reference
+29388,16520,54,AD-1 CD+1,failed,failed,reference
+29388,16520,55,AD+1 CD-1,failed,failed,reference
+29388,16520,56,AD+1 CD+1,failed,failed,reference
+29388,16520,57,AD-0.5 DE-0.5,failed,failed,reference
+29388,16520,58,AD-0.5 DE+0.5,covered,covered,none
+29388,16520,59,AD+0.5 DE-0.5,failed,failed,reference
+29388,16520,60,AD+0.5 DE+0.5,failed,failed,reference
+29388,16520,61,AD-1 DE-1,failed,failed,reference
+29388,16520,62,AD-1 DE+1,failed,failed,reference
+29388,16520,63,AD+1 DE-1,failed,failed,reference
+29388,16520,64,AD+1 DE+1,failed,failed,reference
+29388,16520,65,AD-0.5 DF-0.5,failed,failed,reference
+29388,16520,66,AD-0.5 DF+0.5,failed,failed,reference
+29388,16520,67,AD+0.5 DF-0.5,failed,failed,reference
+29388,16520,68,AD+0.5 DF+0.5,failed,failed,reference
+29388,16520,69,AD-1 DF-1,failed,failed,reference
+29388,16520,70,AD-1 DF+1,failed,failed,reference
+29388,16520,71,AD+1 DF-1,failed,failed,reference
+29388,16520,72,AD+1 DF+1,failed,failed,reference
+29388,16520,73,BD-0.5 CD-0.5,failed,failed,reference
+29388,16520,74,BD-0.5 CD+0.5,failed,failed,reference
+29388,16520,75,BD+0.5 CD-0.5,failed,failed,reference
+29388,16520,76,BD+0.5 CD+0.5,failed,failed,reference
+29388,16520,77,BD-1 CD-1,failed,failed,reference
+29388,16520,78,BD-1 CD+1,failed,failed,reference
+29388,16520,79,BD+1 CD-1,failed,failed,reference
+29388,16520,80,BD+1 CD+1,failed,failed,reference
+29388,16520,81,BD-0.5 DE-0.5,failed,failed,reference
+29388,16520,82,BD-0.5 DE+0.5,covered,covered,none
+29388,16520,83,BD+0.5 DE-0.5,failed,failed,reference
+29388,16520,84,BD+0.5 DE+0.5,failed,failed,reference
+29388,16520,85,BD-1 DE-1,failed,failed,reference
+29388,16520,86,BD-1 DE+1,covered,covered,none
+29388,16520,87,BD+1 DE-1,failed,failed,reference
+29388,16520,88,BD+1 DE+1,failed,failed,reference
+29388,16520,89,BD-0.5 DF-0.5,failed,failed,reference
+29388,16520,90,BD-0.5 DF+0.5,failed,failed,reference
+29388,16520,91,BD+0.5 DF-0.5,failed,failed,reference
+29388,16520,92,BD+0.5 DF+0.5,failed,failed,reference
+29388,16520,93,BD-1 DF-1,failed,failed,reference
+29388,16520,94,BD-1 DF+1,failed,failed,reference
+29388,16520,95,BD+1 DF-1,failed,failed,reference
+29388,16520,96,BD+1 DF+1,failed,failed,reference
+29388,16520,97,CD-0.5 DE-0.5,failed,failed,reference
+29388,16520,98,CD-0.5 DE+0.5,failed,failed,reference
+29388,16520,99,CD+0.5 DE-0.5,failed,failed,reference
+29388,16520,100,CD+0.5 DE+0.5,failed,failed,reference
+29388,16520,101,CD-1 DE-1,failed,failed,reference
+29388,16520,102,CD-1 DE+1,failed,failed,reference
+29388,16520,103,CD+1 DE-1,failed,failed,reference
+29388,16520,104,CD+1 DE+1,failed,failed,reference
+29388,16520,105,CD-0.5 DF-0.5,failed,failed,reference
+29388,16520,106,CD-0.5 DF+0.5,failed,failed,reference
+29388,16520,107,CD+0.5 DF-0.5,failed,failed,reference
+29388,16520,108,CD+0.5 DF+0.5,failed,failed,reference
+29388,16520,109,CD-1 DF-1,failed,failed,reference
+29388,16520,110,CD-1 DF+1,failed,failed,reference
+29388,16520,111,CD+1 DF-1,failed,failed,reference
+29388,16520,112,CD+1 DF+1,failed,failed,reference
+29388,16520,113,DE-0.5 DF-0.5,failed,failed,reference
+29388,16520,114,DE-0.5 DF+0.5,failed,failed,reference
+29388,16520,115,DE+0.5 DF-0.5,failed,failed,reference
+29388,16520,116,DE+0.5 DF+0.5,failed,failed,reference
+29388,16520,117,DE-1 DF-1,failed,failed,reference
+29388,16520,118,DE-1 DF+1,failed,failed,reference
+29388,16520,119,DE+1 DF-1,failed,failed,reference
+29388,16520,120,DE+1 DF+1,failed,failed,reference
+16001,17537,0,linear,failed,failed,reference
+16001,17537,1,CD-0.25,failed,failed,reference
+16001,17537,2,CD+0.25,failed,failed,reference
+16001,17537,3,CD-0.5,failed,failed,reference
+16001,17537,4,CD+0.5,failed,failed,reference
+16001,17537,5,CD-0.75,failed,failed,reference
+16001,17537,6,CD+0.75,failed,failed,reference
+16001,17537,7,CD-1,failed,failed,reference
+16001,17537,8,CD+1,failed,failed,reference
+16001,17537,9,CF-0.25,failed,failed,reference
+16001,17537,10,CF+0.25,failed,failed,reference
+16001,17537,11,CF-0.5,failed,failed,reference
+16001,17537,12,CF+0.5,failed,failed,reference
+16001,17537,13,CF-0.75,failed,failed,reference
+16001,17537,14,CF+0.75,failed,failed,reference
+16001,17537,15,CF-1,failed,failed,reference
+16001,17537,16,CF+1,failed,failed,reference
+16001,17537,17,DE-0.25,failed,failed,reference
+16001,17537,18,DE+0.25,failed,failed,reference
+16001,17537,19,DE-0.5,failed,failed,reference
+16001,17537,20,DE+0.5,failed,failed,reference
+16001,17537,21,DE-0.75,failed,failed,reference
+16001,17537,22,DE+0.75,failed,failed,reference
+16001,17537,23,DE-1,failed,failed,reference
+16001,17537,24,DE+1,failed,failed,reference
+16001,17537,25,DF-0.25,failed,failed,reference
+16001,17537,26,DF+0.25,failed,failed,reference
+16001,17537,27,DF-0.5,failed,failed,reference
+16001,17537,28,DF+0.5,failed,failed,reference
+16001,17537,29,DF-0.75,failed,failed,reference
+16001,17537,30,DF+0.75,failed,failed,reference
+16001,17537,31,DF-1,failed,failed,reference
+16001,17537,32,DF+1,failed,failed,reference
+16001,17537,33,EF-0.25,failed,failed,reference
+16001,17537,34,EF+0.25,failed,failed,reference
+16001,17537,35,EF-0.5,failed,failed,reference
+16001,17537,36,EF+0.5,failed,failed,reference
+16001,17537,37,EF-0.75,failed,failed,reference
+16001,17537,38,EF+0.75,failed,failed,reference
+16001,17537,39,EF-1,failed,failed,reference
+16001,17537,40,EF+1,failed,failed,reference
+16001,17537,41,CD-0.5 CF-0.5,failed,failed,reference
+16001,17537,42,CD-0.5 CF+0.5,failed,failed,reference
+16001,17537,43,CD+0.5 CF-0.5,failed,failed,reference
+16001,17537,44,CD+0.5 CF+0.5,failed,failed,reference
+16001,17537,45,CD-1 CF-1,failed,failed,reference
+16001,17537,46,CD-1 CF+1,failed,failed,reference
+16001,17537,47,CD+1 CF-1,failed,failed,reference
+16001,17537,48,CD+1 CF+1,failed,failed,reference
+16001,17537,49,CD-0.5 DE-0.5,failed,failed,reference
+16001,17537,50,CD-0.5 DE+0.5,failed,failed,reference
+16001,17537,51,CD+0.5 DE-0.5,failed,failed,reference
+16001,17537,52,CD+0.5 DE+0.5,failed,failed,reference
+16001,17537,53,CD-1 DE-1,failed,failed,reference
+16001,17537,54,CD-1 DE+1,failed,failed,reference
+16001,17537,55,CD+1 DE-1,failed,failed,reference
+16001,17537,56,CD+1 DE+1,failed,failed,reference
+16001,17537,57,CD-0.5 DF-0.5,failed,failed,reference
+16001,17537,58,CD-0.5 DF+0.5,failed,failed,reference
+16001,17537,59,CD+0.5 DF-0.5,failed,failed,reference
+16001,17537,60,CD+0.5 DF+0.5,failed,failed,reference
+16001,17537,61,CD-1 DF-1,failed,failed,reference
+16001,17537,62,CD-1 DF+1,failed,failed,reference
+16001,17537,63,CD+1 DF-1,failed,failed,reference
+16001,17537,64,CD+1 DF+1,failed,failed,reference
+16001,17537,65,CD-0.5 EF-0.5,failed,failed,reference
+16001,17537,66,CD-0.5 EF+0.5,failed,failed,reference
+16001,17537,67,CD+0.5 EF-0.5,failed,failed,reference
+16001,17537,68,CD+0.5 EF+0.5,failed,failed,reference
+16001,17537,69,CD-1 EF-1,failed,failed,reference
+16001,17537,70,CD-1 EF+1,failed,failed,reference
+16001,17537,71,CD+1 EF-1,failed,failed,reference
+16001,17537,72,CD+1 EF+1,failed,failed,reference
+16001,17537,73,CF-0.5 DE-0.5,failed,failed,reference
+16001,17537,74,CF-0.5 DE+0.5,failed,failed,reference
+16001,17537,75,CF+0.5 DE-0.5,failed,failed,reference
+16001,17537,76,CF+0.5 DE+0.5,failed,failed,reference
+16001,17537,77,CF-1 DE-1,failed,failed,reference
+16001,17537,78,CF-1 DE+1,covered,covered,none
+16001,17537,79,CF+1 DE-1,failed,failed,reference
+16001,17537,80,CF+1 DE+1,failed,failed,reference
+16001,17537,81,CF-0.5 DF-0.5,failed,failed,reference
+16001,17537,82,CF-0.5 DF+0.5,failed,failed,reference
+16001,17537,83,CF+0.5 DF-0.5,failed,failed,reference
+16001,17537,84,CF+0.5 DF+0.5,failed,failed,reference
+16001,17537,85,CF-1 DF-1,failed,failed,reference
+16001,17537,86,CF-1 DF+1,failed,failed,reference
+16001,17537,87,CF+1 DF-1,failed,failed,reference
+16001,17537,88,CF+1 DF+1,failed,failed,reference
+16001,17537,89,CF-0.5 EF-0.5,failed,failed,reference
+16001,17537,90,CF-0.5 EF+0.5,failed,failed,reference
+16001,17537,91,CF+0.5 EF-0.5,failed,failed,reference
+16001,17537,92,CF+0.5 EF+0.5,failed,failed,reference
+16001,17537,93,CF-1 EF-1,failed,failed,reference
+16001,17537,94,CF-1 EF+1,failed,failed,reference
+16001,17537,95,CF+1 EF-1,failed,failed,reference
+16001,17537,96,CF+1 EF+1,failed,failed,reference
+16001,17537,97,DE-0.5 DF-0.5,failed,failed,reference
+16001,17537,98,DE-0.5 DF+0.5,failed,failed,reference
+16001,17537,99,DE+0.5 DF-0.5,failed,failed,reference
+16001,17537,100,DE+0.5 DF+0.5,failed,failed,reference
+16001,17537,101,DE-1 DF-1,failed,failed,reference
+16001,17537,102,DE-1 DF+1,failed,failed,reference
+16001,17537,103,DE+1 DF-1,failed,failed,reference
+16001,17537,104,DE+1 DF+1,failed,failed,reference
+16001,17537,105,DE-0.5 EF-0.5,failed,failed,reference
+16001,17537,106,DE-0.5 EF+0.5,failed,failed,reference
+16001,17537,107,DE+0.5 EF-0.5,failed,failed,reference
+16001,17537,108,DE+0.5 EF+0.5,failed,failed,reference
+16001,17537,109,DE-1 EF-1,failed,failed,reference
+16001,17537,110,DE-1 EF+1,failed,failed,reference
+16001,17537,111,DE+1 EF-1,covered,covered,none
+16001,17537,112,DE+1 EF+1,failed,failed,reference
+16001,17537,113,DF-0.5 EF-0.5,failed,failed,reference
+16001,17537,114,DF-0.5 EF+0.5,failed,failed,reference
+16001,17537,115,DF+0.5 EF-0.5,failed,failed,reference
+16001,17537,116,DF+0.5 EF+0.5,failed,failed,reference
+16001,17537,117,DF-1 EF-1,failed,failed,reference
+16001,17537,118,DF-1 EF+1,failed,failed,reference
+16001,17537,119,DF+1 EF-1,failed,failed,reference
+16001,17537,120,DF+1 EF+1,failed,failed,reference
+30405,17537,0,linear,failed,failed,reference
+30405,17537,1,AD-0.25,failed,failed,reference
+30405,17537,2,AD+0.25,failed,failed,reference
+30405,17537,3,AD-0.5,failed,failed,reference
+30405,17537,4,AD+0.5,failed,failed,reference
+30405,17537,5,AD-0.75,failed,failed,reference
+30405,17537,6,AD+0.75,failed,failed,reference
+30405,17537,7,AD-1,failed,failed,reference
+30405,17537,8,AD+1,failed,failed,reference
+30405,17537,9,BD-0.25,failed,failed,reference
+30405,17537,10,BD+0.25,failed,failed,reference
+30405,17537,11,BD-0.5,failed,failed,reference
+30405,17537,12,BD+0.5,failed,failed,reference
+30405,17537,13,BD-0.75,failed,failed,reference
+30405,17537,14,BD+0.75,failed,failed,reference
+30405,17537,15,BD-1,failed,failed,reference
+30405,17537,16,BD+1,failed,failed,reference
+30405,17537,17,CD-0.25,failed,failed,reference
+30405,17537,18,CD+0.25,failed,failed,reference
+30405,17537,19,CD-0.5,failed,failed,reference
+30405,17537,20,CD+0.5,failed,failed,reference
+30405,17537,21,CD-0.75,failed,failed,reference
+30405,17537,22,CD+0.75,failed,failed,reference
+30405,17537,23,CD-1,failed,failed,reference
+30405,17537,24,CD+1,failed,failed,reference
+30405,17537,25,DE-0.25,failed,failed,reference
+30405,17537,26,DE+0.25,covered,covered,none
+30405,17537,27,DE-0.5,failed,failed,reference
+30405,17537,28,DE+0.5,covered,covered,none
+30405,17537,29,DE-0.75,failed,failed,reference
+30405,17537,30,DE+0.75,covered,covered,none
+30405,17537,31,DE-1,failed,failed,reference
+30405,17537,32,DE+1,covered,covered,none
+30405,17537,33,DF-0.25,failed,failed,reference
+30405,17537,34,DF+0.25,failed,failed,reference
+30405,17537,35,DF-0.5,failed,failed,reference
+30405,17537,36,DF+0.5,failed,failed,reference
+30405,17537,37,DF-0.75,failed,failed,reference
+30405,17537,38,DF+0.75,failed,failed,reference
+30405,17537,39,DF-1,failed,failed,reference
+30405,17537,40,DF+1,failed,failed,reference
+30405,17537,41,AD-0.5 BD-0.5,failed,failed,reference
+30405,17537,42,AD-0.5 BD+0.5,failed,failed,reference
+30405,17537,43,AD+0.5 BD-0.5,failed,failed,reference
+30405,17537,44,AD+0.5 BD+0.5,failed,failed,reference
+30405,17537,45,AD-1 BD-1,failed,failed,reference
+30405,17537,46,AD-1 BD+1,failed,failed,reference
+30405,17537,47,AD+1 BD-1,failed,failed,reference
+30405,17537,48,AD+1 BD+1,failed,failed,reference
+30405,17537,49,AD-0.5 CD-0.5,failed,failed,reference
+30405,17537,50,AD-0.5 CD+0.5,failed,failed,reference
+30405,17537,51,AD+0.5 CD-0.5,failed,failed,reference
+30405,17537,52,AD+0.5 CD+0.5,failed,failed,reference
+30405,17537,53,AD-1 CD-1,failed,failed,reference
+30405,17537,54,AD-1 CD+1,failed,failed,reference
+30405,17537,55,AD+1 CD-1,failed,failed,reference
+30405,17537,56,AD+1 CD+1,failed,failed,reference
+30405,17537,57,AD-0.5 DE-0.5,failed,failed,reference
+30405,17537,58,AD-0.5 DE+0.5,covered,covered,none
+30405,17537,59,AD+0.5 DE-0.5,failed,failed,reference
+30405,17537,60,AD+0.5 DE+0.5,covered,covered,none
+30405,17537,61,AD-1 DE-1,failed,failed,reference
+30405,17537,62,AD-1 DE+1,covered,covered,none
+30405,17537,63,AD+1 DE-1,failed,failed,reference
+30405,17537,64,AD+1 DE+1,failed,failed,reference
+30405,17537,65,AD-0.5 DF-0.5,failed,failed,reference
+30405,17537,66,AD-0.5 DF+0.5,failed,failed,reference
+30405,17537,67,AD+0.5 DF-0.5,failed,failed,reference
+30405,17537,68,AD+0.5 DF+0.5,failed,failed,reference
+30405,17537,69,AD-1 DF-1,failed,failed,reference
+30405,17537,70,AD-1 DF+1,failed,failed,reference
+30405,17537,71,AD+1 DF-1,failed,failed,reference
+30405,17537,72,AD+1 DF+1,failed,failed,reference
+30405,17537,73,BD-0.5 CD-0.5,failed,failed,reference
+30405,17537,74,BD-0.5 CD+0.5,failed,failed,reference
+30405,17537,75,BD+0.5 CD-0.5,failed,failed,reference
+30405,17537,76,BD+0.5 CD+0.5,failed,failed,reference
+30405,17537,77,BD-1 CD-1,failed,failed,reference
+30405,17537,78,BD-1 CD+1,failed,failed,reference
+30405,17537,79,BD+1 CD-1,failed,failed,reference
+30405,17537,80,BD+1 CD+1,failed,failed,reference
+30405,17537,81,BD-0.5 DE-0.5,failed,failed,reference
+30405,17537,82,BD-0.5 DE+0.5,covered,covered,none
+30405,17537,83,BD+0.5 DE-0.5,failed,failed,reference
+30405,17537,84,BD+0.5 DE+0.5,failed,failed,reference
+30405,17537,85,BD-1 DE-1,failed,failed,reference
+30405,17537,86,BD-1 DE+1,covered,covered,none
+30405,17537,87,BD+1 DE-1,failed,failed,reference
+30405,17537,88,BD+1 DE+1,failed,failed,reference
+30405,17537,89,BD-0.5 DF-0.5,failed,failed,reference
+30405,17537,90,BD-0.5 DF+0.5,failed,failed,reference
+30405,17537,91,BD+0.5 DF-0.5,failed,failed,reference
+30405,17537,92,BD+0.5 DF+0.5,failed,failed,reference
+30405,17537,93,BD-1 DF-1,failed,failed,reference
+30405,17537,94,BD-1 DF+1,failed,failed,reference
+30405,17537,95,BD+1 DF-1,failed,failed,reference
+30405,17537,96,BD+1 DF+1,failed,failed,reference
+30405,17537,97,CD-0.5 DE-0.5,failed,failed,reference
+30405,17537,98,CD-0.5 DE+0.5,failed,failed,reference
+30405,17537,99,CD+0.5 DE-0.5,failed,failed,reference
+30405,17537,100,CD+0.5 DE+0.5,failed,failed,reference
+30405,17537,101,CD-1 DE-1,failed,failed,reference
+30405,17537,102,CD-1 DE+1,failed,failed,reference
+30405,17537,103,CD+1 DE-1,failed,failed,reference
+30405,17537,104,CD+1 DE+1,failed,failed,reference
+30405,17537,105,CD-0.5 DF-0.5,failed,failed,reference
+30405,17537,106,CD-0.5 DF+0.5,failed,failed,reference
+30405,17537,107,CD+0.5 DF-0.5,failed,failed,reference
+30405,17537,108,CD+0.5 DF+0.5,failed,failed,reference
+30405,17537,109,CD-1 DF-1,failed,failed,reference
+30405,17537,110,CD-1 DF+1,failed,failed,reference
+30405,17537,111,CD+1 DF-1,failed,failed,reference
+30405,17537,112,CD+1 DF+1,failed,failed,reference
+30405,17537,113,DE-0.5 DF-0.5,failed,failed,reference
+30405,17537,114,DE-0.5 DF+0.5,failed,failed,reference
+30405,17537,115,DE+0.5 DF-0.5,failed,failed,reference
+30405,17537,116,DE+0.5 DF+0.5,failed,failed,reference
+30405,17537,117,DE-1 DF-1,failed,failed,reference
+30405,17537,118,DE-1 DF+1,failed,failed,reference
+30405,17537,119,DE+1 DF-1,failed,failed,reference
+30405,17537,120,DE+1 DF+1,failed,failed,reference
+30409,17537,0,linear,failed,failed,reference
+30409,17537,1,AE-0.25,failed,failed,reference
+30409,17537,2,AE+0.25,failed,failed,reference
+30409,17537,3,AE-0.5,failed,failed,reference
+30409,17537,4,AE+0.5,failed,failed,reference
+30409,17537,5,AE-0.75,failed,failed,reference
+30409,17537,6,AE+0.75,failed,failed,reference
+30409,17537,7,AE-1,failed,failed,reference
+30409,17537,8,AE+1,failed,failed,reference
+30409,17537,9,BD-0.25,failed,failed,reference
+30409,17537,10,BD+0.25,failed,failed,reference
+30409,17537,11,BD-0.5,failed,failed,reference
+30409,17537,12,BD+0.5,failed,failed,reference
+30409,17537,13,BD-0.75,failed,failed,reference
+30409,17537,14,BD+0.75,failed,failed,reference
+30409,17537,15,BD-1,failed,failed,reference
+30409,17537,16,BD+1,failed,failed,reference
+30409,17537,17,CD-0.25,failed,failed,reference
+30409,17537,18,CD+0.25,failed,failed,reference
+30409,17537,19,CD-0.5,failed,failed,reference
+30409,17537,20,CD+0.5,failed,failed,reference
+30409,17537,21,CD-0.75,failed,failed,reference
+30409,17537,22,CD+0.75,failed,failed,reference
+30409,17537,23,CD-1,failed,failed,reference
+30409,17537,24,CD+1,failed,failed,reference
+30409,17537,25,DE-0.25,failed,failed,reference
+30409,17537,26,DE+0.25,failed,failed,reference
+30409,17537,27,DE-0.5,failed,failed,reference
+30409,17537,28,DE+0.5,covered,covered,none
+30409,17537,29,DE-0.75,failed,failed,reference
+30409,17537,30,DE+0.75,covered,covered,none
+30409,17537,31,DE-1,failed,failed,reference
+30409,17537,32,DE+1,failed,failed,reference
+30409,17537,33,DF-0.25,failed,failed,reference
+30409,17537,34,DF+0.25,failed,failed,reference
+30409,17537,35,DF-0.5,failed,failed,reference
+30409,17537,36,DF+0.5,failed,failed,reference
+30409,17537,37,DF-0.75,failed,failed,reference
+30409,17537,38,DF+0.75,failed,failed,reference
+30409,17537,39,DF-1,failed,failed,reference
+30409,17537,40,DF+1,failed,failed,reference
+30409,17537,41,AE-0.5 BD-0.5,failed,failed,reference
+30409,17537,42,AE-0.5 BD+0.5,failed,failed,reference
+30409,17537,43,AE+0.5 BD-0.5,failed,failed,reference
+30409,17537,44,AE+0.5 BD+0.5,failed,failed,reference
+30409,17537,45,AE-1 BD-1,failed,failed,reference
+30409,17537,46,AE-1 BD+1,failed,failed,reference
+30409,17537,47,AE+1 BD-1,failed,failed,reference
+30409,17537,48,AE+1 BD+1,failed,failed,reference
+30409,17537,49,AE-0.5 CD-0.5,failed,failed,reference
+30409,17537,50,AE-0.5 CD+0.5,failed,failed,reference
+30409,17537,51,AE+0.5 CD-0.5,failed,failed,reference
+30409,17537,52,AE+0.5 CD+0.5,failed,failed,reference
+30409,17537,53,AE-1 CD-1,failed,failed,reference
+30409,17537,54,AE-1 CD+1,failed,failed,reference
+30409,17537,55,AE+1 CD-1,failed,failed,reference
+30409,17537,56,AE+1 CD+1,failed,failed,reference
+30409,17537,57,AE-0.5 DE-0.5,failed,failed,reference
+30409,17537,58,AE-0.5 DE+0.5,covered,covered,none
+30409,17537,59,AE+0.5 DE-0.5,failed,failed,reference
+30409,17537,60,AE+0.5 DE+0.5,covered,covered,none
+30409,17537,61,AE-1 DE-1,failed,failed,reference
+30409,17537,62,AE-1 DE+1,covered,covered,none
+30409,17537,63,AE+1 DE-1,failed,failed,reference
+30409,17537,64,AE+1 DE+1,failed,failed,reference
+30409,17537,65,AE-0.5 DF-0.5,failed,failed,reference
+30409,17537,66,AE-0.5 DF+0.5,failed,failed,reference
+30409,17537,67,AE+0.5 DF-0.5,failed,failed,reference
+30409,17537,68,AE+0.5 DF+0.5,failed,failed,reference
+30409,17537,69,AE-1 DF-1,failed,failed,reference
+30409,17537,70,AE-1 DF+1,failed,failed,reference
+30409,17537,71,AE+1 DF-1,failed,failed,reference
+30409,17537,72,AE+1 DF+1,failed,failed,reference
+30409,17537,73,BD-0.5 CD-0.5,failed,failed,reference
+30409,17537,74,BD-0.5 CD+0.5,failed,failed,reference
+30409,17537,75,BD+0.5 CD-0.5,failed,failed,reference
+30409,17537,76,BD+0.5 CD+0.5,failed,failed,reference
+30409,17537,77,BD-1 CD-1,failed,failed,reference
+30409,17537,78,BD-1 CD+1,failed,failed,reference
+30409,17537,79,BD+1 CD-1,failed,failed,reference
+30409,17537,80,BD+1 CD+1,failed,failed,reference
+30409,17537,81,BD-0.5 DE-0.5,failed,failed,reference
+30409,17537,82,BD-0.5 DE+0.5,covered,covered,none
+30409,17537,83,BD+0.5 DE-0.5,failed,failed,reference
+30409,17537,84,BD+0.5 DE+0.5,failed,failed,reference
+30409,17537,85,BD-1 DE-1,failed,failed,reference
+30409,17537,86,BD-1 DE+1,covered,covered,none
+30409,17537,87,BD+1 DE-1,failed,failed,reference
+30409,17537,88,BD+1 DE+1,failed,failed,reference
+30409,17537,89,BD-0.5 DF-0.5,failed,failed,reference
+30409,17537,90,BD-0.5 DF+0.5,failed,failed,reference
+30409,17537,91,BD+0.5 DF-0.5,failed,failed,reference
+30409,17537,92,BD+0.5 DF+0.5,failed,failed,reference
+30409,17537,93,BD-1 DF-1,failed,failed,reference
+30409,17537,94,BD-1 DF+1,failed,failed,reference
+30409,17537,95,BD+1 DF-1,failed,failed,reference
+30409,17537,96,BD+1 DF+1,failed,failed,reference
+30409,17537,97,CD-0.5 DE-0.5,failed,failed,reference
+30409,17537,98,CD-0.5 DE+0.5,failed,failed,reference
+30409,17537,99,CD+0.5 DE-0.5,failed,failed,reference
+30409,17537,100,CD+0.5 DE+0.5,failed,failed,reference
+30409,17537,101,CD-1 DE-1,failed,failed,reference
+30409,17537,102,CD-1 DE+1,failed,failed,reference
+30409,17537,103,CD+1 DE-1,failed,failed,reference
+30409,17537,104,CD+1 DE+1,failed,failed,reference
+30409,17537,105,CD-0.5 DF-0.5,failed,failed,reference
+30409,17537,106,CD-0.5 DF+0.5,failed,failed,reference
+30409,17537,107,CD+0.5 DF-0.5,failed,failed,reference
+30409,17537,108,CD+0.5 DF+0.5,failed,failed,reference
+30409,17537,109,CD-1 DF-1,failed,failed,reference
+30409,17537,110,CD-1 DF+1,failed,failed,reference
+30409,17537,111,CD+1 DF-1,failed,failed,reference
+30409,17537,112,CD+1 DF+1,failed,failed,reference
+30409,17537,113,DE-0.5 DF-0.5,failed,failed,reference
+30409,17537,114,DE-0.5 DF+0.5,failed,failed,reference
+30409,17537,115,DE+0.5 DF-0.5,failed,failed,reference
+30409,17537,116,DE+0.5 DF+0.5,failed,failed,reference
+30409,17537,117,DE-1 DF-1,failed,failed,reference
+30409,17537,118,DE-1 DF+1,failed,failed,reference
+30409,17537,119,DE+1 DF-1,failed,failed,reference
+30409,17537,120,DE+1 DF+1,failed,failed,reference
+16004,17540,0,linear,failed,failed,reference
+16004,17540,1,CD-0.25,failed,failed,reference
+16004,17540,2,CD+0.25,failed,failed,reference
+16004,17540,3,CD-0.5,failed,failed,reference
+16004,17540,4,CD+0.5,failed,failed,reference
+16004,17540,5,CD-0.75,failed,failed,reference
+16004,17540,6,CD+0.75,failed,failed,reference
+16004,17540,7,CD-1,failed,failed,reference
+16004,17540,8,CD+1,failed,failed,reference
+16004,17540,9,CF-0.25,failed,failed,reference
+16004,17540,10,CF+0.25,failed,failed,reference
+16004,17540,11,CF-0.5,failed,failed,reference
+16004,17540,12,CF+0.5,failed,failed,reference
+16004,17540,13,CF-0.75,failed,failed,reference
+16004,17540,14,CF+0.75,failed,failed,reference
+16004,17540,15,CF-1,failed,failed,reference
+16004,17540,16,CF+1,failed,failed,reference
+16004,17540,17,DE-0.25,failed,failed,reference
+16004,17540,18,DE+0.25,failed,failed,reference
+16004,17540,19,DE-0.5,failed,failed,reference
+16004,17540,20,DE+0.5,covered,covered,none
+16004,17540,21,DE-0.75,failed,failed,reference
+16004,17540,22,DE+0.75,covered,covered,none
+16004,17540,23,DE-1,failed,failed,reference
+16004,17540,24,DE+1,failed,failed,reference
+16004,17540,25,DF-0.25,failed,failed,reference
+16004,17540,26,DF+0.25,failed,failed,reference
+16004,17540,27,DF-0.5,failed,failed,reference
+16004,17540,28,DF+0.5,failed,failed,reference
+16004,17540,29,DF-0.75,failed,failed,reference
+16004,17540,30,DF+0.75,failed,failed,reference
+16004,17540,31,DF-1,failed,failed,reference
+16004,17540,32,DF+1,failed,failed,reference
+16004,17540,33,EF-0.25,failed,failed,reference
+16004,17540,34,EF+0.25,failed,failed,reference
+16004,17540,35,EF-0.5,failed,failed,reference
+16004,17540,36,EF+0.5,failed,failed,reference
+16004,17540,37,EF-0.75,failed,failed,reference
+16004,17540,38,EF+0.75,failed,failed,reference
+16004,17540,39,EF-1,failed,failed,reference
+16004,17540,40,EF+1,failed,failed,reference
+16004,17540,41,CD-0.5 CF-0.5,failed,failed,reference
+16004,17540,42,CD-0.5 CF+0.5,failed,failed,reference
+16004,17540,43,CD+0.5 CF-0.5,failed,failed,reference
+16004,17540,44,CD+0.5 CF+0.5,failed,failed,reference
+16004,17540,45,CD-1 CF-1,failed,failed,reference
+16004,17540,46,CD-1 CF+1,failed,failed,reference
+16004,17540,47,CD+1 CF-1,failed,failed,reference
+16004,17540,48,CD+1 CF+1,failed,failed,reference
+16004,17540,49,CD-0.5 DE-0.5,failed,failed,reference
+16004,17540,50,CD-0.5 DE+0.5,failed,failed,reference
+16004,17540,51,CD+0.5 DE-0.5,failed,failed,reference
+16004,17540,52,CD+0.5 DE+0.5,failed,failed,reference
+16004,17540,53,CD-1 DE-1,failed,failed,reference
+16004,17540,54,CD-1 DE+1,failed,failed,reference
+16004,17540,55,CD+1 DE-1,failed,failed,reference
+16004,17540,56,CD+1 DE+1,failed,failed,reference
+16004,17540,57,CD-0.5 DF-0.5,failed,failed,reference
+16004,17540,58,CD-0.5 DF+0.5,failed,failed,reference
+16004,17540,59,CD+0.5 DF-0.5,failed,failed,reference
+16004,17540,60,CD+0.5 DF+0.5,failed,failed,reference
+16004,17540,61,CD-1 DF-1,failed,failed,reference
+16004,17540,62,CD-1 DF+1,failed,failed,reference
+16004,17540,63,CD+1 DF-1,failed,failed,reference
+16004,17540,64,CD+1 DF+1,failed,failed,reference
+16004,17540,65,CD-0.5 EF-0.5,failed,failed,reference
+16004,17540,66,CD-0.5 EF+0.5,failed,failed,reference
+16004,17540,67,CD+0.5 EF-0.5,failed,failed,reference
+16004,17540,68,CD+0.5 EF+0.5,failed,failed,reference
+16004,17540,69,CD-1 EF-1,failed,failed,reference
+16004,17540,70,CD-1 EF+1,failed,failed,reference
+16004,17540,71,CD+1 EF-1,failed,failed,reference
+16004,17540,72,CD+1 EF+1,failed,failed,reference
+16004,17540,73,CF-0.5 DE-0.5,failed,failed,reference
+16004,17540,74,CF-0.5 DE+0.5,failed,failed,reference
+16004,17540,75,CF+0.5 DE-0.5,failed,failed,reference
+16004,17540,76,CF+0.5 DE+0.5,failed,failed,reference
+16004,17540,77,CF-1 DE-1,failed,failed,reference
+16004,17540,78,CF-1 DE+1,covered,covered,none
+16004,17540,79,CF+1 DE-1,failed,failed,reference
+16004,17540,80,CF+1 DE+1,failed,failed,reference
+16004,17540,81,CF-0.5 DF-0.5,failed,failed,reference
+16004,17540,82,CF-0.5 DF+0.5,failed,failed,reference
+16004,17540,83,CF+0.5 DF-0.5,failed,failed,reference
+16004,17540,84,CF+0.5 DF+0.5,failed,failed,reference
+16004,17540,85,CF-1 DF-1,failed,failed,reference
+16004,17540,86,CF-1 DF+1,failed,failed,reference
+16004,17540,87,CF+1 DF-1,failed,failed,reference
+16004,17540,88,CF+1 DF+1,failed,failed,reference
+16004,17540,89,CF-0.5 EF-0.5,failed,failed,reference
+16004,17540,90,CF-0.5 EF+0.5,failed,failed,reference
+16004,17540,91,CF+0.5 EF-0.5,failed,failed,reference
+16004,17540,92,CF+0.5 EF+0.5,failed,failed,reference
+16004,17540,93,CF-1 EF-1,failed,failed,reference
+16004,17540,94,CF-1 EF+1,failed,failed,reference
+16004,17540,95,CF+1 EF-1,failed,failed,reference
+16004,17540,96,CF+1 EF+1,failed,failed,reference
+16004,17540,97,DE-0.5 DF-0.5,failed,failed,reference
+16004,17540,98,DE-0.5 DF+0.5,failed,failed,reference
+16004,17540,99,DE+0.5 DF-0.5,failed,failed,reference
+16004,17540,100,DE+0.5 DF+0.5,failed,failed,reference
+16004,17540,101,DE-1 DF-1,failed,failed,reference
+16004,17540,102,DE-1 DF+1,failed,failed,reference
+16004,17540,103,DE+1 DF-1,failed,failed,reference
+16004,17540,104,DE+1 DF+1,failed,failed,reference
+16004,17540,105,DE-0.5 EF-0.5,failed,failed,reference
+16004,17540,106,DE-0.5 EF+0.5,failed,failed,reference
+16004,17540,107,DE+0.5 EF-0.5,failed,failed,reference
+16004,17540,108,DE+0.5 EF+0.5,failed,failed,reference
+16004,17540,109,DE-1 EF-1,failed,failed,reference
+16004,17540,110,DE-1 EF+1,failed,failed,reference
+16004,17540,111,DE+1 EF-1,covered,covered,none
+16004,17540,112,DE+1 EF+1,failed,failed,reference
+16004,17540,113,DF-0.5 EF-0.5,failed,failed,reference
+16004,17540,114,DF-0.5 EF+0.5,failed,failed,reference
+16004,17540,115,DF+0.5 EF-0.5,failed,failed,reference
+16004,17540,116,DF+0.5 EF+0.5,failed,failed,reference
+16004,17540,117,DF-1 EF-1,failed,failed,reference
+16004,17540,118,DF-1 EF+1,failed,failed,reference
+16004,17540,119,DF+1 EF-1,failed,failed,reference
+16004,17540,120,DF+1 EF+1,failed,failed,reference
+30405,17540,0,linear,failed,failed,reference
+30405,17540,1,AB-0.25,failed,failed,reference
+30405,17540,2,AB+0.25,failed,failed,reference
+30405,17540,3,AB-0.5,failed,failed,reference
+30405,17540,4,AB+0.5,failed,failed,reference
+30405,17540,5,AB-0.75,failed,failed,reference
+30405,17540,6,AB+0.75,failed,failed,reference
+30405,17540,7,AB-1,failed,failed,reference
+30405,17540,8,AB+1,failed,failed,reference
+30405,17540,9,BD-0.25,failed,failed,reference
+30405,17540,10,BD+0.25,failed,failed,reference
+30405,17540,11,BD-0.5,failed,failed,reference
+30405,17540,12,BD+0.5,covered,covered,none
+30405,17540,13,BD-0.75,failed,failed,reference
+30405,17540,14,BD+0.75,covered,covered,none
+30405,17540,15,BD-1,failed,failed,reference
+30405,17540,16,BD+1,failed,failed,reference
+30405,17540,17,CD-0.25,failed,failed,reference
+30405,17540,18,CD+0.25,failed,failed,reference
+30405,17540,19,CD-0.5,failed,failed,reference
+30405,17540,20,CD+0.5,failed,failed,reference
+30405,17540,21,CD-0.75,failed,failed,reference
+30405,17540,22,CD+0.75,failed,failed,reference
+30405,17540,23,CD-1,failed,failed,reference
+30405,17540,24,CD+1,failed,failed,reference
+30405,17540,25,DE-0.25,failed,failed,reference
+30405,17540,26,DE+0.25,covered,covered,none
+30405,17540,27,DE-0.5,failed,failed,reference
+30405,17540,28,DE+0.5,covered,covered,none
+30405,17540,29,DE-0.75,failed,failed,reference
+30405,17540,30,DE+0.75,covered,covered,none
+30405,17540,31,DE-1,failed,failed,reference
+30405,17540,32,DE+1,covered,covered,none
+30405,17540,33,DF-0.25,failed,failed,reference
+30405,17540,34,DF+0.25,failed,failed,reference
+30405,17540,35,DF-0.5,failed,failed,reference
+30405,17540,36,DF+0.5,failed,failed,reference
+30405,17540,37,DF-0.75,failed,failed,reference
+30405,17540,38,DF+0.75,failed,failed,reference
+30405,17540,39,DF-1,failed,failed,reference
+30405,17540,40,DF+1,failed,failed,reference
+30405,17540,41,AB-0.5 BD-0.5,failed,failed,reference
+30405,17540,42,AB-0.5 BD+0.5,covered,covered,none
+30405,17540,43,AB+0.5 BD-0.5,failed,failed,reference
+30405,17540,44,AB+0.5 BD+0.5,covered,covered,none
+30405,17540,45,AB-1 BD-1,failed,failed,reference
+30405,17540,46,AB-1 BD+1,covered,covered,none
+30405,17540,47,AB+1 BD-1,failed,failed,reference
+30405,17540,48,AB+1 BD+1,failed,failed,reference
+30405,17540,49,AB-0.5 CD-0.5,failed,failed,reference
+30405,17540,50,AB-0.5 CD+0.5,failed,failed,reference
+30405,17540,51,AB+0.5 CD-0.5,failed,failed,reference
+30405,17540,52,AB+0.5 CD+0.5,failed,failed,reference
+30405,17540,53,AB-1 CD-1,failed,failed,reference
+30405,17540,54,AB-1 CD+1,failed,failed,reference
+30405,17540,55,AB+1 CD-1,failed,failed,reference
+30405,17540,56,AB+1 CD+1,failed,failed,reference
+30405,17540,57,AB-0.5 DE-0.5,failed,failed,reference
+30405,17540,58,AB-0.5 DE+0.5,covered,covered,none
+30405,17540,59,AB+0.5 DE-0.5,failed,failed,reference
+30405,17540,60,AB+0.5 DE+0.5,covered,covered,none
+30405,17540,61,AB-1 DE-1,failed,failed,reference
+30405,17540,62,AB-1 DE+1,covered,covered,none
+30405,17540,63,AB+1 DE-1,failed,failed,reference
+30405,17540,64,AB+1 DE+1,failed,failed,reference
+30405,17540,65,AB-0.5 DF-0.5,failed,failed,reference
+30405,17540,66,AB-0.5 DF+0.5,failed,failed,reference
+30405,17540,67,AB+0.5 DF-0.5,failed,failed,reference
+30405,17540,68,AB+0.5 DF+0.5,failed,failed,reference
+30405,17540,69,AB-1 DF-1,failed,failed,reference
+30405,17540,70,AB-1 DF+1,failed,failed,reference
+30405,17540,71,AB+1 DF-1,failed,failed,reference
+30405,17540,72,AB+1 DF+1,failed,failed,reference
+30405,17540,73,BD-0.5 CD-0.5,failed,failed,reference
+30405,17540,74,BD-0.5 CD+0.5,failed,failed,reference
+30405,17540,75,BD+0.5 CD-0.5,failed,failed,reference
+30405,17540,76,BD+0.5 CD+0.5,failed,failed,reference
+30405,17540,77,BD-1 CD-1,failed,failed,reference
+30405,17540,78,BD-1 CD+1,failed,failed,reference
+30405,17540,79,BD+1 CD-1,failed,failed,reference
+30405,17540,80,BD+1 CD+1,failed,failed,reference
+30405,17540,81,BD-0.5 DE-0.5,failed,failed,reference
+30405,17540,82,BD-0.5 DE+0.5,covered,covered,none
+30405,17540,83,BD+0.5 DE-0.5,failed,failed,reference
+30405,17540,84,BD+0.5 DE+0.5,failed,failed,reference
+30405,17540,85,BD-1 DE-1,failed,failed,reference
+30405,17540,86,BD-1 DE+1,covered,covered,none
+30405,17540,87,BD+1 DE-1,failed,failed,reference
+30405,17540,88,BD+1 DE+1,failed,failed,reference
+30405,17540,89,BD-0.5 DF-0.5,failed,failed,reference
+30405,17540,90,BD-0.5 DF+0.5,failed,failed,reference
+30405,17540,91,BD+0.5 DF-0.5,failed,failed,reference
+30405,17540,92,BD+0.5 DF+0.5,failed,failed,reference
+30405,17540,93,BD-1 DF-1,failed,failed,reference
+30405,17540,94,BD-1 DF+1,failed,failed,reference
+30405,17540,95,BD+1 DF-1,failed,failed,reference
+30405,17540,96,BD+1 DF+1,failed,failed,reference
+30405,17540,97,CD-0.5 DE-0.5,failed,failed,reference
+30405,17540,98,CD-0.5 DE+0.5,failed,failed,reference
+30405,17540,99,CD+0.5 DE-0.5,failed,failed,reference
+30405,17540,100,CD+0.5 DE+0.5,failed,failed,reference
+30405,17540,101,CD-1 DE-1,failed,failed,reference
+30405,17540,102,CD-1 DE+1,failed,failed,reference
+30405,17540,103,CD+1 DE-1,failed,failed,reference
+30405,17540,104,CD+1 DE+1,failed,failed,reference
+30405,17540,105,CD-0.5 DF-0.5,failed,failed,reference
+30405,17540,106,CD-0.5 DF+0.5,failed,failed,reference
+30405,17540,107,CD+0.5 DF-0.5,failed,failed,reference
+30405,17540,108,CD+0.5 DF+0.5,failed,failed,reference
+30405,17540,109,CD-1 DF-1,failed,failed,reference
+30405,17540,110,CD-1 DF+1,failed,failed,reference
+30405,17540,111,CD+1 DF-1,failed,failed,reference
+30405,17540,112,CD+1 DF+1,failed,failed,reference
+30405,17540,113,DE-0.5 DF-0.5,failed,failed,reference
+30405,17540,114,DE-0.5 DF+0.5,failed,failed,reference
+30405,17540,115,DE+0.5 DF-0.5,failed,failed,reference
+30405,17540,116,DE+0.5 DF+0.5,failed,failed,reference
+30405,17540,117,DE-1 DF-1,failed,failed,reference
+30405,17540,118,DE-1 DF+1,failed,failed,reference
+30405,17540,119,DE+1 DF-1,failed,failed,reference
+30405,17540,120,DE+1 DF+1,failed,failed,reference
+30412,17540,0,linear,failed,failed,reference
+30412,17540,1,AE-0.25,failed,failed,reference
+30412,17540,2,AE+0.25,failed,failed,reference
+30412,17540,3,AE-0.5,failed,failed,reference
+30412,17540,4,AE+0.5,failed,failed,reference
+30412,17540,5,AE-0.75,failed,failed,reference
+30412,17540,6,AE+0.75,failed,failed,reference
+30412,17540,7,AE-1,failed,failed,reference
+30412,17540,8,AE+1,failed,failed,reference
+30412,17540,9,BD-0.25,failed,failed,reference
+30412,17540,10,BD+0.25,failed,failed,reference
+30412,17540,11,BD-0.5,failed,failed,reference
+30412,17540,12,BD+0.5,covered,covered,none
+30412,17540,13,BD-0.75,failed,failed,reference
+30412,17540,14,BD+0.75,failed,failed,reference
+30412,17540,15,BD-1,failed,failed,reference
+30412,17540,16,BD+1,failed,failed,reference
+30412,17540,17,CD-0.25,failed,failed,reference
+30412,17540,18,CD+0.25,failed,failed,reference
+30412,17540,19,CD-0.5,failed,failed,reference
+30412,17540,20,CD+0.5,failed,failed,reference
+30412,17540,21,CD-0.75,failed,failed,reference
+30412,17540,22,CD+0.75,failed,failed,reference
+30412,17540,23,CD-1,failed,failed,reference
+30412,17540,24,CD+1,failed,failed,reference
+30412,17540,25,DE-0.25,failed,failed,reference
+30412,17540,26,DE+0.25,covered,covered,none
+30412,17540,27,DE-0.5,failed,failed,reference
+30412,17540,28,DE+0.5,covered,covered,none
+30412,17540,29,DE-0.75,failed,failed,reference
+30412,17540,30,DE+0.75,covered,covered,none
+30412,17540,31,DE-1,failed,failed,reference
+30412,17540,32,DE+1,covered,covered,none
+30412,17540,33,DF-0.25,failed,failed,reference
+30412,17540,34,DF+0.25,failed,failed,reference
+30412,17540,35,DF-0.5,failed,failed,reference
+30412,17540,36,DF+0.5,failed,failed,reference
+30412,17540,37,DF-0.75,failed,failed,reference
+30412,17540,38,DF+0.75,failed,failed,reference
+30412,17540,39,DF-1,failed,failed,reference
+30412,17540,40,DF+1,failed,failed,reference
+30412,17540,41,AE-0.5 BD-0.5,failed,failed,reference
+30412,17540,42,AE-0.5 BD+0.5,covered,covered,none
+30412,17540,43,AE+0.5 BD-0.5,failed,failed,reference
+30412,17540,44,AE+0.5 BD+0.5,covered,covered,none
+30412,17540,45,AE-1 BD-1,failed,failed,reference
+30412,17540,46,AE-1 BD+1,failed,failed,reference
+30412,17540,47,AE+1 BD-1,failed,failed,reference
+30412,17540,48,AE+1 BD+1,failed,failed,reference
+30412,17540,49,AE-0.5 CD-0.5,failed,failed,reference
+30412,17540,50,AE-0.5 CD+0.5,failed,failed,reference
+30412,17540,51,AE+0.5 CD-0.5,failed,failed,reference
+30412,17540,52,AE+0.5 CD+0.5,failed,failed,reference
+30412,17540,53,AE-1 CD-1,failed,failed,reference
+30412,17540,54,AE-1 CD+1,failed,failed,reference
+30412,17540,55,AE+1 CD-1,failed,failed,reference
+30412,17540,56,AE+1 CD+1,failed,failed,reference
+30412,17540,57,AE-0.5 DE-0.5,failed,failed,reference
+30412,17540,58,AE-0.5 DE+0.5,covered,covered,none
+30412,17540,59,AE+0.5 DE-0.5,failed,failed,reference
+30412,17540,60,AE+0.5 DE+0.5,covered,covered,none
+30412,17540,61,AE-1 DE-1,failed,failed,reference
+30412,17540,62,AE-1 DE+1,covered,covered,none
+30412,17540,63,AE+1 DE-1,failed,failed,reference
+30412,17540,64,AE+1 DE+1,failed,failed,reference
+30412,17540,65,AE-0.5 DF-0.5,failed,failed,reference
+30412,17540,66,AE-0.5 DF+0.5,failed,failed,reference
+30412,17540,67,AE+0.5 DF-0.5,failed,failed,reference
+30412,17540,68,AE+0.5 DF+0.5,failed,failed,reference
+30412,17540,69,AE-1 DF-1,failed,failed,reference
+30412,17540,70,AE-1 DF+1,failed,failed,reference
+30412,17540,71,AE+1 DF-1,failed,failed,reference
+30412,17540,72,AE+1 DF+1,failed,failed,reference
+30412,17540,73,BD-0.5 CD-0.5,failed,failed,reference
+30412,17540,74,BD-0.5 CD+0.5,failed,failed,reference
+30412,17540,75,BD+0.5 CD-0.5,failed,failed,reference
+30412,17540,76,BD+0.5 CD+0.5,failed,failed,reference
+30412,17540,77,BD-1 CD-1,failed,failed,reference
+30412,17540,78,BD-1 CD+1,failed,failed,reference
+30412,17540,79,BD+1 CD-1,failed,failed,reference
+30412,17540,80,BD+1 CD+1,failed,failed,reference
+30412,17540,81,BD-0.5 DE-0.5,failed,failed,reference
+30412,17540,82,BD-0.5 DE+0.5,covered,covered,none
+30412,17540,83,BD+0.5 DE-0.5,failed,failed,reference
+30412,17540,84,BD+0.5 DE+0.5,failed,failed,reference
+30412,17540,85,BD-1 DE-1,failed,failed,reference
+30412,17540,86,BD-1 DE+1,covered,covered,none
+30412,17540,87,BD+1 DE-1,failed,failed,reference
+30412,17540,88,BD+1 DE+1,failed,failed,reference
+30412,17540,89,BD-0.5 DF-0.5,failed,failed,reference
+30412,17540,90,BD-0.5 DF+0.5,failed,failed,reference
+30412,17540,91,BD+0.5 DF-0.5,failed,failed,reference
+30412,17540,92,BD+0.5 DF+0.5,failed,failed,reference
+30412,17540,93,BD-1 DF-1,failed,failed,reference
+30412,17540,94,BD-1 DF+1,failed,failed,reference
+30412,17540,95,BD+1 DF-1,failed,failed,reference
+30412,17540,96,BD+1 DF+1,failed,failed,reference
+30412,17540,97,CD-0.5 DE-0.5,failed,failed,reference
+30412,17540,98,CD-0.5 DE+0.5,failed,failed,reference
+30412,17540,99,CD+0.5 DE-0.5,failed,failed,reference
+30412,17540,100,CD+0.5 DE+0.5,failed,failed,reference
+30412,17540,101,CD-1 DE-1,failed,failed,reference
+30412,17540,102,CD-1 DE+1,failed,failed,reference
+30412,17540,103,CD+1 DE-1,failed,failed,reference
+30412,17540,104,CD+1 DE+1,failed,failed,reference
+30412,17540,105,CD-0.5 DF-0.5,failed,failed,reference
+30412,17540,106,CD-0.5 DF+0.5,failed,failed,reference
+30412,17540,107,CD+0.5 DF-0.5,failed,failed,reference
+30412,17540,108,CD+0.5 DF+0.5,failed,failed,reference
+30412,17540,109,CD-1 DF-1,failed,failed,reference
+30412,17540,110,CD-1 DF+1,failed,failed,reference
+30412,17540,111,CD+1 DF-1,failed,failed,reference
+30412,17540,112,CD+1 DF+1,failed,failed,reference
+30412,17540,113,DE-0.5 DF-0.5,failed,failed,reference
+30412,17540,114,DE-0.5 DF+0.5,failed,failed,reference
+30412,17540,115,DE+0.5 DF-0.5,failed,failed,reference
+30412,17540,116,DE+0.5 DF+0.5,failed,failed,reference
+30412,17540,117,DE-1 DF-1,failed,failed,reference
+30412,17540,118,DE-1 DF+1,failed,failed,reference
+30412,17540,119,DE+1 DF-1,failed,failed,reference
+30412,17540,120,DE+1 DF+1,failed,failed,reference
+16006,17542,0,linear,failed,failed,reference
+16006,17542,1,CD-0.25,failed,failed,reference
+16006,17542,2,CD+0.25,failed,failed,reference
+16006,17542,3,CD-0.5,failed,failed,reference
+16006,17542,4,CD+0.5,failed,failed,reference
+16006,17542,5,CD-0.75,failed,failed,reference
+16006,17542,6,CD+0.75,failed,failed,reference
+16006,17542,7,CD-1,failed,failed,reference
+16006,17542,8,CD+1,failed,failed,reference
+16006,17542,9,CF-0.25,failed,failed,reference
+16006,17542,10,CF+0.25,failed,failed,reference
+16006,17542,11,CF-0.5,failed,failed,reference
+16006,17542,12,CF+0.5,failed,failed,reference
+16006,17542,13,CF-0.75,failed,failed,reference
+16006,17542,14,CF+0.75,failed,failed,reference
+16006,17542,15,CF-1,failed,failed,reference
+16006,17542,16,CF+1,failed,failed,reference
+16006,17542,17,DE-0.25,failed,failed,reference
+16006,17542,18,DE+0.25,failed,failed,reference
+16006,17542,19,DE-0.5,failed,failed,reference
+16006,17542,20,DE+0.5,failed,failed,reference
+16006,17542,21,DE-0.75,failed,failed,reference
+16006,17542,22,DE+0.75,covered,covered,none
+16006,17542,23,DE-1,failed,failed,reference
+16006,17542,24,DE+1,failed,failed,reference
+16006,17542,25,DF-0.25,failed,failed,reference
+16006,17542,26,DF+0.25,failed,failed,reference
+16006,17542,27,DF-0.5,failed,failed,reference
+16006,17542,28,DF+0.5,failed,failed,reference
+16006,17542,29,DF-0.75,failed,failed,reference
+16006,17542,30,DF+0.75,failed,failed,reference
+16006,17542,31,DF-1,failed,failed,reference
+16006,17542,32,DF+1,failed,failed,reference
+16006,17542,33,EF-0.25,failed,failed,reference
+16006,17542,34,EF+0.25,failed,failed,reference
+16006,17542,35,EF-0.5,failed,failed,reference
+16006,17542,36,EF+0.5,failed,failed,reference
+16006,17542,37,EF-0.75,failed,failed,reference
+16006,17542,38,EF+0.75,failed,failed,reference
+16006,17542,39,EF-1,failed,failed,reference
+16006,17542,40,EF+1,failed,failed,reference
+16006,17542,41,CD-0.5 CF-0.5,failed,failed,reference
+16006,17542,42,CD-0.5 CF+0.5,failed,failed,reference
+16006,17542,43,CD+0.5 CF-0.5,failed,failed,reference
+16006,17542,44,CD+0.5 CF+0.5,failed,failed,reference
+16006,17542,45,CD-1 CF-1,failed,failed,reference
+16006,17542,46,CD-1 CF+1,failed,failed,reference
+16006,17542,47,CD+1 CF-1,failed,failed,reference
+16006,17542,48,CD+1 CF+1,failed,failed,reference
+16006,17542,49,CD-0.5 DE-0.5,failed,failed,reference
+16006,17542,50,CD-0.5 DE+0.5,failed,failed,reference
+16006,17542,51,CD+0.5 DE-0.5,failed,failed,reference
+16006,17542,52,CD+0.5 DE+0.5,failed,failed,reference
+16006,17542,53,CD-1 DE-1,failed,failed,reference
+16006,17542,54,CD-1 DE+1,failed,failed,reference
+16006,17542,55,CD+1 DE-1,failed,failed,reference
+16006,17542,56,CD+1 DE+1,failed,failed,reference
+16006,17542,57,CD-0.5 DF-0.5,failed,failed,reference
+16006,17542,58,CD-0.5 DF+0.5,failed,failed,reference
+16006,17542,59,CD+0.5 DF-0.5,failed,failed,reference
+16006,17542,60,CD+0.5 DF+0.5,failed,failed,reference
+16006,17542,61,CD-1 DF-1,failed,failed,reference
+16006,17542,62,CD-1 DF+1,failed,failed,reference
+16006,17542,63,CD+1 DF-1,failed,failed,reference
+16006,17542,64,CD+1 DF+1,failed,failed,reference
+16006,17542,65,CD-0.5 EF-0.5,failed,failed,reference
+16006,17542,66,CD-0.5 EF+0.5,failed,failed,reference
+16006,17542,67,CD+0.5 EF-0.5,failed,failed,reference
+16006,17542,68,CD+0.5 EF+0.5,failed,failed,reference
+16006,17542,69,CD-1 EF-1,failed,failed,reference
+16006,17542,70,CD-1 EF+1,failed,failed,reference
+16006,17542,71,CD+1 EF-1,failed,failed,reference
+16006,17542,72,CD+1 EF+1,failed,failed,reference
+16006,17542,73,CF-0.5 DE-0.5,failed,failed,reference
+16006,17542,74,CF-0.5 DE+0.5,failed,failed,reference
+16006,17542,75,CF+0.5 DE-0.5,failed,failed,reference
+16006,17542,76,CF+0.5 DE+0.5,failed,failed,reference
+16006,17542,77,CF-1 DE-1,failed,failed,reference
+16006,17542,78,CF-1 DE+1,covered,covered,none
+16006,17542,79,CF+1 DE-1,failed,failed,reference
+16006,17542,80,CF+1 DE+1,failed,failed,reference
+16006,17542,81,CF-0.5 DF-0.5,failed,failed,reference
+16006,17542,82,CF-0.5 DF+0.5,failed,failed,reference
+16006,17542,83,CF+0.5 DF-0.5,failed,failed,reference
+16006,17542,84,CF+0.5 DF+0.5,failed,failed,reference
+16006,17542,85,CF-1 DF-1,failed,failed,reference
+16006,17542,86,CF-1 DF+1,failed,failed,reference
+16006,17542,87,CF+1 DF-1,failed,failed,reference
+16006,17542,88,CF+1 DF+1,failed,failed,reference
+16006,17542,89,CF-0.5 EF-0.5,failed,failed,reference
+16006,17542,90,CF-0.5 EF+0.5,failed,failed,reference
+16006,17542,91,CF+0.5 EF-0.5,failed,failed,reference
+16006,17542,92,CF+0.5 EF+0.5,failed,failed,reference
+16006,17542,93,CF-1 EF-1,failed,failed,reference
+16006,17542,94,CF-1 EF+1,failed,failed,reference
+16006,17542,95,CF+1 EF-1,failed,failed,reference
+16006,17542,96,CF+1 EF+1,failed,failed,reference
+16006,17542,97,DE-0.5 DF-0.5,failed,failed,reference
+16006,17542,98,DE-0.5 DF+0.5,failed,failed,reference
+16006,17542,99,DE+0.5 DF-0.5,failed,failed,reference
+16006,17542,100,DE+0.5 DF+0.5,failed,failed,reference
+16006,17542,101,DE-1 DF-1,failed,failed,reference
+16006,17542,102,DE-1 DF+1,failed,failed,reference
+16006,17542,103,DE+1 DF-1,failed,failed,reference
+16006,17542,104,DE+1 DF+1,failed,failed,reference
+16006,17542,105,DE-0.5 EF-0.5,failed,failed,reference
+16006,17542,106,DE-0.5 EF+0.5,failed,failed,reference
+16006,17542,107,DE+0.5 EF-0.5,failed,failed,reference
+16006,17542,108,DE+0.5 EF+0.5,covered,covered,none
+16006,17542,109,DE-1 EF-1,failed,failed,reference
+16006,17542,110,DE-1 EF+1,failed,failed,reference
+16006,17542,111,DE+1 EF-1,covered,covered,none
+16006,17542,112,DE+1 EF+1,failed,failed,reference
+16006,17542,113,DF-0.5 EF-0.5,failed,failed,reference
+16006,17542,114,DF-0.5 EF+0.5,failed,failed,reference
+16006,17542,115,DF+0.5 EF-0.5,failed,failed,reference
+16006,17542,116,DF+0.5 EF+0.5,failed,failed,reference
+16006,17542,117,DF-1 EF-1,failed,failed,reference
+16006,17542,118,DF-1 EF+1,failed,failed,reference
+16006,17542,119,DF+1 EF-1,failed,failed,reference
+16006,17542,120,DF+1 EF+1,failed,failed,reference
+30407,17542,0,linear,failed,failed,reference
+30407,17542,1,AB-0.25,failed,failed,reference
+30407,17542,2,AB+0.25,failed,failed,reference
+30407,17542,3,AB-0.5,failed,failed,reference
+30407,17542,4,AB+0.5,failed,failed,reference
+30407,17542,5,AB-0.75,failed,failed,reference
+30407,17542,6,AB+0.75,failed,failed,reference
+30407,17542,7,AB-1,failed,failed,reference
+30407,17542,8,AB+1,failed,failed,reference
+30407,17542,9,BD-0.25,failed,failed,reference
+30407,17542,10,BD+0.25,failed,failed,reference
+30407,17542,11,BD-0.5,failed,failed,reference
+30407,17542,12,BD+0.5,failed,failed,reference
+30407,17542,13,BD-0.75,failed,failed,reference
+30407,17542,14,BD+0.75,failed,failed,reference
+30407,17542,15,BD-1,failed,failed,reference
+30407,17542,16,BD+1,failed,failed,reference
+30407,17542,17,CD-0.25,failed,failed,reference
+30407,17542,18,CD+0.25,failed,failed,reference
+30407,17542,19,CD-0.5,failed,failed,reference
+30407,17542,20,CD+0.5,failed,failed,reference
+30407,17542,21,CD-0.75,failed,failed,reference
+30407,17542,22,CD+0.75,failed,failed,reference
+30407,17542,23,CD-1,failed,failed,reference
+30407,17542,24,CD+1,failed,failed,reference
+30407,17542,25,DE-0.25,failed,failed,reference
+30407,17542,26,DE+0.25,failed,failed,reference
+30407,17542,27,DE-0.5,failed,failed,reference
+30407,17542,28,DE+0.5,covered,covered,none
+30407,17542,29,DE-0.75,failed,failed,reference
+30407,17542,30,DE+0.75,covered,covered,none
+30407,17542,31,DE-1,failed,failed,reference
+30407,17542,32,DE+1,covered,covered,none
+30407,17542,33,DF-0.25,failed,failed,reference
+30407,17542,34,DF+0.25,failed,failed,reference
+30407,17542,35,DF-0.5,failed,failed,reference
+30407,17542,36,DF+0.5,failed,failed,reference
+30407,17542,37,DF-0.75,failed,failed,reference
+30407,17542,38,DF+0.75,failed,failed,reference
+30407,17542,39,DF-1,failed,failed,reference
+30407,17542,40,DF+1,failed,failed,reference
+30407,17542,41,AB-0.5 BD-0.5,failed,failed,reference
+30407,17542,42,AB-0.5 BD+0.5,failed,failed,reference
+30407,17542,43,AB+0.5 BD-0.5,failed,failed,reference
+30407,17542,44,AB+0.5 BD+0.5,failed,failed,reference
+30407,17542,45,AB-1 BD-1,failed,failed,reference
+30407,17542,46,AB-1 BD+1,failed,failed,reference
+30407,17542,47,AB+1 BD-1,failed,failed,reference
+30407,17542,48,AB+1 BD+1,failed,failed,reference
+30407,17542,49,AB-0.5 CD-0.5,failed,failed,reference
+30407,17542,50,AB-0.5 CD+0.5,failed,failed,reference
+30407,17542,51,AB+0.5 CD-0.5,failed,failed,reference
+30407,17542,52,AB+0.5 CD+0.5,failed,failed,reference
+30407,17542,53,AB-1 CD-1,failed,failed,reference
+30407,17542,54,AB-1 CD+1,failed,failed,reference
+30407,17542,55,AB+1 CD-1,failed,failed,reference
+30407,17542,56,AB+1 CD+1,failed,failed,reference
+30407,17542,57,AB-0.5 DE-0.5,failed,failed,reference
+30407,17542,58,AB-0.5 DE+0.5,covered,covered,none
+30407,17542,59,AB+0.5 DE-0.5,failed,failed,reference
+30407,17542,60,AB+0.5 DE+0.5,covered,covered,none
+30407,17542,61,AB-1 DE-1,failed,failed,reference
+30407,17542,62,AB-1 DE+1,covered,covered,none
+30407,17542,63,AB+1 DE-1,failed,failed,reference
+30407,17542,64,AB+1 DE+1,covered,covered,none
+30407,17542,65,AB-0.5 DF-0.5,failed,failed,reference
+30407,17542,66,AB-0.5 DF+0.5,failed,failed,reference
+30407,17542,67,AB+0.5 DF-0.5,failed,failed,reference
+30407,17542,68,AB+0.5 DF+0.5,failed,failed,reference
+30407,17542,69,AB-1 DF-1,failed,failed,reference
+30407,17542,70,AB-1 DF+1,failed,failed,reference
+30407,17542,71,AB+1 DF-1,failed,failed,reference
+30407,17542,72,AB+1 DF+1,failed,failed,reference
+30407,17542,73,BD-0.5 CD-0.5,failed,failed,reference
+30407,17542,74,BD-0.5 CD+0.5,failed,failed,reference
+30407,17542,75,BD+0.5 CD-0.5,failed,failed,reference
+30407,17542,76,BD+0.5 CD+0.5,failed,failed,reference
+30407,17542,77,BD-1 CD-1,failed,failed,reference
+30407,17542,78,BD-1 CD+1,failed,failed,reference
+30407,17542,79,BD+1 CD-1,failed,failed,reference
+30407,17542,80,BD+1 CD+1,failed,failed,reference
+30407,17542,81,BD-0.5 DE-0.5,failed,failed,reference
+30407,17542,82,BD-0.5 DE+0.5,covered,covered,none
+30407,17542,83,BD+0.5 DE-0.5,failed,failed,reference
+30407,17542,84,BD+0.5 DE+0.5,covered,covered,none
+30407,17542,85,BD-1 DE-1,failed,failed,reference
+30407,17542,86,BD-1 DE+1,covered,covered,none
+30407,17542,87,BD+1 DE-1,failed,failed,reference
+30407,17542,88,BD+1 DE+1,failed,failed,reference
+30407,17542,89,BD-0.5 DF-0.5,failed,failed,reference
+30407,17542,90,BD-0.5 DF+0.5,failed,failed,reference
+30407,17542,91,BD+0.5 DF-0.5,failed,failed,reference
+30407,17542,92,BD+0.5 DF+0.5,failed,failed,reference
+30407,17542,93,BD-1 DF-1,failed,failed,reference
+30407,17542,94,BD-1 DF+1,failed,failed,reference
+30407,17542,95,BD+1 DF-1,failed,failed,reference
+30407,17542,96,BD+1 DF+1,failed,failed,reference
+30407,17542,97,CD-0.5 DE-0.5,failed,failed,reference
+30407,17542,98,CD-0.5 DE+0.5,failed,failed,reference
+30407,17542,99,CD+0.5 DE-0.5,failed,failed,reference
+30407,17542,100,CD+0.5 DE+0.5,failed,failed,reference
+30407,17542,101,CD-1 DE-1,failed,failed,reference
+30407,17542,102,CD-1 DE+1,failed,failed,reference
+30407,17542,103,CD+1 DE-1,failed,failed,reference
+30407,17542,104,CD+1 DE+1,failed,failed,reference
+30407,17542,105,CD-0.5 DF-0.5,failed,failed,reference
+30407,17542,106,CD-0.5 DF+0.5,failed,failed,reference
+30407,17542,107,CD+0.5 DF-0.5,failed,failed,reference
+30407,17542,108,CD+0.5 DF+0.5,failed,failed,reference
+30407,17542,109,CD-1 DF-1,failed,failed,reference
+30407,17542,110,CD-1 DF+1,failed,failed,reference
+30407,17542,111,CD+1 DF-1,failed,failed,reference
+30407,17542,112,CD+1 DF+1,failed,failed,reference
+30407,17542,113,DE-0.5 DF-0.5,failed,failed,reference
+30407,17542,114,DE-0.5 DF+0.5,failed,failed,reference
+30407,17542,115,DE+0.5 DF-0.5,failed,failed,reference
+30407,17542,116,DE+0.5 DF+0.5,failed,failed,reference
+30407,17542,117,DE-1 DF-1,failed,failed,reference
+30407,17542,118,DE-1 DF+1,failed,failed,reference
+30407,17542,119,DE+1 DF-1,failed,failed,reference
+30407,17542,120,DE+1 DF+1,failed,failed,reference
+30414,17542,0,linear,failed,failed,reference
+30414,17542,1,AE-0.25,failed,failed,reference
+30414,17542,2,AE+0.25,failed,failed,reference
+30414,17542,3,AE-0.5,failed,failed,reference
+30414,17542,4,AE+0.5,failed,failed,reference
+30414,17542,5,AE-0.75,failed,failed,reference
+30414,17542,6,AE+0.75,failed,failed,reference
+30414,17542,7,AE-1,failed,failed,reference
+30414,17542,8,AE+1,failed,failed,reference
+30414,17542,9,BD-0.25,failed,failed,reference
+30414,17542,10,BD+0.25,failed,failed,reference
+30414,17542,11,BD-0.5,failed,failed,reference
+30414,17542,12,BD+0.5,failed,failed,reference
+30414,17542,13,BD-0.75,failed,failed,reference
+30414,17542,14,BD+0.75,failed,failed,reference
+30414,17542,15,BD-1,failed,failed,reference
+30414,17542,16,BD+1,failed,failed,reference
+30414,17542,17,CD-0.25,failed,failed,reference
+30414,17542,18,CD+0.25,failed,failed,reference
+30414,17542,19,CD-0.5,failed,failed,reference
+30414,17542,20,CD+0.5,failed,failed,reference
+30414,17542,21,CD-0.75,failed,failed,reference
+30414,17542,22,CD+0.75,failed,failed,reference
+30414,17542,23,CD-1,failed,failed,reference
+30414,17542,24,CD+1,failed,failed,reference
+30414,17542,25,DE-0.25,failed,failed,reference
+30414,17542,26,DE+0.25,failed,failed,reference
+30414,17542,27,DE-0.5,failed,failed,reference
+30414,17542,28,DE+0.5,covered,covered,none
+30414,17542,29,DE-0.75,failed,failed,reference
+30414,17542,30,DE+0.75,covered,covered,none
+30414,17542,31,DE-1,failed,failed,reference
+30414,17542,32,DE+1,covered,covered,none
+30414,17542,33,DF-0.25,failed,failed,reference
+30414,17542,34,DF+0.25,failed,failed,reference
+30414,17542,35,DF-0.5,failed,failed,reference
+30414,17542,36,DF+0.5,failed,failed,reference
+30414,17542,37,DF-0.75,failed,failed,reference
+30414,17542,38,DF+0.75,failed,failed,reference
+30414,17542,39,DF-1,failed,failed,reference
+30414,17542,40,DF+1,failed,failed,reference
+30414,17542,41,AE-0.5 BD-0.5,failed,failed,reference
+30414,17542,42,AE-0.5 BD+0.5,failed,failed,reference
+30414,17542,43,AE+0.5 BD-0.5,failed,failed,reference
+30414,17542,44,AE+0.5 BD+0.5,failed,failed,reference
+30414,17542,45,AE-1 BD-1,failed,failed,reference
+30414,17542,46,AE-1 BD+1,failed,failed,reference
+30414,17542,47,AE+1 BD-1,failed,failed,reference
+30414,17542,48,AE+1 BD+1,failed,failed,reference
+30414,17542,49,AE-0.5 CD-0.5,failed,failed,reference
+30414,17542,50,AE-0.5 CD+0.5,failed,failed,reference
+30414,17542,51,AE+0.5 CD-0.5,failed,failed,reference
+30414,17542,52,AE+0.5 CD+0.5,failed,failed,reference
+30414,17542,53,AE-1 CD-1,failed,failed,reference
+30414,17542,54,AE-1 CD+1,failed,failed,reference
+30414,17542,55,AE+1 CD-1,failed,failed,reference
+30414,17542,56,AE+1 CD+1,failed,failed,reference
+30414,17542,57,AE-0.5 DE-0.5,failed,failed,reference
+30414,17542,58,AE-0.5 DE+0.5,covered,covered,none
+30414,17542,59,AE+0.5 DE-0.5,failed,failed,reference
+30414,17542,60,AE+0.5 DE+0.5,covered,covered,none
+30414,17542,61,AE-1 DE-1,failed,failed,reference
+30414,17542,62,AE-1 DE+1,covered,covered,none
+30414,17542,63,AE+1 DE-1,failed,failed,reference
+30414,17542,64,AE+1 DE+1,failed,failed,reference
+30414,17542,65,AE-0.5 DF-0.5,failed,failed,reference
+30414,17542,66,AE-0.5 DF+0.5,failed,failed,reference
+30414,17542,67,AE+0.5 DF-0.5,failed,failed,reference
+30414,17542,68,AE+0.5 DF+0.5,failed,failed,reference
+30414,17542,69,AE-1 DF-1,failed,failed,reference
+30414,17542,70,AE-1 DF+1,failed,failed,reference
+30414,17542,71,AE+1 DF-1,failed,failed,reference
+30414,17542,72,AE+1 DF+1,failed,failed,reference
+30414,17542,73,BD-0.5 CD-0.5,failed,failed,reference
+30414,17542,74,BD-0.5 CD+0.5,failed,failed,reference
+30414,17542,75,BD+0.5 CD-0.5,failed,failed,reference
+30414,17542,76,BD+0.5 CD+0.5,failed,failed,reference
+30414,17542,77,BD-1 CD-1,failed,failed,reference
+30414,17542,78,BD-1 CD+1,failed,failed,reference
+30414,17542,79,BD+1 CD-1,failed,failed,reference
+30414,17542,80,BD+1 CD+1,failed,failed,reference
+30414,17542,81,BD-0.5 DE-0.5,failed,failed,reference
+30414,17542,82,BD-0.5 DE+0.5,covered,covered,none
+30414,17542,83,BD+0.5 DE-0.5,failed,failed,reference
+30414,17542,84,BD+0.5 DE+0.5,failed,failed,reference
+30414,17542,85,BD-1 DE-1,failed,failed,reference
+30414,17542,86,BD-1 DE+1,covered,covered,none
+30414,17542,87,BD+1 DE-1,failed,failed,reference
+30414,17542,88,BD+1 DE+1,failed,failed,reference
+30414,17542,89,BD-0.5 DF-0.5,failed,failed,reference
+30414,17542,90,BD-0.5 DF+0.5,failed,failed,reference
+30414,17542,91,BD+0.5 DF-0.5,failed,failed,reference
+30414,17542,92,BD+0.5 DF+0.5,failed,failed,reference
+30414,17542,93,BD-1 DF-1,failed,failed,reference
+30414,17542,94,BD-1 DF+1,failed,failed,reference
+30414,17542,95,BD+1 DF-1,failed,failed,reference
+30414,17542,96,BD+1 DF+1,failed,failed,reference
+30414,17542,97,CD-0.5 DE-0.5,failed,failed,reference
+30414,17542,98,CD-0.5 DE+0.5,failed,failed,reference
+30414,17542,99,CD+0.5 DE-0.5,failed,failed,reference
+30414,17542,100,CD+0.5 DE+0.5,failed,failed,reference
+30414,17542,101,CD-1 DE-1,failed,failed,reference
+30414,17542,102,CD-1 DE+1,failed,failed,reference
+30414,17542,103,CD+1 DE-1,failed,failed,reference
+30414,17542,104,CD+1 DE+1,failed,failed,reference
+30414,17542,105,CD-0.5 DF-0.5,failed,failed,reference
+30414,17542,106,CD-0.5 DF+0.5,failed,failed,reference
+30414,17542,107,CD+0.5 DF-0.5,failed,failed,reference
+30414,17542,108,CD+0.5 DF+0.5,failed,failed,reference
+30414,17542,109,CD-1 DF-1,failed,failed,reference
+30414,17542,110,CD-1 DF+1,failed,failed,reference
+30414,17542,111,CD+1 DF-1,failed,failed,reference
+30414,17542,112,CD+1 DF+1,failed,failed,reference
+30414,17542,113,DE-0.5 DF-0.5,failed,failed,reference
+30414,17542,114,DE-0.5 DF+0.5,failed,failed,reference
+30414,17542,115,DE+0.5 DF-0.5,failed,failed,reference
+30414,17542,116,DE+0.5 DF+0.5,failed,failed,reference
+30414,17542,117,DE-1 DF-1,failed,failed,reference
+30414,17542,118,DE-1 DF+1,failed,failed,reference
+30414,17542,119,DE+1 DF-1,failed,failed,reference
+30414,17542,120,DE+1 DF+1,failed,failed,reference
+31581,20765,0,linear,unresolved,covered,none
+31581,20765,1,BD-0.25,unresolved,covered,none
+31581,20765,2,BD+0.25,failed,failed,reference
+31581,20765,3,BD-0.5,unresolved,covered,none
+31581,20765,4,BD+0.5,failed,failed,reference
+31581,20765,5,BD-0.75,unresolved,covered,none
+31581,20765,6,BD+0.75,failed,failed,reference
+31581,20765,7,BD-1,unresolved,covered,none
+31581,20765,8,BD+1,failed,failed,reference
+31581,20765,9,CD-0.25,unresolved,covered,none
+31581,20765,10,CD+0.25,failed,failed,reference
+31581,20765,11,CD-0.5,unresolved,covered,none
+31581,20765,12,CD+0.5,failed,failed,reference
+31581,20765,13,CD-0.75,unresolved,covered,none
+31581,20765,14,CD+0.75,failed,failed,reference
+31581,20765,15,CD-1,unresolved,covered,none
+31581,20765,16,CD+1,failed,failed,reference
+31581,20765,17,CF-0.25,unresolved,covered,none
+31581,20765,18,CF+0.25,failed,failed,reference
+31581,20765,19,CF-0.5,unresolved,covered,none
+31581,20765,20,CF+0.5,failed,failed,reference
+31581,20765,21,CF-0.75,unresolved,covered,none
+31581,20765,22,CF+0.75,failed,failed,reference
+31581,20765,23,CF-1,unresolved,covered,none
+31581,20765,24,CF+1,failed,failed,reference
+31581,20765,25,DF-0.25,failed,failed,reference
+31581,20765,26,DF+0.25,unresolved,covered,none
+31581,20765,27,DF-0.5,failed,failed,reference
+31581,20765,28,DF+0.5,unresolved,covered,none
+31581,20765,29,DF-0.75,failed,failed,reference
+31581,20765,30,DF+0.75,failed,failed,reference
+31581,20765,31,DF-1,failed,failed,reference
+31581,20765,32,DF+1,failed,failed,reference
+31581,20765,33,BD-0.5 CD-0.5,unresolved,covered,none
+31581,20765,34,BD-0.5 CD+0.5,failed,failed,reference
+31581,20765,35,BD+0.5 CD-0.5,unresolved,covered,none
+31581,20765,36,BD+0.5 CD+0.5,failed,failed,reference
+31581,20765,37,BD-1 CD-1,unresolved,covered,none
+31581,20765,38,BD-1 CD+1,failed,failed,reference
+31581,20765,39,BD+1 CD-1,unresolved,covered,none
+31581,20765,40,BD+1 CD+1,failed,failed,reference
+31581,20765,41,BD-0.5 CF-0.5,unresolved,covered,none
+31581,20765,42,BD-0.5 CF+0.5,unresolved,covered,none
+31581,20765,43,BD+0.5 CF-0.5,failed,failed,reference
+31581,20765,44,BD+0.5 CF+0.5,failed,failed,reference
+31581,20765,45,BD-1 CF-1,unresolved,covered,none
+31581,20765,46,BD-1 CF+1,unresolved,covered,none
+31581,20765,47,BD+1 CF-1,failed,failed,reference
+31581,20765,48,BD+1 CF+1,failed,failed,reference
+31581,20765,49,BD-0.5 DF-0.5,failed,failed,reference
+31581,20765,50,BD-0.5 DF+0.5,failed,failed,reference
+31581,20765,51,BD+0.5 DF-0.5,failed,failed,reference
+31581,20765,52,BD+0.5 DF+0.5,unresolved,covered,none
+31581,20765,53,BD-1 DF-1,failed,failed,reference
+31581,20765,54,BD-1 DF+1,failed,failed,reference
+31581,20765,55,BD+1 DF-1,failed,failed,reference
+31581,20765,56,BD+1 DF+1,failed,failed,reference
+31581,20765,57,CD-0.5 CF-0.5,unresolved,covered,none
+31581,20765,58,CD-0.5 CF+0.5,unresolved,covered,none
+31581,20765,59,CD+0.5 CF-0.5,failed,failed,reference
+31581,20765,60,CD+0.5 CF+0.5,failed,failed,reference
+31581,20765,61,CD-1 CF-1,unresolved,covered,none
+31581,20765,62,CD-1 CF+1,unresolved,covered,none
+31581,20765,63,CD+1 CF-1,failed,failed,reference
+31581,20765,64,CD+1 CF+1,failed,failed,reference
+31581,20765,65,CD-0.5 DF-0.5,failed,failed,reference
+31581,20765,66,CD-0.5 DF+0.5,failed,failed,reference
+31581,20765,67,CD+0.5 DF-0.5,failed,failed,reference
+31581,20765,68,CD+0.5 DF+0.5,unresolved,covered,none
+31581,20765,69,CD-1 DF-1,failed,failed,reference
+31581,20765,70,CD-1 DF+1,failed,failed,reference
+31581,20765,71,CD+1 DF-1,failed,failed,reference
+31581,20765,72,CD+1 DF+1,failed,failed,reference
+31581,20765,73,CF-0.5 DF-0.5,failed,failed,reference
+31581,20765,74,CF-0.5 DF+0.5,failed,failed,reference
+31581,20765,75,CF+0.5 DF-0.5,failed,failed,reference
+31581,20765,76,CF+0.5 DF+0.5,unresolved,covered,none
+31581,20765,77,CF-1 DF-1,failed,failed,reference
+31581,20765,78,CF-1 DF+1,failed,failed,reference
+31581,20765,79,CF+1 DF-1,failed,failed,reference
+31581,20765,80,CF+1 DF+1,failed,failed,reference
+16227,21875,0,linear,failed,failed,reference
+16227,21875,1,AF-0.25,failed,failed,reference
+16227,21875,2,AF+0.25,covered,covered,none
+16227,21875,3,AF-0.5,failed,failed,reference
+16227,21875,4,AF+0.5,covered,covered,none
+16227,21875,5,AF-0.75,failed,failed,reference
+16227,21875,6,AF+0.75,covered,covered,none
+16227,21875,7,AF-1,failed,failed,reference
+16227,21875,8,AF+1,covered,covered,none
+16227,21875,9,CD-0.25,failed,failed,reference
+16227,21875,10,CD+0.25,covered,covered,none
+16227,21875,11,CD-0.5,failed,failed,reference
+16227,21875,12,CD+0.5,failed,failed,reference
+16227,21875,13,CD-0.75,failed,failed,reference
+16227,21875,14,CD+0.75,failed,failed,reference
+16227,21875,15,CD-1,failed,failed,reference
+16227,21875,16,CD+1,failed,failed,reference
+16227,21875,17,CF-0.25,failed,failed,reference
+16227,21875,18,CF+0.25,covered,covered,none
+16227,21875,19,CF-0.5,failed,failed,reference
+16227,21875,20,CF+0.5,covered,covered,none
+16227,21875,21,CF-0.75,failed,failed,reference
+16227,21875,22,CF+0.75,covered,covered,none
+16227,21875,23,CF-1,failed,failed,reference
+16227,21875,24,CF+1,covered,covered,none
+16227,21875,25,DF-0.25,failed,failed,reference
+16227,21875,26,DF+0.25,failed,failed,reference
+16227,21875,27,DF-0.5,failed,failed,reference
+16227,21875,28,DF+0.5,failed,failed,reference
+16227,21875,29,DF-0.75,failed,failed,reference
+16227,21875,30,DF+0.75,failed,failed,reference
+16227,21875,31,DF-1,failed,failed,reference
+16227,21875,32,DF+1,failed,failed,reference
+16227,21875,33,EF-0.25,failed,failed,reference
+16227,21875,34,EF+0.25,covered,covered,none
+16227,21875,35,EF-0.5,failed,failed,reference
+16227,21875,36,EF+0.5,covered,covered,none
+16227,21875,37,EF-0.75,failed,failed,reference
+16227,21875,38,EF+0.75,covered,covered,none
+16227,21875,39,EF-1,failed,failed,reference
+16227,21875,40,EF+1,covered,covered,none
+16227,21875,41,AF-0.5 CD-0.5,failed,failed,reference
+16227,21875,42,AF-0.5 CD+0.5,failed,failed,reference
+16227,21875,43,AF+0.5 CD-0.5,failed,failed,reference
+16227,21875,44,AF+0.5 CD+0.5,failed,failed,reference
+16227,21875,45,AF-1 CD-1,failed,failed,reference
+16227,21875,46,AF-1 CD+1,failed,failed,reference
+16227,21875,47,AF+1 CD-1,failed,failed,reference
+16227,21875,48,AF+1 CD+1,failed,failed,reference
+16227,21875,49,AF-0.5 CF-0.5,failed,failed,reference
+16227,21875,50,AF-0.5 CF+0.5,failed,failed,reference
+16227,21875,51,AF+0.5 CF-0.5,covered,covered,none
+16227,21875,52,AF+0.5 CF+0.5,covered,covered,none
+16227,21875,53,AF-1 CF-1,failed,failed,reference
+16227,21875,54,AF-1 CF+1,failed,failed,reference
+16227,21875,55,AF+1 CF-1,covered,covered,none
+16227,21875,56,AF+1 CF+1,covered,covered,none
+16227,21875,57,AF-0.5 DF-0.5,failed,failed,reference
+16227,21875,58,AF-0.5 DF+0.5,failed,failed,reference
+16227,21875,59,AF+0.5 DF-0.5,failed,failed,reference
+16227,21875,60,AF+0.5 DF+0.5,failed,failed,reference
+16227,21875,61,AF-1 DF-1,failed,failed,reference
+16227,21875,62,AF-1 DF+1,failed,failed,reference
+16227,21875,63,AF+1 DF-1,failed,failed,reference
+16227,21875,64,AF+1 DF+1,failed,failed,reference
+16227,21875,65,AF-0.5 EF-0.5,failed,failed,reference
+16227,21875,66,AF-0.5 EF+0.5,failed,failed,reference
+16227,21875,67,AF+0.5 EF-0.5,covered,covered,none
+16227,21875,68,AF+0.5 EF+0.5,covered,covered,none
+16227,21875,69,AF-1 EF-1,failed,failed,reference
+16227,21875,70,AF-1 EF+1,failed,failed,reference
+16227,21875,71,AF+1 EF-1,covered,covered,none
+16227,21875,72,AF+1 EF+1,covered,covered,none
+16227,21875,73,CD-0.5 CF-0.5,failed,failed,reference
+16227,21875,74,CD-0.5 CF+0.5,failed,failed,reference
+16227,21875,75,CD+0.5 CF-0.5,failed,failed,reference
+16227,21875,76,CD+0.5 CF+0.5,failed,failed,reference
+16227,21875,77,CD-1 CF-1,failed,failed,reference
+16227,21875,78,CD-1 CF+1,failed,failed,reference
+16227,21875,79,CD+1 CF-1,failed,failed,reference
+16227,21875,80,CD+1 CF+1,failed,failed,reference
+16227,21875,81,CD-0.5 DF-0.5,covered,covered,none
+16227,21875,82,CD-0.5 DF+0.5,failed,failed,reference
+16227,21875,83,CD+0.5 DF-0.5,failed,failed,reference
+16227,21875,84,CD+0.5 DF+0.5,failed,failed,reference
+16227,21875,85,CD-1 DF-1,failed,failed,reference
+16227,21875,86,CD-1 DF+1,failed,failed,reference
+16227,21875,87,CD+1 DF-1,failed,failed,reference
+16227,21875,88,CD+1 DF+1,failed,failed,reference
+16227,21875,89,CD-0.5 EF-0.5,failed,failed,reference
+16227,21875,90,CD-0.5 EF+0.5,failed,failed,reference
+16227,21875,91,CD+0.5 EF-0.5,failed,failed,reference
+16227,21875,92,CD+0.5 EF+0.5,failed,failed,reference
+16227,21875,93,CD-1 EF-1,failed,failed,reference
+16227,21875,94,CD-1 EF+1,failed,failed,reference
+16227,21875,95,CD+1 EF-1,failed,failed,reference
+16227,21875,96,CD+1 EF+1,failed,failed,reference
+16227,21875,97,CF-0.5 DF-0.5,failed,failed,reference
+16227,21875,98,CF-0.5 DF+0.5,failed,failed,reference
+16227,21875,99,CF+0.5 DF-0.5,failed,failed,reference
+16227,21875,100,CF+0.5 DF+0.5,failed,failed,reference
+16227,21875,101,CF-1 DF-1,failed,failed,reference
+16227,21875,102,CF-1 DF+1,failed,failed,reference
+16227,21875,103,CF+1 DF-1,failed,failed,reference
+16227,21875,104,CF+1 DF+1,failed,failed,reference
+16227,21875,105,CF-0.5 EF-0.5,failed,failed,reference
+16227,21875,106,CF-0.5 EF+0.5,failed,failed,reference
+16227,21875,107,CF+0.5 EF-0.5,failed,failed,reference
+16227,21875,108,CF+0.5 EF+0.5,covered,covered,none
+16227,21875,109,CF-1 EF-1,failed,failed,reference
+16227,21875,110,CF-1 EF+1,failed,failed,reference
+16227,21875,111,CF+1 EF-1,failed,failed,reference
+16227,21875,112,CF+1 EF+1,covered,covered,none
+16227,21875,113,DF-0.5 EF-0.5,failed,failed,reference
+16227,21875,114,DF-0.5 EF+0.5,failed,failed,reference
+16227,21875,115,DF+0.5 EF-0.5,failed,failed,reference
+16227,21875,116,DF+0.5 EF+0.5,failed,failed,reference
+16227,21875,117,DF-1 EF-1,failed,failed,reference
+16227,21875,118,DF-1 EF+1,failed,failed,reference
+16227,21875,119,DF+1 EF-1,failed,failed,reference
+16227,21875,120,DF+1 EF+1,failed,failed,reference
+16230,21878,0,linear,failed,failed,reference
+16230,21878,1,AF-0.25,failed,failed,reference
+16230,21878,2,AF+0.25,covered,covered,none
+16230,21878,3,AF-0.5,failed,failed,reference
+16230,21878,4,AF+0.5,covered,covered,none
+16230,21878,5,AF-0.75,failed,failed,reference
+16230,21878,6,AF+0.75,covered,covered,none
+16230,21878,7,AF-1,failed,failed,reference
+16230,21878,8,AF+1,covered,covered,none
+16230,21878,9,CD-0.25,failed,failed,reference
+16230,21878,10,CD+0.25,covered,covered,none
+16230,21878,11,CD-0.5,failed,failed,reference
+16230,21878,12,CD+0.5,failed,failed,reference
+16230,21878,13,CD-0.75,failed,failed,reference
+16230,21878,14,CD+0.75,failed,failed,reference
+16230,21878,15,CD-1,failed,failed,reference
+16230,21878,16,CD+1,failed,failed,reference
+16230,21878,17,CF-0.25,failed,failed,reference
+16230,21878,18,CF+0.25,covered,covered,none
+16230,21878,19,CF-0.5,failed,failed,reference
+16230,21878,20,CF+0.5,covered,covered,none
+16230,21878,21,CF-0.75,failed,failed,reference
+16230,21878,22,CF+0.75,covered,covered,none
+16230,21878,23,CF-1,failed,failed,reference
+16230,21878,24,CF+1,covered,covered,none
+16230,21878,25,DF-0.25,covered,covered,none
+16230,21878,26,DF+0.25,failed,failed,reference
+16230,21878,27,DF-0.5,failed,failed,reference
+16230,21878,28,DF+0.5,failed,failed,reference
+16230,21878,29,DF-0.75,failed,failed,reference
+16230,21878,30,DF+0.75,failed,failed,reference
+16230,21878,31,DF-1,failed,failed,reference
+16230,21878,32,DF+1,failed,failed,reference
+16230,21878,33,EF-0.25,failed,failed,reference
+16230,21878,34,EF+0.25,covered,covered,none
+16230,21878,35,EF-0.5,failed,failed,reference
+16230,21878,36,EF+0.5,covered,covered,none
+16230,21878,37,EF-0.75,failed,failed,reference
+16230,21878,38,EF+0.75,covered,covered,none
+16230,21878,39,EF-1,failed,failed,reference
+16230,21878,40,EF+1,covered,covered,none
+16230,21878,41,AF-0.5 CD-0.5,failed,failed,reference
+16230,21878,42,AF-0.5 CD+0.5,failed,failed,reference
+16230,21878,43,AF+0.5 CD-0.5,failed,failed,reference
+16230,21878,44,AF+0.5 CD+0.5,failed,failed,reference
+16230,21878,45,AF-1 CD-1,failed,failed,reference
+16230,21878,46,AF-1 CD+1,failed,failed,reference
+16230,21878,47,AF+1 CD-1,failed,failed,reference
+16230,21878,48,AF+1 CD+1,failed,failed,reference
+16230,21878,49,AF-0.5 CF-0.5,failed,failed,reference
+16230,21878,50,AF-0.5 CF+0.5,failed,failed,reference
+16230,21878,51,AF+0.5 CF-0.5,covered,covered,none
+16230,21878,52,AF+0.5 CF+0.5,covered,covered,none
+16230,21878,53,AF-1 CF-1,failed,failed,reference
+16230,21878,54,AF-1 CF+1,failed,failed,reference
+16230,21878,55,AF+1 CF-1,covered,covered,none
+16230,21878,56,AF+1 CF+1,covered,covered,none
+16230,21878,57,AF-0.5 DF-0.5,failed,failed,reference
+16230,21878,58,AF-0.5 DF+0.5,failed,failed,reference
+16230,21878,59,AF+0.5 DF-0.5,failed,failed,reference
+16230,21878,60,AF+0.5 DF+0.5,failed,failed,reference
+16230,21878,61,AF-1 DF-1,failed,failed,reference
+16230,21878,62,AF-1 DF+1,failed,failed,reference
+16230,21878,63,AF+1 DF-1,failed,failed,reference
+16230,21878,64,AF+1 DF+1,failed,failed,reference
+16230,21878,65,AF-0.5 EF-0.5,failed,failed,reference
+16230,21878,66,AF-0.5 EF+0.5,failed,failed,reference
+16230,21878,67,AF+0.5 EF-0.5,covered,covered,none
+16230,21878,68,AF+0.5 EF+0.5,covered,covered,none
+16230,21878,69,AF-1 EF-1,failed,failed,reference
+16230,21878,70,AF-1 EF+1,failed,failed,reference
+16230,21878,71,AF+1 EF-1,covered,covered,none
+16230,21878,72,AF+1 EF+1,covered,covered,none
+16230,21878,73,CD-0.5 CF-0.5,failed,failed,reference
+16230,21878,74,CD-0.5 CF+0.5,failed,failed,reference
+16230,21878,75,CD+0.5 CF-0.5,failed,failed,reference
+16230,21878,76,CD+0.5 CF+0.5,failed,failed,reference
+16230,21878,77,CD-1 CF-1,failed,failed,reference
+16230,21878,78,CD-1 CF+1,failed,failed,reference
+16230,21878,79,CD+1 CF-1,failed,failed,reference
+16230,21878,80,CD+1 CF+1,failed,failed,reference
+16230,21878,81,CD-0.5 DF-0.5,covered,covered,none
+16230,21878,82,CD-0.5 DF+0.5,failed,failed,reference
+16230,21878,83,CD+0.5 DF-0.5,failed,failed,reference
+16230,21878,84,CD+0.5 DF+0.5,failed,failed,reference
+16230,21878,85,CD-1 DF-1,failed,failed,reference
+16230,21878,86,CD-1 DF+1,failed,failed,reference
+16230,21878,87,CD+1 DF-1,failed,failed,reference
+16230,21878,88,CD+1 DF+1,failed,failed,reference
+16230,21878,89,CD-0.5 EF-0.5,failed,failed,reference
+16230,21878,90,CD-0.5 EF+0.5,failed,failed,reference
+16230,21878,91,CD+0.5 EF-0.5,failed,failed,reference
+16230,21878,92,CD+0.5 EF+0.5,failed,failed,reference
+16230,21878,93,CD-1 EF-1,failed,failed,reference
+16230,21878,94,CD-1 EF+1,failed,failed,reference
+16230,21878,95,CD+1 EF-1,failed,failed,reference
+16230,21878,96,CD+1 EF+1,failed,failed,reference
+16230,21878,97,CF-0.5 DF-0.5,failed,failed,reference
+16230,21878,98,CF-0.5 DF+0.5,failed,failed,reference
+16230,21878,99,CF+0.5 DF-0.5,failed,failed,reference
+16230,21878,100,CF+0.5 DF+0.5,failed,failed,reference
+16230,21878,101,CF-1 DF-1,failed,failed,reference
+16230,21878,102,CF-1 DF+1,failed,failed,reference
+16230,21878,103,CF+1 DF-1,failed,failed,reference
+16230,21878,104,CF+1 DF+1,failed,failed,reference
+16230,21878,105,CF-0.5 EF-0.5,failed,failed,reference
+16230,21878,106,CF-0.5 EF+0.5,failed,failed,reference
+16230,21878,107,CF+0.5 EF-0.5,failed,failed,reference
+16230,21878,108,CF+0.5 EF+0.5,covered,covered,none
+16230,21878,109,CF-1 EF-1,failed,failed,reference
+16230,21878,110,CF-1 EF+1,failed,failed,reference
+16230,21878,111,CF+1 EF-1,failed,failed,reference
+16230,21878,112,CF+1 EF+1,covered,covered,none
+16230,21878,113,DF-0.5 EF-0.5,failed,failed,reference
+16230,21878,114,DF-0.5 EF+0.5,failed,failed,reference
+16230,21878,115,DF+0.5 EF-0.5,failed,failed,reference
+16230,21878,116,DF+0.5 EF+0.5,failed,failed,reference
+16230,21878,117,DF-1 EF-1,failed,failed,reference
+16230,21878,118,DF-1 EF+1,failed,failed,reference
+16230,21878,119,DF+1 EF-1,failed,failed,reference
+16230,21878,120,DF+1 EF+1,failed,failed,reference
+16234,21882,0,linear,failed,failed,reference
+16234,21882,1,AF-0.25,failed,failed,reference
+16234,21882,2,AF+0.25,covered,covered,none
+16234,21882,3,AF-0.5,failed,failed,reference
+16234,21882,4,AF+0.5,covered,covered,none
+16234,21882,5,AF-0.75,failed,failed,reference
+16234,21882,6,AF+0.75,covered,covered,none
+16234,21882,7,AF-1,failed,failed,reference
+16234,21882,8,AF+1,covered,covered,none
+16234,21882,9,CD-0.25,failed,failed,reference
+16234,21882,10,CD+0.25,covered,covered,none
+16234,21882,11,CD-0.5,failed,failed,reference
+16234,21882,12,CD+0.5,failed,failed,reference
+16234,21882,13,CD-0.75,failed,failed,reference
+16234,21882,14,CD+0.75,failed,failed,reference
+16234,21882,15,CD-1,failed,failed,reference
+16234,21882,16,CD+1,failed,failed,reference
+16234,21882,17,CF-0.25,failed,failed,reference
+16234,21882,18,CF+0.25,covered,covered,none
+16234,21882,19,CF-0.5,failed,failed,reference
+16234,21882,20,CF+0.5,covered,covered,none
+16234,21882,21,CF-0.75,failed,failed,reference
+16234,21882,22,CF+0.75,covered,covered,none
+16234,21882,23,CF-1,failed,failed,reference
+16234,21882,24,CF+1,covered,covered,none
+16234,21882,25,DF-0.25,failed,failed,reference
+16234,21882,26,DF+0.25,failed,failed,reference
+16234,21882,27,DF-0.5,failed,failed,reference
+16234,21882,28,DF+0.5,failed,failed,reference
+16234,21882,29,DF-0.75,failed,failed,reference
+16234,21882,30,DF+0.75,failed,failed,reference
+16234,21882,31,DF-1,failed,failed,reference
+16234,21882,32,DF+1,failed,failed,reference
+16234,21882,33,EF-0.25,failed,failed,reference
+16234,21882,34,EF+0.25,covered,covered,none
+16234,21882,35,EF-0.5,failed,failed,reference
+16234,21882,36,EF+0.5,covered,covered,none
+16234,21882,37,EF-0.75,failed,failed,reference
+16234,21882,38,EF+0.75,covered,covered,none
+16234,21882,39,EF-1,failed,failed,reference
+16234,21882,40,EF+1,covered,covered,none
+16234,21882,41,AF-0.5 CD-0.5,failed,failed,reference
+16234,21882,42,AF-0.5 CD+0.5,failed,failed,reference
+16234,21882,43,AF+0.5 CD-0.5,failed,failed,reference
+16234,21882,44,AF+0.5 CD+0.5,failed,failed,reference
+16234,21882,45,AF-1 CD-1,failed,failed,reference
+16234,21882,46,AF-1 CD+1,failed,failed,reference
+16234,21882,47,AF+1 CD-1,failed,failed,reference
+16234,21882,48,AF+1 CD+1,failed,failed,reference
+16234,21882,49,AF-0.5 CF-0.5,failed,failed,reference
+16234,21882,50,AF-0.5 CF+0.5,failed,failed,reference
+16234,21882,51,AF+0.5 CF-0.5,covered,covered,none
+16234,21882,52,AF+0.5 CF+0.5,covered,covered,none
+16234,21882,53,AF-1 CF-1,failed,failed,reference
+16234,21882,54,AF-1 CF+1,failed,failed,reference
+16234,21882,55,AF+1 CF-1,covered,covered,none
+16234,21882,56,AF+1 CF+1,failed,failed,reference
+16234,21882,57,AF-0.5 DF-0.5,failed,failed,reference
+16234,21882,58,AF-0.5 DF+0.5,failed,failed,reference
+16234,21882,59,AF+0.5 DF-0.5,failed,failed,reference
+16234,21882,60,AF+0.5 DF+0.5,failed,failed,reference
+16234,21882,61,AF-1 DF-1,failed,failed,reference
+16234,21882,62,AF-1 DF+1,failed,failed,reference
+16234,21882,63,AF+1 DF-1,failed,failed,reference
+16234,21882,64,AF+1 DF+1,failed,failed,reference
+16234,21882,65,AF-0.5 EF-0.5,failed,failed,reference
+16234,21882,66,AF-0.5 EF+0.5,failed,failed,reference
+16234,21882,67,AF+0.5 EF-0.5,covered,covered,none
+16234,21882,68,AF+0.5 EF+0.5,covered,covered,none
+16234,21882,69,AF-1 EF-1,failed,failed,reference
+16234,21882,70,AF-1 EF+1,failed,failed,reference
+16234,21882,71,AF+1 EF-1,covered,covered,none
+16234,21882,72,AF+1 EF+1,covered,covered,none
+16234,21882,73,CD-0.5 CF-0.5,failed,failed,reference
+16234,21882,74,CD-0.5 CF+0.5,failed,failed,reference
+16234,21882,75,CD+0.5 CF-0.5,failed,failed,reference
+16234,21882,76,CD+0.5 CF+0.5,failed,failed,reference
+16234,21882,77,CD-1 CF-1,failed,failed,reference
+16234,21882,78,CD-1 CF+1,failed,failed,reference
+16234,21882,79,CD+1 CF-1,failed,failed,reference
+16234,21882,80,CD+1 CF+1,failed,failed,reference
+16234,21882,81,CD-0.5 DF-0.5,covered,covered,none
+16234,21882,82,CD-0.5 DF+0.5,failed,failed,reference
+16234,21882,83,CD+0.5 DF-0.5,failed,failed,reference
+16234,21882,84,CD+0.5 DF+0.5,failed,failed,reference
+16234,21882,85,CD-1 DF-1,failed,failed,reference
+16234,21882,86,CD-1 DF+1,failed,failed,reference
+16234,21882,87,CD+1 DF-1,failed,failed,reference
+16234,21882,88,CD+1 DF+1,failed,failed,reference
+16234,21882,89,CD-0.5 EF-0.5,failed,failed,reference
+16234,21882,90,CD-0.5 EF+0.5,failed,failed,reference
+16234,21882,91,CD+0.5 EF-0.5,failed,failed,reference
+16234,21882,92,CD+0.5 EF+0.5,failed,failed,reference
+16234,21882,93,CD-1 EF-1,failed,failed,reference
+16234,21882,94,CD-1 EF+1,failed,failed,reference
+16234,21882,95,CD+1 EF-1,failed,failed,reference
+16234,21882,96,CD+1 EF+1,failed,failed,reference
+16234,21882,97,CF-0.5 DF-0.5,failed,failed,reference
+16234,21882,98,CF-0.5 DF+0.5,failed,failed,reference
+16234,21882,99,CF+0.5 DF-0.5,failed,failed,reference
+16234,21882,100,CF+0.5 DF+0.5,failed,failed,reference
+16234,21882,101,CF-1 DF-1,failed,failed,reference
+16234,21882,102,CF-1 DF+1,failed,failed,reference
+16234,21882,103,CF+1 DF-1,failed,failed,reference
+16234,21882,104,CF+1 DF+1,failed,failed,reference
+16234,21882,105,CF-0.5 EF-0.5,failed,failed,reference
+16234,21882,106,CF-0.5 EF+0.5,failed,failed,reference
+16234,21882,107,CF+0.5 EF-0.5,failed,failed,reference
+16234,21882,108,CF+0.5 EF+0.5,covered,covered,none
+16234,21882,109,CF-1 EF-1,failed,failed,reference
+16234,21882,110,CF-1 EF+1,failed,failed,reference
+16234,21882,111,CF+1 EF-1,failed,failed,reference
+16234,21882,112,CF+1 EF+1,failed,failed,reference
+16234,21882,113,DF-0.5 EF-0.5,failed,failed,reference
+16234,21882,114,DF-0.5 EF+0.5,failed,failed,reference
+16234,21882,115,DF+0.5 EF-0.5,failed,failed,reference
+16234,21882,116,DF+0.5 EF+0.5,failed,failed,reference
+16234,21882,117,DF-1 EF-1,failed,failed,reference
+16234,21882,118,DF-1 EF+1,failed,failed,reference
+16234,21882,119,DF+1 EF-1,failed,failed,reference
+16234,21882,120,DF+1 EF+1,failed,failed,reference

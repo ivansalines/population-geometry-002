@@ -1,0 +1,4 @@
+{"title":"Population Geometry v115 — Continuous Timing Frontier, Minimal Desynchronization & Cooperative Partner Equivalence Audit",
+"v114":"285a0f0361841424eb9241b6449df0190c5235606b3585f81f39d24a40f9f136",
+"v110":"a55a71aad02a725ca89c11724494291b50189781af47851075fe5aa2d2d6e854",
+"models":["reference","half_slope","back"],"depth":10,"grid":16,"angles":8,"refine":10,"time":32,"confirm":128,"comparison":256,"equivalence_tol":1e-8,"workers":4}

@@ -1,0 +1,3 @@
+x,y,trial,schedule,previous,status,model
+7,56,0,linear,failed,failed,toy
+31,54,0,linear,covered,covered,toy

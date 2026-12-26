@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 115 · Timing frontiers</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><small>POPULATION GEOMETRY &nbsp; / &nbsp; 115</small><h1>How little timing separation is enough?</h1><p>__MODE__</p></header>
+<main><div class="controls"><label>Bridge <select id="link"></select></label><label>Model <select id="model"></select></label></div>
+<div class="stats" id="stats"></div>
+<div class="row"><section><h2>Timing frontier</h2><p>Each row is a direction. Green passes, amber is unresolved and red fails. Hover for coefficients.</p><div class="chart" id="scan"></div></section>
+<section><h2>Root separation</h2><p>Compare the selected schedule with the straight path. Gaps mark invalid samples.</p><div class="chart" id="gap"></div></section></div>
+<div id="partners"><h2>Cooperative partners</h2><div class="note" id="note"></div>
+<div class="row"><section><h2>DE advance and partner delay</h2><p>Circles show CF, crosses show EF. The markers give the first confirmed point on each direction. No interpolation.</p><div class="chart" id="plane"></div></section>
+<section><h2>Interior differences</h2><p>Signed displacement of each root, CF minus EF, at full strength.</p><div class="chart" id="delta"></div></section></div></div>
+<section>Spread is the largest difference between term progress values. A passing point gives an upper bound on the required spread within this family, subject to numerical screening. Narrow unsampled regions may remain.</section></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__, el=k=>document.getElementById(k)
+function opts(k,a){el(k).innerHTML=a.map(([v,l])=>'<option value="'+v+'">'+l+'</option>').join('');el(k).value=String(a[0][0])}
+function plot(k,traces,x,y,extra={}){
+ Plotly.react(k,traces,{margin:{l:70,t:30,r:18,b:65},font:{family:'system-ui',color:'#17384b'},colorway:['#00766d','#dc7147','#386cb0'],xaxis:{title:x},yaxis:{title:y},legend:{orientation:'h',y:1.16},...extra},{responsive:true,displaylogo:false})}
+function draw(){
+ const b=data.summary[Number(el('link').value)], match=r=>r.x===b.x&&r.y===b.y,sel=r=>match(r)&&r.model===el('model').value
+ const a=data.profiles.filter(sel),q=data.scan.filter(match),f=data.frontier.filter(match),p=data.partners.find(r=>sel(r)&&r.advance===1&&r.delay===1)
+ el('stats').innerHTML=[[b.linear,'Straight replay'],[b.schedule,'Selected timing'],[b.spread<0?'Open':b.spread.toPrecision(6),'Smallest confirmed spread found']].map(([n,s])=>'<article><b>'+n+'</b><span>'+s+'</span></article>').join('')
+ const labels=f.map(r=>r.ray)
+ plot('scan',[{x:q.map(r=>r.spread),y:q.map(r=>labels.indexOf(r.ray)+1),text:q.map(r=>r.ray+' × '+r.radius+' · '+r.status),mode:'markers',marker:{size:5,color:q.map(r=>({covered:'#04786d',failed:'#c34c42',unresolved:'#cf931f'})[r.status])}}],'Clock spread','Direction')
+ const trace=k=>a.filter(r=>r.role===k)
+ plot('gap',['linear','best'].filter(k=>trace(k).length).map(k=>({name:k,x:trace(k).map(r=>r.t),y:trace(k).map(r=>r.p1<0?null:r.p2-r.p1),mode:'lines'})),'Progress t','p₂ − p₁')
+ el('partners').style.display=p?'block':'none';if(!p)return
+ el('note').textContent=p.verdict+' · maximum absolute difference '+(p.max_delta<0?'unavailable':p.max_delta.toExponential(5))+' · t = '+p.t_max
+ const plane=['CF','EF'].map((k,i)=>{
+ const pts=[]
+ for(const r of f){const h=Object.fromEntries(r.ray.split(' ').map(s=>[s.slice(0,2),Number(s.slice(2))]))
+ if(r.first>=0&&Object.keys(h).every(v=>v==='DE'||v===k)&&(h.DE||0)>=0&&(h[k]||0)<=0)pts.push([(h.DE||0)*r.first,-(h[k]||0)*r.first])}
+ return {name:k,x:pts.map(v=>v[0]),y:pts.map(v=>v[1]),mode:'markers',marker:{size:10,symbol:i?'cross':'circle-open'}}})
+ plot('plane',plane,'DE advance','Partner delay')
+ const u=trace('CF'),v=trace('EF')
+ plot('delta',['p1','p2'].map(k=>({name:k,x:u.map(r=>r.t),y:u.map((r,j)=>r[k]<0||v[j][k]<0?null:r[k]-v[j][k]),mode:'lines'})),'Progress t','Signed Δp')
+}
+opts('link',data.summary.map((b,i)=>[i,b.x+' → '+b.y]))
+opts('model',[...new Set(data.profiles.map(r=>r.model))].map(v=>[v,v]))
+el('link').onchange=el('model').onchange=draw;draw()
+</script></html>
