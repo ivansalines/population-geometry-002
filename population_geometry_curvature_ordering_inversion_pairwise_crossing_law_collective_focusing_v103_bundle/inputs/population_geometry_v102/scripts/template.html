@@ -1,0 +1,28 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Population Geometry 102 · Finite-distance coincidence</title>
+<style>body{margin:0;color:#17364a;background:#edf3f4;font:16px/1.5 system-ui}header{background:#102e44;color:white;border-top:5px solid #35c9ab}main,header div{max-width:1180px;margin:auto;padding:20px}b{color:#7de3ca;letter-spacing:2px}h1{margin:5px 0;font-size:clamp(23px,3vw,34px)}section,article,select{background:white;border:1px solid #cfdee3;border-radius:8px;padding:12px}select{font:inherit;max-width:100%}section{margin:14px 0}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(465px,100%),1fr));gap:12px}article{min-width:0}article div.chart{height:325px}h3{margin:5px}small{display:block;color:#3b5f74;padding:5px}</style>
+<header><div><b>POPULATION GEOMETRY　/　102</b><h1>What coincides when two curves bend?</h1>Curvature compensation · Seventh-order drift · Finite-distance coincidence</div></header>
+<main><label>Bank contrast　<select id=choice></select></label><section id=notes></section>
+<aside><article><h3>01　Position difference</h3><div id=p class=chart></div><small>Second bank minus first. Zero would mean equal reference weights.</small></article>
+<article><h3>02　Effective quadratic difference</h3><div id=b class=chart></div><small>The dashed line uses Δbₕ + h Δcₕ. A divergence from measured roots shows the limits of local extrapolation.</small></article>
+<article><h3>03　Local bending</h3><div id=k class=chart></div><small>Five-point estimates. The early graph-curvature estimate above uses separate constrained fits near release.</small></article>
+<article><h3>04　Cubic drift contributions</h3><div id=c class=chart></div><small>The final bar includes all four transport contributions and the moving clock correction.</small></article></aside>
+<section>Matched by ascending root rank. The gain offset h starts at each bank’s own release. The board distinguishes a crossing in the normalized residual from a meeting of the original trajectories. A missing sign bracket cannot exclude tangency.</section></main>
+<script>PLOTLY102</script><script>
+const D=DATA102, sel=document.getElementById('choice'),pairs=D.comparisons.filter(r=>r.metric==='position')
+const label=r=>'Q '+r.Q+' · root '+r.root+' · '+(r.Q===216?'z '+r.z1+' → '+r.z2:'δ '+r.d1+' → '+r.d2)
+pairs.forEach(r=>sel.add(new Option(label(r))))
+function draw(){
+ const r=pairs[sel.selectedIndex],match=a=>['Q','root','z1','z2','d1','d2'].every(k=>a[k]===r[k])
+ const bank=(n)=>a=>a.Q===r.Q&&a.root===r.root&&a.z===r['z'+n]&&a.delta===r['d'+n], x=D.paths.filter(bank(1)),y=D.paths.filter(bank(2)),ev=D.crossings.filter(match),early=D.early.filter(match)
+ const msg=ev.map(a=>a.metric+' ≈ '+a.h.toFixed(7)+(a.stable?'':' (review)'))
+ if(early.length===4)msg.unshift('κ fit ≈ '+early[0].h.toFixed(7))
+ document.getElementById('notes').textContent='Crossings in h　'+(msg.join('　·　')||'No sign bracket in the tested interval')
+ const curve=(name,key,dash='solid')=>({name,x:x.map(a=>a.h),y:y.map((a,i)=>a[key]==null?null:a[key]-x[i][key]),mode:'lines',line:{dash,width:2.4}})
+ function plot(id,data,title){Plotly.react(id,data,{colorway:['#137e78','#c4572b'],font:{color:'#24425a'},margin:{l:83,r:16,b:88,t:10},legend:{orientation:'h',y:-.25},xaxis:{title:id==='c'?'':'Gain offset h',automargin:true},yaxis:{title,zerolinecolor:'#43586a',automargin:true}},{responsive:true,displaylogo:false})}
+ plot('p',[curve('Position','position')],'Δα')
+ plot('b',[curve('Finite','beff'),curve('Cubic model','beff_cubic','dash')],'Δb effective')
+ plot('k',[curve('Graph κ','kappa'),curve('α″ / 2','half_second','dot')],'Difference')
+ plot('c',[1,2].map(n=>{const a=D.jets.find(bank(n));return {name:r.Q===216?'z '+a.z:'δ '+a.delta,type:'bar',x:['C₄','C₅','C₆','C₇','Clock','Total'],y:['mix4','mix5','mix6','mix7','clock3','ch'].map(k=>a[k])}}),'Cubic coefficient')
+}
+sel.selectedIndex=pairs.findIndex(a=>a.root===2&&a.d1===.006&&a.d2===.009);sel.onchange=draw;draw()
+</script></html>

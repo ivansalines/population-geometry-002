@@ -1,0 +1,23 @@
+{
+  "full": true,
+  "python": "3.13.18",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "scipy": "1.17.1",
+  "rows": {
+    "pairs": 114,
+    "events": 48,
+    "focus": 19,
+    "profiles": 2807,
+    "subsets": 28,
+    "laws": 12,
+    "sum_rule": 12,
+    "endpoints": 996,
+    "banks": 4,
+    "scores": 4,
+    "mirrors": 3
+  },
+  "sum_intercept": 0.021715416751024147,
+  "sum_slope": -0.3314679012022189,
+  "mode": "Full server grid"
+}
