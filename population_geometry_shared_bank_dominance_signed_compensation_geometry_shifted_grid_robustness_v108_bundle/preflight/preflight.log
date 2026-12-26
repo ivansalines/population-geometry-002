@@ -1,0 +1,86 @@
+V108 FIXED DESIGN 9283e66d736878e76e4fb34a498a0db1d03f021db92e942dead347d7ac187126
+V108 BANK A 1 / 4
+V108 BANK B 1 / 4
+V108 BANK C 1 / 4
+V108 BANK D 1 / 4
+V108 BANK E 1 / 4
+V108 BANK F 1 / 4
+V108 ROUTE main
+V108 SELECTIVE main A
+V108 SELECTIVE main B
+V108 SELECTIVE main C
+V108 SELECTIVE main D
+V108 SELECTIVE main E
+V108 SELECTIVE main F
+V108 ROUTE alt
+V108 SELECTIVE alt A
+V108 SELECTIVE alt B
+V108 SELECTIVE alt C
+V108 SELECTIVE alt D
+V108 SELECTIVE alt E
+V108 SELECTIVE alt F
+V108 ROUTE shape
+V108 SELECTIVE shape A
+V108 SELECTIVE shape B
+V108 SELECTIVE shape C
+V108 SELECTIVE shape D
+V108 SELECTIVE shape E
+V108 SELECTIVE shape F
+V108 ROUTE coarse
+V108 SELECTIVE coarse A
+V108 SELECTIVE coarse B
+V108 SELECTIVE coarse C
+V108 SELECTIVE coarse D
+V108 SELECTIVE coarse E
+V108 SELECTIVE coarse F
+ route  start  end    shift_rms    full_rmse  relative_rmse  cd_df_rank winner  D_rank  D_relative bank_winner  sign_hits  order_changes        AF        BF        DE
+  main      0 0.25   4.2684e-06 6.814732e-11     0.07013704           3  CD+CF       1  0.04491006           D          0              0    oppose    oppose reinforce
+  main      0  0.5 1.214554e-06  6.56709e-11      0.7232522           7  DE+DF       1   0.1615223           D          3              0 reinforce reinforce    oppose
+  main      0 0.75  3.77978e-06 6.600869e-11      0.3315593           1  CD+DF       1  0.03791825           D          0              0    oppose    oppose reinforce
+  main   0.25  0.5 4.339325e-06 3.334167e-11      0.2509925           1  CD+DF       1  0.03001668           D          0              0    oppose    oppose reinforce
+  main   0.25 0.75 7.842126e-06 7.211198e-11       0.186615           1  CD+DF       1  0.01327775           D          0              0    oppose    oppose reinforce
+  main    0.5 0.75 3.531996e-06 6.632083e-11      0.1146672           1  CD+DF       1  0.02637245           D          0              0    oppose    oppose reinforce
+   alt      0 0.25 3.029301e-05 1.303401e-10       0.599433          27  CD+DE       1  0.01381763           D          3              0 reinforce reinforce    oppose
+   alt      0  0.5 3.515614e-05   9.0593e-11      0.1828191          14  CD+DE       1  0.01155936           D          3              0 reinforce reinforce    oppose
+   alt      0 0.75 3.913376e-05 2.209419e-10      0.1101207           1  CD+DF       1 0.004197923           D          0              0    oppose    oppose reinforce
+   alt   0.25  0.5 6.939972e-06 3.727254e-11       1.695967          92  CD+DE       1   0.0433599           D          0              0    oppose    oppose reinforce
+   alt   0.25 0.75 6.898707e-05 5.310603e-10      0.2009765           2  CD+DE       1 0.006210364           D          0              0    oppose    oppose reinforce
+   alt    0.5 0.75 7.370659e-05 6.452858e-10     0.02896687           1  CD+DF       1 0.004805309           D          0              0    oppose    oppose reinforce
+ shape      0 0.25 5.059179e-05 8.222506e-10       1.004447          62  DE+DF       1  0.08303664           D          3              0 reinforce reinforce    oppose
+ shape      0  0.5  3.84341e-05 7.138552e-10       0.359407           1  CD+DF       1  0.09400369           D          3              0 reinforce reinforce    oppose
+ shape      0 0.75 3.555856e-05  1.03903e-09       1.179669          84  BD+DE       1   0.0651075           D          3              0 reinforce reinforce    oppose
+ shape   0.25  0.5 3.103054e-05 8.609363e-10       1.377621         103  BD+DE       1  0.09379291           D          0              0    oppose    oppose reinforce
+ shape   0.25 0.75 7.516316e-05 1.205197e-09       1.207254         104  BD+DE       1  0.07259476           D          0              0    oppose    oppose reinforce
+ shape    0.5 0.75 4.910553e-05 5.457233e-10      0.9803121          39  DE+DF       1  0.07342339           D          3              0 reinforce reinforce    oppose
+coarse      0 0.25 6.940171e-07 4.194683e-11       2.627797         105  CE+EF       1   0.3342498           D          0              0    oppose    oppose reinforce
+coarse      0  0.5  4.35552e-06 6.631917e-11      0.1402338           1  CD+DF       1  0.02331663           D          3              0 reinforce reinforce    oppose
+coarse      0 0.75  4.06538e-06 6.403578e-11      0.5692078          14  AD+CD       1  0.05922772           D          3              0 reinforce reinforce    oppose
+coarse   0.25  0.5 4.132214e-06 7.381057e-11      0.2995101           2  CD+DE       1  0.05934299           D          3              0 reinforce reinforce    oppose
+coarse   0.25 0.75 3.677993e-06 6.933025e-11      0.1469676           1  CD+DF       1  0.02551485           D          3              0 reinforce reinforce    oppose
+coarse    0.5 0.75 1.327908e-06 5.072829e-11       1.310589         103  CD+DE       1   0.1950608           D          0              0    oppose    oppose reinforce
+ route bank    alone_rms     rest_rms    joint_rms  interaction_rms   alignment  relative_rmse  allocation_rms
+  main    A 3.878807e-08 1.213815e-06 1.214554e-06     8.574051e-11 0.001750313      0.9994343    3.878313e-08
+  main    B 2.939716e-07 1.197701e-06 1.214554e-06     3.203039e-11 -0.06496743       0.986116    2.939775e-07
+  main    C 1.977284e-06 2.455328e-06 1.214554e-06     4.536559e-11   -0.871619       2.021608    1.977278e-06
+  main    D 2.304118e-06 2.011047e-06 1.214554e-06     7.593613e-11  -0.8501023       1.655825     2.30411e-06
+  main    E 6.380683e-07 1.606151e-06 1.214554e-06     9.249686e-11   -0.737611       1.322486    6.380258e-07
+  main    F 6.814625e-07 7.196294e-07 1.214554e-06     3.428735e-11   0.5025069       0.592515    6.814651e-07
+   alt    A 2.144247e-08 3.514151e-05 3.515614e-05     4.885845e-11   0.6826149      0.9995836     2.14295e-08
+   alt    B 2.687935e-07 3.497742e-05 3.515614e-05     7.445473e-11   0.6628764      0.9949155    2.687946e-07
+   alt    C 3.964646e-05 5.590909e-06 3.515614e-05     1.240709e-09   -0.827978      0.1590597    3.964584e-05
+   alt    D 1.091787e-05 4.262428e-05 3.515614e-05     1.212275e-09  -0.7520906       1.212394    1.091839e-05
+   alt    E 5.832689e-06 3.085897e-05 3.515614e-05     7.403142e-11   0.6935219      0.8777701     5.83271e-06
+   alt    F 9.361382e-06  3.87024e-05 3.515614e-05     3.641054e-10  -0.4824101       1.100876    9.361203e-06
+ shape    A 1.586305e-05 4.444232e-05  3.84341e-05     1.433814e-09  -0.5316381       1.156342    1.586253e-05
+ shape    B 2.462327e-05 3.467728e-05  3.84341e-05     2.853681e-09  -0.1942448      0.9023038     2.46227e-05
+ shape    C 2.030876e-05 4.088619e-05  3.84341e-05     3.270442e-09  -0.3654354       1.063799    2.030795e-05
+ shape    D  2.77623e-06 4.076051e-05  3.84341e-05     4.978728e-10  -0.8479967       1.060521    2.776329e-06
+ shape    E 2.228811e-05 5.096028e-05  3.84341e-05     4.004061e-09  -0.7115534       1.325835    2.228982e-05
+ shape    F 4.483021e-05 2.419724e-05  3.84341e-05     4.619785e-09  -0.5152244       0.629614    4.482829e-05
+coarse    A 1.113981e-08 4.346546e-06  4.35552e-06      7.55608e-11   0.8007991      0.9979507    1.117116e-08
+coarse    B 2.237717e-07 4.419061e-06  4.35552e-06      6.00424e-11  -0.3073355       1.014594    2.237554e-07
+coarse    C 1.356244e-06 3.133589e-06  4.35552e-06     9.912237e-11   0.8602364      0.7194477    1.356253e-06
+coarse    D  2.89182e-06 1.871791e-06  4.35552e-06     5.204425e-11   0.6562524      0.4297501    2.891813e-06
+coarse    E 3.369083e-07 4.253092e-06  4.35552e-06     9.585302e-11   0.2679949      0.9764883    3.369423e-07
+coarse    F  1.63384e-06 4.368453e-06  4.35552e-06     9.698861e-11  -0.1949102       1.002976    1.633806e-06
+V108 COMPLETE preflight/run
