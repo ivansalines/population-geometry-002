@@ -1,0 +1,210 @@
+{
+  "curvature.csv": {
+    "key": [
+      "Q",
+      "z",
+      "delta",
+      "root_id"
+    ],
+    "columns": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "alpha",
+      "C4prime",
+      "C5",
+      "C6",
+      "drift",
+      "b4",
+      "b5",
+      "b6",
+      "clock_term",
+      "b_t",
+      "b_h",
+      "second_h",
+      "curvature_h",
+      "ratio",
+      "scale",
+      "C6_check",
+      "A2_S4",
+      "A3_S3",
+      "A4_S2",
+      "A5_S1",
+      "A6_S0"
+    ],
+    "units": "dimensionless, counts for n/count/sign_matches/reversals, percent for _pct",
+    "missing": "t and route_delta blank for inherited roots only",
+    "generator": "scripts/inspect_population_geometry_v101.py",
+    "source": "parent matrix reconstruction and inputs/population_geometry_v100"
+  },
+  "paths.csv": {
+    "key": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "source",
+      "h"
+    ],
+    "columns": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "source",
+      "h",
+      "alpha_obs",
+      "linear",
+      "quadratic",
+      "b_eff",
+      "linear_error",
+      "quad_error",
+      "without_C6_error",
+      "t",
+      "route_delta"
+    ],
+    "units": "dimensionless, counts for n/count/sign_matches/reversals, percent for _pct",
+    "missing": "t and route_delta blank for inherited roots only",
+    "generator": "scripts/inspect_population_geometry_v101.py",
+    "source": "parent matrix reconstruction and inputs/population_geometry_v100"
+  },
+  "windows.csv": {
+    "key": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "h_max",
+      "degree"
+    ],
+    "columns": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "h_max",
+      "degree",
+      "count",
+      "v_fit",
+      "b_fit",
+      "b_error"
+    ],
+    "units": "dimensionless, counts for n/count/sign_matches/reversals, percent for _pct",
+    "missing": "t and route_delta blank for inherited roots only",
+    "generator": "scripts/inspect_population_geometry_v101.py",
+    "source": "parent matrix reconstruction and inputs/population_geometry_v100"
+  },
+  "crossings.csv": {
+    "key": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "h_left"
+    ],
+    "columns": [
+      "Q",
+      "z",
+      "delta",
+      "root_id",
+      "h_left",
+      "h_right",
+      "predicted",
+      "observed"
+    ],
+    "units": "dimensionless, counts for n/count/sign_matches/reversals, percent for _pct",
+    "missing": "t and route_delta blank for inherited roots only",
+    "generator": "scripts/inspect_population_geometry_v101.py",
+    "source": "parent matrix reconstruction and inputs/population_geometry_v100"
+  },
+  "transfer.csv": {
+    "key": [
+      "Q",
+      "root_id",
+      "z_from",
+      "delta_from",
+      "z_to",
+      "delta_to"
+    ],
+    "columns": [
+      "Q",
+      "root_id",
+      "z_from",
+      "z_to",
+      "delta_from",
+      "delta_to",
+      "drift_pct",
+      "b_pct",
+      "bt_pct",
+      "n",
+      "own",
+      "shared_b",
+      "shared_v",
+      "linear",
+      "no_C6"
+    ],
+    "units": "dimensionless, counts for n/count/sign_matches/reversals, percent for _pct",
+    "missing": "t and route_delta blank for inherited roots only",
+    "generator": "scripts/inspect_population_geometry_v101.py",
+    "source": "parent matrix reconstruction and inputs/population_geometry_v100"
+  },
+  "channels.csv": {
+    "key": [
+      "Q",
+      "z",
+      "delta",
+      "version",
+      "branch"
+    ],
+    "columns": [
+      "Q",
+      "z",
+      "delta",
+      "version",
+      "branch",
+      "n",
+      "reversals",
+      "sign_matches"
+    ],
+    "units": "dimensionless, counts for n/count/sign_matches/reversals, percent for _pct",
+    "missing": "t and route_delta blank for inherited roots only",
+    "generator": "scripts/inspect_population_geometry_v101.py",
+    "source": "inputs/channel_pairs.csv"
+  },
+  "definitions": {
+    "Q": "fixed charge",
+    "z": "bank coordinate",
+    "delta": "target_delta",
+    "root_id": "ascending simple quartic root, one based",
+    "alpha": "quartic zero",
+    "C4prime": "weight derivative",
+    "C5": "weighted fifth coefficient",
+    "C6": "weighted sixth coefficient",
+    "drift": "v",
+    "b4": "quartic bending",
+    "b5": "quintic slope contribution",
+    "b6": "direct sixth contribution",
+    "clock_term": "b_h minus b_t",
+    "b_t": "quadratic coefficient in t",
+    "b_h": "quadratic coefficient in h",
+    "second_h": "2 b_h",
+    "curvature_h": "signed graph curvature",
+    "ratio": "b_h/v",
+    "scale": "abs(v/b_h)",
+    "C6_check": "max absolute discrepancy",
+    "A_i_S_j": "area times speed, corrected as in README",
+    "h": "positive gain offset",
+    "t": "weighted arclength at finite root",
+    "alpha_obs": "finite zero",
+    "linear": "tangent or tangent RMSE in transfer",
+    "quadratic": "local prediction",
+    "b_eff": "linear_error/h\u00b2",
+    "errors": "observed minus predicted, without_C6 omits b6",
+    "route_delta": "absolute difference between finite routes",
+    "windows": "degree of scaled polynomial fit on [h_max/4,h_max], b_error fitted minus analytic",
+    "crossings": "bracket endpoints, predicted scale and observed refined balance root",
+    "transfer": "from donor to recipient, pct = 100*(to/from-1), own/shared_b/shared_v/linear/no_C6 are fresh RMSE for h>=0.0005",
+    "channels": "all rows per version and branch, reversal and both_signs_match counts"
+  }
+}

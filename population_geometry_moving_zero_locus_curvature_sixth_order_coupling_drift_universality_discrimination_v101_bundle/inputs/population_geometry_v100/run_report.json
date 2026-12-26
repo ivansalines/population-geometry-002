@@ -1,0 +1,62 @@
+{
+  "classification": "WEIGHTED_ARCLENGTH_QUARTIC_ZERO_LOCUS_V100",
+  "arguments": {
+    "parent_v84": "population_geometry_v84",
+    "parent_v99": "population_geometry_v99",
+    "self_test": false,
+    "out_dir": "population_geometry_v100"
+  },
+  "parent_v84": "db0ab4df0f545de8bb9bcbd5393083ed8509eefd84ca94a8b6dc957e47312116",
+  "subset_manifest": null,
+  "parent_v96": "40daac1356c0e63e18fd066de7b8677cf0167a3ed7543cf7f06459a08559267e",
+  "parent_v98": "3776a8a1abe88ce393ab1a11844e1f6f7d5e27d13f5de8175bfab33609a67829",
+  "parent_v99": "7f9e6e9616de400cf1bcd8440700cb9f8d9df73221918ce20721afc02b8b14eb",
+  "versions": {
+    "python": "3.13.18",
+    "scipy": "1.17.1",
+    "numpy": "2.4.1",
+    "pandas": "3.0.3",
+    "longdouble_epsilon": 1.0842021724855044e-19,
+    "decimal_digits": 44
+  },
+  "rows": {
+    "banks": 4,
+    "branch_checks": 8,
+    "jets": 48,
+    "weights": 1604,
+    "coefficient_zeros": 12,
+    "roots": 6,
+    "profiles": 180,
+    "quadrature": 2880,
+    "moving_zeros": 270,
+    "finite": 270,
+    "windows": 36,
+    "decimal_samples": 72,
+    "zero_fits": 72,
+    "vectors": 32,
+    "independent_checks": 64
+  },
+  "consistent": 4,
+  "fifth_resolved": 6,
+  "limitations": [
+    "Positive gain at fixed radius on the aligned and regular local branches.",
+    "Alpha weights normalized squared speeds. A root cancels one coefficient in this coordinate.",
+    "Small-offset replay uses decimal arithmetic on the same input matrices. Windows overlap.",
+    "Field verification samples the two endpoint responses, separately from transport derivatives."
+  ],
+  "independent_checks": {
+    "rows": 64,
+    "signed_channels": 384,
+    "sign_agreement": 384,
+    "max_physical_error": 1.1189174805406367e-10,
+    "max_absolute_leakage_error": 8.024880759904818e-11,
+    "max_signed_slice_scaled_error": 1.9902935281916963e-09,
+    "radii": [
+      0.0592649167776107,
+      0.0621983069181442,
+      0.0758403080701828,
+      0.0759002202749252
+    ],
+    "scope": "nominal and perturbed fields for hard aligned and regular witnesses at +.00125, +.0025, +.00425 and +.006 with all six signed slices"
+  }
+}

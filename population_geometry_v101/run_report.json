@@ -1,0 +1,16 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "scipy": "1.17.1",
+  "full": true,
+  "rows": {
+    "curvature": 6,
+    "paths": 456,
+    "windows": 48,
+    "channels": 16,
+    "crossings": 2,
+    "transfer": 6
+  },
+  "parent_manifest": "ae1d368c821d5f5c9db0e3f68b4d105666cdba916c3563cce63dc5d98f9cace8"
+}
