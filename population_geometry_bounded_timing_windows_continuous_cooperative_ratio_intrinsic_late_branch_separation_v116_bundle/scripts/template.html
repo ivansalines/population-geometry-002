@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 116 · Timing windows</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><small>POPULATION GEOMETRY &nbsp; / &nbsp; 116</small><h1>Where the window closes</h1><p>__MODE__</p></header>
+<main><div class="row"><section><h2>01 · Window edges</h2><select id="window" style="max-width:100%"></select><p id="edgeNote"></p><div class="chart" id="edge"></div><p>Green passes, red fails and amber remains unresolved. Horizontal position is the coefficient scale.</p></section>
+<section><h2>02 · Cooperative ratio</h2><p id="ratioNote"></p><div class="chart" id="ratio"></div><p>Each dot represents a confirmed schedule. The dotted line marks 1/8. Missing points do not establish infeasibility.</p></section></div>
+<div class="controls"><label>Bridge <select id="link"></select></label><label>Model <select id="model"></select></label></div>
+<div class="row"><section><h2>03 · Equal progress</h2><p id="timeNote"></p><div class="chart" id="time"></div></section>
+<section><h2>04 · Equal fraction of arc</h2><p id="arcNote"></p><div class="chart" id="arc"></div></section></div>
+<section><h2>Resolution check</h2><div class="note" id="checks"></div><p>Signed differences use CF minus EF. Both charts share a vertical scale. Arc length uses the Euclidean metric on the ordered pair of roots. Late means the last quarter of the displayed coordinate.</p></section></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__, el=k=>document.getElementById(k)
+function opts(k,a){el(k).innerHTML=a.map(([v,l])=>'<option value="'+v+'">'+l+'</option>').join('');el(k).value=String(a[0][0])}
+function plot(k,traces,x,y,extra={}){
+ Plotly.react(k,traces,{margin:{l:78,t:32,r:20,b:62},font:{family:'system-ui',color:'#17384b'},colorway:['#00766d','#dc7147'],xaxis:{title:x},yaxis:{title:y},legend:{orientation:'h',y:1.16},...extra},{responsive:true,displaylogo:false})}
+function windowPlot(){
+ const w=data.windows[+el('window').value],a=data.edges.filter(r=>r.x===w.x&&r.y===w.y&&r.ray===w.ray)
+ el('edgeNote').textContent=w.verified?'Opening '+w.opening.toPrecision(8)+' · Closing '+w.closing.toPrecision(8)+(w.interior_ok?' · Interior probes passed':' · Inspect interior'):'Edge replay inconclusive'
+ plot('edge',[{x:a.map(r=>r.radius),y:a.map(r=>r.status),text:a.map(r=>r.model+' · t '+r.t),mode:'markers',marker:{size:9,color:a.map(r=>({covered:'#04786d',failed:'#c34c42',unresolved:'#cf931f'})[r.status])}}],'Radius','')
+}
+function traces(){
+ const match=r=>String(r.x)===el('link').value&&r.model===el('model').value,a=data.profiles.filter(match),s=data.separation.filter(match)
+ const m=1.1*Math.max(1e-12,...a.map(r=>Math.max(Math.abs(r.delta1),Math.abs(r.delta2))))
+ for(const k of ['time','arc']){
+ let q=a.filter(r=>r.mode===k),b=s.filter(r=>r.mode===k).pop()
+ el(k+'Note').textContent='Peak '+b.peak.toPrecision(6)+' · p'+b.root+' at '+b.position.toFixed(5)
+ plot(k,[1,2].map(j=>({x:q.map(r=>r.position),y:q.map(r=>r['delta'+j]),name:'Δp'+j,mode:'lines'})),k==='time'?'Progress t':'Arc fraction s','Δp',{yaxis:{title:'Δp',range:[-m,m]}})
+ }
+ el('checks').innerHTML=s.filter(r=>r.mode==='arc').map(r=>'N = '+r.n+' · arc peak '+r.peak.toExponential(6)+' · RMS '+r.rms.toExponential(6)+' · lengths '+r.length_CF.toFixed(7)+' / '+r.length_EF.toFixed(7)).join('<br>')
+}
+opts('window',data.windows.map((w,i)=>[i,w.x+' → '+w.y+' · '+w.ray]))
+opts('link',data.separation.filter(r=>r.mode==='arc'&&r.n===data.profiles[0].n&&r.model===data.profiles[0].model).map(r=>[r.x,r.x+' → '+r.y]))
+opts('model',[...new Set(data.separation.map(r=>r.model))].map(v=>[v,v]))
+const first=data.ratios[0];el('ratioNote').textContent=first.x+' → '+first.y+' · DE advance with partner delay'
+plot('ratio',['CF','EF'].map((name,i)=>{const a=data.ratios.filter(r=>r.partner===name&&r.spread>=0);return {name,mode:'markers',x:a.map(r=>r.ratio),y:a.map(r=>r.spread),marker:{symbol:i?'cross':'circle-open',size:8}}}),'Delay / advance','Clock spread',{shapes:[{type:'line',x0:.125,x1:.125,y0:0,y1:1,yref:'paper',line:{dash:'dot',color:'#7a8895'}}]})
+el('window').onchange=windowPlot;el('link').onchange=el('model').onchange=traces;windowPlot();traces()
+</script></html>

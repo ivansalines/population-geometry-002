@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "python": "3.12.16",
+  "design": "e5c7b865633360ea12992331775ab6e862cc7236bec59fc23344813035c6cee1",
+  "parent": null,
+  "workers": 1,
+  "rows": {
+    "windows": 1,
+    "edges": 17,
+    "separation": 6,
+    "profiles": 130,
+    "ratios": 16,
+    "grid": 155
+  }
+}

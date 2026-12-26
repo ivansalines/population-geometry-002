@@ -1,0 +1,368 @@
+{
+  "windows.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "v115 signed direction"
+      },
+      "lower_out": {
+        "unit": "dimensionless",
+        "meaning": "lower exterior radius"
+      },
+      "opening": {
+        "unit": "dimensionless",
+        "meaning": "lower interior radius"
+      },
+      "closing": {
+        "unit": "dimensionless",
+        "meaning": "upper interior radius"
+      },
+      "upper_out": {
+        "unit": "dimensionless",
+        "meaning": "upper exterior radius"
+      },
+      "width": {
+        "unit": "dimensionless",
+        "meaning": "closing minus opening"
+      },
+      "verified": {
+        "unit": "binary",
+        "meaning": "four edge samples replayed"
+      },
+      "interior_ok": {
+        "unit": "binary",
+        "meaning": "edge replay plus all tested interior samples passed"
+      },
+      "open_gap": {
+        "unit": "diagnostic p",
+        "meaning": "gap at opening"
+      },
+      "close_gap": {
+        "unit": "diagnostic p",
+        "meaning": "gap at closing"
+      },
+      "open_margin": {
+        "unit": "diagnostic p",
+        "meaning": "boundary margin at opening"
+      },
+      "close_margin": {
+        "unit": "diagnostic p",
+        "meaning": "boundary margin at closing"
+      },
+      "uncertain": {
+        "unit": "count",
+        "meaning": "unresolved points on this scan"
+      }
+    },
+    "filter": "all archived bounded runs",
+    "source": "v115 scan and partners with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v116.py",
+    "missing": "-1 marks unavailable nonnegative metrics. Delta fields are signed. Ignore edge estimates when verified is zero."
+  },
+  "edges.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray",
+      "radius"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "v115 signed direction"
+      },
+      "radius": {
+        "unit": "dimensionless",
+        "meaning": "scale multiplying direction"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, unresolved or failed"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model for screen"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress of sampled minimum gap or first encountered failure"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation, on selected schedule for ratios"
+      },
+      "margin": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled distance to either boundary"
+      }
+    },
+    "filter": "all edge probes",
+    "source": "v115 scan and partners with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v116.py",
+    "missing": "-1 marks unavailable nonnegative metrics. Delta fields are signed. Ignore edge estimates when verified is zero."
+  },
+  "separation.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "n"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model for screen"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "length_CF": {
+        "unit": "diagnostic p",
+        "meaning": "CF polyline length"
+      },
+      "length_EF": {
+        "unit": "diagnostic p",
+        "meaning": "EF polyline length"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root difference"
+      },
+      "position": {
+        "unit": "fraction",
+        "meaning": "progress or arc fraction, peak location for separation"
+      },
+      "root": {
+        "unit": "count",
+        "meaning": "ordered root at largest difference"
+      },
+      "rms": {
+        "unit": "diagnostic p",
+        "meaning": "RMS over both roots and all positions"
+      },
+      "late": {
+        "unit": "diagnostic p",
+        "meaning": "peak from 0.75 inclusive"
+      },
+      "early": {
+        "unit": "diagnostic p",
+        "meaning": "peak before 0.75"
+      }
+    },
+    "filter": "three cooperative bridges at full strength",
+    "source": "v115 scan and partners with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v116.py",
+    "missing": "-1 marks unavailable nonnegative metrics. Delta fields are signed. Ignore edge estimates when verified is zero."
+  },
+  "profiles.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "position"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model for screen"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "position": {
+        "unit": "fraction",
+        "meaning": "progress or arc fraction, peak location for separation"
+      },
+      "cf1": {
+        "unit": "diagnostic p",
+        "meaning": "first CF root"
+      },
+      "cf2": {
+        "unit": "diagnostic p",
+        "meaning": "second CF root"
+      },
+      "ef1": {
+        "unit": "diagnostic p",
+        "meaning": "first EF root"
+      },
+      "ef2": {
+        "unit": "diagnostic p",
+        "meaning": "second EF root"
+      },
+      "delta1": {
+        "unit": "diagnostic p",
+        "meaning": "first root CF minus EF"
+      },
+      "delta2": {
+        "unit": "diagnostic p",
+        "meaning": "second root CF minus EF"
+      }
+    },
+    "filter": "finest grid only",
+    "source": "v115 scan and partners with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v116.py",
+    "missing": "-1 marks unavailable nonnegative metrics. Delta fields are signed. Ignore edge estimates when verified is zero."
+  },
+  "ratios.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "partner",
+      "ratio"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "partner": {
+        "unit": "label",
+        "meaning": "CF or EF delayed"
+      },
+      "ratio": {
+        "unit": "dimensionless",
+        "meaning": "delay magnitude divided by positive advance, limiting direction at zero"
+      },
+      "advance": {
+        "unit": "dimensionless",
+        "meaning": "first confirmed DE strength"
+      },
+      "delay": {
+        "unit": "dimensionless",
+        "meaning": "corresponding delay magnitude"
+      },
+      "previous_fail": {
+        "unit": "dimensionless",
+        "meaning": "last densely failed strength below advance"
+      },
+      "spread": {
+        "unit": "fraction",
+        "meaning": "max pairwise clock difference at t=0.5"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation, on selected schedule for ratios"
+      },
+      "uncertain": {
+        "unit": "count",
+        "meaning": "unresolved points on this scan"
+      }
+    },
+    "filter": "adaptive direction search",
+    "source": "v115 scan and partners with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v116.py",
+    "missing": "-1 marks unavailable nonnegative metrics. Delta fields are signed. Ignore edge estimates when verified is zero."
+  },
+  "grid.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "partner",
+      "ratio",
+      "amplitude"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "partner": {
+        "unit": "label",
+        "meaning": "CF or EF delayed"
+      },
+      "ratio": {
+        "unit": "dimensionless",
+        "meaning": "delay magnitude divided by positive advance, limiting direction at zero"
+      },
+      "amplitude": {
+        "unit": "dimensionless",
+        "meaning": "tested DE strength"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, unresolved or failed"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "reconstruction or limiting model for screen"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress of sampled minimum gap or first encountered failure"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation, on selected schedule for ratios"
+      },
+      "margin": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled distance to either boundary"
+      },
+      "dense": {
+        "unit": "binary",
+        "meaning": "dense timing replay"
+      }
+    },
+    "filter": "tested amplitudes",
+    "source": "v115 scan and partners with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v116.py",
+    "missing": "-1 marks unavailable nonnegative metrics. Delta fields are signed. Ignore edge estimates when verified is zero."
+  }
+}
