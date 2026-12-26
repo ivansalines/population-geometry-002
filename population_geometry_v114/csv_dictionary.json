@@ -1,0 +1,240 @@
+{
+  "bridges.csv": {
+    "primary_key": [
+      "x",
+      "y"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "prior": {
+        "unit": "label",
+        "meaning": "v113 status"
+      },
+      "linear": {
+        "unit": "label",
+        "meaning": "refined straight status"
+      },
+      "tested": {
+        "unit": "count",
+        "meaning": "schedules including straight"
+      },
+      "covered": {
+        "unit": "count",
+        "meaning": "all covered schedules"
+      },
+      "singles": {
+        "unit": "count",
+        "meaning": "passing schedules changing one clock"
+      },
+      "doubles": {
+        "unit": "count",
+        "meaning": "passing schedules changing two clocks"
+      },
+      "winner": {
+        "unit": "count",
+        "meaning": "selected trial ID or -1"
+      },
+      "schedule": {
+        "unit": "label",
+        "meaning": "signed clock strengths, positive earlier, negative later"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "largest sampled absolute root shift across reconstructions"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation across reconstructions"
+      }
+    },
+    "filter": "22 rejected, 3 unresolved and one covered control or synthetic",
+    "source": "v113 links and samples with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v114.py",
+    "missing": "-1 marks invalid root fields, failed metrics or no winner. Signed diagnostics may legitimately be negative."
+  },
+  "trials.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "trial"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "trial": {
+        "unit": "count",
+        "meaning": "zero-based trial, 0 straight"
+      },
+      "schedule": {
+        "unit": "label",
+        "meaning": "signed clock strengths, positive earlier, negative later"
+      },
+      "changed": {
+        "unit": "count",
+        "meaning": "number of altered clocks"
+      },
+      "amplitude": {
+        "unit": "dimensionless",
+        "meaning": "sum of absolute clock strengths"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "covered, unresolved or failed"
+      },
+      "peak": {
+        "unit": "diagnostic p",
+        "meaning": "largest sampled absolute root shift across reconstructions"
+      },
+      "gap": {
+        "unit": "diagnostic p",
+        "meaning": "smallest sampled separation across reconstructions"
+      },
+      "reason": {
+        "unit": "label",
+        "meaning": "first decisive failing or unresolved model or none"
+      }
+    },
+    "filter": "all prespecified schedules",
+    "source": "v113 links and samples with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v114.py",
+    "missing": "-1 marks invalid root fields, failed metrics or no winner. Signed diagnostics may legitimately be negative."
+  },
+  "events.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "left"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "v110 reconstruction or synthetic"
+      },
+      "left": {
+        "unit": "fraction",
+        "meaning": "lower transition bracket"
+      },
+      "right": {
+        "unit": "fraction",
+        "meaning": "upper transition bracket"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress coordinate or transition midpoint"
+      },
+      "before": {
+        "unit": "count",
+        "meaning": "root count before transition"
+      },
+      "after": {
+        "unit": "count",
+        "meaning": "root count after transition"
+      },
+      "p": {
+        "unit": "diagnostic p",
+        "meaning": "candidate event location"
+      },
+      "residual": {
+        "unit": "dimensionless",
+        "meaning": "signed sum divided by absolute term sum"
+      },
+      "slope": {
+        "unit": "dimensionless",
+        "meaning": "normalized first p derivative"
+      },
+      "curvature": {
+        "unit": "dimensionless",
+        "meaning": "normalized second p derivative"
+      },
+      "transverse": {
+        "unit": "dimensionless",
+        "meaning": "signed endpoint difference divided by total absolute endpoint term mass"
+      },
+      "kind": {
+        "unit": "label",
+        "meaning": "fold_candidate, boundary or uncertain"
+      }
+    },
+    "filter": "observed straight count changes",
+    "source": "v113 links and samples with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v114.py",
+    "missing": "-1 marks invalid root fields, failed metrics or no winner. Signed diagnostics may legitimately be negative."
+  },
+  "profiles.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "trial",
+      "t"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "v110 reconstruction or synthetic"
+      },
+      "trial": {
+        "unit": "count",
+        "meaning": "zero-based trial, 0 straight"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "progress coordinate or transition midpoint"
+      },
+      "roots": {
+        "unit": "count",
+        "meaning": "detected simple interior roots"
+      },
+      "near": {
+        "unit": "dimensionless",
+        "meaning": "1 for ambiguity, else 0"
+      },
+      "p1": {
+        "unit": "diagnostic p",
+        "meaning": "earlier valid root"
+      },
+      "p2": {
+        "unit": "diagnostic p",
+        "meaning": "later valid root"
+      },
+      "error": {
+        "unit": "diagnostic p",
+        "meaning": "maximum absolute root shift relative to full reference for this model"
+      }
+    },
+    "filter": "straight and selected paths with refinement samples",
+    "source": "v113 links and samples with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v114.py",
+    "missing": "-1 marks invalid root fields, failed metrics or no winner. Signed diagnostics may legitimately be negative."
+  }
+}

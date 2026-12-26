@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "python": "3.12.16",
+  "design": "b62b4139eeeae59b954270c33b4c715f31fb98edd1bb3c1d4bf9e26db46480f6",
+  "parent": null,
+  "rows": {
+    "events": 2,
+    "trials": 169,
+    "bridges": 1,
+    "profiles": 258
+  }
+}

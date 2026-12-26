@@ -1,0 +1,53 @@
+V114 BRIDGE 1 / 26 14977 16513 failed
+V114 failed 2 covered 78
+V114 BRIDGE 2 / 26 29381 16513 failed
+V114 failed 15 covered 10
+V114 BRIDGE 3 / 26 29385 16513 failed
+V114 failed 11 covered 10
+V114 BRIDGE 4 / 26 14979 16515 failed
+V114 failed 2 covered 78
+V114 BRIDGE 5 / 26 29383 16515 failed
+V114 failed 8 covered 28
+V114 BRIDGE 6 / 26 29387 16515 failed
+V114 failed 7 covered 28
+V114 BRIDGE 7 / 26 14980 16516 failed
+V114 failed 7 covered 18
+V114 BRIDGE 8 / 26 29388 16516 covered
+V114 covered 16 covered 0
+V114 BRIDGE 9 / 26 14982 16518 failed
+V114 failed 4 covered 20
+V114 BRIDGE 10 / 26 29383 16518 failed
+V114 failed 13 covered 26
+V114 BRIDGE 11 / 26 29390 16518 failed
+V114 failed 11 covered 26
+V114 BRIDGE 12 / 26 29385 16520 unresolved
+V114 covered 9 covered 0
+V114 BRIDGE 13 / 26 29388 16520 unresolved
+V114 covered 10 covered 0
+V114 BRIDGE 14 / 26 16001 17537 failed
+V114 failed 2 covered 78
+V114 BRIDGE 15 / 26 30405 17537 failed
+V114 failed 9 covered 26
+V114 BRIDGE 16 / 26 30409 17537 failed
+V114 failed 7 covered 28
+V114 BRIDGE 17 / 26 16004 17540 failed
+V114 failed 4 covered 20
+V114 BRIDGE 18 / 26 30405 17540 failed
+V114 failed 14 covered 26
+V114 BRIDGE 19 / 26 30412 17540 failed
+V114 failed 12 covered 26
+V114 BRIDGE 20 / 26 16006 17542 failed
+V114 failed 4 covered 22
+V114 BRIDGE 21 / 26 30407 17542 failed
+V114 failed 10 covered 28
+V114 BRIDGE 22 / 26 30414 17542 failed
+V114 failed 8 covered 28
+V114 BRIDGE 23 / 26 31581 20765 unresolved
+V114 unresolved 0 covered -1
+V114 BRIDGE 24 / 26 16227 21875 failed
+V114 failed 24 covered 2
+V114 BRIDGE 25 / 26 16230 21878 failed
+V114 failed 25 covered 2
+V114 BRIDGE 26 / 26 16234 21882 failed
+V114 failed 22 covered 2
+V114 COMPLETE population_geometry_v114
