@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 108 · Shared-bank dominance</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　108　 ·　 __MODE__</small>
+<h1>Shared-Bank Dominance, Signed Compensation Geometry &amp; Shifted-Grid Robustness Audit</h1>
+<p>W4 · Q = 1269 · z = 14 · channel 1. __DESC__</p></main></header>
+<main><div class="controls"><label>Route　<select id="route"><option value="main">Cubic</option><option value="alt">Direct transport</option><option value="coarse">Double step</option><option value="shape">PCHIP</option></select></label>
+<label>Grid origins　<select id="contrast"></select></label><label>Target　<select id="pair"></select></label></div>
+<div class="stats"><article><small>CD + DF rank</small><b id="r"></b><span id="err"></span></article>
+<article><small>Five D terms · rank</small><b id="d"></b><span id="de"></span></article>
+<article><small>Expected signs matched</small><b id="s"></b><span id="se"></span></article></div>
+<p>Grid origins are fractions of a gain step. λ blends the gain and length clocks. Each point below tracks a zero of a projected crossing residual. All vertical shifts are in millionths of λ.</p>
+<div class="row"><section><small>01　/　All 15 targets</small><h2>Which shifts do two terms explain?</h2><div class="chart" id="shifts"></div><p>Choose a target above or click its marker. All reconstructions use fixed unit weights.</p></section>
+<section><small>02　/　Signed contributions</small><h2 id="signed"></h2><div class="chart" id="ledger"></div><div class="note" id="cancel"></div></section>
+<section><small>03　/　Equal-size sets</small><h2>Five terms at each bank</h2><div class="chart" id="sets"></div><p>Shorter bars mean closer agreement with the measured shift. The second series omits those five terms and keeps the remaining ten.</p></section>
+<section><small>04　/　Grid origin</small><h2>How stable is the ranking?</h2><div class="chart" id="stability"></div><p id="all"></p></section>
+<section><small>05　/　Selected target</small><h2 id="phaseTitle"></h2><div class="chart" id="origins"></div><p>Changes are relative to the zero-origin grid. Each marker represents a new root solve.</p></section>
+<section><small>06　/　Linked signs</small><h2>When do CD and DF reinforce?</h2><div class="chart" id="signs"></div><p>AF and BF each project one adjacent and one disjoint source. DE projects two adjacent sources. The three sign tests are linked by the projection geometry.</p></section></div>
+<h2>Move one bank at a time</h2>
+<div class="controls"><label>Shifted bank　<select id="bank"></select></label><p>Fixed contrast 0 → ½ for the selected route. All residual zeros are solved again.</p></div>
+<div class="row"><section><small>07　/　Selective shift</small><h2>Bank, complement and joint response</h2><div class="chart" id="responses"></div><div class="note" id="cos"></div></section>
+<section><small>08　/　Selected target</small><h2 id="impactTitle"></h2><div class="chart" id="impact"></div><p>Each bar moves just one bank. The joint value moves all six. This intervention changes the sampling of each curve while retaining its matrices.</p></section></div>
+<p>Relative error = RMS of reconstruction error divided by RMS of measured shifts. The six contrasts share four grids. Rankings describe this numerical experiment and cannot establish a physical symmetry.</p>
+</main><script>__PLOT__</script>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), txt=(id,s)=>el(id).textContent=s
+const ink='#193953',teal='#008577',coral='#cb5633',blue='#538bc8',purple='#7b62ac'
+const labels=r=>r.start+' → '+r.end, pct=x=>(100*x).toFixed(2)+'%',u=x=>(1e6*x).toPrecision(4)
+function options(id,vals,v){el(id).innerHTML=vals.map(x=>'<option>'+x+'</option>').join('');el(id).value=v}
+options('contrast',data.summary.slice(0,6).map(labels),'0 → 0.5')
+options('pair',data.balance.slice(0,15).map(r=>r.pair),'DE')
+options('bank',[...'ABCDEF'],'D')
+function trace(name,x,y,c,type='scatter'){
+ return {name,x,y,...(type==='bar'?{type,marker:{color:c}}:{type:'scatter',mode:type==='dot'?'markers':'lines+markers',line:{color:c},marker:{size:type==='dot'?11:6,color:c}})}
+}
+function draw(id,d,title='Δλ × 10⁶',extra={}){
+ Plotly.react(id,d,{autosize:true,margin:{l:65,t:12,r:14,b:68},font:{family:'system-ui',color:ink,size:11},
+ legend:{orientation:'h',y:-.26},showlegend:d.length>1,hovermode:'x unified',
+ xaxis:{type:'category',automargin:true},yaxis:{title:{text:title},gridcolor:'#e4eef0',zerolinecolor:'#91acae',automargin:true},...extra},
+ {responsive:true,displaylogo:false,displayModeBar:false})
+}
+function update(){
+ const route=el('route').value,p=el('pair').value,c=el('contrast').value,k=el('bank').value
+ const list=id=>data[id].filter(r=>r.route===route), at=id=>list(id).filter(r=>labels(r)===c)
+ const f=at('summary')[0],g=at('balance'),x=g.map(r=>r.pair),a=g.find(r=>r.pair===p),b=at('banks').sort((v,w)=>v.bank.localeCompare(w.bank))
+ txt('r',f.cd_df_rank+' / 105');txt('err',pct(f.relative_rmse)+' error · best '+f.winner)
+ txt('d',f.D_rank+' / 6');txt('de',pct(f.D_relative)+' error · best '+f.bank_winner)
+ txt('s',f.sign_hits+' / 3');txt('se','AF '+f.AF+' · BF '+f.BF+' · DE '+f.DE)
+ const dset=data.network.filter(r=>r.route===route&&labels(r)===c&&r.source.includes('D'))
+ draw('shifts',[trace('Measured',x,g.map(r=>r.shift*1e6),ink),trace('CD + DF',x,g.map(r=>(r.CD+r.DF)*1e6),coral),trace('D set',x,x.map(j=>dset.filter(r=>r.pair===j).reduce((s,r)=>s+r.contribution*1e6,0)),teal)])
+ txt('signed',p+' · CD and DF '+a.relation)
+ draw('ledger',[trace('Shift',['CD','DF','Other 13','All 15','Measured'],[a.CD,a.DF,a.remainder,a.estimate,a.shift].map(v=>1e6*v),[blue,coral,purple,teal,ink],'bar')])
+ txt('cancel','Cancellation within CD + DF　'+pct(a.cancellation)+'　·　net '+u(a.CD+a.DF)+' × 10⁻⁶')
+ draw('sets',[['Keep five','relative_rmse',teal],['Omit five','without_rmse',blue]].map(([n,j,col])=>trace(n,b.map(r=>r.bank),b.map(r=>r[j]*100),col,'bar')),'Relative RMS error (%)')
+ const h=list('summary'),l=h.map(labels)
+ draw('stability',[trace('CD + DF',l,h.map(r=>r.cd_df_rank),coral,'dot')],'Rank out of 105',{yaxis:{range:[109,-3],tickvals:[1,25,50,75,105],title:{text:'Rank out of 105'}}})
+ txt('all','CD + DF rank first in '+h.filter(r=>r.cd_df_rank===1).length+' of 6 contrasts. The D set ranks first in '+h.filter(r=>r.D_rank===1).length+' of 6.')
+ const z=list('phase_roots').filter(r=>r.pair===p)
+ txt('phaseTitle',p+' · shift from λ = '+z[0].zero.toFixed(8))
+ draw('origins',[trace(p,z.map(r=>r.phase),z.map(r=>1e6*(r.zero-z[0].zero)),teal,'dot')])
+ draw('signs',['reinforce','oppose','zero'].map((v,i)=>{let xx=[],yy=[]
+ for(let a of h)for(let j of ['DE','BF','AF'])if(a[j]===v){xx.push(labels(a));yy.push(j)}
+ return trace(v,xx,yy,[teal,coral,ink][i],'dot')}).filter(t=>t.x.length),'Target',{hovermode:'closest',xaxis:{type:'category',categoryorder:'array',categoryarray:l,automargin:true},yaxis:{type:'category',categoryorder:'array',categoryarray:['DE','BF','AF']}})
+ const m=list('hybrids'),v=m.filter(r=>r.bank===k),w=m.filter(r=>r.pair===p),t=list('selective').find(r=>r.bank===k)
+ draw('responses',[[k,'alone',blue],['Other five','rest',coral],['Joint','joint',ink]].map(([n,j,col])=>trace(n,x,v.map(r=>1e6*r[j]),col)))
+ txt('cos','Cosine '+t.alignment.toFixed(4)+'　·　RMS × 10⁶　'+k+' '+u(t.alone_rms)+'　joint '+u(t.joint_rms))
+ txt('impactTitle',p+' · isolated bank responses')
+ draw('impact',[trace(p,[...w.map(r=>r.bank),'Joint'],[...w.map(r=>r.alone),w[0].joint].map(r=>r*1e6),[...w.map(r=>r.bank===k?teal:blue),ink],'bar')])
+}
+for(const id of ['bank','contrast','pair','route'])el(id).onchange=update
+update()
+el('shifts').on('plotly_click',e=>{el('pair').value=e.points[0].x;update()})
+</script></html>

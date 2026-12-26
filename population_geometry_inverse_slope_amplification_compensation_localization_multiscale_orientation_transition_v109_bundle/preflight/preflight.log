@@ -1,0 +1,13 @@
+V109 DESIGN da32d479f8e504dccbe384819b3d3747365a312df2483e8acc2252c55a7f2692
+V109 SCALE main 4
+V109 SCALE main 6
+V109 SCALE main 8
+V109 SCALE main 16
+V109 SCALE main 32
+route  stride  cos_fixed  cos_linear  cos_shift  DE_fixed  DE_shift  cos_shift_no_DE  first_power
+ main       4  -0.446120   -0.606517  -0.606522  0.065428  0.821102        -0.054378    -1.000000
+ main       6   0.794852   -0.268491  -0.268501  0.048401  0.670619         0.848438     0.698979
+ main       8   0.802768    0.447113   0.447028  0.012138  0.241234         0.892170    -1.000000
+ main      16  -0.795766   -0.850094  -0.850102  0.033249  0.539122        -0.857220    -1.000000
+ main      32   0.875335    0.656236   0.656252  0.003313  0.083388         0.944233    -1.000000
+V109 COMPLETE preflight/run

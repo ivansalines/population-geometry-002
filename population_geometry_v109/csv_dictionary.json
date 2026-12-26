@@ -1,0 +1,475 @@
+{
+  "summary.csv": {
+    "primary_key": [
+      "route",
+      "contrast",
+      "stride"
+    ],
+    "columns": {
+      "route": {
+        "unit": "label",
+        "meaning": "main cubic, shape PCHIP, alt direct transport plus cubic"
+      },
+      "contrast": {
+        "unit": "label",
+        "meaning": "half step, quarter step, fixed 1/512000"
+      },
+      "stride": {
+        "unit": "count",
+        "meaning": "spacing in 1/256000 ticks"
+      },
+      "pitch": {
+        "unit": "gain",
+        "meaning": "grid spacing"
+      },
+      "offset": {
+        "unit": "gain",
+        "meaning": "positive displacement of origin"
+      },
+      "n0": {
+        "unit": "count",
+        "meaning": "reference knots per bank"
+      },
+      "n1": {
+        "unit": "count",
+        "meaning": "shifted knots per bank"
+      },
+      "cos_fixed": {
+        "unit": "dimensionless",
+        "meaning": "fixed residual alignment"
+      },
+      "cos_linear": {
+        "unit": "dimensionless",
+        "meaning": "predicted alignment"
+      },
+      "cos_shift": {
+        "unit": "dimensionless",
+        "meaning": "measured alignment"
+      },
+      "cos_fixed_no_DE": {
+        "unit": "dimensionless",
+        "meaning": "fixed alignment ignoring DE"
+      },
+      "cos_shift_no_DE": {
+        "unit": "dimensionless",
+        "meaning": "shift alignment ignoring DE"
+      },
+      "slope_effect": {
+        "unit": "dimensionless",
+        "meaning": "linear minus fixed cosine"
+      },
+      "nonlinear_gap": {
+        "unit": "dimensionless",
+        "meaning": "measured minus linear cosine including numerical error"
+      },
+      "DE_fixed": {
+        "unit": "dimensionless",
+        "meaning": "DE fixed share"
+      },
+      "DE_pred": {
+        "unit": "dimensionless",
+        "meaning": "DE predicted share"
+      },
+      "DE_shift": {
+        "unit": "dimensionless",
+        "meaning": "DE observed share"
+      },
+      "effective_fixed": {
+        "unit": "dimensionless",
+        "meaning": "inverse sum of squared fixed shares"
+      },
+      "effective_shift": {
+        "unit": "dimensionless",
+        "meaning": "inverse sum of squared shift shares"
+      },
+      "leader_fixed": {
+        "unit": "label",
+        "meaning": "largest absolute product before weighting"
+      },
+      "leader_shift": {
+        "unit": "label",
+        "meaning": "largest measured absolute product share"
+      },
+      "weakest": {
+        "unit": "label",
+        "meaning": "smallest absolute slope"
+      },
+      "max_slope_change": {
+        "unit": "dimensionless",
+        "meaning": "maximum relative slope change at half step"
+      },
+      "cos_step_check": {
+        "unit": "dimensionless",
+        "meaning": "linear cosine using half derivative step"
+      },
+      "linear_error": {
+        "unit": "dimensionless",
+        "meaning": "worst of D and rest RMS errors divided by own measurement RMS"
+      },
+      "share_TV": {
+        "unit": "dimensionless",
+        "meaning": "half L1 difference of predicted and measured shares"
+      },
+      "rms_D": {
+        "unit": "λ",
+        "meaning": "RMS D displacement"
+      },
+      "rms_rest": {
+        "unit": "λ",
+        "meaning": "RMS other five displacement"
+      },
+      "rms_joint": {
+        "unit": "λ",
+        "meaning": "RMS joint displacement"
+      },
+      "rms_mixed": {
+        "unit": "λ",
+        "meaning": "RMS joint minus isolated displacements"
+      },
+      "fixed_mixed": {
+        "unit": "aligned clock",
+        "meaning": "RMS of joint minus both increments"
+      },
+      "order_changes": {
+        "unit": "count",
+        "meaning": "joint ranks differing from reference"
+      },
+      "replay_max": {
+        "unit": "λ",
+        "meaning": "largest absolute displacement deviation from v108 at anchors, −1 elsewhere"
+      },
+      "opposite_signs": {
+        "unit": "dimensionless",
+        "meaning": "1 if resolved fixed and measured signs oppose, else 0"
+      },
+      "root_count": {
+        "unit": "count",
+        "meaning": "sampled sign brackets or exact zeros in power"
+      },
+      "first_power": {
+        "unit": "dimensionless",
+        "meaning": "first bracketed or sampled zero, −1 absent"
+      },
+      "last_power": {
+        "unit": "dimensionless",
+        "meaning": "last bracketed or sampled zero, −1 absent"
+      }
+    },
+    "sign": "shifted minus original, absolute product shares normalized within comparison",
+    "filter": "all designed samples, adjacent uses successive available strides",
+    "missing": "none, −1 sentinel only for unavailable replay_max and power roots",
+    "source": "v108 fresh.csv in preflight, v109 fresh.csv on server",
+    "generator": "scripts/inspect_population_geometry_v109.py"
+  },
+  "targets.csv": {
+    "primary_key": [
+      "route",
+      "contrast",
+      "stride",
+      "pair"
+    ],
+    "columns": {
+      "route": {
+        "unit": "label",
+        "meaning": "main cubic, shape PCHIP, alt direct transport plus cubic"
+      },
+      "contrast": {
+        "unit": "label",
+        "meaning": "half step, quarter step, fixed 1/512000"
+      },
+      "stride": {
+        "unit": "count",
+        "meaning": "spacing in 1/256000 ticks"
+      },
+      "pitch": {
+        "unit": "gain",
+        "meaning": "grid spacing"
+      },
+      "offset": {
+        "unit": "gain",
+        "meaning": "positive displacement of origin"
+      },
+      "pair": {
+        "unit": "label",
+        "meaning": "target edge"
+      },
+      "zero": {
+        "unit": "λ",
+        "meaning": "original blend zero"
+      },
+      "slope": {
+        "unit": "aligned clock per λ",
+        "meaning": "centered derivative with step 1e-4"
+      },
+      "slope_half": {
+        "unit": "aligned clock per λ",
+        "meaning": "centered derivative with step 5e-5"
+      },
+      "inverse_slope": {
+        "unit": "λ per aligned clock",
+        "meaning": "reciprocal absolute slope"
+      },
+      "fixed_D": {
+        "unit": "aligned clock",
+        "meaning": "D residual increment"
+      },
+      "fixed_rest": {
+        "unit": "aligned clock",
+        "meaning": "other five increment"
+      },
+      "fixed_joint": {
+        "unit": "aligned clock",
+        "meaning": "all banks increment"
+      },
+      "pred_D": {
+        "unit": "λ",
+        "meaning": "linear D shift"
+      },
+      "pred_rest": {
+        "unit": "λ",
+        "meaning": "linear other five shift"
+      },
+      "D_shift": {
+        "unit": "λ",
+        "meaning": "measured D shift"
+      },
+      "rest_shift": {
+        "unit": "λ",
+        "meaning": "measured other five shift"
+      },
+      "joint": {
+        "unit": "λ",
+        "meaning": "measured all-bank shift"
+      },
+      "fixed_share": {
+        "unit": "dimensionless",
+        "meaning": "absolute residual product share"
+      },
+      "pred_share": {
+        "unit": "dimensionless",
+        "meaning": "absolute linear product share"
+      },
+      "shift_share": {
+        "unit": "dimensionless",
+        "meaning": "absolute measured product share"
+      },
+      "fixed_product": {
+        "unit": "aligned clock squared",
+        "meaning": "signed product of fixed D and rest"
+      },
+      "shift_product": {
+        "unit": "λ squared",
+        "meaning": "signed product of measured D and rest shifts"
+      },
+      "cos_fixed_without": {
+        "unit": "dimensionless",
+        "meaning": "fixed alignment ignoring row target"
+      },
+      "cos_shift_without": {
+        "unit": "dimensionless",
+        "meaning": "shift alignment ignoring row target"
+      }
+    },
+    "sign": "shifted minus original, absolute product shares normalized within comparison",
+    "filter": "all designed samples, adjacent uses successive available strides",
+    "missing": "none, −1 sentinel only for unavailable replay_max and power roots",
+    "source": "v108 fresh.csv in preflight, v109 fresh.csv on server",
+    "generator": "scripts/inspect_population_geometry_v109.py"
+  },
+  "weight_path.csv": {
+    "primary_key": [
+      "route",
+      "contrast",
+      "stride",
+      "power"
+    ],
+    "columns": {
+      "route": {
+        "unit": "label",
+        "meaning": "main cubic, shape PCHIP, alt direct transport plus cubic"
+      },
+      "contrast": {
+        "unit": "label",
+        "meaning": "half step, quarter step, fixed 1/512000"
+      },
+      "stride": {
+        "unit": "count",
+        "meaning": "spacing in 1/256000 ticks"
+      },
+      "pitch": {
+        "unit": "gain",
+        "meaning": "grid spacing"
+      },
+      "offset": {
+        "unit": "gain",
+        "meaning": "positive displacement of origin"
+      },
+      "power": {
+        "unit": "dimensionless",
+        "meaning": "weight exponent"
+      },
+      "cosine": {
+        "unit": "dimensionless",
+        "meaning": "weighted cosine"
+      },
+      "DE_share": {
+        "unit": "dimensionless",
+        "meaning": "DE weighted share"
+      },
+      "effective": {
+        "unit": "dimensionless",
+        "meaning": "inverse squared share sum"
+      },
+      "leader": {
+        "unit": "label",
+        "meaning": "target with largest weighted share"
+      }
+    },
+    "sign": "shifted minus original, absolute product shares normalized within comparison",
+    "filter": "all designed samples, adjacent uses successive available strides",
+    "missing": "none, −1 sentinel only for unavailable replay_max and power roots",
+    "source": "v108 fresh.csv in preflight, v109 fresh.csv on server",
+    "generator": "scripts/inspect_population_geometry_v109.py"
+  },
+  "adjacent.csv": {
+    "primary_key": [
+      "route",
+      "contrast",
+      "metric",
+      "left",
+      "right"
+    ],
+    "columns": {
+      "route": {
+        "unit": "label",
+        "meaning": "main cubic, shape PCHIP, alt direct transport plus cubic"
+      },
+      "contrast": {
+        "unit": "label",
+        "meaning": "half step, quarter step, fixed 1/512000"
+      },
+      "metric": {
+        "unit": "label",
+        "meaning": "cosine series"
+      },
+      "left": {
+        "unit": "count",
+        "meaning": "smaller sampled stride"
+      },
+      "right": {
+        "unit": "count",
+        "meaning": "larger sampled stride"
+      },
+      "cos_left": {
+        "unit": "dimensionless",
+        "meaning": "cosine at smaller stride"
+      },
+      "cos_right": {
+        "unit": "dimensionless",
+        "meaning": "cosine at larger stride"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "flip for opposite resolved signs, unresolved in deadband, same otherwise"
+      }
+    },
+    "sign": "shifted minus original, absolute product shares normalized within comparison",
+    "filter": "all designed samples, adjacent uses successive available strides",
+    "missing": "none, −1 sentinel only for unavailable replay_max and power roots",
+    "source": "v108 fresh.csv in preflight, v109 fresh.csv on server",
+    "generator": "scripts/inspect_population_geometry_v109.py"
+  },
+  "fresh.csv": {
+    "primary_key": [
+      "bank",
+      "h"
+    ],
+    "columns": {
+      "bank": {
+        "unit": "label",
+        "meaning": "A to F"
+      },
+      "delta": {
+        "unit": "dimensionless",
+        "meaning": "bank parameter"
+      },
+      "h": {
+        "unit": "gain",
+        "meaning": "gain above release"
+      },
+      "alpha": {
+        "unit": "dimensionless",
+        "meaning": "endpoint weight in fresh, release weight in solver"
+      },
+      "t": {
+        "unit": "scaled length",
+        "meaning": "weighted length"
+      },
+      "alpha_alt": {
+        "unit": "dimensionless",
+        "meaning": "direct-transport endpoint weight"
+      },
+      "t_alt": {
+        "unit": "scaled length",
+        "meaning": "direct-route length"
+      }
+    },
+    "generator": "scripts/inspect_population_geometry_v109.py",
+    "source": "archived matrices and inherited endpoint solver, v108 replay",
+    "filter": "server only",
+    "missing": "none allowed",
+    "sign": "end minus start, positive toward increasing coordinate, RMS unsigned"
+  },
+  "solver.csv": {
+    "primary_key": [
+      "bank"
+    ],
+    "columns": {
+      "bank": {
+        "unit": "label",
+        "meaning": "A to F"
+      },
+      "delta": {
+        "unit": "dimensionless",
+        "meaning": "bank parameter"
+      },
+      "alpha": {
+        "unit": "dimensionless",
+        "meaning": "endpoint weight in fresh, release weight in solver"
+      },
+      "v": {
+        "unit": "per gain",
+        "meaning": "release weight derivative"
+      },
+      "shared": {
+        "unit": "count",
+        "meaning": "gains shared with v108"
+      },
+      "replay_max": {
+        "unit": "solver scale",
+        "meaning": "maximum absolute common endpoint discrepancy over both weights and lengths"
+      },
+      "route_max": {
+        "unit": "solver scale",
+        "meaning": "maximum absolute route difference over weights and lengths"
+      },
+      "min_gap": {
+        "unit": "dimensionless",
+        "meaning": "minimum relative top spectral gap"
+      },
+      "min_excess": {
+        "unit": "dimensionless",
+        "meaning": "minimum regular multiplier excess ratio"
+      },
+      "max_residual": {
+        "unit": "solver scale",
+        "meaning": "largest absolute Newton residual"
+      }
+    },
+    "generator": "scripts/inspect_population_geometry_v109.py",
+    "source": "archived matrices and inherited endpoint solver, v108 replay",
+    "filter": "server only",
+    "missing": "none allowed",
+    "sign": "end minus start, positive toward increasing coordinate, RMS unsigned"
+  }
+}

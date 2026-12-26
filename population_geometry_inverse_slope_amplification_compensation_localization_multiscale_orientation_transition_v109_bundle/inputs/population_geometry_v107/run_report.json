@@ -1,0 +1,176 @@
+{
+  "preflight": false,
+  "python": "3.13.18",
+  "numpy": "2.4.1",
+  "pandas": "3.0.3",
+  "scipy": "1.17.1",
+  "forecast_sha256": "c660052c40237c1bad6e0f45f688f108d5210f797073638a3de3e327ce45f55d",
+  "parent_sha256": "289c0da9c257da405798e5d00132ff4f8f112b89eefb1ec9a573f284a919ab13",
+  "fresh": 11910,
+  "transfer": "106 to 107",
+  "rows": {
+    "transfer": 60,
+    "scores": 4,
+    "network": 900,
+    "local": 315,
+    "prospective": 12,
+    "solver": 6,
+    "fresh": 11910
+  },
+  "scores": [
+    {
+      "route": "main",
+      "weakest": "DE",
+      "largest_shift": "AF",
+      "largest_forcing": "CD",
+      "observed_rms": 5.509193158e-06,
+      "local_rmse": 1.28338e-10,
+      "zero_rmse": 3.9714189e-08,
+      "newton_rmse": 7.211e-11,
+      "max_error": 3.94661e-10,
+      "rho_condition": 0.775,
+      "rho_forcing": 0.457142857142857,
+      "order_changes": 0,
+      "max_slope_change": 1.447531649e-06,
+      "max_replay": 3.1643e-10,
+      "de_share": 0.248521107476071
+    },
+    {
+      "route": "alt",
+      "weakest": "DE",
+      "largest_shift": "AF",
+      "largest_forcing": "DF",
+      "observed_rms": 1.3254563954e-05,
+      "local_rmse": 7.9029e-11,
+      "zero_rmse": 1.98984006e-07,
+      "newton_rmse": 6.0801e-11,
+      "max_error": 2.21965e-10,
+      "rho_condition": 0.796428571428571,
+      "rho_forcing": 0.567857142857143,
+      "order_changes": 0,
+      "max_slope_change": 4.063888412e-06,
+      "max_replay": 1.28522e-10,
+      "de_share": 0.223978283153859
+    },
+    {
+      "route": "coarse",
+      "weakest": "DE",
+      "largest_shift": "DE",
+      "largest_forcing": "CD",
+      "observed_rms": 1.771515464e-06,
+      "local_rmse": 1.29354e-10,
+      "zero_rmse": 1.2495923e-08,
+      "newton_rmse": 9.145e-11,
+      "max_error": 3.36669e-10,
+      "rho_condition": 0.764285714285714,
+      "rho_forcing": 0.321428571428571,
+      "order_changes": 0,
+      "max_slope_change": 1.805532918e-06,
+      "max_replay": 1.64381e-10,
+      "de_share": 0.770086372433818
+    },
+    {
+      "route": "shape",
+      "weakest": "DE",
+      "largest_shift": "BF",
+      "largest_forcing": "CD",
+      "observed_rms": 6.040461251e-06,
+      "local_rmse": 8.376e-11,
+      "zero_rmse": 2.59490047e-07,
+      "newton_rmse": 5.195e-11,
+      "max_error": 2.09354e-10,
+      "rho_condition": 0.803571428571428,
+      "rho_forcing": 0.282142857142857,
+      "order_changes": 0,
+      "max_slope_change": 1.914583796e-06,
+      "max_replay": 2.18859e-10,
+      "de_share": 0.137003388657728
+    }
+  ],
+  "prospective": [
+    {
+      "route": "main",
+      "model": "zero",
+      "rmse": 5.509193158e-06,
+      "worst": 1.1843752323e-05,
+      "de_error": 1.0636904721e-05
+    },
+    {
+      "route": "alt",
+      "model": "zero",
+      "rmse": 1.3254563954e-05,
+      "worst": 2.9703718177e-05,
+      "de_error": 2.4294839269e-05
+    },
+    {
+      "route": "coarse",
+      "model": "zero",
+      "rmse": 1.771515464e-06,
+      "worst": 6.020884503e-06,
+      "de_error": -6.020884503e-06
+    },
+    {
+      "route": "shape",
+      "model": "zero",
+      "rmse": 6.040461251e-06,
+      "worst": 1.5341087432e-05,
+      "de_error": 8.659272103e-06
+    },
+    {
+      "route": "main",
+      "model": "repeat",
+      "rmse": 7.016676271e-06,
+      "worst": 1.6657596806e-05,
+      "de_error": 1.6657596806e-05
+    },
+    {
+      "route": "alt",
+      "model": "repeat",
+      "rmse": 2.0673674771e-05,
+      "worst": 7.580857597e-05,
+      "de_error": 7.580857597e-05
+    },
+    {
+      "route": "coarse",
+      "model": "repeat",
+      "rmse": 2.887409024e-06,
+      "worst": 1.0161860617e-05,
+      "de_error": -1.0161860617e-05
+    },
+    {
+      "route": "shape",
+      "model": "repeat",
+      "rmse": 1.5249602719e-05,
+      "worst": 3.6960495282e-05,
+      "de_error": 3.6960495282e-05
+    },
+    {
+      "route": "main",
+      "model": "fourth_order",
+      "rmse": 5.59888322e-06,
+      "worst": 1.193388651e-05,
+      "de_error": 1.1013197976e-05
+    },
+    {
+      "route": "alt",
+      "model": "fourth_order",
+      "rmse": 1.3117739405e-05,
+      "worst": 2.7918108851e-05,
+      "de_error": 2.7514447813e-05
+    },
+    {
+      "route": "coarse",
+      "model": "fourth_order",
+      "rmse": 1.840452733e-06,
+      "worst": 6.27969551e-06,
+      "de_error": -6.27969551e-06
+    },
+    {
+      "route": "shape",
+      "model": "fourth_order",
+      "rmse": 5.299948621e-06,
+      "worst": 1.2363931616e-05,
+      "de_error": 1.0428098552e-05
+    }
+  ]
+}

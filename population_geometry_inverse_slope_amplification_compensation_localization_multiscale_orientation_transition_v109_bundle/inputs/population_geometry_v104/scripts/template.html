@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Population Geometry 104 · Equal sums</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163347;background:#eff3f5;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}header{background:#102e43;color:white;border-top:5px solid #21b7a3}header div,main{max-width:1220px;margin:auto;padding:20px}h1{font-size:clamp(23px,3vw,34px);line-height:1.16;margin:9px 0}header b{color:#81e7d4;letter-spacing:2px}section,article,select{background:white;border:1px solid #d6e0e5;border-radius:8px;padding:12px}select{font:inherit;color:#123048;max-width:100%;padding:8px}section{margin-bottom:13px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}label{font-weight:600}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(465px,100%),1fr));gap:14px}article{min-width:0}h3{margin:4px 8px}article div.chart{height:320px}small{display:block;color:#465e70;font-size:13px;padding:5px}#summary{padding:0 6px 12px;font-weight:600;color:#136a60}footer{margin-top:15px}</style>
+<header><div><b>POPULATION GEOMETRY　/　104</b><h1>Equal sums, different separations</h1>Pair discrimination · Additive crossing geometry · Intrinsic bank shifts<br>MODE104 · Q 1269 · z 14 · Upper root</div></header>
+<main><section><label for="pair">Contrast</label><select id="pair"><option>BC − EF · 0.027</option><option>AC − BF · 0.024</option><option>AF − BE · 0.021</option></select>
+<label for="axis">Horizontal axis</label><select id="axis"><option value="hh">Gain h</option><option value="th">Weighted length t</option></select>
+<label><input id="zoom" type="checkbox" checked> Zoom on crossing</label></section>
+<div id="summary"></div>
+<aside>
+<article><h3>01　Signed pair gaps</h3><div id="gaps" class="chart"></div><small>A sign change places a crossing. Lines use solved upper roots only. A missing pair is awaiting its field run.</small></article>
+<article><h3>02　Difference in crossing offsets</h3><div id="contrast" class="chart"></div><small>First pair minus second, in millionths of the selected coordinate. Any sum-only function predicts zero.</small></article>
+<article><h3>03　Frozen crossing predictions</h3><div id="pred" class="chart"></div><small>All three rules were fitted on the six v103 edges. Markers in the last row use measured crossings when available.</small></article>
+<article><h3>04　Bank contributions</h3><div id="bank" class="chart"></div><small>The intercept is divided equally between the two banks. The fitted shifts use all six banks only after the field run.</small></article>
+</aside><footer>A 0.006　 B 0.009　 C 0.018　 D 0.036　 E 0.012　 F 0.015<br>The two axes display the same gain remainder. Each bank starts at its own release. E and F predictions are separate from physical measurements. See SCIENTIFIC_REPORT.md for checks.</footer></main>
+<script>PLOTLY104</script><script>
+const D=DATA104,el=id=>document.getElementById(id),keys='ABCDEF'.split(''),ds=[.006,.009,.018,.036,.012,.015],colors=['#117a73','#d55625','#40589a','#913e70'];
+function plot(id,data,x,y,extra={}){
+ Plotly.react(id,data,{colorway:colors,margin:{l:78,r:22,t:12,b:98},font:{color:'#233d53'},xaxis:{title:x,automargin:true},yaxis:{title:y,automargin:true},legend:{orientation:'h',y:-.28,font:{size:11}},...extra},{responsive:true,displaylogo:false})
+}
+function draw(){
+ const view=el('axis').value,axis=view[0],index=el('pair').selectedIndex,main=a=>a.view===view,sel=D.targets.filter(a=>main(a)&&a.model==='additive')[index],pairs=[sel.first,sel.second],q=(D.contrasts||[]).find(a=>main(a)&&a.first===sel.first);
+ const vals=D.curves.filter(r=>r.view_id===view),solved=D.crossings.filter(r=>r.view_id===view&&r.route==='main'),obs=p=>solved.find(a=>a.pair===p)?.x,models=['sum','square_sum','additive'],names=['Sum','Sum squared','Additive'];
+ const pred=(p,m)=>D.predictions.find(a=>main(a)&&a.model===m&&a.pair===p).predicted
+ const center=(pred(pairs[0],'additive')+pred(pairs[1],'additive'))/2
+ const curves=pairs.filter(p=>p[0] in vals[0]&&p[1] in vals[0]).map(p=>{let a=vals.filter(v=>!el('zoom').checked||Math.abs(v.x-center)<.002);return {x:a.map(v=>v.x),y:a.map(v=>v[p[0]]-v[p[1]]),name:p,mode:'lines'}})
+ const note='No complete pair yet'
+ plot('gaps',curves,axis,'ΔBₕ',{annotations:curves.length?[]:[{text:note,x:.5,y:.5,xref:'paper',yref:'paper',showarrow:false}]})
+ el('summary').textContent='Additive prediction '+(1e6*sel.predicted).toFixed(2)+' × 10⁻⁶　·　'+(q&&q.observed!=null?'Observed '+(1e6*q.observed).toFixed(2)+' × 10⁻⁶　·　'+q.status.replaceAll('_',' '):q?'Review crossing count':'New field solves pending')
+ let labels=['Sum only','Additive'],points=[0,sel.predicted*1e6];if(q&&q.observed!=null){labels.push('Observed');points.push(q.observed*1e6)}
+ plot('contrast',[{type:'scatter',mode:'markers',x:labels,y:points,marker:{color:colors,size:13}}],'','Δ'+axis+' × 10⁶')
+ const lines=pairs.map(p=>{let a=models.map(m=>pred(p,m)),b=names.slice();if(obs(p)!=null){a.push(obs(p));b.push('Observed')}return {x:a,y:b,name:p,mode:'markers',marker:{size:11}}})
+ plot('pred',lines,'Crossing '+axis,'')
+ const c=D.coefficients.find(a=>main(a)&&a.model==='additive'),bs=[{x:keys,y:ds.map(d=>c.intercept/2+c.linear*d+c.quadratic*d*d),name:'Frozen',type:'bar'}],shifts=(D.shifts||[]).filter(main)
+ if(shifts.length)bs.push({type:'bar',name:'All pairs fit',x:shifts.map(a=>a.bank),y:shifts.map(a=>a.half_shift)})
+ plot('bank',bs,'Bank','Contribution to '+axis)
+}
+for(const k of ['axis','pair','zoom'])el(k).onchange=draw;draw()
+</script></html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 109 · Orientation across scales</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　109　 ·　 __MODE__</small>
+<h1>Inverse-Slope Amplification, Compensation Localization &amp; Multiscale Orientation Transition Audit</h1>
+<p>W4 · Q = 1269 · z = 14 · channel 1　/　D alone versus the other five banks</p></main></header>
+<main><div class="controls"><label>Route　<select id="route"></select></label>
+<label>Offset　<select id="contrast"></select></label><label>Stride k　<select id="stride"></select></label>
+<label>Target　<select id="pair"></select></label></div>
+<div class="stats"><article><small>Residual cosine</small><b id="raw"></b><span id="a"></span></article>
+<article><small>Inverse-slope prediction</small><b id="pred"></b><span id="b"></span></article>
+<article><small>Measured shift cosine</small><b id="obs"></b><span id="c"></span></article></div>
+<div class="note" id="grid"></div>
+<p>Each target has its own original zero. Residuals are evaluated there. Shifts come from solving for the new zero. Positive cosines indicate reinforcement overall, negative values indicate opposition.</p>
+<div class="row"><section><small>01　/　Scale</small><h2>Where does orientation change?</h2>
+<div class="chart" id="scales"></div><p>Click a marker to select the stride. Gain spacing equals k / 256,000. Lines connect sampled cases only.</p></section>
+<section><small>02　/　Concentration</small><h2>How much weight does DE carry?</h2><div class="chart" id="local"></div><p>Absolute share is the magnitude of one product divided by the sum of all 15 magnitudes.</p></section></div>
+<h2>Apply the inverse slopes gradually</h2>
+<div class="controls"><label>Exponent p　<input type="range" min="0" max="40" value="40" id="power">　<strong id="pv"></strong></label>
+<button id="reset">Residuals</button><button id="linear">Full weighting</button><button id="cross">Near first reversal</button></div>
+<div class="row"><section><small>03　/　Diagnostic weighting</small><h2>Signed alignment</h2>
+<div class="chart" id="path"></div><div class="note" id="root"></div><p>p is a diagnostic exponent. It varies the weight of each coordinate with the grid and residuals held fixed.</p></section>
+<section><small>04　/　All targets</small><h2>From residuals to shifts</h2><div class="chart" id="weights"></div><div class="note" id="lead"></div><p>Click a bar to inspect a target. Both residual vectors receive a factor proportional to |slope|⁻ᵖ. This gives |slope|⁻²ᵖ in the product.</p></section>
+<section><small>05　/　Selective responses</small><h2 id="movement"></h2><div class="chart" id="shifts"></div><p>The linear estimate is −Δr / slope. Each marker for measured response comes from a new root solve.</p></section>
+<section><small>06　/　Coordinate omission</small><h2>Which target affects alignment?</h2><div class="chart" id="leave"></div><div class="note" id="excl"></div><p>Drop one coordinate from the cosine only. The underlying projection and all 15 crossing solutions remain unchanged.</p></section>
+<section><small>07　/　Selected target</small><h2 id="eff"></h2><div class="chart" id="range"></div><p>Absolute product share across gain spacings. Routes and offsets use overlapping samples.</p></section>
+<section><small>08　/　Prediction check</small><h2>How close is the linear response?</h2><div class="chart" id="errors"></div><div class="note" id="diagnostic"></div><p>Vector error is the larger of the two relative RMS errors. Share distance is half the sum of absolute differences between predicted and observed shares.</p></section></div>
+<p>Half and quarter refer to fractions of the selected grid step. The server’s fixed shift is 1 / 512,000 in gain units. A change of sign between sampled strides does not identify a continuous threshold. This audit holds the physical matrices fixed.</p>
+</main><script>__PLOT__</script>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), txt=(id,s)=>el(id).textContent=s
+const ink='#193953',teal='#008577',coral='#cb5633',blue='#538bc8',purple='#7b62ac'
+const pct=x=>(100*x).toFixed(2)+'%',sgn=x=>(x>=0?'+':'')+x.toFixed(5)
+const names={main:'Cubic',alt:'Direct',shape:'PCHIP',half:'Half step',quarter:'Quarter step',fixed:'Fixed gain'}
+function options(id,vals,v){
+ const unique=[...new Set(vals.map(String))]
+ el(id).innerHTML=unique.map(x=>'<option value="'+x+'">'+(names[x]||x)+'</option>').join('')
+ el(id).value=unique.includes(String(v))?String(v):unique[0]
+}
+function tr(name,x,y,c,type='line'){
+ return {name,x,y,...(type==='bar'?{type,marker:{color:c}}:{type:'scatter',mode:type==='dot'?'markers':'lines+markers',line:{color:c},marker:{size:type==='dot'?11:6,color:c}})}
+}
+function draw(id,d,title,axis={},limits=null){
+ Plotly.react(id,d,{autosize:true,margin:{l:65,t:12,r:14,b:70},font:{family:'system-ui',color:ink,size:11},
+ legend:{orientation:'h',y:-.28},showlegend:d.length>1,hovermode:'x unified',
+ xaxis:{automargin:true,...axis},yaxis:{title:{text:title},gridcolor:'#e4eef0',zerolinecolor:'#91acae',automargin:true,...(limits?{range:limits}:{})}},
+ {responsive:true,displaylogo:false,displayModeBar:false})
+}
+const scale={title:{text:'Stride k'}},unit=[-1.08,1.08],cat={type:'category'}
+const S=data.summary
+options('route',S.map(r=>r.route),'main')
+options('pair',data.targets.slice(0,15).map(r=>r.pair),'DE')
+el('power').value='40'
+let f,h,w
+function weight(){
+ const j=Number(el('power').value),t=w[j],x=h.map(a=>a.pair)
+ txt('pv',t.power.toFixed(3))
+ draw('path',[tr('Cosine',w.map(a=>a.power),w.map(a=>a.cosine),teal),tr('Selected',[t.power],[t.cosine],coral,'dot')],'Cosine',{title:{text:'Exponent p'}},unit)
+ const raw=h.map(a=>a.fixed_share*Math.pow(Math.abs(a.slope),-2*t.power)),tot=raw.reduce((s,v)=>s+v,0)
+ draw('weights',[tr('Weighted',x,raw.map(a=>100*a/tot),teal,'bar'),tr('Measured',x,h.map(a=>100*a.shift_share),coral,'bar')],'Absolute share (%)',cat)
+ txt('lead','Leader '+t.leader+'　·　DE '+pct(t.DE_share)+'　·　effective targets '+t.effective.toFixed(2))
+ txt('root','Cosine '+sgn(t.cosine)+'　·　'+(f.root_count?'first zero at p ≈ '+f.first_power.toFixed(5):'no sampled crossing'))
+ el('cross').disabled=!f.root_count
+}
+function update(){
+ const r=el('route').value,p=el('pair').value
+ options('contrast',S.filter(a=>a.route===r).map(a=>a.contrast),el('contrast').value||'half')
+ const c=el('contrast').value,match=a=>a.route===r&&a.contrast===c
+ const g=S.filter(match),x=g.map(a=>a.stride)
+ options('stride',x,el('stride').value||'6')
+ const k=Number(el('stride').value),here=a=>match(a)&&a.stride===k
+ f=g.find(here);h=data.targets.filter(here);w=data.weight_path.filter(here)
+ const v=h.find(a=>a.pair===p),sub=data.targets.filter(a=>match(a)&&a.pair===p)
+ txt('raw',sgn(f.cos_fixed));txt('pred',sgn(f.cos_linear));txt('obs',sgn(f.cos_shift))
+ txt('a','Largest share · '+f.leader_fixed);txt('b','Weakest slope · '+f.weakest);txt('c','Largest share · '+f.leader_shift)
+ txt('grid','k = '+k+'　·　step '+f.pitch.toPrecision(6)+'　·　offset '+f.offset.toPrecision(6)+'　·　knots per bank '+f.n0+' → '+f.n1)
+ draw('scales',[tr('Residual',x,g.map(a=>a.cos_fixed),teal),tr('Shift',x,g.map(a=>a.cos_shift),coral),tr('Selected',[k],[f.cos_shift],ink,'dot')],'Cosine',scale,unit)
+ draw('local',[tr('Residual',x,g.map(a=>100*a.DE_fixed),teal),tr('Shift',x,g.map(a=>100*a.DE_shift),coral)],'DE share (%)',scale)
+ weight()
+ txt('movement',p+' · response at stride '+k)
+ const both=['D alone','Other five']
+ draw('shifts',[tr('Linear',both,[v.pred_D*1e6,v.pred_rest*1e6],teal,'bar'),tr('Measured',both,[v.D_shift*1e6,v.rest_shift*1e6],coral,'dot')],'Δλ × 10⁶',cat)
+ draw('leave',[tr('After omission',h.map(a=>a.pair),h.map(a=>a.cos_shift_without),blue,'dot'),tr('All targets',h.map(a=>a.pair),h.map(()=>f.cos_shift),ink)],'Shift cosine',cat,unit)
+ txt('excl','Omitting '+p+'　·　'+sgn(f.cos_shift)+' → '+sgn(v.cos_shift_without))
+ txt('eff',p+' · product shares')
+ draw('range',[tr('Residual',x,sub.map(a=>a.fixed_share*100),teal),tr('Shift',x,sub.map(a=>a.shift_share*100),coral)],'Absolute share (%)',scale)
+ draw('errors',[tr('Vector error',x,g.map(a=>a.linear_error*100),purple),tr('Share distance',x,g.map(a=>a.share_TV*100),teal)],'Discrepancy (%)',scale)
+ txt('diagnostic','Cosine gap '+f.nonlinear_gap.toExponential(3)+'　·　half derivative step '+sgn(f.cos_step_check))
+}
+for(const id of ['bank','contrast','pair','route','stride'].slice(1))el(id).onchange=update
+el('power').oninput=weight
+for(const [id,n] of [['reset',0],['linear',40],['cross',-1]])el(id).onclick=()=>{el('power').value=n<0?Math.round(f.first_power*40):n;weight()}
+update()
+el('scales').on('plotly_click',e=>{el('stride').value=String(e.points[0].x);update()})
+el('weights').on('plotly_click',e=>{el('pair').value=e.points[0].x;update()})
+</script></html>

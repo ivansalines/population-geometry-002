@@ -1,0 +1,31 @@
+V109 BANK A 1 / 4
+V109 BANK B 1 / 4
+V109 BANK C 1 / 4
+V109 BANK D 1 / 4
+V109 BANK E 1 / 4
+V109 BANK F 1 / 4
+V109 RESUME A
+V109 RESUME B
+V109 RESUME C
+V109 RESUME D
+V109 RESUME E
+V109 RESUME F
+V109 SCALE main 4
+V109 SCALE main 6
+V109 SCALE main 8
+V109 SCALE shape 4
+V109 SCALE shape 6
+V109 SCALE shape 8
+V109 SCALE alt 4
+V109 SCALE alt 6
+V109 SCALE alt 8
+route  stride  cos_fixed  cos_shift  cos_shift_no_DE  DE_shift  first_power    replay_max
+ main       4  -0.446125  -0.606522        -0.054372  0.821099    -1.000000  1.013363e-10
+ main       6   0.794857  -0.268488         0.848431  0.670615     0.699005 -1.000000e+00
+ main       8   0.802766   0.447081         0.892172  0.241199    -1.000000  1.161594e-10
+shape       4  -0.364581  -0.491276         0.029455  0.564948    -1.000000  1.399698e-10
+shape       6   0.437767  -0.449201         0.693993  0.739492     0.461298 -1.000000e+00
+shape       8   0.629535   0.295900         0.554567  0.179695    -1.000000 -1.000000e+00
+  alt       4  -0.973391  -0.916385        -0.944892  0.640731    -1.000000  7.699907e-11
+  alt       6  -0.990491  -0.996906        -0.993419  0.531749    -1.000000 -1.000000e+00
+  alt       8  -0.679447  -0.880110        -0.744493  0.622868    -1.000000 -1.000000e+00

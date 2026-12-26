@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 106 · Sequential sign handover</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#142e40;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102e3d;color:#fff;border-bottom:4px solid #21b39c}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(27px,4vw,47px);max-width:1000px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e6e9}small{font:600 12px/1.6 monospace;color:#03786b;text-transform:uppercase;letter-spacing:1.2px}header small{color:#91ecdd}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}.high{height:408px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f1;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　106　 ·　 __MODE__</small>
+<h1>Sequential Sign Handover, Transverse Residual Persistence &amp; Collective Orthogonality Law Audit</h1>
+<p>Six banks · Q = 1269 · z = 14 · channel 1. __DESC__</p></main></header>
+<main><div class="controls"><label>Route　<select id="route"><option value="main">Cubic</option><option value="alt">Direct transport</option><option value="coarse">Coarse grid</option><option value="shape">PCHIP</option></select></label>
+<label>Forecast　<select id="model"><option value="linear">Initial tangent</option><option value="quadratic">With curvature</option></select></label>
+<label>Inspect pair　<select id="pair"></select></label></div>
+<div class="stats"><article><small>Order recovered</small><b id="rank"></b><span id="inv"></span></article>
+<article><small>Timing error · RMS</small><b id="rmse"></b><span>λ units across 15 pairs</span></article>
+<article><small>Gap prediction error</small><b id="gap"></b><span>Signed relative error</span></article></div>
+<div class="row"><section><small>01　/　Sequence</small><h2>One zero per pair</h2><p>Pairs are sorted by observed zero. The dashed line marks collective orthogonality. Select a dot to inspect a pair.</p><div class="chart high" id="seq"></div><div class="note" id="seqNote"></div></section>
+<section><small>02　/　Timing</small><h2>How early or late?</h2><p>Forecast minus observed zero, expanded to millionths of λ. Positive errors indicate a late forecast.</p><div class="chart high" id="err"></div><div class="note" id="errNote"></div></section></div>
+<div class="row"><section><small>03　/　Persistence</small><h2>What remains at the turn?</h2><p>Percentage of the squared norm contributed by each pair at the respective observed or predicted turn.</p><div class="chart" id="share"></div><div class="note" id="shareNote"></div></section>
+<section><small>04　/　Collective events</small><h2>The gap between two conditions</h2><p>The minimum gives the closest approach to zero. At the turn the vector is perpendicular to its initial direction.</p><div class="chart" id="time"></div><div class="note" id="timeNote"></div></section></div>
+<section><small>05　/　Affine model experiment · selected route</small><h2>What if all pairs switched together?</h2><p>Scale the spread of tangent zeros around their weighted mean, keeping initial slopes fixed. This is a geometric illustration. The quadratic option above does not change this experiment.</p>
+<label>Spread　<input type="range" min="0" max="120" value="100" step="1" id="spread"> <output id="pct"></output></label>　<button id="sync">Synchronize</button> <button id="reset">Restore</button>
+<div class="chart" id="experiment"></div><div class="note" id="expNote"></div></section>
+<br><div class="row"><section><small>06　/　Main route only</small><h2>The residual near its minimum</h2><p>Raw RMS in millionths. The two lines mark the measured minimum and orthogonality. Forecasts can overlap.</p><div class="chart" id="zoom"></div></section>
+<section><small>07　/　Main route only</small><h2>Parallel and transverse parts</h2><p>Signed projection on the initial direction and RMS perpendicular to it, both on the same scale.</p><div class="chart" id="parts"></div></section></div>
+<p>λ blends equal gain and equal weighted length. It is dimensionless. The forecast uses the gain-coordinate curves and their clock displacements at λ = 0. No later event times enter its coefficients. The same field and bank set underlie both calculations.</p></main>
+<script>__PLOT__</script>
+<script>
+const D=__DATA__, el=k=>document.getElementById(k), txt=(k,v)=>el(k).textContent=v
+const ink='#123448',green='#007e71',red='#c35636',purple='#7255a7',gold='#c48116'
+const vals=(a,k,s=1)=>a.map(v=>v[k]*s), line=(x,y,name,color,type='scatter',mode='lines')=>({x,y,name,type,mode,marker:{color,size:9},line:{color,width:2.4},hovertemplate:'%{x}　%{y}<extra>'+name+'</extra>'})
+const mark=(x,color)=>({type:'line',x0:x,x1:x,y0:0,y1:1,yref:'paper',line:{dash:'dot',width:1.5,color}})
+function plot(k,data,x,y,extra={}){
+ Plotly.react(k,data,{font:{family:'system-ui',size:12,color:ink},margin:{t:16,l:63,r:18,b:80},xaxis:{title:x,automargin:true,gridcolor:'#e4eeef'},yaxis:{title:y,automargin:true,gridcolor:'#e4eeef'},showlegend:data.length>1,legend:{orientation:'h',y:-.26},...extra},{displayModeBar:false,responsive:true})
+}
+const pairs=D.events.slice(0,15).map(v=>v.pair)
+el('pair').innerHTML=pairs.map(p=>'<option>'+p+'</option>').join('');el('pair').value='AB'
+function sim(){
+ const route=el('route').value, data=D.forecast.filter(v=>v.route===route&&v.model==='linear')
+ const p=data[0], k=+el('spread').value/100, mu=p.minimum, gap=k*k*p.variance/mu, sigma=Math.sqrt(p.variance)*k
+ const x=Array.from({length:301},(_,i)=>.12+.17*i/300).concat([mu,mu+gap]).sort((a,b)=>a-b)
+ const scale=Math.sqrt(data.reduce((s,v)=>s+v.v*v.v,0)/15)*1e6
+ const y=x.map(l=>scale*Math.hypot(l-mu,sigma))
+ const zero=data.map(a=>mu+k*(a.zero-mu))
+ plot('experiment',[line(x,y,'Affine RMS',green),line(zero,zero.map(v=>0),'Pair zeros',purple,'scatter','markers'),line([mu],[scale*sigma],'Minimum',ink,'scatter','markers'),line([mu+gap],[scale*Math.hypot(gap,sigma)],k?'Turn':'Zero vector',red,'scatter','markers')],'λ','RMS · 10⁻⁶',{shapes:[mark(mu,ink),mark(mu+gap,red)]})
+ txt('pct',Math.round(100*k)+'%')
+ txt('expNote',k?'Gap '+gap.toExponential(5)+'  ·  RMS at turn / initial RMS '+(100*sigma/mu).toFixed(4)+'%':'All zeros coincide. The vector vanishes, so its angle is undefined.')
+}
+function draw(){
+ const route=el('route').value,model=el('model').value,match=v=>v.route===route&&v.model===model
+ const e=D.events.filter(match).sort((a,b)=>a.rank-b.rank),a=D.checks.find(v=>v.route===route),s=D.scores.find(match)
+ const p=e.map(v=>v.pair),one=e.find(v=>v.pair===el('pair').value),mc=model==='linear'?purple:red
+ txt('rank',s.correct_ranks+' / 15');txt('inv',s.inversions+' discordant comparisons out of 105')
+ txt('rmse',s.rmse.toExponential(4));txt('gap',(s.gap_rel*100).toFixed(5)+'%')
+ const pr=line(vals(e,'predicted'),p,'Forecast',mc,'scatter','markers');pr.marker={size:14,color:mc,symbol:'circle-open'}
+ plot('seq',[pr,line(vals(e,'observed'),p,'Observed',green,'scatter','markers')],'Clock blend λ','Pair',{shapes:[mark(a.turn,gold)],yaxis:{autorange:'reversed',type:'category',dtick:1}})
+ txt('seqNote',one.pair+'   observed '+one.observed.toFixed(8)+'   forecast '+one.predicted.toFixed(8))
+ const bar=line(vals(e,'error',1e6),p,'Timing error',mc,'bar');bar.orientation='h';bar.marker.color=p.map(v=>v===one.pair?gold:mc)
+ plot('err',[bar],'Error · 10⁻⁶','Pair',{yaxis:{autorange:'reversed',type:'category',dtick:1}})
+ txt('errNote',one.pair+'   error '+one.error.toExponential(5)+'  ·  rank '+one.forecast_rank+' vs '+one.rank)
+ plot('share',[line(p,vals(e,'share',100),'Observed',green,'bar'),line(p,vals(e,'forecast_share',100),'Forecast',mc,'scatter','markers')],'','Share (%)')
+ txt('shareNote',one.pair+'   observed '+(100*one.share).toFixed(4)+'%   forecast '+(100*one.forecast_share).toFixed(4)+'%')
+ const seg=(m,t,k,c)=>line([m,t],[k,k],k,c,'scatter','lines+markers')
+ plot('time',[seg(a.minimum,a.turn,'Observed',green),seg(s.forecast_minimum,s.forecast_turn,'Forecast',mc)],'λ','',{showlegend:false,xaxis:{title:'λ',tickformat:'.6f',nticks:5},yaxis:{type:'category',automargin:true}})
+ txt('timeNote','Observed gap '+a.gap.toExponential(5)+'   forecast '+s.forecast_gap.toExponential(5))
+ sim()
+}
+el('route').onchange=el('model').onchange=el('pair').onchange=draw;el('spread').oninput=sim
+el('sync').onclick=()=>{el('spread').value=0;sim()};el('reset').onclick=()=>{el('spread').value=100;sim()}
+draw()
+for(const k of ['seq','err'])el(k).on('plotly_click',e=>{el('pair').value=e.points[0].y;draw()})
+const z=D.profile.filter(v=>v.lam>=.193&&v.lam<=.2),w=D.profile.filter(v=>v.lam>=.12&&v.lam<=.29),a=D.checks[0]
+const curve=(d,k,n,c)=>line(vals(d,'lam'),vals(d,k,1e6),n,c)
+plot('zoom',[curve(z,'raw','Observed',green),curve(z,'linear','Linear',purple),curve(z,'quadratic','Quadratic',red)],'λ','RMS · 10⁻⁶',{shapes:[mark(a.minimum,ink),mark(a.turn,gold)]})
+plot('parts',[curve(w,'parallel','Parallel',purple),curve(w,'transverse','Transverse',green)],'λ','Amplitude · 10⁻⁶',{shapes:[mark(a.turn,gold)]})
+</script></html>

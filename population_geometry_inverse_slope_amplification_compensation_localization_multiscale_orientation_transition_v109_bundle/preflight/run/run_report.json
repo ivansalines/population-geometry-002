@@ -1,0 +1,16 @@
+{
+  "preflight": true,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "design_sha256": "da32d479f8e504dccbe384819b3d3747365a312df2483e8acc2252c55a7f2692",
+  "parent_sha256": "a2c4e8f3f00058cdc338916a0b2a88c5d75dbaa5b77efc2a6b8020a5e075b459",
+  "endpoints": 47616,
+  "rows": {
+    "summary": 9,
+    "targets": 135,
+    "weight_path": 369,
+    "adjacent": 28
+  }
+}
