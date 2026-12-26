@@ -1,0 +1,17 @@
+V107 FROZEN c660052c40237c1bad6e0f45f688f108d5210f797073638a3de3e327ce45f55d
+V107 BANK A 1 / 3
+V107 BANK B 1 / 3
+V107 BANK C 1 / 3
+V107 BANK D 1 / 3
+V107 BANK E 1 / 3
+V107 BANK F 1 / 3
+V107 TRANSFER main
+V107 TRANSFER alt
+V107 TRANSFER coarse
+V107 TRANSFER shape
+ route weakest largest_shift largest_forcing  observed_rms    local_rmse     zero_rmse   newton_rmse     max_error  rho_condition  rho_forcing  order_changes  max_slope_change    max_replay   de_share
+  main      DE            DE              CD 1.7715074e-06 1.1677142e-10 1.2502324e-08 5.2276654e-11 3.8057549e-10     0.76428571   0.32142857              0     2.2560777e-06  2.934293e-10 0.77007816
+   alt      DE            DE              CD 1.8168132e-05 1.0106422e-10 1.1729593e-07 5.3194784e-11 2.4062918e-10     0.86428571   0.12142857              0     2.6830654e-06 1.5178341e-10 0.53596047
+coarse      DE            DE              CD 1.1383594e-06 1.1631736e-10 1.2829414e-08  8.907616e-11 3.5588225e-10     0.84642857   0.65357143              0     1.9666645e-06 1.9097912e-10 0.88215375
+ shape      DE            BF              CD 1.8773763e-05 2.0244974e-10  1.966957e-06 4.4766508e-11 7.1122408e-10     0.67142857   0.58928571              0     2.0310618e-06 1.5908142e-10 0.15149997
+V107 COMPLETE preflight/run

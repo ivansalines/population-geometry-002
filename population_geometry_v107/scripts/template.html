@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 107 · Crossing sensitivity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><main><small>Population Geometry　/　107　 ·　 __MODE__</small>
+<h1>Weak-Slope Crossing Conditioning, Grid-Transfer Error &amp; Phase-Sensitivity Decomposition Audit</h1>
+<p>Six banks · Q = 1269 · z = 14 · channel 1. __DESC__</p></main></header>
+<main><div class="controls"><label>Route　<select id="route"><option value="main">Cubic</option><option value="alt">Direct transport</option><option value="coarse">Coarse grid</option><option value="shape">PCHIP</option></select></label>
+<label>Inspect pair　<select id="pair"></select></label><button id="weak">Weakest slope</button><button id="force">Largest residual change</button></div>
+<div class="stats"><article><small>Weakest local slope</small><b id="weakest"></b><span id="slope"></span></article>
+<article><small>Largest residual change</small><b id="forcing"></b><span id="amp"></span></article>
+<article><small>Largest phase shift</small><b id="shift"></b><span id="which"></span></article></div>
+<div class="row"><section><small>01　/　Conditioning</small><h2>Same offset, different response</h2><p>Apply a common signed residual offset at each reference zero. The first-order phase change is −offset / slope. Select a bar to inspect its pair.</p>
+<label>Offset　<input type="range" min="-100" max="100" value="30" id="offset"> <output id="amount"></output></label>
+<div class="chart" id="stress"></div><div class="note" id="stressNote"></div></section>
+<section><small>02　/　Measured transfer</small><h2>How far does the zero move?</h2><p>Compare the measured shift with a local estimate using the residual difference between grids at the old zero. The two can overlap.</p>
+<div class="chart" id="move"></div><div class="note" id="moveNote"></div></section></div>
+<div class="row"><section><small>03　/　Local geometry</small><h2 id="localTitle"></h2><p>Offset from the old zero. The old and refined residuals use the same projection. Dots mark the two zeros.</p><div class="chart" id="local"></div><div class="note" id="localNote"></div></section>
+<section><small>04　/　Signed contributions</small><h2>Which crossings enter the shift?</h2><p>Each raw crossing change contributes through the additive fit. Gold marks the inspected pair, teal shares a bank, violet is disjoint.</p><div class="chart" id="network"></div><div class="note" id="netNote"></div></section></div>
+<div class="row"><section><small>05　/　Numerical error</small><h2>Residual error after correction</h2><p>Signed estimate minus measured shift. The replay marker gives the signed reference-root correction on the same scale.</p><div class="chart" id="errors"></div><div class="note" id="errNote"></div></section>
+<section><small>06　/　Cross-check</small><h2>All four routes</h2><p>RMS in λ on a log scale. The local and Newton estimates both use information from the new grid. Newton also updates the slope.</p><div class="chart" id="routes"></div><div class="note" id="routeNote"></div></section></div>
+<section id="future" hidden><small>07　/　Frozen controls</small><h2>How much was predictable from earlier grids?</h2><p>Only these three predictions precede all v107 measurements. The fourth-order rule is a test of a scaling assumption.</p><div class="chart" id="forward"></div></section>
+<p>λ blends equal gain and equal weighted length. It is dimensionless. Phase here means a location on that blend. Contributions arise from a linear projection on the complete six-bank graph. They do not establish physical influence between pairs.</p></main>
+<script>__PLOT__</script>
+<script>
+const D=__DATA__,el=k=>document.getElementById(k),txt=(id,v)=>el(id).textContent=v
+const ink='#163858',green='#007d76',violet='#7258ad',gold='#c47c11',red='#c04e31'
+const vals=(a,k,s=1)=>a.map(v=>v[k]*s),mu=v=>(v*1e6).toFixed(5),ex=v=>v.toExponential(3)
+const line=(x,y,name,color,type='scatter',mode='lines')=>({x,y,name,type,mode,marker:{color,size:8},line:{color,width:2.5},hovertemplate:'%{x}　%{y:.6g}<extra>'+name+'</extra>'})
+function plot(k,data,x,y,extra={}){
+ Plotly.react(k,data,{font:{family:'system-ui',size:12,color:ink},margin:{t:16,l:65,r:18,b:80},xaxis:{title:x,automargin:true,gridcolor:'#e4eeef'},yaxis:{title:y,automargin:true,gridcolor:'#e4eeef'},showlegend:data.length>1,legend:{orientation:'h',y:-.26},...extra},{displayModeBar:false,responsive:true})
+}
+const pairs=D.transfer.slice(0,15).map(v=>v.pair)
+el('pair').innerHTML=pairs.map(p=>'<option>'+p+'</option>').join('');el('pair').value='DE'
+const route=()=>el('route').value, pair=()=>el('pair').value, score=()=>D.scores.find(v=>v.route===route())
+function stress(){
+ const g=D.transfer.filter(v=>v.route===route()).sort((a,b)=>b.condition-a.condition),d=+el('offset').value*1e-12
+ const l=line(g.map(v=>v.pair),g.map(v=>-1e6*d/v.slope),'Simulated shift',green,'bar')
+ l.marker.color=g.map(v=>v.pair===pair()?gold:green)
+ plot('stress',[l],'Pair · weakest slope first','Shift · 10⁻⁶')
+ txt('amount',ex(d));txt('stressNote',pair()+'  ·  simulated Δλ = '+ex(-d/g.find(v=>v.pair===pair()).slope))
+}
+function draw(){
+ const match=v=>v.route===route(),g=D.transfer.filter(match),get=k=>g.find(v=>v.pair===k),a=get(pair()),s=score()
+ txt('weakest',s.weakest);txt('slope','|s| = '+ex(Math.abs(get(s.weakest).slope)))
+ txt('forcing',s.largest_forcing);txt('amp','|Δr| = '+ex(Math.abs(get(s.largest_forcing).forcing)))
+ txt('shift',s.largest_shift);txt('which','|Δλ| = '+ex(Math.abs(get(s.largest_shift).shift)))
+ stress()
+ plot('move',[line(pairs,vals(g,'shift',1e6),'Measured',green,'bar'),line(pairs,vals(g,'predicted',1e6),'Local',ink,'scatter','markers')],'','Shift · 10⁻⁶')
+ txt('moveNote',pair()+'  ·  measured '+mu(a.shift)+'   local '+mu(a.predicted)+' × 10⁻⁶')
+ const z=D.local.filter(v=>v.pair===pair()),xx=vals(z,'offset',1e6)
+ txt('localTitle',pair()+' through the zero')
+ plot('local',[line(xx,vals(z,'reference',1e9),'Reference',ink),line(xx,vals(z,'target',1e9),'Refined',green),line([0,a.shift*1e6],[0,0],'Zeros',gold,'scatter','markers')],'λ offset · 10⁻⁶','Residual · 10⁻⁹')
+ txt('localNote','Slope '+ex(a.slope)+'  ·  inverse magnitude '+Math.round(a.condition))
+ const n=D.network.filter(v=>match(v)&&v.pair===pair()),p=line(pairs,vals(n,'contribution',1e6),'Contribution',green,'bar')
+ p.marker.color=pairs.map(k=>k===pair()?gold:[...k].some(i=>pair().includes(i))?green:violet)
+ plot('network',[p],'Source pair','Signed shift · 10⁻⁶')
+ txt('netNote','Own '+mu(a.own)+'   shared '+mu(a.adjacent)+'   disjoint '+mu(a.disjoint)+' × 10⁻⁶')
+ plot('errors',[line(pairs,vals(g,'error',1e10),'Local error',violet,'bar'),line(pairs,vals(g,'old_defect',1e10),'Old zero',ink,'scatter','markers')],'','Error · 10⁻¹⁰')
+ txt('errNote',pair()+'  ·  local error '+ex(a.error)+'   Newton error '+ex(a.newton-a.shift))
+ const labels=['Main','Direct','Coarse','PCHIP']
+ plot('routes',[['observed_rms','No shift',ink],['zero_rmse','λ = 0',violet],['local_rmse','Local',green],['newton_rmse','Newton',red]].map(([k,n,c])=>line(labels,vals(D.scores,k),n,c,'scatter','markers')),'','RMSE',{yaxis:{type:'log',title:'RMSE in λ',automargin:true}})
+ txt('routeNote',route()+'  ·  local RMSE '+ex(s.local_rmse)+'   max replay '+ex(s.max_replay))
+}
+el('route').onchange=el('pair').onchange=draw;el('offset').oninput=stress
+el('weak').onclick=()=>{el('pair').value=score().weakest;draw()}
+el('force').onclick=()=>{el('pair').value=score().largest_forcing;draw()}
+draw()
+for(const k of ['stress','move','errors'])el(k).on('plotly_click',e=>{el('pair').value=e.points[0].x;draw()})
+if(D.prospective){
+ el('future').hidden=false
+ plot('forward',[['zero','Zero',ink],['repeat','Repeat',green],['fourth_order','Divide by 16',violet]].map(([k,n,c])=>line(['Main','Direct','Coarse','PCHIP'],vals(D.prospective.filter(v=>v.model===k),'rmse',1e6),n,c,'bar')),'','RMSE · 10⁻⁶')
+}
+</script></html>

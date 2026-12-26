@@ -1,0 +1,413 @@
+{
+  "transfer.csv": {
+    "primary_key": [
+      "route",
+      "pair"
+    ],
+    "meaning": "First order and Newton checks for each edge",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "alphabetical unordered target edge",
+        "units": "label"
+      },
+      "old": {
+        "definition": "reference zero",
+        "units": "lambda"
+      },
+      "new": {
+        "definition": "target zero",
+        "units": "lambda"
+      },
+      "slope": {
+        "definition": "reference residual derivative at old zero",
+        "units": "blended coordinate per lambda"
+      },
+      "fine_slope": {
+        "definition": "target derivative at old zero",
+        "units": "blended coordinate per lambda"
+      },
+      "step_rel": {
+        "definition": "absolute relative change in slope upon halving the difference step",
+        "units": "dimensionless"
+      },
+      "condition": {
+        "definition": "reciprocal absolute slope",
+        "units": "lambda per blended coordinate"
+      },
+      "forcing": {
+        "definition": "signed projected residual difference at old zero",
+        "units": "blended coordinate"
+      },
+      "at_zero": {
+        "definition": "phase estimate using grid difference at blend zero",
+        "units": "lambda"
+      },
+      "shift": {
+        "definition": "new zero minus old zero",
+        "units": "lambda"
+      },
+      "predicted": {
+        "definition": "negative forcing over reference slope",
+        "units": "lambda"
+      },
+      "error": {
+        "definition": "predicted minus observed shift",
+        "units": "lambda"
+      },
+      "newton": {
+        "definition": "negative target residual divided by target derivative at old zero",
+        "units": "lambda"
+      },
+      "old_defect": {
+        "definition": "negative reference residual at old zero divided by reference slope",
+        "units": "lambda"
+      },
+      "own": {
+        "definition": "self contribution to linearized shift",
+        "units": "lambda"
+      },
+      "adjacent": {
+        "definition": "net contribution from edges sharing one bank",
+        "units": "lambda"
+      },
+      "disjoint": {
+        "definition": "net contribution from edges sharing no banks",
+        "units": "lambda"
+      },
+      "stress": {
+        "definition": "absolute response to 1e-10 residual change",
+        "units": "lambda"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "scores.csv": {
+    "primary_key": [
+      "route"
+    ],
+    "meaning": "All 15 edges per route",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "weakest": {
+        "definition": "edge with smallest absolute reference slope",
+        "units": "label"
+      },
+      "largest_shift": {
+        "definition": "edge with largest absolute phase shift",
+        "units": "label"
+      },
+      "largest_forcing": {
+        "definition": "edge with largest absolute forcing",
+        "units": "label"
+      },
+      "observed_rms": {
+        "definition": "RMS measured phase shift",
+        "units": "lambda"
+      },
+      "local_rmse": {
+        "definition": "RMS error of local estimate",
+        "units": "lambda"
+      },
+      "zero_rmse": {
+        "definition": "RMS error using grid change at blend zero",
+        "units": "lambda"
+      },
+      "newton_rmse": {
+        "definition": "RMS error of updated derivative estimate",
+        "units": "lambda"
+      },
+      "max_error": {
+        "definition": "largest absolute local error",
+        "units": "lambda"
+      },
+      "rho_condition": {
+        "definition": "Spearman correlation of inverse slope magnitude with absolute shift",
+        "units": "dimensionless"
+      },
+      "rho_forcing": {
+        "definition": "Spearman correlation of absolute forcing with absolute shift",
+        "units": "dimensionless"
+      },
+      "order_changes": {
+        "definition": "count of changed ranks",
+        "units": "dimensionless"
+      },
+      "max_slope_change": {
+        "definition": "maximum step_rel",
+        "units": "dimensionless"
+      },
+      "max_replay": {
+        "definition": "maximum absolute old_defect",
+        "units": "lambda"
+      },
+      "de_share": {
+        "definition": "DE share of the sum of squared grid shifts",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "forecast.csv": {
+    "primary_key": [
+      "route",
+      "pair"
+    ],
+    "meaning": "Frozen v106 quantities for the next grid, identical in both modes",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "alphabetical unordered target edge",
+        "units": "label"
+      },
+      "old": {
+        "definition": "reference zero",
+        "units": "lambda"
+      },
+      "slope": {
+        "definition": "reference residual derivative at old zero",
+        "units": "blended coordinate per lambda"
+      },
+      "condition": {
+        "definition": "reciprocal absolute slope",
+        "units": "lambda per blended coordinate"
+      },
+      "previous": {
+        "definition": "v106 minus v105 zero",
+        "units": "lambda"
+      },
+      "fourth_order": {
+        "definition": "previous divided by 16",
+        "units": "lambda"
+      },
+      "stress": {
+        "definition": "absolute response to 1e-10 residual change",
+        "units": "lambda"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "fresh.csv": {
+    "primary_key": [
+      "bank",
+      "h"
+    ],
+    "meaning": "New upper-root evaluations on archived matrices",
+    "columns": {
+      "bank": {
+        "definition": "bank A through F",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "h": {
+        "definition": "gain",
+        "units": "gain"
+      },
+      "alpha": {
+        "definition": "upper root weight at gain, release value in solver",
+        "units": "dimensionless"
+      },
+      "t": {
+        "definition": "weighted length",
+        "units": "weighted length"
+      },
+      "alpha_alt": {
+        "definition": "alternate upper weight",
+        "units": "dimensionless"
+      },
+      "t_alt": {
+        "definition": "alternate length",
+        "units": "weighted length"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "solver.csv": {
+    "primary_key": [
+      "bank"
+    ],
+    "meaning": "Release, matrix and endpoint diagnostics",
+    "columns": {
+      "bank": {
+        "definition": "bank A through F",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "alpha": {
+        "definition": "upper root weight at gain, release value in solver",
+        "units": "dimensionless"
+      },
+      "v": {
+        "definition": "weight derivative at release",
+        "units": "weight per gain"
+      },
+      "shared": {
+        "definition": "replayed v106 nodes",
+        "units": "dimensionless"
+      },
+      "replay_max": {
+        "definition": "max absolute endpoint difference across shared knots",
+        "units": "dimensionless"
+      },
+      "route_max": {
+        "definition": "max absolute difference between endpoint routes",
+        "units": "dimensionless"
+      },
+      "min_gap": {
+        "definition": "minimum top spectral gap",
+        "units": "dimensionless"
+      },
+      "min_excess": {
+        "definition": "minimum regular branch excess",
+        "units": "dimensionless"
+      },
+      "max_residual": {
+        "definition": "largest branch solve residual",
+        "units": "dimensionless"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "network.csv": {
+    "primary_key": [
+      "route",
+      "pair",
+      "source"
+    ],
+    "meaning": "All 15 raw crossing changes at each old target zero",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "alphabetical unordered target edge",
+        "units": "label"
+      },
+      "source": {
+        "definition": "raw crossing index",
+        "units": "label"
+      },
+      "dx": {
+        "definition": "target minus reference unprojected crossing at old target zero",
+        "units": "blended coordinate"
+      },
+      "projector": {
+        "definition": "entry of residual projector",
+        "units": "dimensionless"
+      },
+      "contribution": {
+        "definition": "negative projector times dx over reference slope",
+        "units": "lambda"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "local.csv": {
+    "primary_key": [
+      "pair",
+      "offset"
+    ],
+    "meaning": "Main route near each reference zero",
+    "columns": {
+      "pair": {
+        "definition": "alphabetical unordered target edge",
+        "units": "label"
+      },
+      "offset": {
+        "definition": "blend displacement from old zero",
+        "units": "lambda"
+      },
+      "reference": {
+        "definition": "old signed projected residual",
+        "units": "blended coordinate"
+      },
+      "target": {
+        "definition": "new signed projected residual",
+        "units": "blended coordinate"
+      },
+      "tangent": {
+        "definition": "forcing plus reference slope times offset, ignoring old replay defect",
+        "units": "blended coordinate"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  },
+  "prospective.csv": {
+    "primary_key": [
+      "route",
+      "model"
+    ],
+    "meaning": "Full run only, earlier-grid controls scored after continuation",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt direct endpoint, coarse alternate knots, shape PCHIP",
+        "units": "label"
+      },
+      "model": {
+        "definition": "zero displacement, repeat previous shift, or previous shift divided by 16",
+        "units": "label"
+      },
+      "rmse": {
+        "definition": "RMS forecast error",
+        "units": "lambda"
+      },
+      "worst": {
+        "definition": "maximum absolute forecast error",
+        "units": "lambda"
+      },
+      "de_error": {
+        "definition": "forecast minus observed DE shift",
+        "units": "lambda"
+      }
+    },
+    "missing": "No missing values. Prospective table omitted in preflight.",
+    "filters": "All cases in stated scope",
+    "sign": "Changes target minus reference. Errors estimate minus measured. Component sign follows crossing minus additive fit.",
+    "source": "Archived matrix and v105/v106 knots, plus fresh target in full mode. See run_report.json.",
+    "generator": "scripts/inspect_population_geometry_v107.py"
+  }
+}

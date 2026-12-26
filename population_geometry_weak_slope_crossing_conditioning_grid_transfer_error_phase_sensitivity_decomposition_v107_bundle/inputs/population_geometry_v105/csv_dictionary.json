@@ -1,0 +1,670 @@
+{
+  "deletions.csv": {
+    "primary_key": [
+      "view",
+      "bank"
+    ],
+    "meaning": "Delete one bank and refit the ten remaining edges.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "bank": {
+        "definition": "A through F, removed bank for deletion tests",
+        "units": "label"
+      },
+      "rms": {
+        "definition": "root mean squared residual",
+        "units": "view coordinate, gain for references"
+      },
+      "centered_change": {
+        "definition": "largest absolute recentered shift change on retained banks",
+        "units": "view coordinate, gain for references"
+      },
+      "order_stable": {
+        "definition": "retained rank order unchanged",
+        "units": "dimensionless"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Delete one bank and refit the ten remaining edges.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "edges.csv": {
+    "primary_key": [
+      "view",
+      "pair"
+    ],
+    "meaning": "Main crossings and raw-coordinate predictions.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "sorted unordered pair",
+        "units": "label"
+      },
+      "x": {
+        "definition": "crossing coordinate",
+        "units": "view coordinate, gain for references"
+      },
+      "fit": {
+        "definition": "sum of two fitted half-shifts",
+        "units": "view coordinate, gain for references"
+      },
+      "residual": {
+        "definition": "observed minus additive fit",
+        "units": "view coordinate, gain for references"
+      },
+      "bilinear": {
+        "definition": "product contribution after removal of additive component",
+        "units": "view coordinate, gain for references"
+      },
+      "loo_add": {
+        "definition": "held-out additive error",
+        "units": "view coordinate, gain for references"
+      },
+      "loo_product": {
+        "definition": "held-out additive plus product error",
+        "units": "view coordinate, gain for references"
+      },
+      "spread": {
+        "definition": "max absolute change in residual across routes for edges, range of matching sums for quartets",
+        "units": "view coordinate, gain for references"
+      },
+      "resolved": {
+        "definition": "absolute residual greater than its numerical spread",
+        "units": "dimensionless"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Main crossings and raw-coordinate predictions.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "fresh.csv": {
+    "primary_key": [
+      "bank",
+      "h"
+    ],
+    "meaning": "Upper-root solves from archived matrices. Used for checks only in preflight.",
+    "columns": {
+      "bank": {
+        "definition": "A through F, removed bank for deletion tests",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "h": {
+        "definition": "gain distance",
+        "units": "gain"
+      },
+      "alpha": {
+        "definition": "upper root weight at release in solver or at h in fresh",
+        "units": "dimensionless"
+      },
+      "t": {
+        "definition": "weighted length",
+        "units": "weighted length"
+      },
+      "alpha_alt": {
+        "definition": "direct route weight",
+        "units": "dimensionless"
+      },
+      "t_alt": {
+        "definition": "direct route length",
+        "units": "weighted length"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Upper-root solves from archived matrices. Used for checks only in preflight.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "held_clock.csv": {
+    "primary_key": [
+      "view",
+      "pair"
+    ],
+    "meaning": "Quadratic clock refitted after excluding this pair.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "sorted unordered pair",
+        "units": "label"
+      },
+      "k_train": {
+        "definition": "quadratic coefficient excluding the target pair",
+        "units": "inverse view coordinate"
+      },
+      "predicted": {
+        "definition": "crossing obtained by inverting training clock",
+        "units": "view coordinate, gain for references"
+      },
+      "error": {
+        "definition": "observed minus predicted",
+        "units": "view coordinate, gain for references"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Quadratic clock refitted after excluding this pair.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "metrics.csv": {
+    "primary_key": [
+      "view"
+    ],
+    "meaning": "Main graph summary across 15 pairs.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "rms": {
+        "definition": "root mean squared residual",
+        "units": "view coordinate, gain for references"
+      },
+      "peak": {
+        "definition": "max absolute residual",
+        "units": "view coordinate, gain for references"
+      },
+      "fraction": {
+        "definition": "residual RMS divided by population standard deviation of crossings",
+        "units": "dimensionless"
+      },
+      "cos_h": {
+        "definition": "residual cosine with corresponding gain residual",
+        "units": "dimensionless"
+      },
+      "opposite_h": {
+        "definition": "count of opposite signs relative to gain",
+        "units": "dimensionless"
+      },
+      "beta": {
+        "definition": "coefficient of projected delta product",
+        "units": "view unit per squared deficit"
+      },
+      "cos_product": {
+        "definition": "cosine with projected delta product",
+        "units": "dimensionless"
+      },
+      "loo_add": {
+        "definition": "RMS held-out additive error",
+        "units": "view coordinate, gain for references"
+      },
+      "loo_product": {
+        "definition": "RMS held-out additive plus product error",
+        "units": "view coordinate, gain for references"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Main graph summary across 15 pairs.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "path.csv": {
+    "primary_key": [
+      "lam",
+      "pair"
+    ],
+    "meaning": "Main signed residuals over the blend.",
+    "columns": {
+      "lam": {
+        "definition": "clock interpolation fraction",
+        "units": "dimensionless"
+      },
+      "pair": {
+        "definition": "sorted unordered pair",
+        "units": "label"
+      },
+      "raw": {
+        "definition": "raw clock residual",
+        "units": "blended coordinate, t for transport"
+      },
+      "pull": {
+        "definition": "residual after inverse reference",
+        "units": "gain"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Main signed residuals over the blend.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "quadratic.csv": {
+    "primary_key": [
+      "view"
+    ],
+    "meaning": "Unconstrained least-squares clock followed by a monotonicity check.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "k": {
+        "definition": "quadratic coefficient on all pairs",
+        "units": "inverse view coordinate"
+      },
+      "min_derivative": {
+        "definition": "minimum clock derivative on zero to .032",
+        "units": "dimensionless"
+      },
+      "cos_templates": {
+        "definition": "cosine between projected squared crossings and projected delta products",
+        "units": "dimensionless"
+      },
+      "reclocked_rms": {
+        "definition": "RMS residual after quadratic clock",
+        "units": "quadratically transformed coordinate"
+      },
+      "loo_clock": {
+        "definition": "RMS held-out inverse clock error",
+        "units": "view coordinate, gain for references"
+      },
+      "k_min": {
+        "definition": "minimum training coefficient",
+        "units": "inverse view coordinate"
+      },
+      "k_max": {
+        "definition": "maximum training coefficient",
+        "units": "inverse view coordinate"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Unconstrained least-squares clock followed by a monotonicity check.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "quartets.csv": {
+    "primary_key": [
+      "view",
+      "quartet"
+    ],
+    "meaning": "Complementary sums in lexicographic bank order.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "quartet": {
+        "definition": "four sorted bank names a b c d",
+        "units": "label"
+      },
+      "sum1": {
+        "definition": "ab plus cd",
+        "units": "view coordinate, gain for references"
+      },
+      "sum2": {
+        "definition": "ac plus bd",
+        "units": "view coordinate, gain for references"
+      },
+      "sum3": {
+        "definition": "ad plus bc",
+        "units": "view coordinate, gain for references"
+      },
+      "spread": {
+        "definition": "max absolute change in residual across routes for edges, range of matching sums for quartets",
+        "units": "view coordinate, gain for references"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Complementary sums in lexicographic bank order.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "references.csv": {
+    "primary_key": [
+      "reference"
+    ],
+    "meaning": "At blend one, use the same reference for every pair.",
+    "columns": {
+      "reference": {
+        "definition": "shared bank clock or arithmetic mean",
+        "units": "label"
+      },
+      "rms": {
+        "definition": "root mean squared residual",
+        "units": "view coordinate, gain for references"
+      },
+      "cos_h": {
+        "definition": "residual cosine with corresponding gain residual",
+        "units": "dimensionless"
+      },
+      "cos_pull": {
+        "definition": "cosine with mean pullback in references, or with gain for pulled residual in sweep and turns",
+        "units": "dimensionless"
+      },
+      "opposite_h": {
+        "definition": "count of opposite signs relative to gain",
+        "units": "dimensionless"
+      },
+      "max_change": {
+        "definition": "max absolute residual difference from mean reference or main route",
+        "units": "view coordinate, gain for references"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. At blend one, use the same reference for every pair.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "replay.csv": {
+    "primary_key": [
+      "route",
+      "view",
+      "pair"
+    ],
+    "meaning": "Current crossings vs v104 for matching route.",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt independent endpoint evaluation, shape PCHIP, coarse half grid density",
+        "units": "label"
+      },
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "pair": {
+        "definition": "sorted unordered pair",
+        "units": "label"
+      },
+      "x": {
+        "definition": "crossing coordinate",
+        "units": "view coordinate, gain for references"
+      },
+      "slope": {
+        "definition": "derivative of first bank remainder minus second at crossing",
+        "units": "gain remainder per view unit"
+      },
+      "change": {
+        "definition": "current crossing minus v104",
+        "units": "view coordinate, gain for references"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Current crossings vs v104 for matching route.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "sensitivity.csv": {
+    "primary_key": [
+      "view",
+      "route"
+    ],
+    "meaning": "Graph residual sensitivity to numerical route.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "route": {
+        "definition": "main cubic, alt independent endpoint evaluation, shape PCHIP, coarse half grid density",
+        "units": "label"
+      },
+      "rms": {
+        "definition": "root mean squared residual",
+        "units": "view coordinate, gain for references"
+      },
+      "max_change": {
+        "definition": "max absolute residual difference from mean reference or main route",
+        "units": "view coordinate, gain for references"
+      },
+      "cos_h": {
+        "definition": "residual cosine with corresponding gain residual",
+        "units": "dimensionless"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Graph residual sensitivity to numerical route.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "shifts.csv": {
+    "primary_key": [
+      "view",
+      "bank"
+    ],
+    "meaning": "Fit on the entire K6 edge set.",
+    "columns": {
+      "view": {
+        "definition": "h or hh gain, t or th weighted length, pull inverse mean clock",
+        "units": "label"
+      },
+      "bank": {
+        "definition": "A through F, removed bank for deletion tests",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "half_shift": {
+        "definition": "least squares bank contribution with intercept absorbed",
+        "units": "view coordinate, gain for references"
+      },
+      "centered": {
+        "definition": "half shift minus mean over six banks",
+        "units": "view coordinate, gain for references"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Fit on the entire K6 edge set.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "solver.csv": {
+    "primary_key": [
+      "bank"
+    ],
+    "meaning": "Fresh release and endpoint diagnostics.",
+    "columns": {
+      "bank": {
+        "definition": "A through F, removed bank for deletion tests",
+        "units": "label"
+      },
+      "delta": {
+        "definition": "target p deficit",
+        "units": "dimensionless"
+      },
+      "alpha": {
+        "definition": "upper root weight at release in solver or at h in fresh",
+        "units": "dimensionless"
+      },
+      "v": {
+        "definition": "weight derivative at release",
+        "units": "weight per gain"
+      },
+      "replay_max": {
+        "definition": "max absolute discrepancy in weight or length on shared v104 knots",
+        "units": "dimensionless"
+      },
+      "route_max": {
+        "definition": "max absolute discrepancy between endpoint routes",
+        "units": "dimensionless"
+      },
+      "min_gap": {
+        "definition": "minimum top spectral gap",
+        "units": "dimensionless"
+      },
+      "min_excess": {
+        "definition": "minimum regular branch excess",
+        "units": "dimensionless"
+      },
+      "max_residual": {
+        "definition": "largest branch solve residual",
+        "units": "dimensionless"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Fresh release and endpoint diagnostics.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "sweep.csv": {
+    "primary_key": [
+      "route",
+      "lam"
+    ],
+    "meaning": "Four alignment routes over the blend.",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt independent endpoint evaluation, shape PCHIP, coarse half grid density",
+        "units": "label"
+      },
+      "lam": {
+        "definition": "clock interpolation fraction",
+        "units": "dimensionless"
+      },
+      "raw_rms": {
+        "definition": "RMS raw projected residual",
+        "units": "blended coordinate, t for transport"
+      },
+      "pull_rms": {
+        "definition": "RMS pulled projected residual",
+        "units": "gain"
+      },
+      "cos_raw": {
+        "definition": "raw residual cosine with gain",
+        "units": "dimensionless"
+      },
+      "cos_pull": {
+        "definition": "cosine with mean pullback in references, or with gain for pulled residual in sweep and turns",
+        "units": "dimensionless"
+      },
+      "warp_rms": {
+        "definition": "RMS common warp",
+        "units": "blended coordinate, t for transport"
+      },
+      "carried_rms": {
+        "definition": "RMS carried term",
+        "units": "blended coordinate, t for transport"
+      },
+      "alignment_rms": {
+        "definition": "RMS realignment term",
+        "units": "blended coordinate, t for transport"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Four alignment routes over the blend.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "transport.csv": {
+    "primary_key": [
+      "pair"
+    ],
+    "meaning": "Signed decomposition at blend one, main route.",
+    "columns": {
+      "pair": {
+        "definition": "sorted unordered pair",
+        "units": "label"
+      },
+      "warp": {
+        "definition": "projected common clock applied to additive gain",
+        "units": "blended coordinate, t for transport"
+      },
+      "carried": {
+        "definition": "projected clock increment due to gain residual",
+        "units": "blended coordinate, t for transport"
+      },
+      "alignment": {
+        "definition": "projected raw crossing minus projected clock of gain crossing",
+        "units": "blended coordinate, t for transport"
+      },
+      "raw": {
+        "definition": "raw clock residual",
+        "units": "blended coordinate, t for transport"
+      },
+      "gain": {
+        "definition": "gain residual",
+        "units": "gain"
+      },
+      "pull": {
+        "definition": "residual after inverse reference",
+        "units": "gain"
+      },
+      "q": {
+        "definition": "pulled crossing minus gain crossing",
+        "units": "gain"
+      },
+      "q_residual": {
+        "definition": "projected q",
+        "units": "gain"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Signed decomposition at blend one, main route.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  },
+  "turns.csv": {
+    "primary_key": [
+      "route",
+      "lam"
+    ],
+    "meaning": "Sign-changing cosine brackets, possibly empty.",
+    "columns": {
+      "route": {
+        "definition": "main cubic, alt independent endpoint evaluation, shape PCHIP, coarse half grid density",
+        "units": "label"
+      },
+      "left": {
+        "definition": "lower lambda bracket",
+        "units": "dimensionless"
+      },
+      "right": {
+        "definition": "upper lambda bracket",
+        "units": "dimensionless"
+      },
+      "lam": {
+        "definition": "clock interpolation fraction",
+        "units": "dimensionless"
+      },
+      "raw_rms": {
+        "definition": "RMS raw projected residual",
+        "units": "blended coordinate, t for transport"
+      },
+      "pull_rms": {
+        "definition": "RMS pulled projected residual",
+        "units": "gain"
+      },
+      "cos_raw": {
+        "definition": "raw residual cosine with gain",
+        "units": "dimensionless"
+      },
+      "cos_pull": {
+        "definition": "cosine with mean pullback in references, or with gain for pulled residual in sweep and turns",
+        "units": "dimensionless"
+      }
+    },
+    "source": "v104 endpoints or fresh matrix replay as specified in run_report.json",
+    "generator": "scripts/inspect_population_geometry_v105.py",
+    "missing": "No missing values. Failed guards abort.",
+    "filters": "All cases within the table scope. Sign-changing cosine brackets, possibly empty.",
+    "sign": "Signed as defined per column. RMS and absolute maxima are nonnegative."
+  }
+}
