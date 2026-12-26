@@ -1,0 +1,24 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Population Geometry · 101</title>
+<style>body{margin:0;background:#eef3f6;color:#102e44;font:16px/1.5 system-ui}main,header>div{max-width:1160px;margin:auto;padding:20px}header{background:#102e44;color:white;border-top:5px solid #21b6a3}b{color:#168073}header b{color:#67dfce;letter-spacing:2px}h1{margin:6px 0;font-size:clamp(23px,3vw,34px)}select,article,section{background:white;border:1px solid #d0dce4;padding:12px;border-radius:8px}select{font:inherit;max-width:100%}section{margin:15px 0}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(445px,100%),1fr));gap:12px}article{min-width:0}article div.chart{height:320px}h3{margin:4px 10px}small{display:block;color:#466274;padding:8px}</style>
+<header><div><b>POPULATION GEOMETRY　/　101</b><h1>How does a zero move after release?</h1>Moving Zero-Locus Curvature, Sixth-Order Coupling &amp; Drift Universality Discrimination Audit</div></header>
+<main><label>Frozen bank and root　<select id=choice></select></label><section id=metrics></section>
+<aside><article><h3>01　Motion from the quartic zero</h3><div class=chart id=path></div><small>Dots are new endpoint solves. The two lines use local derivatives at release.</small></article>
+<article><h3>02　What bends the path?</h3><div class=chart id=parts></div><small>The first three terms add to bₜ. Adding the clock correction gives bₕ.</small></article>
+<article><h3>03　Error in root position</h3><div class=chart id=errors></div><small>Absolute errors on a log scale. Near zero, subtraction amplifies numerical noise.</small></article>
+<article><h3>04　Can the other bank predict this one?</h3><div class=chart id=transfer></div><small>Fresh RMSE at h ≥ 0.0005. Replace one coefficient at a time, keeping α₀ local. Lower is better.</small></article></aside>
+<section>At Q = 1269 the upper roots nearly share bₕ while the lower roots nearly share v. At Q = 216 a change in z tests a different contrast. Four banks cannot establish universality. All panels concern a residual after removal of the quadratic and cubic gap terms.</section></main>
+<script>PLOTLY101</script><script>
+const D=DATA101,sel=document.getElementById('choice'),colors=['#157f77','#d66529','#334986','#8d4777','#182f44'];
+D.curvature.forEach(r=>sel.add(new Option('Q '+r.Q+' · z '+r.z+' · δ '+r.delta+' · α₀ '+r.alpha.toFixed(7))));
+function draw(){
+ const r=D.curvature[sel.selectedIndex],match=a=>a.Q===r.Q&&a.root_id===r.root_id&&a.z===r.z&&a.delta===r.delta,f=D.paths.filter(match),old=f.filter(a=>a.source==='v100'),fresh=f.filter(a=>a.source==='fresh'),c=D.crossings.find(match),u=D.transfer.find(a=>a.Q===r.Q&&a.root_id===r.root_id&&a.z_to===r.z&&a.delta_to===r.delta);
+ document.getElementById('metrics').innerHTML='<b>v</b> '+r.drift.toFixed(6)+'　　 <b>bₕ</b> '+r.b_h.toFixed(6)+'　　 <b>bₜ</b> '+r.b_t.toFixed(6)+'　　 <b>C₆</b> '+r.C6.toFixed(3)+'<br>'+(c?'Nonlinear displacement equals tangent magnitude at h = '+c.observed.toFixed(8):'No crossover bracket found between h = 0.0005 and 0.008.');
+ function plot(id,data,y,log=false,x='Gain offset h'){Plotly.react(id,data,{colorway:colors,margin:{l:78,r:18,t:12,b:85},legend:{orientation:'h',y:-.26,font:{size:11}},xaxis:{title:x,automargin:true},yaxis:{title:y,type:log?'log':'linear',automargin:true},font:{color:'#233d53'}},{responsive:true,displaylogo:false})}
+ function line(data,name,fn,mode='lines'){return {x:data.map(a=>a.h),y:data.map(fn),name,mode}}
+ plot('path',[line(old,'Tangent',a=>a.linear-r.alpha),line(old,'Quadratic',a=>a.quadratic-r.alpha),line(fresh,'Fresh',a=>a.alpha_obs-r.alpha,'markers')],'α − α₀');
+ function bars(id,x,y,label,log){plot(id,[{type:'bar',x,y,marker:{color:colors}}],label,log,'')}
+ bars('parts',['C₄ bend','C₅ slope','C₆','Clock','Total'],[r.b4,r.b5,r.b6,r.clock_term,r.b_h],'Signed coefficient',false);
+ plot('errors',[line(old,'Linear',a=>Math.abs(a.linear_error)),line(old,'Quadratic',a=>Math.abs(a.quad_error)),line(old,'Omit C₆',a=>Math.abs(a.without_C6_error))],'|α observed − α model|',true);
+ bars('transfer',['Local','Donor bₕ','Donor v','Linear'],[u.own,u.shared_b,u.shared_v,u.linear],'RMSE in α',true)}
+sel.selectedIndex=3;sel.onchange=draw;draw()
+</script></html>

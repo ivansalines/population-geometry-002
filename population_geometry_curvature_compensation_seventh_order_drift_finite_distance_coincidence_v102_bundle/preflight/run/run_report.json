@@ -1,0 +1,16 @@
+{
+  "full": false,
+  "step": 0.0005,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "rows": {
+    "early": 12,
+    "jets": 10,
+    "paths": 592,
+    "banks": 6,
+    "comparisons": 52,
+    "crossings": 10
+  }
+}
