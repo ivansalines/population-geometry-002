@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Geometry 118 · Dual crests</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#112f48;font:15px/1.5 system-ui,sans-serif}
+main{width:min(1300px,96%);padding:22px 2%;margin:auto}header{background:#102944;color:white;border-bottom:4px solid #70d7cf}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:6px 0 10px}h1{font-size:clamp(28px,4vw,47px);max-width:1070px}h2{font-size:24px}
+p{margin:7px 0;color:#465e6a}header p{color:#d2e3f2}small{font:600 12px/1.6 monospace;color:#007771;text-transform:uppercase;letter-spacing:1.2px}header small{color:#92e5de}
+.row,.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:16px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+article,section,.controls{background:#fff;border:1px solid #d5e0e0;border-radius:12px;padding:17px}
+article b{display:block;font:32px Georgia;margin:5px 0}article span,section p{font-size:14px;color:#516875}
+.controls{margin:0 0 16px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+select,button{padding:7px 10px;border-radius:6px;border:1px solid #a2b9bc;background:white;color:#133546;font:inherit;cursor:pointer}
+input{accent-color:#007769;width:min(280px,70%);vertical-align:middle}.chart{height:330px}
+.note{padding:10px 12px;border-radius:6px;background:#e8f4f4;color:#09564f;font:14px/1.5 monospace}
+@media(max-width:850px){.row,.stats{grid-template-columns:1fr}section,article,.controls{padding:12px}.stats{gap:6px}main{padding:13px 1.5%}}
+</style>
+<header><small>POPULATION GEOMETRY &nbsp; / &nbsp; 118</small><h1>Two crests, one gesture?</h1><p>__MODE__</p></header>
+<main><div class="controls"><label>Bridge <select id="link"></select></label><label>Model <select id="model"></select></label><label>Alignment <select id="mode"></select></label><label>Half-width <select id="width"></select></label></div>
+<div class="row"><section><h2>01 · Signed normal displacement</h2><p id="balance"></p><div class="chart" id="curve"></div></section>
+<section><h2>02 · Local shape</h2><p id="score"></p><div class="chart" id="shape"></div></section></div>
+<div class="row"><section><h2>03 · Critical scaling</h2><select id="law" style="max-width:100%"></select><p id="fit"></p><div class="chart" id="power"></div></section>
+<section><h2>04 · Dominance handover</h2><p id="exp"></p><div class="chart" id="handover"></div></section></div>
+<section>Positive balance favors the late crest. Local traces use signed peak normalization without stretching the horizontal axis. A reflected trace reverses the second neighborhood. Critical distances are measured at fixed critical progress. The interpolation experiment is separate from the archived reconstructions.</section></main>
+<script>__PLOT__</script>
+<script>
+const data=__DATA__, el=k=>document.getElementById(k)
+function opts(k,a){el(k).innerHTML=a.map(([v,l])=>'<option value="'+v+'">'+l+'</option>').join('');el(k).value=String(a[0][0])}
+function plot(k,traces,x,y,extra={}){
+ Plotly.react(k,traces,{margin:{l:78,t:32,r:20,b:62},font:{family:'system-ui',color:'#17384b'},colorway:['#00766d','#dc7147','#395a98'],xaxis:{title:x},yaxis:{title:y},legend:{orientation:'h',y:1.16},...extra},{responsive:true,displaylogo:false})}
+const trace=(a,x,y,name)=>({x:a.map(r=>r[x]),y:a.map(r=>r[y]),name,mode:'lines'})
+const N=Math.max(...data.crests.map(r=>r.n))
+function draw(){
+ const match=r=>r.x===+el('link').value&&r.model===el('model').value&&r.mode===el('mode').value&&r.n===N&&r.frame==='mid'
+ const c=data.crests.find(match),a=data.profiles.filter(match),same=r=>match(r)&&r.width===+el('width').value,b=data.shapes.filter(same),z=data.similarity.find(same)
+ el('balance').textContent='Balance '+c.balance.toPrecision(5)+' · '+(c.interior?'two interior peaks':'inspect half-window endpoints')
+ plot('curve',[trace(a,'position','normal','Normal')],c.mode==='arc'?'Arc fraction':'Progress','Signed normal')
+ el('score').textContent=z?'RMS · direct '+z.direct_rms.toPrecision(4)+' / mirror '+z.mirror_rms.toPrecision(4):'Insufficient room for both neighborhoods'
+ plot('shape',b.length?['first','direct','mirror'].map(k=>trace(b,'offset',k,k)):[],'Offset','Relative amplitude')
+}
+function law(){
+ const b=data.laws[+el('law').value],a=data.scaling.filter(r=>r.x===b.x&&r.y===b.y&&r.ray===b.ray&&r.model===b.model&&r.side===b.side)
+ el('fit').textContent=b.status+' · last-six slope '+(b.used>=6?b.tail.toPrecision(6):'unavailable')
+ plot('power',a.length?['observed','predicted'].map(k=>({...trace(a,'delta',k,k),mode:'lines+markers'})):[],'','',{xaxis:{title:'Inward distance',type:'log'},yaxis:{title:b.side==='opening'?'Root gap':'Lower root',type:'log'}})
+}
+opts('link',data.crests.filter(r=>r.mode==='arc'&&r.frame==='mid'&&r.n===N&&r.model===data.crests[0].model).map(r=>[r.x,r.x+' → '+r.y]))
+for(let k of ['model','mode','width'])opts(k,[...new Set((k==='width'?data.shapes:data.crests).map(r=>r[k]))].sort().map(v=>[v,v]))
+opts('law',data.laws.map((r,j)=>[j,r.side+' · '+r.x+' → '+r.y+' · '+r.ray+' · '+r.model]))
+const u=data.mix[0];el('exp').textContent=u.x+' → '+u.y+' · reference to back · arc alignment'
+plot('handover',['mid','CF','EF'].map(k=>trace(data.mix.filter(r=>r.n===N&&r.frame===k),'mix','balance',k)),'Coefficient interpolation','Balance')
+for(let k of ['link','mode','model','width'])el(k).onchange=draw
+el('law').onchange=law;law();draw()
+</script></html>

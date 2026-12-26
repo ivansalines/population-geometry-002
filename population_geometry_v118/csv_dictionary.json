@@ -1,0 +1,487 @@
+{
+  "laws.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray",
+      "side",
+      "model"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "v117 signed direction"
+      },
+      "side": {
+        "unit": "label",
+        "meaning": "opening or closing"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "archived reconstruction or toy"
+      },
+      "status": {
+        "unit": "label",
+        "meaning": "critical solver and fit status"
+      },
+      "radius": {
+        "unit": "dimensionless",
+        "meaning": "critical direction amplitude"
+      },
+      "p": {
+        "unit": "diagnostic p",
+        "meaning": "critical root"
+      },
+      "t": {
+        "unit": "fraction",
+        "meaning": "critical progress"
+      },
+      "residual": {
+        "unit": "dimensionless",
+        "meaning": "maximum scaled equation residual"
+      },
+      "expected": {
+        "unit": "dimensionless",
+        "meaning": "predicted exponent"
+      },
+      "exponent": {
+        "unit": "dimensionless",
+        "meaning": "all valid log slope"
+      },
+      "tail": {
+        "unit": "dimensionless",
+        "meaning": "last up to six valid log slope"
+      },
+      "prefactor": {
+        "unit": "diagnostic p",
+        "meaning": "predicted local amplitude coefficient"
+      },
+      "ratio": {
+        "unit": "dimensionless",
+        "meaning": "measured over predicted at smallest valid displacement"
+      },
+      "used": {
+        "unit": "count",
+        "meaning": "valid scaling samples"
+      }
+    },
+    "filter": "all active v117 events",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "scaling.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "ray",
+      "side",
+      "model",
+      "delta"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "ray": {
+        "unit": "label",
+        "meaning": "v117 signed direction"
+      },
+      "side": {
+        "unit": "label",
+        "meaning": "opening or closing"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "archived reconstruction or toy"
+      },
+      "delta": {
+        "unit": "dimensionless",
+        "meaning": "inward displacement in amplitude"
+      },
+      "observed": {
+        "unit": "diagnostic p",
+        "meaning": "measured root gap or lower root"
+      },
+      "predicted": {
+        "unit": "diagnostic p",
+        "meaning": "local law prediction"
+      },
+      "roots": {
+        "unit": "count",
+        "meaning": "interior simple roots"
+      },
+      "near": {
+        "unit": "binary",
+        "meaning": "ambiguity flag"
+      }
+    },
+    "filter": "localized critical points",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "crests.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "n",
+      "frame"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "archived reconstruction or toy"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "midpoint, CF or EF tangent"
+      },
+      "early": {
+        "unit": "fraction",
+        "meaning": "first peak position"
+      },
+      "late": {
+        "unit": "fraction",
+        "meaning": "second peak position"
+      },
+      "early_signed": {
+        "unit": "diagnostic p",
+        "meaning": "first signed peak"
+      },
+      "late_signed": {
+        "unit": "diagnostic p",
+        "meaning": "second signed peak"
+      },
+      "balance": {
+        "unit": "dimensionless",
+        "meaning": "late minus early magnitude divided by sum"
+      },
+      "interior": {
+        "unit": "binary",
+        "meaning": "both maxima internal to their halves"
+      }
+    },
+    "filter": "original models and resolutions",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "similarity.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "n",
+      "frame",
+      "width"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "archived reconstruction or toy"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "midpoint, CF or EF tangent"
+      },
+      "width": {
+        "unit": "fraction",
+        "meaning": "neighborhood half-width"
+      },
+      "same_sign": {
+        "unit": "binary",
+        "meaning": "signed peaks agree in orientation"
+      },
+      "direct_rms": {
+        "unit": "dimensionless",
+        "meaning": "RMS of direct mismatch"
+      },
+      "mirror_rms": {
+        "unit": "dimensionless",
+        "meaning": "RMS of reflected mismatch"
+      },
+      "flat_rms": {
+        "unit": "dimensionless",
+        "meaning": "first profile RMS versus constant one"
+      }
+    },
+    "filter": "two interior peaks with space for both neighborhoods",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "shapes.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "n",
+      "frame",
+      "width",
+      "offset"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "archived reconstruction or toy"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "midpoint, CF or EF tangent"
+      },
+      "width": {
+        "unit": "fraction",
+        "meaning": "neighborhood half-width"
+      },
+      "offset": {
+        "unit": "fraction",
+        "meaning": "signed displacement from local peak"
+      },
+      "first": {
+        "unit": "dimensionless",
+        "meaning": "first signed normalized trace"
+      },
+      "direct": {
+        "unit": "dimensionless",
+        "meaning": "second signed normalized trace"
+      },
+      "mirror": {
+        "unit": "dimensionless",
+        "meaning": "reversed second normalized trace"
+      }
+    },
+    "filter": "finest midpoint comparison",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "profiles.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "model",
+      "mode",
+      "n",
+      "frame",
+      "position"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "model": {
+        "unit": "label",
+        "meaning": "archived reconstruction or toy"
+      },
+      "mode": {
+        "unit": "label",
+        "meaning": "time or normalized arc"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "midpoint, CF or EF tangent"
+      },
+      "position": {
+        "unit": "fraction",
+        "meaning": "progress or arc fraction"
+      },
+      "normal": {
+        "unit": "diagnostic p",
+        "meaning": "signed normal displacement"
+      }
+    },
+    "filter": "finest midpoint projection",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "mix.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "mix",
+      "n",
+      "frame"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "mix": {
+        "unit": "fraction",
+        "meaning": "coefficient interpolation parameter"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "midpoint, CF or EF tangent"
+      },
+      "early": {
+        "unit": "fraction",
+        "meaning": "first peak position"
+      },
+      "late": {
+        "unit": "fraction",
+        "meaning": "second peak position"
+      },
+      "early_signed": {
+        "unit": "diagnostic p",
+        "meaning": "first signed peak"
+      },
+      "late_signed": {
+        "unit": "diagnostic p",
+        "meaning": "second signed peak"
+      },
+      "balance": {
+        "unit": "dimensionless",
+        "meaning": "late minus early magnitude divided by sum"
+      },
+      "interior": {
+        "unit": "binary",
+        "meaning": "both maxima internal to their halves"
+      }
+    },
+    "filter": "supplemental arc experiment",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  },
+  "handover.csv": {
+    "primary_key": [
+      "x",
+      "y",
+      "n",
+      "frame",
+      "index"
+    ],
+    "columns": {
+      "x": {
+        "unit": "mask",
+        "meaning": "source support"
+      },
+      "y": {
+        "unit": "mask",
+        "meaning": "destination support"
+      },
+      "n": {
+        "unit": "count",
+        "meaning": "intervals per profile"
+      },
+      "frame": {
+        "unit": "label",
+        "meaning": "midpoint, CF or EF tangent"
+      },
+      "index": {
+        "unit": "count",
+        "meaning": "bracket number per frame and grid"
+      },
+      "found": {
+        "unit": "binary",
+        "meaning": "bracket observed"
+      },
+      "left": {
+        "unit": "fraction",
+        "meaning": "lower mix value"
+      },
+      "right": {
+        "unit": "fraction",
+        "meaning": "upper mix value"
+      },
+      "left_balance": {
+        "unit": "dimensionless",
+        "meaning": "balance at lower mix value"
+      },
+      "right_balance": {
+        "unit": "dimensionless",
+        "meaning": "balance at upper mix value"
+      }
+    },
+    "filter": "detected brackets or missing row",
+    "source": "v117 events, boundaries and profiles with v110 terms and events or synthetic fixture",
+    "generator": "scripts/inspect_population_geometry_v118.py",
+    "missing": "Blank for unavailable measurements. See status, found and interior flags. Signed quantities may be negative."
+  }
+}

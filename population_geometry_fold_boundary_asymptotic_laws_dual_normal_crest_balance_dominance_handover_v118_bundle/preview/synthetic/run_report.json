@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "python": "3.12.16",
+  "design": "4bf37c9e4fde32bd3b00352a508e35489f936010dd3cd4141450025e800b73b2",
+  "parent": null,
+  "workers": 1,
+  "rows": {
+    "laws": 2,
+    "scaling": 28,
+    "crests": 18,
+    "similarity": 36,
+    "shapes": 404,
+    "profiles": 4098,
+    "mix": 99,
+    "handover": 9
+  }
+}
